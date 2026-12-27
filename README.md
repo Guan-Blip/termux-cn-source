@@ -11,6 +11,14 @@
 
 [English documentation](README_EN.md) · [简体中文文档](README.md)
 
+## 界面预览
+
+![界面 1](docs/screenshots/screenshot-1.jpg)
+
+![界面 2](docs/screenshots/screenshot-2.jpg)
+
+![界面 3](docs/screenshots/screenshot-3.jpg)
+
 ## 主要优化
 
 - **中文化但不生硬**：界面与提示中文化，技术术语（pkg、apt、session 等）保留英文；内置简体中文资源 `values-zh-rCN`。
