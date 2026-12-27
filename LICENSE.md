@@ -14,8 +14,10 @@
 
 与上游一致：
 
-- [Terminal Emulator for Android](https://github.com/jackpal/Android-Terminal-Emulator) 相关代码采用 [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) 协议，见 `terminal-view` 与 `terminal-emulator` 模块。
-- `termux-shared` 模块相关例外见 [`termux-shared/LICENSE.md`](termux-shared/LICENSE.md)。
+- [Terminal Emulator for Android](https://github.com/jackpal/Android-Terminal-Emulator) 相关代码采用 [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) 协议，见 [`terminal-view/LICENSE.md`](terminal-view/LICENSE.md) 与 [`terminal-emulator/LICENSE.md`](terminal-emulator/LICENSE.md)。
+- `termux-shared` 模块采用 MIT 协议，例外声明见 [`termux-shared/LICENSE.md`](termux-shared/LICENSE.md)。
+
+以上许可证全文均随仓库及应用提供：应用内「设置 → 关于」可查看 GPLv3 全文、termux-shared 许可证与 Apache 2.0 声明（对应 `app/src/main/assets/CN_LICENSE.txt`、`CN_TERMUX_SHARED_LICENSE.txt`、`CN_APACHE_LICENSE.txt`）。
 
 ### 分发要求
 

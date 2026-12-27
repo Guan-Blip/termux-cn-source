@@ -2282,6 +2282,7 @@ public class CnSheets {
             {activity.getString(R.string.cn_about_author_label), activity.getString(R.string.cn_about_author_value)},
             {activity.getString(R.string.cn_about_cn_author_label), activity.getString(R.string.cn_about_cn_author_value)},
             {activity.getString(R.string.cn_about_license_label), activity.getString(R.string.cn_about_license_value)},
+            {activity.getString(R.string.cn_about_exceptions_label), activity.getString(R.string.cn_about_exceptions_value)},
             {activity.getString(R.string.cn_about_version_label), activity.getString(R.string.cn_about_version_value, version)}
         };
         showPanel(activity, activity.getString(R.string.cn_about_title),
@@ -2324,14 +2325,43 @@ public class CnSheets {
                         dismissPanel();
                         showLicenseSheet(activity);
                     });
+                addIconRow(activity, content, "M", activity.getString(R.string.cn_about_view_shared_license),
+                    "MIT + Exceptions (GPLv3 / Classpath / Apache 2.0)", null, 0, 0xFF2A9D8F, () -> {
+                        dismissPanel();
+                        showSharedLicenseSheet(activity);
+                    });
+                addIconRow(activity, content, "A", activity.getString(R.string.cn_about_view_apache_license),
+                    "Android-Terminal-Emulator · Apache License 2.0", null, 0, 0xFFD97706, () -> {
+                        dismissPanel();
+                        showApacheLicenseSheet(activity);
+                    });
             });
     }
 
     /** 读取 assets 中的 GPLv3 协议全文并以可滚动悬浮卡片展示。 */
     public static void showLicenseSheet(final Activity activity) {
-        final String license = readAsset(activity, "CN_LICENSE.txt");
-        showPanel(activity, activity.getString(R.string.cn_license_title),
-            activity.getString(R.string.cn_about_license_value), 296, content -> {
+        showAssetSheet(activity, R.string.cn_license_title,
+            R.string.cn_about_license_value, "CN_LICENSE.txt");
+    }
+
+    /** termux-shared 模块许可证（MIT + 例外声明）。 */
+    public static void showSharedLicenseSheet(final Activity activity) {
+        showAssetSheet(activity, R.string.cn_shared_license_title,
+            R.string.cn_shared_license_sub, "CN_TERMUX_SHARED_LICENSE.txt");
+    }
+
+    /** Apache 2.0 声明（terminal-view / terminal-emulator 中源自 Android-Terminal-Emulator 的代码）。 */
+    public static void showApacheLicenseSheet(final Activity activity) {
+        showAssetSheet(activity, R.string.cn_apache_license_title,
+            R.string.cn_apache_license_sub, "CN_APACHE_LICENSE.txt");
+    }
+
+    /** 读取 assets 中的协议文本并以可滚动悬浮卡片展示。 */
+    private static void showAssetSheet(final Activity activity, int titleRes, int subtitleRes,
+                                       final String assetName) {
+        final String license = readAsset(activity, assetName);
+        showPanel(activity, activity.getString(titleRes),
+            activity.getString(subtitleRes), 296, content -> {
                 TextView body = new TextView(activity);
                 body.setText(license);
                 body.setTextColor(0xFFC9D6EC);

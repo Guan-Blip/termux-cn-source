@@ -30,7 +30,7 @@
 - **启动欢迎**：中文版与优化版各有独立排版（问候、日期时间、当前源、工作目录与常用命令速查），可在设置中开启或关闭，切换后即时预览、新会话同样生效。
 - **命令计时**：可显示每条命令或仅慢命令（≥1s）的运行时长。
 - **推荐软件包**：138 个常用包分 6 组，支持搜索；「导入包名」支持手动输入、TXT 文件、JSON 文件，并可导出 TXT / JSON 清单便于分享。
-- **保留署名与协议**：原作者 Fredrik Fornwall 与 GPLv3 协议全文在「设置 → 关于」中完整展示。
+- **保留署名与协议**：原作者 Fredrik Fornwall 与 GPLv3 协议全文在「设置 → 关于」中完整展示；同页还可查看 termux-shared 许可证（MIT + 例外）与 Apache 2.0 声明（terminal-view / terminal-emulator 中源自 Android-Terminal-Emulator 的代码）。
 
 ## 开发说明
 
@@ -64,10 +64,13 @@ TERMUX_APP_VERSION_NAME="0.118.0-cn" TERMUX_APK_VERSION_TAG="cn" \
 | `app/src/main/java/com/termux/app/Cn*.java` | 主题、背景、显示风格、面板、初始化等自研模块 |
 | `app/src/main/res/raw/cn_*.sh`、`cn_motd*.txt` | 初始化脚本、欢迎页 / 提示符 / 命令计时脚本 |
 | `app/src/main/assets/CN_LICENSE.txt` | GPLv3 协议全文（应用内查看） |
+| `app/src/main/assets/CN_TERMUX_SHARED_LICENSE.txt` | termux-shared 模块许可证（MIT + 例外声明） |
+| `app/src/main/assets/CN_APACHE_LICENSE.txt` | Apache 2.0 声明与协议全文（Android-Terminal-Emulator 相关代码） |
 | `app/src/main/res/values-zh-rCN/` | 简体中文字符串 |
 | `app/src/main/res/drawable/cn_*.xml` | 自绘卡片、输入框、按钮样式 |
 
 ## 协议与署名
 
-- 上游 `termux/termux-app` 采用 **GPLv3 only**；`terminal-view`、`terminal-emulator` 中来自 Android-Terminal-Emulator 的部分采用 Apache 2.0，`termux-shared` 的例外见 `termux-shared/LICENSE.md`。
+- 上游 `termux/termux-app` 采用 **GPLv3 only**；`terminal-view`、`terminal-emulator` 中来自 Android-Terminal-Emulator 的部分采用 Apache 2.0（见 `terminal-view/LICENSE.md`、`terminal-emulator/LICENSE.md`），`termux-shared` 采用 MIT 并带例外声明（见 `termux-shared/LICENSE.md`）。
+- 以上协议全文均随源码提供（`app/src/main/assets/CN_*.txt`），可在应用内「设置 → 关于」直接打开查看。
 - 再分发时请保留原作者 Fredrik Fornwall 及贡献者署名、GPLv3 声明与全文；继续修改请标注你的修改与署名，并以 GPLv3 开源对应源码。详见 [LICENSE.md](LICENSE.md)。
