@@ -13,11 +13,11 @@
 
 ## 界面预览
 
-![界面 1](docs/screenshots/screenshot-1.jpg)
-
-![界面 2](docs/screenshots/screenshot-2.jpg)
-
-![界面 3](docs/screenshots/screenshot-3.jpg)
+<p align="center">
+  <img src="docs/screenshots/screenshot-3.jpg" width="30%" alt="星空背景终端与悬浮球">
+  <img src="docs/screenshots/screenshot-1.jpg" width="30%" alt="12 个国内镜像源真实测速">
+  <img src="docs/screenshots/screenshot-2.jpg" width="30%" alt="设置中心与配色">
+</p>
 
 ## 主要优化
 
