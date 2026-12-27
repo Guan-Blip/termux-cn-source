@@ -11,16 +11,6 @@
 
 [English documentation](README_EN.md) · [简体中文文档](README.md)
 
-## 界面预览
-
-![界面 1](fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg)
-
-![界面 2](fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg)
-
-![界面 3](fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg)
-
-![界面 4](fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg)
-
 ## 主要优化
 
 - **中文化但不生硬**：界面与提示中文化，技术术语（pkg、apt、session 等）保留英文；内置简体中文资源 `values-zh-rCN`。
