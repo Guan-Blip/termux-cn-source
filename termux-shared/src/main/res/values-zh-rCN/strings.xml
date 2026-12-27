@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_API_APP_NAME "Termux:API">
+    <!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot">
+    <!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float">
+    <!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling">
+    <!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker">
+    <!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">
+    <!ENTITY TERMUX_PREFIX_DIR_PATH "/data/data/com.termux/files/usr">
+    ]>
+
+<resources>
+
+    <string name="msg_directory_absolute_path">%1$s 目录绝对路径: \"%2$s\"</string>
+
+    <!-- PackageUtils -->
+    <string name="error_app_not_installed_or_disabled_warning">%1$s (%2$s) 应用未安装或已禁用。</string>
+    <string name="error_get_package_context_failed_title">获取软件包上下文失败</string>
+    <string name="error_get_package_context_failed_message">无法获取 \"%1$s\" 软件包的上下文。
+        这可能是因为该应用软件包未安装，或其 APK 签名与当前应用不同。</string>
+    <string name="error_get_package_context_failed_help_url_message">查看 %1$s 了解更多详情。</string>
+    <string name="error_get_component_state_failed">获取 %1$s/%2$s 组件状态失败</string>
+    <string name="error_enable_component_failed">启用 %1$s/%2$s 组件失败</string>
+    <string name="error_disable_component_failed">禁用 %1$s/%2$s 组件失败</string>
+
+    <!-- PermissionUtils -->
+    <string name="message_sudo_please_grant_permissions">请授予所请求的权限</string>
+    <string name="error_failed_to_request_permissions">请求权限失败 (request code %1$d): %2$s</string>
+    <string name="error_attempted_to_check_for_permissions_not_requested">尝试检查未在应用清单中声明的权限: %1$s</string>
+    <string name="error_attempted_to_ask_for_permissions_not_requested">尝试请求未在应用清单中声明的权限: %1$s</string>
+    <string name="error_has_not_requested_legacy_external_storage">\"%1$s\" 软件包的 targetSdkVersion 为 %2$d，运行在 android sdk %3$d 上，但未在应用清单中将 requestLegacyExternalStorage 设为 true</string>
+    <string name="msg_requires_dump_and_package_usage_stats_permissions">需要 `DUMP` 和 `PACKAGE_USAGE_STATS` 权限</string>
+    <string name="error_display_over_other_apps_permission_not_granted">%1$s 需要
+        “显示在其他应用上层” 权限才能在 Android >= 10 上从后台启动 activity 和 service。
+        请在 Android 设置 -> 应用 -> %1$s -> 高级 -> 显示在其他应用上层 中授予。
+        不同设备上权限名称可能不同，例如小米上称为
+        “后台弹出界面”，请查看 https://dontkillmyapp.com 了解各设备的特有问题。</string>
+
+    <!-- TermuxPluginUtils -->
+    <string name="error_allow_external_apps_ungranted">%1$s 需要在 `%2$s` 文件中将 `allow-external-apps`
+        属性设置为 `true`。</string>
+
+    <!-- ReportActivity -->
+    <string name="title_report_text">报告文本</string>
+    <string name="msg_report_truncated">**报告已截断**\n\n报告过大，无法在此查看。
+        请使用选项菜单（右上角三个点）中的“保存到文件”选项，并在外部文本编辑器应用中查看。\n\n##\n\n</string>
+
+    <!-- ShareUtils -->
+    <string name="title_share_with">分享至</string>
+    <string name="title_open_url_with">打开网址方式</string>
+    <string name="msg_storage_permission_not_granted">存储权限未授予。</string>
+    <string name="msg_file_saved_successfully">%1$s 文件已成功保存到 \"%2$s\"</string>
+
+    <!-- Shell -->
+    <string name="error_sending_sigkill_to_process">根据用户请求或因为 android 正在终止执行服务，向进程发送 SIGKILL</string>
+    <string name="error_executable_unset">shell 命令的可执行文件未设置 \"%1$s\"</string>
+    <string name="error_execution_cancelled">由于执行服务正在被终止，执行已取消</string>
+    <string name="error_failed_to_execute_termux_session_command">执行 \"%1$s\" termux 会话命令失败</string>
+    <string name="error_failed_to_execute_app_shell_command">执行 \"%1$s\" app shell 命令失败</string>
+    <string name="error_exception_received_while_executing_termux_session_command">执行 \"%1$s\" termux 会话命令时收到异常。\n异常: %2$s</string>
+    <string name="error_exception_received_while_executing_app_shell_command">执行 \"%1$s\" app shell 命令时收到异常。\n异常: %2$s</string>
+
+    <!-- TermuxUtils -->
+    <string name="msg_report_issue">
+        如果你想报告此问题，请从选项菜单（右上角三个点）复制其文本，并在以下任一链接上发布 issue。
+        \n\n如果你要发布 Termux 应用崩溃报告，请尽可能提供你当时正在做什么、导致崩溃以及如何复现的详细信息。
+        \n\n如果你在 GitHub 上发布 issue，请将其发布到该报告所属的仓库中。
+        仅用**（部分）截图**而非复制的文本或此报告的文件来提交 issue 或发送邮件，**很可能被自动关闭/删除**。你可以选择性地移除任何你认为私密、不想分享或与问题无关的设备特定信息。
+        \n\n我们不为任何与黑客相关的工具/脚本提供支持。通过邮件、GitHub 或其他官方 termux 社区论坛提出的任何相关问题**很可能被自动关闭/删除**，甚至可能导致**临时或永久**封禁。详情请查看 %1$s/wiki/Hacking。</string>
+
+    <string name="msg_termux_app_required_by_app">%1$s 应用运行 termux 命令需要 &TERMUX_APP_NAME;。</string>
+    <string name="error_termux_app_package_context_not_accessible">&TERMUX_APP_NAME; 应用（软件包上下文）不可访问。</string>
+    <string name="error_termux_prefix_dir_path_not_accessible">%1$s 应用无法访问 &TERMUX_APP_NAME; 应用的 $PREFIX 目录。
+        这可能是因为你没有安装或设置 &TERMUX_APP_NAME; 应用，或者
+        &TERMUX_APP_NAME; 应用和 %1$s 应用的 APK 签名不同（例如你从不同来源安装了这两个应用）。
+        也可能是因为 &TERMUX_APP_NAME; 的 $PREFIX 目录 \"&TERMUX_PREFIX_DIR_PATH;\" 不存在，或没有读、写、执行权限。</string>
+
+    <!-- 杂项 -->
+    <string name="action_yes">是</string>
+    <string name="action_no">否</string>
+    <string name="action_copy">复制</string>
+    <string name="action_share">分享</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save_to_file">保存到文件</string>
+
+    <string name="msg_storage_permission_granted_on_request">用户根据请求授予了存储权限</string>
+    <string name="msg_storage_permission_not_granted_on_request">用户未根据请求授予存储权限</string>
+
+    <!-- 启动器图标 -->
+    <string name="action_enable_launcher_icon">启用启动器图标</string>
+    <string name="action_disable_launcher_icon">禁用启动器图标</string>
+    <string name="msg_enabling_launcher_icon">正在启用 %1$s 应用启动器图标</string>
+    <string name="msg_disabling_launcher_icon">正在禁用 %1$s 应用启动器图标</string>
+    <string name="setting_launcher_icon_title">启动器图标已启用</string>
+    <string name="setting_launcher_icon_enabled_off">启动器图标将被禁用。</string>
+    <string name="setting_launcher_icon_enabled_on">启动器图标将被启用。(默认)</string>
+
+    <!-- 日志级别 -->
+    <string name="log_level_title">日志级别</string>
+    <string name="log_level_off">关闭</string>
+    <string name="log_level_normal">普通</string>
+    <string name="log_level_debug">调试</string>
+    <string name="log_level_verbose">详细</string>
+    <string name="log_level_unknown">*未知*</string>
+    <string name="log_level_value">logcat 日志级别已设置为 \"%1$s\"</string>
+
+</resources>

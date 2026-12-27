@@ -1,0 +1,14 @@
+Welcome to Termux!
+
+Docs:       https://doc.termux.com
+Donate:     https://termux.com/donate
+Community:  https://discuss.termux.com
+GitHub:     https://github.com/termux/termux-app
+
+Working with packages:
+
+ - Search:  pkg search <query>
+ - Install: pkg install <package>
+ - Upgrade: pkg upgrade
+
+Report issues at https://github.com/termux/termux-app/issues

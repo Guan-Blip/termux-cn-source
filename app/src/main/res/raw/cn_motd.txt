@@ -1,0 +1,10 @@
+欢迎使用 Termux 中文版
+
+常用命令:
+  pkg search <包名>      搜索软件包
+  pkg install <包名>     安装软件包
+  pkg upgrade            升级软件包
+  termux-cn-speedtest    测速并切换到最快国内源
+  termux-cn-source       查看当前使用的源
+
+点右侧悬浮球「≡」打开菜单：快捷指令 / 换源 / 推荐软件包 / 设置
