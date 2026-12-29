@@ -1,18 +1,1 @@
-package com.termux.shared.termux.models;
-
-public enum UserAction {
-
-    CRASH_REPORT("crash report"),
-    PLUGIN_EXECUTION_COMMAND("plugin execution command");
-
-    private final String name;
-
-    UserAction(final String name) {
-        this.name = name;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-}
+cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXgubW9kZWxzOwoKcHVibGljIGVudW0gVXNlckFjdGlvbiB7CgogICAgQ1JBU0hfUkVQT1JUKCJjcmFzaCByZXBvcnQiKSwKICAgIFBMVUdJTl9FWEVDVVRJT05fQ09NTUFORCgicGx1Z2luIGV4ZWN1dGlvbiBjb21tYW5kIik7CgogICAgcHJpdmF0ZSBmaW5hbCBTdHJpbmcgbmFtZTsKCiAgICBVc2VyQWN0aW9uKGZpbmFsIFN0cmluZyBuYW1lKSB7CiAgICAgICAgdGhpcy5uYW1lID0gbmFtZTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldE5hbWUoKSB7CiAgICAgICAgcmV0dXJuIG5hbWU7CiAgICB9Cgp9Cg==

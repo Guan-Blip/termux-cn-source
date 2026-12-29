@@ -1,5 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <attr name="termuxActivityDrawerBackground" format="reference" />
-    <attr name="termuxActivityDrawerImageTint" format="reference" />
-</resources>
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxhdHRyIG5hbWU9InRlcm11eEFjdGl2aXR5RHJhd2VyQmFja2dyb3VuZCIgZm9ybWF0PSJyZWZlcmVuY2UiIC8+CiAgICA8YXR0ciBuYW1lPSJ0ZXJtdXhBY3Rpdml0eURyYXdlckltYWdlVGludCIgZm9ybWF0PSJyZWZlcmVuY2UiIC8+CjwvcmVzb3VyY2VzPgo=

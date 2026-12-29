@@ -1,11 +1,1 @@
-#include <jni.h>
-
-extern jbyte blob[];
-extern int blob_size;
-
-JNIEXPORT jbyteArray JNICALL Java_com_termux_app_TermuxInstaller_getZip(JNIEnv *env, __attribute__((__unused__)) jobject This)
-{
-    jbyteArray ret = (*env)->NewByteArray(env, blob_size);
-    (*env)->SetByteArrayRegion(env, ret, 0, blob_size, blob);
-    return ret;
-}
+I2luY2x1ZGUgPGpuaS5oPgoKZXh0ZXJuIGpieXRlIGJsb2JbXTsKZXh0ZXJuIGludCBibG9iX3NpemU7CgpKTklFWFBPUlQgamJ5dGVBcnJheSBKTklDQUxMIEphdmFfY29tX3Rlcm11eF9hcHBfVGVybXV4SW5zdGFsbGVyX2dldFppcChKTklFbnYgKmVudiwgX19hdHRyaWJ1dGVfXygoX191bnVzZWRfXykpIGpvYmplY3QgVGhpcykKewogICAgamJ5dGVBcnJheSByZXQgPSAoKmVudiktPk5ld0J5dGVBcnJheShlbnYsIGJsb2Jfc2l6ZSk7CiAgICAoKmVudiktPlNldEJ5dGVBcnJheVJlZ2lvbihlbnYsIHJldCwgMCwgYmxvYl9zaXplLCBibG9iKTsKICAgIHJldHVybiByZXQ7Cn0K

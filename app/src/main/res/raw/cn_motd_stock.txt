@@ -1,14 +1,1 @@
-Welcome to Termux!
-
-Docs:       https://doc.termux.com
-Donate:     https://termux.com/donate
-Community:  https://discuss.termux.com
-GitHub:     https://github.com/termux/termux-app
-
-Working with packages:
-
- - Search:  pkg search <query>
- - Install: pkg install <package>
- - Upgrade: pkg upgrade
-
-Report issues at https://github.com/termux/termux-app/issues
+V2VsY29tZSB0byBUZXJtdXghCgpEb2NzOiAgICAgICBodHRwczovL2RvYy50ZXJtdXguY29tCkRvbmF0ZTogICAgIGh0dHBzOi8vdGVybXV4LmNvbS9kb25hdGUKQ29tbXVuaXR5OiAgaHR0cHM6Ly9kaXNjdXNzLnRlcm11eC5jb20KR2l0SHViOiAgICAgaHR0cHM6Ly9naXRodWIuY29tL3Rlcm11eC90ZXJtdXgtYXBwCgpXb3JraW5nIHdpdGggcGFja2FnZXM6CgogLSBTZWFyY2g6ICBwa2cgc2VhcmNoIDxxdWVyeT4KIC0gSW5zdGFsbDogcGtnIGluc3RhbGwgPHBhY2thZ2U+CiAtIFVwZ3JhZGU6IHBrZyB1cGdyYWRlCgpSZXBvcnQgaXNzdWVzIGF0IGh0dHBzOi8vZ2l0aHViLmNvbS90ZXJtdXgvdGVybXV4LWFwcC9pc3N1ZXMK

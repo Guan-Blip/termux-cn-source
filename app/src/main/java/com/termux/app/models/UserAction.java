@@ -1,18 +1,1 @@
-package com.termux.app.models;
-
-public enum UserAction {
-
-    ABOUT("about"),
-    REPORT_ISSUE_FROM_TRANSCRIPT("report issue from transcript");
-
-    private final String name;
-
-    UserAction(final String name) {
-        this.name = name;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-}
+cGFja2FnZSBjb20udGVybXV4LmFwcC5tb2RlbHM7CgpwdWJsaWMgZW51bSBVc2VyQWN0aW9uIHsKCiAgICBBQk9VVCgiYWJvdXQiKSwKICAgIFJFUE9SVF9JU1NVRV9GUk9NX1RSQU5TQ1JJUFQoInJlcG9ydCBpc3N1ZSBmcm9tIHRyYW5zY3JpcHQiKTsKCiAgICBwcml2YXRlIGZpbmFsIFN0cmluZyBuYW1lOwoKICAgIFVzZXJBY3Rpb24oZmluYWwgU3RyaW5nIG5hbWUpIHsKICAgICAgICB0aGlzLm5hbWUgPSBuYW1lOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICByZXR1cm4gbmFtZTsKICAgIH0KCn0K

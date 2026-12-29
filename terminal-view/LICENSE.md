@@ -1,7 +1,1 @@
-# 许可证声明 / License
-
-本目录（`terminal-view` 模块）是 [Termux](https://github.com/termux/termux-app) 的组成部分，随仓库整体遵循 [GPLv3 only](../LICENSE.md) 协议开源。
-
-其中源自 [Android-Terminal-Emulator](https://github.com/jackpal/Android-Terminal-Emulator) 的代码采用 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) 协议，例如带有 Apache 2.0 文件头声明的 `src/main/java/com/termux/view/support/PopupWindowCompatGingerbread.java`（版权归 The Android Open Source Project 所有）。
-
-完整说明与各模块许可证见仓库根目录 [LICENSE.md](../LICENSE.md)；应用内「设置 → 关于」亦可查看 GPLv3、termux-shared 与 Apache 2.0 全文。
+IyDorrjlj6/or4Hlo7DmmI4gLyBMaWNlbnNlCgrmnKznm67lvZXvvIhgdGVybWluYWwtdmlld2Ag5qih5Z2X77yJ5pivIFtUZXJtdXhdKGh0dHBzOi8vZ2l0aHViLmNvbS90ZXJtdXgvdGVybXV4LWFwcCkg55qE57uE5oiQ6YOo5YiG77yM6ZqP5LuT5bqT5pW05L2T6YG15b6qIFtHUEx2MyBvbmx5XSguLi9MSUNFTlNFLm1kKSDljY/orq7lvIDmupDjgIIKCuWFtuS4rea6kOiHqiBbQW5kcm9pZC1UZXJtaW5hbC1FbXVsYXRvcl0oaHR0cHM6Ly9naXRodWIuY29tL2phY2twYWwvQW5kcm9pZC1UZXJtaW5hbC1FbXVsYXRvcikg55qE5Luj56CB6YeH55SoIFtBcGFjaGUgTGljZW5zZSAyLjBdKGh0dHBzOi8vd3d3LmFwYWNoZS5vcmcvbGljZW5zZXMvTElDRU5TRS0yLjApIOWNj+iuru+8jOS+i+WmguW4puaciSBBcGFjaGUgMi4wIOaWh+S7tuWktOWjsOaYjueahCBgc3JjL21haW4vamF2YS9jb20vdGVybXV4L3ZpZXcvc3VwcG9ydC9Qb3B1cFdpbmRvd0NvbXBhdEdpbmdlcmJyZWFkLmphdmFg77yI54mI5p2D5b2SIFRoZSBBbmRyb2lkIE9wZW4gU291cmNlIFByb2plY3Qg5omA5pyJ77yJ44CCCgrlrozmlbTor7TmmI7kuI7lkITmqKHlnZforrjlj6/or4Hop4Hku5PlupPmoLnnm67lvZUgW0xJQ0VOU0UubWRdKC4uL0xJQ0VOU0UubWQp77yb5bqU55So5YaF44CM6K6+572uIOKGkiDlhbPkuo7jgI3kuqblj6/mn6XnnIsgR1BMdjPjgIF0ZXJtdXgtc2hhcmVkIOS4jiBBcGFjaGUgMi4wIOWFqOaWh+OAggo=

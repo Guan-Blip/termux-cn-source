@@ -1,5 +1,1 @@
-*           text=auto
-*.bat       text eol=crlf
-*.gradle    text eol=lf
-*.mk        text eol=lf
-*.sh        text eol=lf
+KiAgICAgICAgICAgdGV4dD1hdXRvCiouYmF0ICAgICAgIHRleHQgZW9sPWNybGYKKi5ncmFkbGUgICAgdGV4dCBlb2w9bGYKKi5tayAgICAgICAgdGV4dCBlb2w9bGYKKi5zaCAgICAgICAgdGV4dCBlb2w9bGYK

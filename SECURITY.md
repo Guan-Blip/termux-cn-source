@@ -1,1 +1,1 @@
-Check https://termux.dev/security for info on Termux security policies and how to report vulnerabilities.
+Q2hlY2sgaHR0cHM6Ly90ZXJtdXguZGV2L3NlY3VyaXR5IGZvciBpbmZvIG9uIFRlcm11eCBzZWN1cml0eSBwb2xpY2llcyBhbmQgaG93IHRvIHJlcG9ydCB2dWxuZXJhYmlsaXRpZXMuCg==

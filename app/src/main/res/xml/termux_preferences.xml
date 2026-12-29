@@ -1,18 +1,1 @@
-<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
-
-    <Preference
-        app:title="@string/termux_debugging_preferences_title"
-        app:summary="@string/termux_debugging_preferences_summary"
-        app:fragment="com.termux.app.fragments.settings.termux.DebuggingPreferencesFragment"/>
-
-    <Preference
-        app:title="@string/termux_terminal_io_preferences_title"
-        app:summary="@string/termux_terminal_io_preferences_summary"
-        app:fragment="com.termux.app.fragments.settings.termux.TerminalIOPreferencesFragment"/>
-
-    <Preference
-        app:title="@string/termux_terminal_view_preferences_title"
-        app:summary="@string/termux_terminal_view_preferences_summary"
-        app:fragment="com.termux.app.fragments.settings.termux.TerminalViewPreferencesFragment"/>
-
-</PreferenceScreen>
+PFByZWZlcmVuY2VTY3JlZW4geG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iPgoKICAgIDxQcmVmZXJlbmNlCiAgICAgICAgYXBwOnRpdGxlPSJAc3RyaW5nL3Rlcm11eF9kZWJ1Z2dpbmdfcHJlZmVyZW5jZXNfdGl0bGUiCiAgICAgICAgYXBwOnN1bW1hcnk9IkBzdHJpbmcvdGVybXV4X2RlYnVnZ2luZ19wcmVmZXJlbmNlc19zdW1tYXJ5IgogICAgICAgIGFwcDpmcmFnbWVudD0iY29tLnRlcm11eC5hcHAuZnJhZ21lbnRzLnNldHRpbmdzLnRlcm11eC5EZWJ1Z2dpbmdQcmVmZXJlbmNlc0ZyYWdtZW50Ii8+CgogICAgPFByZWZlcmVuY2UKICAgICAgICBhcHA6dGl0bGU9IkBzdHJpbmcvdGVybXV4X3Rlcm1pbmFsX2lvX3ByZWZlcmVuY2VzX3RpdGxlIgogICAgICAgIGFwcDpzdW1tYXJ5PSJAc3RyaW5nL3Rlcm11eF90ZXJtaW5hbF9pb19wcmVmZXJlbmNlc19zdW1tYXJ5IgogICAgICAgIGFwcDpmcmFnbWVudD0iY29tLnRlcm11eC5hcHAuZnJhZ21lbnRzLnNldHRpbmdzLnRlcm11eC5UZXJtaW5hbElPUHJlZmVyZW5jZXNGcmFnbWVudCIvPgoKICAgIDxQcmVmZXJlbmNlCiAgICAgICAgYXBwOnRpdGxlPSJAc3RyaW5nL3Rlcm11eF90ZXJtaW5hbF92aWV3X3ByZWZlcmVuY2VzX3RpdGxlIgogICAgICAgIGFwcDpzdW1tYXJ5PSJAc3RyaW5nL3Rlcm11eF90ZXJtaW5hbF92aWV3X3ByZWZlcmVuY2VzX3N1bW1hcnkiCiAgICAgICAgYXBwOmZyYWdtZW50PSJjb20udGVybXV4LmFwcC5mcmFnbWVudHMuc2V0dGluZ3MudGVybXV4LlRlcm1pbmFsVmlld1ByZWZlcmVuY2VzRnJhZ21lbnQiLz4KCjwvUHJlZmVyZW5jZVNjcmVlbj4K

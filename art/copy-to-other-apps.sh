@@ -1,13 +1,1 @@
-#!/bin/sh
-set -e -u
-
-for APP in api boot styling tasker widget; do
-	APPDIR=../../termux-$APP
-	for file in ic_foreground ic_launcher; do
-		cp ../app/src/main/res/drawable/$file.xml \
-			$APPDIR/app/src/main/res/drawable/$file.xml
-	done
-
-	cp ../app/src/main/res/drawable-anydpi-v26/ic_launcher.xml \
-		$APPDIR/app/src/main/res/drawable-anydpi-v26/$file.xml
-done
+IyEvYmluL3NoCnNldCAtZSAtdQoKZm9yIEFQUCBpbiBhcGkgYm9vdCBzdHlsaW5nIHRhc2tlciB3aWRnZXQ7IGRvCglBUFBESVI9Li4vLi4vdGVybXV4LSRBUFAKCWZvciBmaWxlIGluIGljX2ZvcmVncm91bmQgaWNfbGF1bmNoZXI7IGRvCgkJY3AgLi4vYXBwL3NyYy9tYWluL3Jlcy9kcmF3YWJsZS8kZmlsZS54bWwgXAoJCQkkQVBQRElSL2FwcC9zcmMvbWFpbi9yZXMvZHJhd2FibGUvJGZpbGUueG1sCglkb25lCgoJY3AgLi4vYXBwL3NyYy9tYWluL3Jlcy9kcmF3YWJsZS1hbnlkcGktdjI2L2ljX2xhdW5jaGVyLnhtbCBcCgkJJEFQUERJUi9hcHAvc3JjL21haW4vcmVzL2RyYXdhYmxlLWFueWRwaS12MjYvJGZpbGUueG1sCmRvbmUK

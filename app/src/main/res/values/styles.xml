@@ -1,17 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:android="http://schemas.android.com/apk/res/android">
-
-    <style name="TermuxAlertDialogStyle" parent="@android:style/Theme.Material.Light.Dialog.Alert">
-        <!-- Seen in buttons on alert dialog: -->
-        <item name="android:colorAccent">#212121</item>
-    </style>
-
-    <style name="TermuxActivity.Drawer.ButtonBarStyle.Light" parent="@style/Widget.MaterialComponents.Button.TextButton">
-        <item name="android:textColor">@color/black</item>
-    </style>
-
-    <style name="TermuxActivity.Drawer.ButtonBarStyle.Dark" parent="@style/Widget.MaterialComponents.Button.TextButton">
-        <item name="android:textColor">@color/white</item>
-    </style>
-
-</resources>
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcyB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiPgoKICAgIDxzdHlsZSBuYW1lPSJUZXJtdXhBbGVydERpYWxvZ1N0eWxlIiBwYXJlbnQ9IkBhbmRyb2lkOnN0eWxlL1RoZW1lLk1hdGVyaWFsLkxpZ2h0LkRpYWxvZy5BbGVydCI+CiAgICAgICAgPCEtLSBTZWVuIGluIGJ1dHRvbnMgb24gYWxlcnQgZGlhbG9nOiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmNvbG9yQWNjZW50Ij4jMjEyMTIxPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iVGVybXV4QWN0aXZpdHkuRHJhd2VyLkJ1dHRvbkJhclN0eWxlLkxpZ2h0IiBwYXJlbnQ9IkBzdHlsZS9XaWRnZXQuTWF0ZXJpYWxDb21wb25lbnRzLkJ1dHRvbi5UZXh0QnV0dG9uIj4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOnRleHRDb2xvciI+QGNvbG9yL2JsYWNrPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iVGVybXV4QWN0aXZpdHkuRHJhd2VyLkJ1dHRvbkJhclN0eWxlLkRhcmsiIHBhcmVudD0iQHN0eWxlL1dpZGdldC5NYXRlcmlhbENvbXBvbmVudHMuQnV0dG9uLlRleHRCdXR0b24iPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6dGV4dENvbG9yIj5AY29sb3Ivd2hpdGU8L2l0ZW0+CiAgICA8L3N0eWxlPgoKPC9yZXNvdXJjZXM+Cg==

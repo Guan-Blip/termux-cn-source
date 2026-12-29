@@ -1,15 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item>
-        <shape android:shape="rectangle">
-            <solid android:color="#FF0D1524" />
-        </shape>
-    </item>
-    <item
-        android:height="1dp"
-        android:gravity="bottom">
-        <shape android:shape="rectangle">
-            <solid android:color="#FF22304A" />
-        </shape>
-    </item>
-</layer-list>
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGxheWVyLWxpc3QgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIj4KICAgIDxpdGVtPgogICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iI0ZGMEQxNTI0IiAvPgogICAgICAgIDwvc2hhcGU+CiAgICA8L2l0ZW0+CiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aGVpZ2h0PSIxZHAiCiAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJib3R0b20iPgogICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iI0ZGMjIzMDRBIiAvPgogICAgICAgIDwvc2hhcGU+CiAgICA8L2l0ZW0+CjwvbGF5ZXItbGlzdD4K

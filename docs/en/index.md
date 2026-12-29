@@ -1,13 +1,1 @@
----
-page_ref: /docs/apps/termux/index.html
----
-
-# Termux App Docs
-
-<!--- DOC_HEADER_PLACEHOLDER -->
-
-Welcome to documentation for the [Termux App].
-
-##
-
-[Termux App]: https://github.com/termux/termux-app
+LS0tCnBhZ2VfcmVmOiAvZG9jcy9hcHBzL3Rlcm11eC9pbmRleC5odG1sCi0tLQoKIyBUZXJtdXggQXBwIERvY3MKCjwhLS0tIERPQ19IRUFERVJfUExBQ0VIT0xERVIgLS0+CgpXZWxjb21lIHRvIGRvY3VtZW50YXRpb24gZm9yIHRoZSBbVGVybXV4IEFwcF0uCgojIwoKW1Rlcm11eCBBcHBdOiBodHRwczovL2dpdGh1Yi5jb20vdGVybXV4L3Rlcm11eC1hcHAK

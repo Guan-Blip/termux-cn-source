@@ -1,1 +1,1 @@
-Terminal emulator app with a large set of command line utilities
+VGVybWluYWwgZW11bGF0b3IgYXBwIHdpdGggYSBsYXJnZSBzZXQgb2YgY29tbWFuZCBsaW5lIHV0aWxpdGllcwo=

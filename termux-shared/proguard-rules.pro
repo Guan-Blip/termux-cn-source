@@ -1,10 +1,1 @@
-# Add project specific ProGuard rules here.
-# You can control the set of applied configuration files using the
-# proguardFiles setting in build.gradle.
-#
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
-
--dontobfuscate
-#-renamesourcefileattribute SourceFile
-#-keepattributes SourceFile,LineNumberTable
+IyBBZGQgcHJvamVjdCBzcGVjaWZpYyBQcm9HdWFyZCBydWxlcyBoZXJlLgojIFlvdSBjYW4gY29udHJvbCB0aGUgc2V0IG9mIGFwcGxpZWQgY29uZmlndXJhdGlvbiBmaWxlcyB1c2luZyB0aGUKIyBwcm9ndWFyZEZpbGVzIHNldHRpbmcgaW4gYnVpbGQuZ3JhZGxlLgojCiMgRm9yIG1vcmUgZGV0YWlscywgc2VlCiMgICBodHRwOi8vZGV2ZWxvcGVyLmFuZHJvaWQuY29tL2d1aWRlL2RldmVsb3BpbmcvdG9vbHMvcHJvZ3VhcmQuaHRtbAoKLWRvbnRvYmZ1c2NhdGUKIy1yZW5hbWVzb3VyY2VmaWxlYXR0cmlidXRlIFNvdXJjZUZpbGUKIy1rZWVwYXR0cmlidXRlcyBTb3VyY2VGaWxlLExpbmVOdW1iZXJUYWJsZQo=

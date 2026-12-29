@@ -1,8 +1,1 @@
-<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
-
-    <Preference
-        app:title="@string/termux_debugging_preferences_title"
-        app:summary="@string/termux_debugging_preferences_summary"
-        app:fragment="com.termux.app.fragments.settings.termux_tasker.DebuggingPreferencesFragment"/>
-
-</PreferenceScreen>
+PFByZWZlcmVuY2VTY3JlZW4geG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iPgoKICAgIDxQcmVmZXJlbmNlCiAgICAgICAgYXBwOnRpdGxlPSJAc3RyaW5nL3Rlcm11eF9kZWJ1Z2dpbmdfcHJlZmVyZW5jZXNfdGl0bGUiCiAgICAgICAgYXBwOnN1bW1hcnk9IkBzdHJpbmcvdGVybXV4X2RlYnVnZ2luZ19wcmVmZXJlbmNlc19zdW1tYXJ5IgogICAgICAgIGFwcDpmcmFnbWVudD0iY29tLnRlcm11eC5hcHAuZnJhZ21lbnRzLnNldHRpbmdzLnRlcm11eF90YXNrZXIuRGVidWdnaW5nUHJlZmVyZW5jZXNGcmFnbWVudCIvPgoKPC9QcmVmZXJlbmNlU2NyZWVuPgo=

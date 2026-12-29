@@ -1,9 +1,1 @@
-#!/bin/bash
-
-echo "Generating feature graphics to ~/termux-icons/termux-feature-graphic.png..."
-mkdir -p ~/termux-icons/
-
-# The Android TV banner on google play (1280x720) has same aspect ratio
-# as the banner in the app (320x180).
-rsvg-convert -w 1280 -h 720 tv-banner.svg > ~/termux-icons/tv-banner.png
-rsvg-convert -w  320 -h 180 tv-banner.svg > ../app/src/main/res/drawable/banner.png
+IyEvYmluL2Jhc2gKCmVjaG8gIkdlbmVyYXRpbmcgZmVhdHVyZSBncmFwaGljcyB0byB+L3Rlcm11eC1pY29ucy90ZXJtdXgtZmVhdHVyZS1ncmFwaGljLnBuZy4uLiIKbWtkaXIgLXAgfi90ZXJtdXgtaWNvbnMvCgojIFRoZSBBbmRyb2lkIFRWIGJhbm5lciBvbiBnb29nbGUgcGxheSAoMTI4MHg3MjApIGhhcyBzYW1lIGFzcGVjdCByYXRpbwojIGFzIHRoZSBiYW5uZXIgaW4gdGhlIGFwcCAoMzIweDE4MCkuCnJzdmctY29udmVydCAtdyAxMjgwIC1oIDcyMCB0di1iYW5uZXIuc3ZnID4gfi90ZXJtdXgtaWNvbnMvdHYtYmFubmVyLnBuZwpyc3ZnLWNvbnZlcnQgLXcgIDMyMCAtaCAxODAgdHYtYmFubmVyLnN2ZyA+IC4uL2FwcC9zcmMvbWFpbi9yZXMvZHJhd2FibGUvYmFubmVyLnBuZwo=
