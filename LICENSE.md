@@ -3,6 +3,7 @@
 本仓库基于 [termux/termux-app](https://github.com/termux/termux-app) 修改，遵循与上游一致的 **[GPLv3 only](https://www.gnu.org/licenses/gpl-3.0.html)**（GNU General Public License v3.0，仅此版本）协议开源。
 
 - **原项目**：Termux（termux/termux-app）
+- **本项目仓库**：<https://github.com/Guan-Blip/termux-cn-source>（上游官方仓库：<https://github.com/termux/termux-app>）
 - **原作者**：Fredrik Fornwall 及 Termux 贡献者，版权归其所有
 - **中文版作者**：一株紫罗兰（在本仓库源码基础上进行中文化、界面与体验优化）
 - **开发方式**：AI 辅助开发——需求、设计与验收由 一株紫罗兰 完成，代码修改由 AI 编程助手协助实现

@@ -203,7 +203,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
     private static final String ARG_TERMINAL_TOOLBAR_TEXT_INPUT = "terminal_toolbar_text_input";
     private static final String ARG_ACTIVITY_RECREATED = "activity_recreated";
 
-    /** 中文优化版: 换源/测速快捷指令携带的 extra 标记。 */
+    /** 中文版: 换源/测速快捷指令携带的 extra 标记。 */
     private static final String EXTRA_RUN_SPEEDTEST = "com.termux.app.run_speedtest";
 
     private static final String LOG_TAG = "TermuxActivity";
@@ -219,7 +219,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         // Delete ReportInfo serialized object files from cache older than 14 days
         ReportActivity.deleteReportInfoFilesOlderThanXDays(this, 14, false);
 
-        // 中文优化版: 加载属性前先清理旧版中文按键配置并关闭响铃震动，确保立即生效
+        // 中文版: 加载属性前先清理旧版中文按键配置并关闭响铃震动，确保立即生效
         TermuxCNSetup.cleanupLegacyProperties();
 
         // Load Termux app SharedProperties from disk
@@ -270,7 +270,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
 
         setupCnFab();
 
-        // 中文优化版: 让主题同时作用于终端背景、状态栏、附加按键栏与侧栏会话页
+        // 中文版: 让主题同时作用于终端背景、状态栏、附加按键栏与侧栏会话页
         applyCnTerminalTheme();
         applyCnDrawerTheme();
 
@@ -342,14 +342,14 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         // notification with the crash details if it did
         TermuxCrashUtils.notifyAppCrashFromCrashLogFile(this, LOG_TAG);
 
-        // 中文优化版: 引导用户关闭电池优化以提高会话保活能力 (仅首次提示一次)
+        // 中文版: 引导用户关闭电池优化以提高会话保活能力 (仅首次提示一次)
         requestKeepAliveIfNeeded();
 
         mIsOnResumeAfterOnCreate = false;
     }
 
     /**
-     * 中文优化版会话保活: 若电池优化仍开启且尚未提示过，则引导用户关闭。
+     * 中文版会话保活: 若电池优化仍开启且尚未提示过，则引导用户关闭。
      * 使用 SharedPreferences 标记确保只提示一次，避免反复打扰。
      */
     private void requestKeepAliveIfNeeded() {
@@ -370,7 +370,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
     }
 
     /**
-     * 中文优化版: 若当前 intent 来自“换源/测速”快捷指令，则在会话就绪后
+     * 中文版: 若当前 intent 来自“换源/测速”快捷指令，则在会话就绪后
      * 向终端自动写入 termux-cn-speedtest 命令，让用户直观看到测速与切换结果。
      */
     private void runSpeedTestIfRequested(Intent intent) {
@@ -386,7 +386,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
     }
 
     /**
-     * 中文优化版: 在当前会话中执行命令；若会话尚未就绪则每 800ms 重试一次，最多约 10 秒。
+     * 中文版: 在当前会话中执行命令；若会话尚未就绪则每 800ms 重试一次，最多约 10 秒。
      * pressEnter 为 false 时只把命令填入输入行（如 pkg install ），等待用户补全参数。
      */
     private void runCommandInCurrentSession(String command, boolean pressEnter) {
@@ -412,7 +412,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }, 600);
     }
 
-    /** 中文优化版: 从快捷指令/面板发送命令，没有会话时先新建一个。 */
+    /** 中文版: 从快捷指令/面板发送命令，没有会话时先新建一个。 */
     private void sendCnCommand(String command, boolean pressEnter) {
         if (getCurrentSession() == null && mTermuxTerminalSessionActivityClient != null) {
             mTermuxTerminalSessionActivityClient.addNewSession(false, null);
@@ -420,7 +420,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         runCommandInCurrentSession(command, pressEnter);
     }
 
-    /** 中文优化版: 右侧可拖动悬浮球，平时几乎透明不挡视线，点一下弹出菜单。 */
+    /** 中文版: 右侧可拖动悬浮球，平时几乎透明不挡视线，点一下弹出菜单。 */
     private View mCnFab;
 
     private int cnDp(int value) {
@@ -537,7 +537,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         mCnFab.setBackground(g);
     }
 
-    /** 中文优化版: 音量加显示悬浮球，音量减隐藏悬浮球（同时保留系统音量调节）。 */
+    /** 中文版: 音量加显示悬浮球，音量减隐藏悬浮球（同时保留系统音量调节）。 */
     private static final String PREFS_CN_FAB = "cn_fab";
     private static final String KEY_FAB_VISIBLE = "visible";
 
@@ -575,7 +575,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
     }
 
     /**
-     * 中文优化版: 把当前主题的底色应用到终端本身（colors.properties），
+     * 中文版: 把当前主题的底色应用到终端本身（colors.properties），
      * 同时同步状态栏、窗口底色、附加按键栏，避免只有菜单变色、终端仍是纯黑。
      */
     private void applyCnTerminalTheme() {
@@ -635,7 +635,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         return android.graphics.Color.rgb(r, g, b);
     }
 
-    /** 中文优化版: 让附加按键栏跟随主题/背景配色，避免点击后残留黑块或文字看不清。 */
+    /** 中文版: 让附加按键栏跟随主题/背景配色，避免点击后残留黑块或文字看不清。 */
     private void applyCnExtraKeysColors() {
         if (mExtraKeysView == null) return;
         CnBackground.Palette pal = CnBackground.palette(this, CnBackground.getIndex(this));
@@ -644,7 +644,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         mExtraKeysView.refreshButtonColors();
     }
 
-    /** 中文优化版: 应用自定义终端背景；默认时跟随主题纯色。 */
+    /** 中文版: 应用自定义终端背景；默认时跟随主题纯色。 */
     private void applyCnTerminalBackground() {
         TerminalView tv = getTerminalView();
         if (tv == null) return;
@@ -710,7 +710,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
             .apply();
     }
 
-    /** 中文优化版: 自绘深色主菜单（替代系统默认菜单）。 */
+    /** 中文版: 自绘深色主菜单（替代系统默认菜单）。 */
     private void showCnMainMenu() {
         try {
             java.util.List<CnSheets.MenuItem> items = new java.util.ArrayList<>();
@@ -766,7 +766,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 快捷指令面板（输入框 + 自定义指令 + 常用指令 + 推荐软件包入口）。 */
+    /** 中文版: 快捷指令面板（输入框 + 自定义指令 + 常用指令 + 推荐软件包入口）。 */
     private void showCnQuickSheet() {
         try {
             java.util.List<CnSheets.MenuItem> items = new java.util.ArrayList<>();
@@ -814,7 +814,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 国内源面板（实时延迟 + 点击立即切换）。 */
+    /** 中文版: 国内源面板（实时延迟 + 点击立即切换）。 */
     private void showCnMirrorMenu() {
         try {
             CnSheets.showMirrorSheet(this, CnSheets.defaultMirrors(), getCurrentMirrorUrl(),
@@ -824,7 +824,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 推荐软件包清单。 */
+    /** 中文版: 推荐软件包清单。 */
     private void showCnPackagesSheet() {
         try {
             CnSheets.showPackagesSheet(this, CnSheets.defaultPackageSections(this), this::sendCnCommand);
@@ -833,7 +833,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 导入自定义包名（保存到推荐列表或直接安装）。 */
+    /** 中文版: 导入自定义包名（保存到推荐列表或直接安装）。 */
     private void showCnImportPackagesSheet() {
         try {
             CnSheets.showImportPackagesSheet(this, this::sendCnCommand);
@@ -1071,7 +1071,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 自研设置中心（分组卡片 + 右侧当前值，紧凑不挡眼）。 */
+    /** 中文版: 自研设置中心（分组卡片 + 右侧当前值，紧凑不挡眼）。 */
     private void showCnSettingsSheet() {
         try {
             java.util.List<CnSheets.SettingGroup> groups = new java.util.ArrayList<>();
@@ -1159,7 +1159,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 配色与背景（选配色即默认背景跟随配色；场景背景为次级入口）。 */
+    /** 中文版: 配色与背景（选配色即默认背景跟随配色；场景背景为次级入口）。 */
     private void showCnThemeSheet() {
         try {
             CnSheets.showThemeSheet(this, CnTheme.getIndex(this), CnBackground.getIndex(this),
@@ -1178,7 +1178,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 终端背景选择（默认跟随主题，或全新自绘场景背景）。 */
+    /** 中文版: 终端背景选择（默认跟随主题，或全新自绘场景背景）。 */
     private void showCnBackgroundSheet() {
         try {
             final int current = CnBackground.getIndex(this);
@@ -1193,7 +1193,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 终端显示风格（优化版 / 经典中文版 / 原生 Termux）。 */
+    /** 中文版: 终端显示风格（优化版 / 经典中文版 / 原生 Termux）。 */
     private void showCnDisplayMenu() {
         try {
             final int cur = CnDisplay.getMode(this);
@@ -1221,7 +1221,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         if (mode != CnDisplay.MODE_NATIVE) previewCnWelcome();
     }
 
-    /** 中文优化版: 启动欢迎（开启 / 关闭，切换后即时预览）。 */
+    /** 中文版: 启动欢迎（开启 / 关闭，切换后即时预览）。 */
     private void showCnWelcomeMenu() {
         try {
             final int cur = CnDisplay.getWelcomeStyle(this);
@@ -1254,7 +1254,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 命令计时（每条命令 / 仅慢命令 / 关闭）。 */
+    /** 中文版: 命令计时（每条命令 / 仅慢命令 / 关闭）。 */
     private void showCnTimerMenu() {
         try {
             final int cur = CnDisplay.getTimerMode(this);
@@ -1281,7 +1281,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
             getString(CnDisplay.timerNameRes(mode))), Toast.LENGTH_SHORT).show();
     }
 
-    /** 中文优化版: 字体大小选择（立即生效）。 */
+    /** 中文版: 字体大小选择（立即生效）。 */
     private void showCnFontSizeMenu() {
         try {
             final int current = getPreferences().getFontSize();
@@ -1304,7 +1304,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 切换终端响铃震动。 */
+    /** 中文版: 切换终端响铃震动。 */
     private void toggleCnBell() {
         boolean bellOn = mProperties != null && mProperties.getBellBehaviour()
             == TermuxPropertyConstants.IVALUE_BELL_BEHAVIOUR_VIBRATE;
@@ -1356,7 +1356,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
     }
 
-    /** 中文优化版: 关于（保留原作者署名与 GPLv3 协议）。 */
+    /** 中文版: 关于（保留原作者署名与 GPLv3 协议）。 */
     private void showCnAbout() {
         String version = "";
         try {
@@ -1376,7 +1376,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         Logger.logDebug(LOG_TAG, "onNewIntent");
 
         if (intent == null) return;
-        // 中文优化版: 应用已在运行时点击“换源/测速”快捷指令，走 onNewIntent 而不是 onServiceConnected
+        // 中文版: 应用已在运行时点击“换源/测速”快捷指令，走 onNewIntent 而不是 onServiceConnected
         if (intent.getBooleanExtra(EXTRA_RUN_SPEEDTEST, false)) {
             if (getCurrentSession() != null) {
                 runSpeedTestIfRequested(intent);
@@ -1465,7 +1465,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
             if (mIsVisible) {
                     TermuxInstaller.setupBootstrapIfNeeded(TermuxActivity.this, () -> {
                     if (mTermuxService == null) return; // Activity might have been destroyed.
-                    // 中文优化版: 首次启动时配置国内源、中文欢迎语、快捷命令
+                    // 中文版: 首次启动时配置国内源、中文欢迎语、快捷命令
                     // (仅写欢迎语是同步的小文件写入，其余脚本在后台执行，不阻塞界面)
                     TermuxCNSetup.setupIfNeeded(TermuxActivity.this);
                     try {
@@ -1474,7 +1474,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
                             launchFailsafe = intent.getExtras().getBoolean(TERMUX_ACTIVITY.EXTRA_FAILSAFE_SESSION, false);
                         }
                         mTermuxTerminalSessionActivityClient.addNewSession(launchFailsafe, null);
-                        // 中文优化版: 若来自换源/测速快捷指令，则自动执行测速命令
+                        // 中文版: 若来自换源/测速快捷指令，则自动执行测速命令
                         runSpeedTestIfRequested(intent);
                     } catch (WindowManager.BadTokenException e) {
                         // Activity finished - ignore.
@@ -1485,7 +1485,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
                 finishActivityIfNotFinishing();
             }
         } else {
-            // 中文优化版: 已有 prefix 时也需要确保初始化完成 (如升级安装场景)
+            // 中文版: 已有 prefix 时也需要确保初始化完成 (如升级安装场景)
             TermuxCNSetup.setupIfNeeded(TermuxActivity.this);
             // If termux was started from launcher "New session" shortcut and activity is recreated,
             // then the original intent will be re-delivered, resulting in a new session being re-added
@@ -1494,7 +1494,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
                 // Android 7.1 app shortcut from res/xml/shortcuts.xml.
                 boolean isFailSafe = intent.getBooleanExtra(TERMUX_ACTIVITY.EXTRA_FAILSAFE_SESSION, false);
                 mTermuxTerminalSessionActivityClient.addNewSession(isFailSafe, null);
-                // 中文优化版: 若来自换源/测速快捷指令，则自动执行测速命令
+                // 中文版: 若来自换源/测速快捷指令，则自动执行测速命令
                 runSpeedTestIfRequested(intent);
             } else {
                 mTermuxTerminalSessionActivityClient.setCurrentSession(mTermuxTerminalSessionActivityClient.getCurrentStoredSessionOrLast());
@@ -1641,7 +1641,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
 
 
     private void setSettingsButtonView() {
-        // 中文优化版: 侧栏只保留收起按钮，设置入口统一放在悬浮球菜单里
+        // 中文版: 侧栏只保留收起按钮，设置入口统一放在悬浮球菜单里
         View closeButton = findViewById(R.id.cn_drawer_close);
         if (closeButton != null) {
             closeButton.setOnClickListener(v -> getDrawer().closeDrawers());
@@ -1948,7 +1948,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         updateCnDrawerHeader();
     }
 
-    /** 中文优化版: 更新侧栏会话数量。 */
+    /** 中文版: 更新侧栏会话数量。 */
     private void updateCnDrawerHeader() {
         TextView count = findViewById(R.id.cn_drawer_count);
         if (count == null) return;
@@ -1971,7 +1971,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         return g;
     }
 
-    /** 中文优化版: 侧栏（多会话页）自绘主题配色。 */
+    /** 中文版: 侧栏（多会话页）自绘主题配色。 */
     private void applyCnDrawerTheme() {
         View drawer = findViewById(R.id.left_drawer);
         if (drawer == null) return;

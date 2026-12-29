@@ -7,10 +7,9 @@
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 ![Android](https://img.shields.io/badge/Android-5.0%2B-3DDC84.svg)
 ![ABI](https://img.shields.io/badge/ABI-arm64--v8a-orange.svg)
-![Package](https://img.shields.io/badge/package-com.violet-8B5CF6.svg)
 [![Upstream](https://img.shields.io/badge/upstream-termux%2Ftermux--app-181717.svg)](https://github.com/termux/termux-app)
 
-[界面预览](#界面预览) · [功能特性](#功能特性) · [安装与共存](#安装与共存) · [从源码构建](#从源码构建) · [常见问题](#常见问题) · [English](README_EN.md)
+[界面预览](#界面预览) · [功能特性](#功能特性) · [安装](#安装) · [从源码构建](#从源码构建) · [常见问题](#常见问题) · [English](README_EN.md)
 
 </div>
 
@@ -55,25 +54,22 @@ Termux 中文版（TZRMUX）是 [termux/termux-app](https://github.com/termux/te
 - **138 个常用包**，分为 6 组：基础必备、编辑器与 Shell、开发工具、网络与下载、影音与文档、进阶与玩法；支持搜索，点一下即可安装。
 - **导入包名**：支持手动输入、TXT 文件、JSON 文件，可导出 TXT / JSON 清单，方便备份或分享给他人。
 
-### 与官方 Termux 共存
+### 与官方 Termux 的关系
 
-- 独立包名 `com.violet` + 自签名证书，桌面名称显示为「Termux 中文版」（英文环境为「Termux CN」），可与官方 Termux（`com.termux`）**同时安装、互不影响**。
-- 数据目录独立（`/data/data/com.violet`）：官方版中已装的软件包、会话与配置**不会自动迁移**；首次启动会重新初始化并自动配置国内源。
-- 官方 Termux 插件（如 Termux:API、Termux:Float）按包名绑定官方版，与中文版**不互通**。
+- 本中文版与官方 Termux **使用相同包名 `com.termux`**，安装时**需先卸载官方版**（不同签名无法覆盖安装），官方版中的软件包、会话与配置请先备份。
+- 官方 Termux 插件（Termux:API、Termux:Float 等）与本中文版**可正常配合使用**（同包名）。
+- 后续版本沿用同一签名密钥，可直接覆盖升级。
 
-## 安装与共存
+## 安装
 
 ### 获取 APK
 
 - **预编译 APK**：如有发布，会附在本仓库的 [Releases](https://github.com/Guan-Blip/termux-cn-source/releases) 页面。当前以源码构建为主，见[从源码构建](#从源码构建)。
 - **源码**：直接克隆本仓库即可。
 
-### 共存与签名说明
+### 安装说明
 
-> 本 APK 的包名（applicationId）为 `com.violet`，使用自签名证书（非官方签名），与官方 Termux（`com.termux`）互不冲突、可同时安装。数据目录独立（`/data/data/com.violet`），旧版 `com.termux` 中的配置与已装软件包不会自动迁移，首次启动会重新初始化并自动配置国内源。
-
-- 从官方 Termux 升级到同包名版本时，由于签名不同，混装会报 `INSTALL_FAILED_UPDATE_INCOMPATIBLE`，需先卸载再安装；操作前建议参考 [Backing up Termux](https://wiki.termux.com/wiki/Backing_up_Termux) 做好备份。
-- 后续版本升级只要沿用同一签名密钥，即可直接覆盖安装。
+> 本 APK 包名为 `com.termux`，使用自签名证书（非官方签名）。**安装前请先卸载设备上已有的官方 Termux**（不同签名会报 `INSTALL_FAILED_UPDATE_INCOMPATIBLE`）；卸载前请参考 [Backing up Termux](https://wiki.termux.com/wiki/Backing_up_Termux) 备份数据，官方版中的软件包、会话与配置不会自动迁移，首次启动会重新初始化并自动配置国内源。
 
 ## 从源码构建
 
@@ -89,13 +85,7 @@ Termux 中文版（TZRMUX）是 [termux/termux-app](https://github.com/termux/te
 
 ### 准备 bootstrap（必须）
 
-官方仓库通过 `.gitignore` 排除了 `app/src/main/cpp/bootstrap-*.zip`，本仓库同样不附带。请先从官方 Termux 0.118 源码中取得 4 个 bootstrap 压缩包，放入 `app/src/main/cpp/`，再在仓库根目录执行：
-
-```bash
-bash patch-bootstrap.sh
-```
-
-脚本会把 bootstrap 内硬编码的包名路径 `com.termux` 等长替换为 `com.violet`（两者同为 10 个字符，等长字节替换不破坏二进制结构），这样新包名下的 `$PREFIX`（`/data/data/com.violet/files/usr`）才能正确运行。
+官方仓库通过 `.gitignore` 排除了 `app/src/main/cpp/bootstrap-*.zip`，本仓库同样不附带。请先从官方 Termux 0.118 源码中取得 4 个 bootstrap 压缩包，放入 `app/src/main/cpp/` 即可（包名与上游一致，无需改写）。
 
 ### Debug 构建
 
@@ -125,7 +115,7 @@ TERMUX_APP_VERSION_NAME="0.118.0-cn" TERMUX_APK_VERSION_TAG="cn" \
 ## 常见问题
 
 **能和官方 Termux 一起装吗？会覆盖我的数据吗？**
-可以一起装。中文版使用独立包名 `com.violet` 和独立数据目录，不会覆盖官方版。反过来，官方版的软件包、会话与配置也不会自动迁移过来，第一次启动会重新初始化。
+不能一起装——中文版与官方 Termux 同包名（`com.termux`）但签名不同，**安装前需先卸载官方版**。官方版中的软件包、会话与配置请先备份（参考 [Backing up Termux](https://wiki.termux.com/wiki/Backing_up_Termux)），卸载后安装中文版，首次启动会重新初始化并自动配置国内源。
 
 **安装时提示 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 怎么办？**
 这是签名不一致导致的：设备上已有另一个签名的同包名版本。先备份（参考 [Backing up Termux](https://wiki.termux.com/wiki/Backing_up_Termux)），卸载旧版本后再安装。
@@ -134,13 +124,13 @@ TERMUX_APP_VERSION_NAME="0.118.0-cn" TERMUX_APK_VERSION_TAG="cn" \
 测速带频率保护：3 分钟内最多发出 20 次真实测速请求，超出后会静默复用该源上次的结果，界面上不做额外提示。稍等一会儿再测即可得到新结果。
 
 **构建时报找不到 bootstrap 文件？**
-本仓库不包含 `bootstrap-*.zip`（上游 `.gitignore` 排除）。请按[准备 bootstrap](#准备-bootstrap必须)的步骤放入 4 个压缩包并执行 `bash patch-bootstrap.sh`。
+本仓库不包含 `bootstrap-*.zip`（上游 `.gitignore` 排除）。请按[准备 bootstrap](#准备-bootstrap必须)的步骤放入 4 个压缩包即可（无需改写）。
 
 **支持哪些设备？**
 最低 Android 5.0（API 21），当前构建仅包含 `arm64-v8a` 架构。
 
 **官方 Termux 的插件能用吗？**
-不能。Termux:API、Termux:Float 等官方插件按包名 `com.termux` 配对，与 `com.violet` 不互通。
+能。Termux:API、Termux:Float 等官方插件按包名 `com.termux` 配对，与本中文版同包名，可正常配合使用。
 
 ## 中文优化相关文件
 
@@ -151,8 +141,7 @@ TERMUX_APP_VERSION_NAME="0.118.0-cn" TERMUX_APK_VERSION_TAG="cn" \
 | `app/src/main/assets/CN_LICENSE.txt` | GPLv3 协议全文（应用内查看） |
 | `app/src/main/assets/CN_TERMUX_SHARED_LICENSE.txt` | termux-shared 许可证（MIT + 例外声明） |
 | `app/src/main/assets/CN_APACHE_LICENSE.txt` | Apache 2.0 声明与协议全文（Android-Terminal-Emulator 相关代码） |
-| `patch-bootstrap.sh` | 将官方 bootstrap 内的包名路径替换为 `com.violet` 的脚本 |
-| 签名密钥 | 维护者不公开；自行构建请自备 keystore 并修改 `app/build.gradle`（与官方共存、可覆盖升级） |
+| 签名密钥 | 维护者不公开；自行构建请自备 keystore 并修改 `app/build.gradle`（可覆盖升级） |
 | `app/src/main/res/values-zh-rCN/` | 简体中文字符串 |
 | `app/src/main/res/drawable/cn_*.xml` | 自绘卡片、输入框、按钮样式 |
 | `docs/screenshots/` | 界面截图（README 预览所用） |

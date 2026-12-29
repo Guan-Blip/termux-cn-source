@@ -89,6 +89,11 @@ _cn_source_name() {
         *nju.edu.cn*) _CN_SRC="南大" ;;
         *pku.edu.cn*) _CN_SRC="北大" ;;
         *zju.edu.cn*) _CN_SRC="浙大" ;;
+        *cloud.tencent.com*) _CN_SRC="腾讯云" ;;
+        *hust.edu.cn*) _CN_SRC="华中科大" ;;
+        *sustech.edu.cn*) _CN_SRC="南科大" ;;
+        *hit.edu.cn*) _CN_SRC="哈工大" ;;
+        *sdu.edu.cn*) _CN_SRC="山大" ;;
     esac
 }
 

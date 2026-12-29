@@ -1,11 +1,11 @@
 #!@TERMUX_PREFIX@/bin/bash
-# Termux 中文版 - 初始化脚本 (v9)
+# Termux 中文版 - 初始化脚本 (v11)
 # 由 App 内置，安装/升级后执行一次
-# 功能: 三档显示风格（优化版/经典中文版/原生）、命令计时、7 个国内源、测速脚本、清理旧按键配置
+# 功能: 显示模式同步、命令计时、12 个国内镜像源、测速脚本、启动自检与一键修复、清理旧按键配置
 
 PREFIX="@TERMUX_PREFIX@"
 HOME_DIR="@TERMUX_HOME@"
-MARKER="$PREFIX/etc/.cn_setup_done_v9"
+MARKER="$PREFIX/etc/.cn_setup_done_v11"
 
 if [ -f "$MARKER" ]; then
     exit 0
@@ -127,6 +127,24 @@ apply_mirror_file() {
     clear_apt_lists
 }
 
+# 某个国内源缺少官方镜像描述文件时（如新增的腾讯云/哈工大等），按标准路径补全
+ensure_mirror_file() {
+    local host="$1" main="$2"
+    local file="$MIRROR_DIR/$host"
+    [ -n "$host" ] || return 1
+    printf '%s' "$host" | grep -qE '^[A-Za-z0-9][A-Za-z0-9.-]*$' || return 1
+    [ -f "$file" ] && return 0
+    [ -n "$main" ] || return 1
+    mkdir -p "$MIRROR_DIR"
+    local base="${main%termux-main}"
+    {
+        printf 'MAIN="%s"\n' "$main"
+        printf 'ROOT="%stermux-root"\n' "$base"
+        printf 'X11="%stermux-x11"\n' "$base"
+        printf 'WEIGHT="1"\n'
+    } > "$file"
+}
+
 # ---------------------------------------------------------------------------
 # 3. 保留用户当前已选的国内源；没有记录时默认清华源
 # ---------------------------------------------------------------------------
@@ -140,6 +158,9 @@ if [ -z "$KEEP_URL" ] && [ -f "$APT_DIR/sources.list" ]; then
 fi
 
 KEEP_HOST=$(printf '%s' "$KEEP_URL" | sed -E 's|https?://([^/]+).*|\1|')
+if [ -n "$KEEP_HOST" ]; then
+    ensure_mirror_file "$KEEP_HOST" "$KEEP_URL" || true
+fi
 if [ -z "$KEEP_HOST" ] || [ ! -f "$MIRROR_DIR/$KEEP_HOST" ]; then
     KEEP_HOST="mirrors.tuna.tsinghua.edu.cn"
 fi
@@ -147,11 +168,11 @@ fi
 apply_mirror_file "$MIRROR_DIR/$KEEP_HOST"
 
 # ---------------------------------------------------------------------------
-# 4. 测速选源脚本 (7 个国内镜像源，按真实下载速度评分)
+# 4. 测速选源脚本 (12 个国内镜像源，按真实下载速度评分)
 # ---------------------------------------------------------------------------
 cat > "$PREFIX/bin/termux-cn-speedtest" <<'SPEEDTEST'
 #!@TERMUX_PREFIX@/bin/bash
-# 实测 7 个国内镜像源下载速度（真实下载 Packages.gz），自动启用最快的一个
+# 实测 12 个国内镜像源下载速度（真实下载 Packages.gz），自动启用最快的一个
 PREFIX="@TERMUX_PREFIX@"
 APT_DIR="$PREFIX/etc/apt"
 LIST_DIR="$APT_DIR/sources.list.d"
@@ -207,6 +228,11 @@ MIRRORS="
 南京大学|mirrors.nju.edu.cn|https://mirrors.nju.edu.cn/termux/apt/termux-main
 北京大学|mirrors.pku.edu.cn|https://mirrors.pku.edu.cn/termux/apt/termux-main
 浙江大学|mirrors.zju.edu.cn|https://mirrors.zju.edu.cn/termux/apt/termux-main
+腾讯云|mirrors.cloud.tencent.com|https://mirrors.cloud.tencent.com/termux/apt/termux-main
+华中科技大学|mirrors.hust.edu.cn|https://mirrors.hust.edu.cn/termux/apt/termux-main
+南方科技大学|mirrors.sustech.edu.cn|https://mirrors.sustech.edu.cn/termux/apt/termux-main
+哈尔滨工业大学|mirrors.hit.edu.cn|https://mirrors.hit.edu.cn/termux/apt/termux-main
+山东大学|mirrors.sdu.edu.cn|https://mirrors.sdu.edu.cn/termux/apt/termux-main
 "
 
 clear_apt_lists() {
@@ -257,7 +283,7 @@ apply_mirror_file() {
     clear_apt_lists
 }
 
-echo "正在实测 7 个国内镜像源下载速度（真实下载索引文件，不是 ping 延迟）..."
+echo "正在实测 12 个国内镜像源下载速度（真实下载索引文件，不是 ping 延迟）..."
 echo ""
 
 rm -f "$TMPFILE"
@@ -400,27 +426,111 @@ SOURCECMD
 
 cat > "$PREFIX/bin/termux-cn-repair" <<'REPAIRCMD'
 #!@TERMUX_PREFIX@/bin/bash
-# 修复 ffmpeg 等包动态库符号缺失（libc++ 与 libglslang 版本错位）
+# 一键修复常见软件包/依赖错位：
+#   1. 中断或未配置完的 dpkg 包
+#   2. ffmpeg 动态库符号缺失（libc++ / libglslang 版本错位）
+#   3. OpenSSL / OpenSSH 动态库错位（libcrypto.so.3 / libcrypto.so.4 等缺失）
+#   4. SSH 主机密钥未生成
 set -u
-echo "==> 1/4 解除卡住的 ffmpeg 配置状态"
-dpkg --remove --force-depends ffmpeg >/dev/null 2>&1 || true
+PREFIX="@TERMUX_PREFIX@"
+
+pkg_busy() {
+    for c in /proc/[0-9]*/comm; do
+        [ -r "$c" ] || continue
+        case "$(cat "$c" 2>/dev/null)" in
+            apt|apt-get|dpkg|pkg) return 0 ;;
+        esac
+    done
+    return 1
+}
+
+link_broken() {
+    case "$1" in
+        *"CANNOT LINK EXECUTABLE"*) return 0 ;;
+        *"library \""*"not found"*) return 0 ;;
+    esac
+    return 1
+}
+
+installed() {
+    dpkg -s "$1" 2>/dev/null | grep -q '^Status: install ok installed'
+}
+
+# 用户正在装包时先等它结束，避免抢 apt/dpkg 锁（最多等 30 秒）
+waited=0
+while pkg_busy && [ "$waited" -lt 30 ]; do
+    [ "$waited" = "0" ] && echo "检测到 apt/dpkg 正在运行，等待其结束后再修复..."
+    sleep 2
+    waited=$((waited + 2))
+done
+
+echo "==> 1/5 恢复中断的软件包配置"
+dpkg --configure -a >/dev/null 2>&1 || true
 apt --fix-broken install -y >/dev/null 2>&1 || true
 
-echo "==> 2/4 刷新软件源索引"
+echo "==> 2/5 刷新软件源索引"
 pkg update -y || { echo "✗ pkg update 失败，请检查网络后重试"; exit 1; }
 
-echo "==> 3/4 升级全部已安装软件包（关键：同步升级 libc++ 等依赖）"
-pkg upgrade -y || echo "部分软件包升级有提示，继续尝试修复 ffmpeg"
+echo "==> 3/5 升级全部已安装软件包（同步 libc++、openssl 等依赖）"
+pkg upgrade -y || echo "部分软件包升级有提示，继续执行针对性修复"
 
-echo "==> 4/4 重新安装 ffmpeg"
-pkg install -y ffmpeg || { echo "✗ ffmpeg 安装失败，请把上面报错内容反馈出来"; exit 1; }
+echo "==> 4/5 重装链接异常的软件包"
+need_warn=0
+
+# OpenSSL / OpenSSH：ssh、ssh-keygen、openssl 出现 "CANNOT LINK EXECUTABLE" 说明库版本错位
+openssl_bad=0
+for b in ssh ssh-keygen; do
+    [ -x "$PREFIX/bin/$b" ] || continue
+    OUT=$("$PREFIX/bin/$b" -V 2>&1)
+    if link_broken "$OUT"; then openssl_bad=1; fi
+done
+if [ -x "$PREFIX/bin/openssl" ]; then
+    OUT=$("$PREFIX/bin/openssl" version 2>&1)
+    if link_broken "$OUT"; then openssl_bad=1; fi
+fi
+if [ "$openssl_bad" = "1" ]; then
+    echo "· 检测到 OpenSSL / OpenSSH 动态库缺失，重装 openssl 与 openssh"
+    apt install --reinstall -y openssl openssh || pkg install -y openssl openssh || true
+elif installed openssh; then
+    # 已正常安装：顺手补齐/同步 openssl 依赖，避免下次装其他包时再错位
+    pkg install -y openssl openssh >/dev/null 2>&1 || true
+fi
+if [ "$openssl_bad" = "1" ] && [ -x "$PREFIX/bin/ssh" ] && link_broken "$("$PREFIX/bin/ssh" -V 2>&1)"; then
+    echo "· 重装后 ssh 仍无法启动，可能是当前镜像源包版本不同步，请先运行 termux-cn-speedtest 换源"
+    need_warn=1
+fi
+
+# ffmpeg：只在已安装且确实无法运行时重装，不替用户额外装包
+if installed ffmpeg; then
+    if [ ! -x "$PREFIX/bin/ffmpeg" ] || ! "$PREFIX/bin/ffmpeg" -version >/dev/null 2>&1; then
+        echo "· 检测到 ffmpeg 无法运行，重装 ffmpeg"
+        pkg install -y ffmpeg || echo "  注意：ffmpeg 重装失败，请把报错内容反馈出来"
+    fi
+fi
+
+echo "==> 5/5 校验 SSH 主机密钥"
+if installed openssh && [ -x "$PREFIX/bin/ssh-keygen" ] \
+    && ! link_broken "$("$PREFIX/bin/ssh-keygen" -V 2>&1)"; then
+    if [ ! -f "$PREFIX/etc/ssh/ssh_host_ed25519_key" ] || [ ! -f "$PREFIX/etc/ssh/ssh_host_rsa_key" ]; then
+        echo "· 生成 SSH 主机密钥"
+        ssh-keygen -A || echo "  主机密钥生成失败，请把上面的报错反馈出来"
+    fi
+fi
 
 echo ""
-echo "✓ 修复完成，可执行 ffmpeg -version 验证"
+if [ -x "$PREFIX/bin/ssh" ] && "$PREFIX/bin/ssh" -V >/dev/null 2>&1; then
+    echo "✓ OpenSSH 可用：$("$PREFIX/bin/ssh" -V 2>&1 | head -n 1)"
+fi
+if installed ffmpeg && [ -x "$PREFIX/bin/ffmpeg" ] && "$PREFIX/bin/ffmpeg" -version >/dev/null 2>&1; then
+    echo "✓ ffmpeg 可用：$("$PREFIX/bin/ffmpeg" -version 2>/dev/null | head -n 1)"
+fi
+[ "$need_warn" = "1" ] && echo "✗ 仍存在动态库问题，请换源后重跑本命令"
+echo "✓ 修复流程结束"
 REPAIRCMD
 
 chmod 700 "$PREFIX/bin/termux-cn-speedtest"
 chmod 700 "$PREFIX/bin/termux-cn-source"
+chmod 700 "$PREFIX/bin/termux-cn-repair"
 
 # ---------------------------------------------------------------------------
 # 6. 清理旧版写入的中文按键配置，恢复标准按键；关闭响铃震动
@@ -434,26 +544,108 @@ if ! grep -q '^[[:space:]]*bell-character' "$PROPERTIES_FILE" 2>/dev/null; then
 fi
 
 # ---------------------------------------------------------------------------
-# 7. 初始化后自动自检并修复软件包（只在检测到异常时静默执行一次）
+# 7. 自动自检并修复软件包（后台执行，不抢启动资源；初始化后与每次 App 启动都会运行）
 #    - dpkg 有未配置完的包
-#    - ffmpeg 存在但无法运行（动态库符号缺失）
-#    - libc++ / ffmpeg 等关键依赖有可升级版本（版本错位的高发原因）
+#    - ffmpeg 已安装但无法运行（动态库符号缺失）
+#    - OpenSSL / OpenSSH 动态库缺失（libcrypto.so.3 / libcrypto.so.4 等）
+#    - OpenSSH 已装但缺主机密钥
+#    - libc++ / ffmpeg / openssl / openssh 等关键依赖可升级（版本错位的高发原因）
 # ---------------------------------------------------------------------------
+cat > "$PREFIX/bin/termux-cn-autocheck" <<'AUTOCHECK'
+#!@TERMUX_PREFIX@/bin/bash
+# 自动巡检：10 秒后开始，不抢启动资源；同一时间只允许一个巡检进程
+PREFIX="@TERMUX_PREFIX@"
+CN_DIR="$PREFIX/etc/termux-cn"
+LOCK="$CN_DIR/.autocheck.lock"
+mkdir -p "$CN_DIR"
+
+now=$(date +%s)
+if ! mkdir "$LOCK" 2>/dev/null; then
+    OLD=$(cat "$LOCK/ts" 2>/dev/null)
+    case "$OLD" in ''|*[!0-9]*) OLD=0 ;; esac
+    if [ $((now - OLD)) -gt 600 ]; then
+        rm -f "$LOCK/ts" 2>/dev/null
+        rmdir "$LOCK" 2>/dev/null
+        mkdir "$LOCK" 2>/dev/null || exit 0
+    else
+        exit 0
+    fi
+fi
+printf '%s\n' "$now" > "$LOCK/ts" 2>/dev/null
+trap 'rm -f "$LOCK/ts" 2>/dev/null; rmdir "$LOCK" 2>/dev/null' EXIT
+
+sleep 10
+
+pkg_busy() {
+    for c in /proc/[0-9]*/comm; do
+        [ -r "$c" ] || continue
+        case "$(cat "$c" 2>/dev/null)" in
+            apt|apt-get|dpkg|pkg) return 0 ;;
+        esac
+    done
+    return 1
+}
+
+link_broken() {
+    case "$1" in
+        *"CANNOT LINK EXECUTABLE"*) return 0 ;;
+        *"library \""*"not found"*) return 0 ;;
+    esac
+    return 1
+}
+
+installed() {
+    dpkg -s "$1" 2>/dev/null | grep -q '^Status: install ok installed'
+}
+
 needs_repair=0
+
+# 1. dpkg 有未配置完或半装的包
 if dpkg --audit 2>/dev/null | grep -q .; then
     needs_repair=1
 fi
+
+# 2. ffmpeg 已安装却无法启动（动态库符号错位）
 if [ -x "$PREFIX/bin/ffmpeg" ] && ! "$PREFIX/bin/ffmpeg" -version >/dev/null 2>&1; then
     needs_repair=1
 fi
-if apt list --upgradable 2>/dev/null | grep -qE '^(libc\+\+|libc\+\+abi|ffmpeg)/'; then
+
+# 3. OpenSSL / OpenSSH 动态库缺失（libcrypto.so.3 / libcrypto.so.4 等）
+for b in ssh ssh-keygen; do
+    if [ -x "$PREFIX/bin/$b" ] && link_broken "$("$PREFIX/bin/$b" -V 2>&1)"; then
+        needs_repair=1
+    fi
+done
+if [ -x "$PREFIX/bin/openssl" ] && link_broken "$("$PREFIX/bin/openssl" version 2>&1)"; then
     needs_repair=1
 fi
-if [ "$needs_repair" = "1" ] && [ -x "$PREFIX/bin/termux-cn-repair" ]; then
-    REPAIR_LOG="$PREFIX/etc/.cn_auto_repair.log"
-    echo "[$(date '+%F %T')] 初始化检测到软件包需要修复，后台自动运行 termux-cn-repair" > "$REPAIR_LOG"
-    ( nohup "$PREFIX/bin/termux-cn-repair" >> "$REPAIR_LOG" 2>&1 & )
+
+# 4. OpenSSH 已装但缺主机密钥
+if installed openssh && [ -x "$PREFIX/bin/ssh-keygen" ] \
+    && ! link_broken "$("$PREFIX/bin/ssh-keygen" -V 2>&1)" \
+    && [ ! -f "$PREFIX/etc/ssh/ssh_host_ed25519_key" ]; then
+    needs_repair=1
 fi
+
+# 5. 关键依赖有可升级版本（版本错位的高发原因；本地索引有缓存时才会命中）
+if apt list --upgradable 2>/dev/null | grep -qE '^(libc\+\+|libc\+\+abi|ffmpeg|openssl|openssh)/'; then
+    needs_repair=1
+fi
+
+if [ "$needs_repair" = "1" ]; then
+    # 用户正在装包时不抢锁，等下一次启动再检查
+    if pkg_busy; then
+        exit 0
+    fi
+    if [ -x "$PREFIX/bin/termux-cn-repair" ]; then
+        LOG="$CN_DIR/auto_repair.log"
+        echo "[$(date '+%F %T')] 检测到软件包异常，自动运行 termux-cn-repair" >> "$LOG"
+        "$PREFIX/bin/termux-cn-repair" >> "$LOG" 2>&1
+    fi
+fi
+AUTOCHECK
+chmod 700 "$PREFIX/bin/termux-cn-autocheck"
+( nohup "$PREFIX/bin/termux-cn-autocheck" >/dev/null 2>&1 & )
 
 # ---------------------------------------------------------------------------
 # 8. 标记完成
@@ -463,4 +655,5 @@ echo "done" > "$MARKER"
 # 旧版标记无需保留
 rm -f "$PREFIX/etc/.cn_setup_done_v4" "$PREFIX/etc/.cn_setup_done_v5" \
     "$PREFIX/etc/.cn_setup_done_v6" "$PREFIX/etc/.cn_setup_done_v7" \
-    "$PREFIX/etc/.cn_setup_done_v8" 2>/dev/null
+    "$PREFIX/etc/.cn_setup_done_v8" "$PREFIX/etc/.cn_setup_done_v9" \
+    "$PREFIX/etc/.cn_setup_done_v10" 2>/dev/null

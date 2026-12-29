@@ -35,7 +35,7 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * 中文优化版：统一使用“贴边悬浮小卡片”代替底部大弹层。
+ * 中文版：统一使用“贴边悬浮小卡片”代替底部大弹层。
  * 卡片宽度较窄、无遮罩、可滚动，点卡片外任意位置关闭，尽量不遮挡终端内容。
  */
 public class CnSheets {
@@ -1796,7 +1796,7 @@ public class CnSheets {
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
     }
 
-    /** 中文优化版：控制中心式设置面板——顶部主题大卡片 + 双列功能方块。 */
+    /** 中文版：控制中心式设置面板——顶部主题大卡片 + 双列功能方块。 */
     public static void showSettingsSheet(final Activity activity, final List<SettingGroup> groups,
                                          final String footer) {
         showPanel(activity, activity.getString(R.string.cn_settings_title), null, 292, content -> {
@@ -2286,7 +2286,7 @@ public class CnSheets {
             {activity.getString(R.string.cn_about_version_label), activity.getString(R.string.cn_about_version_value, version)}
         };
         showPanel(activity, activity.getString(R.string.cn_about_title),
-            activity.getString(R.string.cn_about_subtitle), 276, content -> {
+            activity.getString(R.string.cn_about_subtitle), 330, content -> {
                 for (String[] pair : rows) {
                     LinearLayout row = new LinearLayout(activity);
                     row.setOrientation(LinearLayout.VERTICAL);
@@ -2335,7 +2335,26 @@ public class CnSheets {
                         dismissPanel();
                         showApacheLicenseSheet(activity);
                     });
+                addIconRow(activity, content, "U", activity.getString(R.string.cn_about_repo_official),
+                    "github.com/termux/termux-app", null, 0, 0xFF2E86AB, () -> {
+                        dismissPanel();
+                        openUrl(activity, "https://github.com/termux/termux-app");
+                    });
+                addIconRow(activity, content, "G", activity.getString(R.string.cn_about_repo_cn),
+                    "github.com/Guan-Blip/termux-cn-source", null, 0, 0xFF8B5CF6, () -> {
+                        dismissPanel();
+                        openUrl(activity, "https://github.com/Guan-Blip/termux-cn-source");
+                    });
             });
+    }
+
+    /** 用系统浏览器打开仓库链接。 */
+    private static void openUrl(Activity activity, String url) {
+        try {
+            activity.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+        } catch (Exception e) {
+            Toast.makeText(activity, url, Toast.LENGTH_LONG).show();
+        }
     }
 
     /** 读取 assets 中的 GPLv3 协议全文并以可滚动悬浮卡片展示。 */
@@ -2423,7 +2442,7 @@ public class CnSheets {
     // ---------------------------------------------------------------------
     // 测速频率保护：3 分钟滑动窗口内最多发起 20 次实测请求。
     // 达到上限后不再请求镜像站，静默复用该源上次实测结果；
-    // 界面不出现“限速”字样，规则见 README.md。
+    // 界面不出现“限速”字样，规则见 README_CN.md。
     // ---------------------------------------------------------------------
     private static final long SPEED_GUARD_WINDOW_MS = 3 * 60 * 1000L;
     private static final int SPEED_GUARD_MAX = 20;

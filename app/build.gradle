@@ -41,8 +41,6 @@ android {
     }
 
     defaultConfig {
-        // 与官方 Termux (com.termux) 共存：独立 applicationId 与独立签名
-        applicationId "com.violet"
         minSdkVersion project.properties.minSdkVersion.toInteger()
         targetSdkVersion project.properties.targetSdkVersion.toInteger()
         versionCode 118
@@ -53,7 +51,7 @@ android {
 
         buildConfigField "String", "TERMUX_PACKAGE_VARIANT", "\"" + project.ext.packageVariant + "\"" // Used by TermuxApplication class
 
-        manifestPlaceholders.TERMUX_PACKAGE_NAME = "com.violet"
+        manifestPlaceholders.TERMUX_PACKAGE_NAME = "com.termux"
         manifestPlaceholders.TERMUX_APP_NAME = "Termux"
         manifestPlaceholders.TERMUX_API_APP_NAME = "Termux:API"
         manifestPlaceholders.TERMUX_BOOT_APP_NAME = "Termux:Boot"
@@ -80,16 +78,24 @@ android {
     }
 
     signingConfigs {
+        // 自签名密钥（非官方签名，与官方版互斥；同密钥可覆盖升级本分支）
+        release {
+            storeFile file('keystore_violet.jks')
+            keyAlias 'violet'
+            storePassword 'violettermux'
+            keyPassword 'violettermux'
+        }
         debug {
-            storeFile file('testkey_untrusted.jks')
-            keyAlias 'alias'
-            storePassword 'xrj45yWGLbsO7W0v'
-            keyPassword 'xrj45yWGLbsO7W0v'
+            storeFile file('keystore_violet.jks')
+            keyAlias 'violet'
+            storePassword 'violettermux'
+            keyPassword 'violettermux'
         }
     }
 
     buildTypes {
         release {
+            signingConfig signingConfigs.release
             minifyEnabled false
             shrinkResources false // Reproducible builds
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'

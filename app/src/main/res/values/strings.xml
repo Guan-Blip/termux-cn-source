@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <!DOCTYPE resources [
-    <!ENTITY TERMUX_PACKAGE_NAME "com.violet">
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
     <!ENTITY TERMUX_APP_NAME "Termux">
     <!ENTITY TERMUX_API_APP_NAME "Termux:API">
     <!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot">
@@ -151,6 +151,8 @@
     <string name="cn_about_view_license">View full GPLv3 license</string>
     <string name="cn_about_view_shared_license">View termux-shared license</string>
     <string name="cn_about_view_apache_license">View Apache 2.0 notice</string>
+    <string name="cn_about_repo_official">Upstream official repository</string>
+    <string name="cn_about_repo_cn">This project repository</string>
     <string name="cn_license_title">GPLv3 License</string>
     <string name="cn_shared_license_title">termux-shared License</string>
     <string name="cn_shared_license_sub">MIT with exceptions (GPLv3 / Classpath exception / Apache 2.0)</string>
@@ -214,7 +216,7 @@
     <string name="cn_quick_clear">Clear screen</string>
 <string name="cn_quick_home">Go to home (~)</string>
     <string name="cn_quick_storage">Go to internal storage (emulated/0)</string>
-    <string name="cn_quick_repair">Repair package upgrade</string>
+    <string name="cn_quick_repair">Repair packages &amp; dependencies</string>
     <string name="cn_drawer_title">Sessions</string>
     <string name="cn_drawer_count">%1$d sessions · tap to switch, long-press to rename</string>
     <string name="cn_drawer_keyboard">⌨ Keyboard</string>

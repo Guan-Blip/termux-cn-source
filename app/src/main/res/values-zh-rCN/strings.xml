@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <!DOCTYPE resources [
-    <!ENTITY TERMUX_PACKAGE_NAME "com.violet">
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
     <!ENTITY TERMUX_APP_NAME "Termux">
     <!ENTITY TERMUX_API_APP_NAME "Termux:API">
     <!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot">
@@ -168,6 +168,8 @@
     <string name="cn_about_view_license">查看 GPLv3 协议全文</string>
     <string name="cn_about_view_shared_license">查看 termux-shared 许可证</string>
     <string name="cn_about_view_apache_license">查看 Apache 2.0 声明</string>
+    <string name="cn_about_repo_official">上游官方仓库</string>
+    <string name="cn_about_repo_cn">本项目仓库</string>
     <string name="cn_license_title">GPLv3 协议全文</string>
     <string name="cn_shared_license_title">termux-shared 许可证</string>
     <string name="cn_shared_license_sub">MIT 协议 + 例外声明（GPLv3 / Classpath 例外 / Apache 2.0）</string>
@@ -205,7 +207,7 @@
     <string name="cn_quick_clear">清屏</string>
 <string name="cn_quick_home">回到主目录 (~)</string>
     <string name="cn_quick_storage">切到内部存储 (emulated/0)</string>
-    <string name="cn_quick_repair">修复软件包升级</string>
+    <string name="cn_quick_repair">一键修复软件包与依赖</string>
     <string name="cn_drawer_title">会话</string>
     <string name="cn_drawer_count">%1$d 个会话 · 点按切换，长按重命名</string>
     <string name="cn_drawer_keyboard">⌨ 键盘</string>

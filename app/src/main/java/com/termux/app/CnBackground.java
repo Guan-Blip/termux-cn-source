@@ -20,7 +20,7 @@ import android.graphics.drawable.Drawable;
 import java.util.Random;
 
 /**
- * 中文优化版: 终端全新背景。
+ * 中文版: 终端全新背景。
  * 默认背景跟随配色主题；其余 10 套为自绘场景背景，均为深色调保证终端文字清晰可读。
  */
 public class CnBackground {

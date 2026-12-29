@@ -21,13 +21,14 @@ import java.nio.charset.StandardCharsets;
 import java.util.regex.Pattern;
 
 /**
- * Termux 中文优化版初始化器。
+ * Termux 中文版初始化器。
  *
  * 负责在首次启动时执行 App 内置的初始化脚本，完成以下工作：
  * <ul>
  *     <li>配置三档显示风格（优化版/经典中文版/原生）与命令计时</li>
- *     <li>配置 7 个国内镜像源</li>
- *     <li>安装 termux-cn-speedtest / termux-cn-source 快捷命令</li>
+ *     <li>配置 12 个国内镜像源</li>
+ *     <li>安装 termux-cn-speedtest / termux-cn-source / termux-cn-repair 快捷命令</li>
+ *     <li>初始化后 10 秒后台自检并修复常见软件包异常</li>
  *     <li>清理旧版按键配置</li>
  * </ul>
  *
@@ -38,9 +39,9 @@ public final class TermuxCNSetup {
 
     private static final String LOG_TAG = "TermuxCNSetup";
 
-    /** 标记文件，用于确保初始化只执行一次（v9：三档显示风格 + 命令计时 + 7 个国内源）。 */
+    /** 标记文件，用于确保初始化只执行一次（v11：12 个国内源 + 启动自检修复 OpenSSL/OpenSSH/ffmpeg 等异常）。 */
     private static final String SETUP_MARKER_PATH =
-        TermuxConstants.TERMUX_PREFIX_DIR_PATH + "/etc/.cn_setup_done_v9";
+        TermuxConstants.TERMUX_PREFIX_DIR_PATH + "/etc/.cn_setup_done_v11";
 
     private TermuxCNSetup() {}
 
@@ -55,8 +56,9 @@ public final class TermuxCNSetup {
         //    纯文件写入，很快；确保首次安装/升级后欢迎页和提示符立即可用。
         CnDisplay.apply(context);
 
-        // 已初始化则跳过其余脚本
+        // 已初始化：每次启动都在后台做一次轻量巡检，发现依赖错位/包异常时自动修复
         if (new File(SETUP_MARKER_PATH).exists()) {
+            runAutoCheck(context);
             Logger.logDebug(LOG_TAG, "CN setup already done, skipping.");
             return;
         }
@@ -85,6 +87,27 @@ public final class TermuxCNSetup {
             new TermuxShellEnvironment(), null, false);
 
         Logger.logInfo(LOG_TAG, "CN setup script launched in background.");
+    }
+
+    /**
+     * 每次启动后在后台执行一次软件包巡检脚本（脚本内部 10 秒后开始检查，
+     * 发现 dpkg 异常、ffmpeg / OpenSSL / OpenSSH 动态库错位或缺少 SSH 主机密钥时自动修复）。
+     */
+    private static void runAutoCheck(@NonNull Context context) {
+        try {
+            File autocheck = new File(TermuxConstants.TERMUX_BIN_PREFIX_DIR_PATH, "termux-cn-autocheck");
+            if (!autocheck.isFile()) return;
+            ExecutionCommand cmd = new ExecutionCommand(
+                TermuxShellManager.getNextShellId(),
+                TermuxConstants.TERMUX_BIN_PREFIX_DIR_PATH + "/bash",
+                null, "exec " + autocheck.getAbsolutePath(), null,
+                ExecutionCommand.Runner.APP_SHELL.getName(), false);
+            cmd.commandLabel = "CN Auto Check";
+            cmd.backgroundCustomLogLevel = Logger.LOG_LEVEL_OFF;
+            AppShell.execute(context, cmd, null, new TermuxShellEnvironment(), null, false);
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to launch CN auto check", e);
+        }
     }
 
     /**
@@ -119,12 +142,9 @@ public final class TermuxCNSetup {
                         String trimmed = line.trim();
                         if (trimmed.startsWith("bell-character")) hasBell = true;
                         if (trimmed.startsWith("hide-soft-keyboard-on-startup")) {
-                            if (trimmed.replace(" ", "").equals("hide-soft-keyboard-on-startup=true")) {
-                                hasHideKeyboard = true;
-                                kept.add(line);
-                            } else {
-                                changed = true;
-                            }
+                            // 只补默认值，不覆盖用户自己改过的设置
+                            hasHideKeyboard = true;
+                            kept.add(line);
                             continue;
                         }
                         kept.add(line);

@@ -4,7 +4,7 @@ import android.content.Context;
 import android.graphics.drawable.GradientDrawable;
 
 /**
- * 中文优化版：配色方案管理。
+ * 中文版：配色方案管理。
  * 提供 8 套纯色主题 + 8 套混搭渐变主题，切换后终端背景、悬浮球、弹层立即生效。
  */
 public class CnTheme {
