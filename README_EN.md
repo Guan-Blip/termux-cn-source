@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 ![Android](https://img.shields.io/badge/Android-5.0%2B-3DDC84.svg)
 ![ABI](https://img.shields.io/badge/ABI-arm64--v8a-orange.svg)
-![Package](https://img.shields.io/badge/package-com.violet-8B5CF6.svg)
+![Package](https://img.shields.io/badge/package-com.termux-8B5CF6.svg)
 
 **Language: [简体中文](README.md) · English**
 
@@ -38,22 +38,21 @@ Termux CN (TZRMUX) keeps the full terminal and package-management capabilities o
 - **Three display styles**: Chinese edition (default), optimized edition, and stock Termux; the prompt style is configurable.
 - **Startup welcome and command timing**: welcome page with greeting, date/time, current mirror, working directory and quick command reference (can be toggled off); command duration for every command or only slow ones (≥ 1 s).
 - **Recommended packages**: 138 common packages in 6 groups with search and one-tap install; package lists can be imported manually or from TXT / JSON files, and exported as TXT / JSON.
-- **Coexists with official Termux**: package name `com.violet` with a self-signed key and launcher name "Termux 中文版" / "Termux CN". It installs alongside official Termux (`com.termux`) without conflict. Data directories are independent, so packages, sessions and settings from the official app are not migrated; official plugins such as Termux:API and Termux:Float bind to `com.termux` and do not work with this build.
+- **Same package name, different signing**: Uses `com.termux` like official Termux, but with a self-signed key different from the official one. Install by first uninstalling the official version (otherwise `INSTALL_FAILED_UPDATE_INCOMPATIBLE`); back up data first (see [Backing up Termux](https://wiki.termux.com/wiki/Backing_up_Termux)). Data directories are independent, so packages and settings from the official app are not migrated. Official plugins (Termux:API, Termux:Float) bind to `com.termux` and won't work with this build.
 
 ## Install
 
 - **Prebuilt APK**: if available, APKs are attached to [Releases](https://github.com/Guan-Blip/termux-cn-source/releases). The project is currently source-build-first.
 - **From source**: see the [Chinese README](README.md#从源码构建) for the complete build guide, including the required bootstrap step.
 
-> The app uses application ID `com.violet` and a non-official self-signed certificate (`app/keystore_violet.jks`). Installing over a differently signed build with the same package name fails with `INSTALL_FAILED_UPDATE_INCOMPATIBLE`; uninstall the old app first and back up your data (see [Backing up Termux](https://wiki.termux.com/wiki/Backing_up_Termux)).
+> The app uses the application ID `com.termux` and a self-signed key different from official Termux. Installing over a differently signed build with the same package name fails with `INSTALL_FAILED_UPDATE_INCOMPATIBLE`; uninstall the old app first and back up your data (see [Backing up Termux](https://wiki.termux.com/wiki/Backing_up_Termux)).
 
 ## Build summary
 
 Requirements: JDK 17, Android SDK (compileSdk 36, build-tools 36.0.0), NDK 29, and `ANDROID_HOME` set. Only `arm64-v8a` is packaged.
 
 1. Place the four upstream Termux 0.118 `bootstrap-*.zip` archives in `app/src/main/cpp/` (they are excluded by `.gitignore` upstream and not included here).
-2. Run `bash patch-bootstrap.sh` from the repository root. It replaces the hard-coded package path `com.termux` with `com.violet` in place, so `$PREFIX` (`/data/data/com.violet/files/usr`) works under the new package name.
-3. Build with:
+2. Build with:
 
 ```bash
 export ANDROID_HOME=/opt/android-sdk
