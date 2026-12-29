@@ -1,1 +1,246 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC52aWV3OwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dFdyYXBwZXI7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLkNvbmZpZ3VyYXRpb247CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvaW50OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0OwppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZDsKaW1wb3J0IGFuZHJvaWQudXRpbC5UeXBlZFZhbHVlOwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQuYXBwLkFjdGlvbkJhcjsKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQXBwQ29tcGF0QWN0aXZpdHk7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubG9nZ2VyLkxvZ2dlcjsKCnB1YmxpYyBjbGFzcyBWaWV3VXRpbHMgewoKICAgIC8qKiBMb2cgcm9vdCB2aWV3IGV2ZW50cy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBWSUVXX1VUSUxTX0xPR0dJTkdfRU5BQkxFRCA9IGZhbHNlOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIlZpZXdVdGlscyI7CgogICAgLyoqCiAgICAgKiBTZXRzIHdoZXRoZXIgdmlldyB1dGlscyBsb2dnaW5nIGlzIGVuYWJsZWQgb3Igbm90LgogICAgICoKICAgICAqIEBwYXJhbSB2YWx1ZSBUaGUgYm9vbGVhbiB2YWx1ZSB0aGF0IGRlZmluZXMgdGhlIHN0YXRlLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2V0SXNWaWV3VXRpbHNMb2dnaW5nRW5hYmxlZChib29sZWFuIHZhbHVlKSB7CiAgICAgICAgVklFV19VVElMU19MT0dHSU5HX0VOQUJMRUQgPSB2YWx1ZTsKICAgIH0KCiAgICAvKioKICAgICAqIENoZWNrIGlmIGEge0BsaW5rIFZpZXd9IGlzIGZ1bGx5IHZpc2libGUgYW5kIG5vdCBoaWRkZW4gb3IgcGFydGlhbGx5IGNvdmVyZWQgYnkgYW5vdGhlciB2aWV3LgogICAgICoKICAgICAqIGh0dHBzOi8vc3RhY2tvdmVyZmxvdy5jb20vYS81MTA3ODQxOC8xNDY4Njk1OAogICAgICoKICAgICAqIEBwYXJhbSB2aWV3IFRoZSB7QGxpbmsgVmlld30gdG8gY2hlY2suCiAgICAgKiBAcGFyYW0gc3RhdHVzQmFySGVpZ2h0IFRoZSBzdGF0dXMgYmFyIGhlaWdodCByZWNlaXZlZCBieSB7QGxpbmsgVmlldy5PbkFwcGx5V2luZG93SW5zZXRzTGlzdGVuZXJ9LgogICAgICogQHJldHVybiBSZXR1cm5zIHtAY29kZSB0cnVlfSBpZiB2aWV3IGlzIGZ1bGx5IHZpc2libGUuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBpc1ZpZXdGdWxseVZpc2libGUoVmlldyB2aWV3LCBpbnQgc3RhdHVzQmFySGVpZ2h0KSB7CiAgICAgICAgUmVjdFtdIHdpbmRvd0FuZFZpZXdSZWN0cyA9IGdldFdpbmRvd0FuZFZpZXdSZWN0cyh2aWV3LCBzdGF0dXNCYXJIZWlnaHQpOwogICAgICAgIGlmICh3aW5kb3dBbmRWaWV3UmVjdHMgPT0gbnVsbCkKICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgIHJldHVybiB3aW5kb3dBbmRWaWV3UmVjdHNbMF0uY29udGFpbnMod2luZG93QW5kVmlld1JlY3RzWzFdKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB0aGUge0BsaW5rIFJlY3R9IG9mIGEge0BsaW5rIFZpZXd9IGFuZCB0aGUgIHtAbGluayBSZWN0fSBvZiB0aGUgd2luZG93IGluc2lkZSB3aGljaCBpdAogICAgICogZXhpc3RzLgogICAgICoKICAgICAqIGh0dHBzOi8vc3RhY2tvdmVyZmxvdy5jb20vYS81MTA3ODQxOC8xNDY4Njk1OAogICAgICoKICAgICAqIEBwYXJhbSB2aWV3IFRoZSB7QGxpbmsgVmlld30gaW5zaWRlIHRoZSB3aW5kb3cgd2hvc2Uge0BsaW5rIFJlY3R9IHRvIGdldC4KICAgICAqIEBwYXJhbSBzdGF0dXNCYXJIZWlnaHQgVGhlIHN0YXR1cyBiYXIgaGVpZ2h0IHJlY2VpdmVkIGJ5IHtAbGluayBWaWV3Lk9uQXBwbHlXaW5kb3dJbnNldHNMaXN0ZW5lcn0uCiAgICAgKiBAcmV0dXJuIFJldHVybnMge0BsaW5rIFJlY3RbXX0gaWYgdmlldyBpcyB2aXNpYmxlIHdoZXJlIFJlY3RbMF0gd2lsbCBjb250YWluIHdpbmRvdwogICAgICoge0BsaW5rIFJlY3R9IGFuZCBSZWN0WzFdIHdpbGwgY29udGFpbiB2aWV3IHtAbGluayBSZWN0fS4gVGhpcyB3aWxsIGJlIHtAY29kZSBudWxsfQogICAgICogaWYgdmlldyBpcyBub3QgdmlzaWJsZS4KICAgICAqLwogICAgQE51bGxhYmxlCiAgICBwdWJsaWMgc3RhdGljIFJlY3RbXSBnZXRXaW5kb3dBbmRWaWV3UmVjdHMoVmlldyB2aWV3LCBpbnQgc3RhdHVzQmFySGVpZ2h0KSB7CiAgICAgICAgaWYgKHZpZXcgPT0gbnVsbCB8fCAhdmlldy5pc1Nob3duKCkpCiAgICAgICAgICAgIHJldHVybiBudWxsOwoKICAgICAgICBib29sZWFuIHZpZXdfdXRpbHNfbG9nZ2luZ19lbmFibGVkID0gVklFV19VVElMU19MT0dHSU5HX0VOQUJMRUQ7CgogICAgICAgIC8vIHdpbmRvd1JlY3QgLSB3aWxsIGhvbGQgYXZhaWxhYmxlIGFyZWEgd2hlcmUgY29udGVudCByZW1haW4gdmlzaWJsZSB0byB1c2VycwogICAgICAgIC8vIFRha2VzIGludG8gYWNjb3VudCBzY3JlZW4gZGVjb3JhdGlvbnMgKGUuZy4gc3RhdHVzYmFyKQogICAgICAgIFJlY3Qgd2luZG93UmVjdCA9IG5ldyBSZWN0KCk7CiAgICAgICAgdmlldy5nZXRXaW5kb3dWaXNpYmxlRGlzcGxheUZyYW1lKHdpbmRvd1JlY3QpOwoKICAgICAgICAvLyBJZiB0aGVyZSBpcyBhY3Rpb25iYXIsIGdldCBoaXMgaGVpZ2h0CiAgICAgICAgaW50IGFjdGlvbkJhckhlaWdodCA9IDA7CiAgICAgICAgYm9vbGVhbiBpc0luTXVsdGlXaW5kb3dNb2RlID0gZmFsc2U7CiAgICAgICAgQ29udGV4dCBjb250ZXh0ID0gdmlldy5nZXRDb250ZXh0KCk7CiAgICAgICAgaWYgKGNvbnRleHQgaW5zdGFuY2VvZiBBcHBDb21wYXRBY3Rpdml0eSkgewogICAgICAgICAgICBBY3Rpb25CYXIgYWN0aW9uQmFyID0gKChBcHBDb21wYXRBY3Rpdml0eSkgY29udGV4dCkuZ2V0U3VwcG9ydEFjdGlvbkJhcigpOwogICAgICAgICAgICBpZiAoYWN0aW9uQmFyICE9IG51bGwpIGFjdGlvbkJhckhlaWdodCA9IGFjdGlvbkJhci5nZXRIZWlnaHQoKTsKICAgICAgICAgICAgaXNJbk11bHRpV2luZG93TW9kZSA9IChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5OKSAmJiAoKEFwcENvbXBhdEFjdGl2aXR5KSBjb250ZXh0KS5pc0luTXVsdGlXaW5kb3dNb2RlKCk7CiAgICAgICAgfSBlbHNlIGlmIChjb250ZXh0IGluc3RhbmNlb2YgQWN0aXZpdHkpIHsKICAgICAgICAgICAgYW5kcm9pZC5hcHAuQWN0aW9uQmFyIGFjdGlvbkJhciA9ICgoQWN0aXZpdHkpIGNvbnRleHQpLmdldEFjdGlvbkJhcigpOwogICAgICAgICAgICBpZiAoYWN0aW9uQmFyICE9IG51bGwpIGFjdGlvbkJhckhlaWdodCA9IGFjdGlvbkJhci5nZXRIZWlnaHQoKTsKICAgICAgICAgICAgaXNJbk11bHRpV2luZG93TW9kZSA9IChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5OKSAmJiAoKEFjdGl2aXR5KSBjb250ZXh0KS5pc0luTXVsdGlXaW5kb3dNb2RlKCk7CiAgICAgICAgfQoKICAgICAgICBpbnQgZGlzcGxheU9yaWVudGF0aW9uID0gZ2V0RGlzcGxheU9yaWVudGF0aW9uKGNvbnRleHQpOwoKICAgICAgICAvLyB3aW5kb3dBdmFpbGFibGVSZWN0IC0gdGFrZXMgaW50byBhY2NvdW50IGFjdGlvbmJhciBhbmQgc3RhdHVzYmFyIGhlaWdodAogICAgICAgIFJlY3Qgd2luZG93QXZhaWxhYmxlUmVjdDsKICAgICAgICB3aW5kb3dBdmFpbGFibGVSZWN0ID0gbmV3IFJlY3Qod2luZG93UmVjdC5sZWZ0LCB3aW5kb3dSZWN0LnRvcCArIGFjdGlvbkJhckhlaWdodCwgd2luZG93UmVjdC5yaWdodCwgd2luZG93UmVjdC5ib3R0b20pOwoKICAgICAgICAvLyB2aWV3UmVjdCAtIGhvbGRzIHBvc2l0aW9uIG9mIHRoZSB2aWV3IGluIHdpbmRvdwogICAgICAgIC8vIChtZXRob2RzIGFzIGdldEdsb2JhbFZpc2libGVSZWN0LCBnZXRIaXRSZWN0LCBnZXREcmF3aW5nUmVjdCBjYW4gcmV0dXJuIGRpZmZlcmVudCByZXN1bHQsCiAgICAgICAgLy8gd2hlbiBwYXJ0aWFseSB2aXNpYmxlKQogICAgICAgIFJlY3Qgdmlld1JlY3Q7CiAgICAgICAgZmluYWwgaW50W10gdmlld3NMb2NhdGlvbkluV2luZG93ID0gbmV3IGludFsyXTsKICAgICAgICB2aWV3LmdldExvY2F0aW9uSW5XaW5kb3codmlld3NMb2NhdGlvbkluV2luZG93KTsKICAgICAgICBpbnQgdmlld0xlZnQgPSB2aWV3c0xvY2F0aW9uSW5XaW5kb3dbMF07CiAgICAgICAgaW50IHZpZXdUb3AgPSB2aWV3c0xvY2F0aW9uSW5XaW5kb3dbMV07CgogICAgICAgIGlmICh2aWV3X3V0aWxzX2xvZ2dpbmdfZW5hYmxlZCkgewogICAgICAgICAgICBMb2dnZXIubG9nVmVyYm9zZShMT0dfVEFHLCAiZ2V0V2luZG93QW5kVmlld1JlY3RzOiIpOwogICAgICAgICAgICBMb2dnZXIubG9nVmVyYm9zZShMT0dfVEFHLCAid2luZG93UmVjdDogIiArIHRvUmVjdFN0cmluZyh3aW5kb3dSZWN0KSArICIsIHdpbmRvd0F2YWlsYWJsZVJlY3Q6ICIgKyB0b1JlY3RTdHJpbmcod2luZG93QXZhaWxhYmxlUmVjdCkpOwogICAgICAgICAgICBMb2dnZXIubG9nVmVyYm9zZShMT0dfVEFHLCAidmlld3NMb2NhdGlvbkluV2luZG93OiAiICsgdG9Qb2ludFN0cmluZyhuZXcgUG9pbnQodmlld0xlZnQsIHZpZXdUb3ApKSk7CiAgICAgICAgICAgIExvZ2dlci5sb2dWZXJib3NlKExPR19UQUcsICJhY3Rpdml0eVNpemU6ICIgKyB0b1BvaW50U3RyaW5nKGdldERpc3BsYXlTaXplKGNvbnRleHQsIHRydWUpKSArCiAgICAgICAgICAgICAgICAiLCBkaXNwbGF5U2l6ZTogIiArIHRvUG9pbnRTdHJpbmcoZ2V0RGlzcGxheVNpemUoY29udGV4dCwgZmFsc2UpKSArCiAgICAgICAgICAgICAgICAiLCBkaXNwbGF5T3JpZW50YXRpb249IiArIGRpc3BsYXlPcmllbnRhdGlvbik7CiAgICAgICAgfQoKICAgICAgICBpZiAoaXNJbk11bHRpV2luZG93TW9kZSkgewogICAgICAgICAgICBpZiAoZGlzcGxheU9yaWVudGF0aW9uID09IENvbmZpZ3VyYXRpb24uT1JJRU5UQVRJT05fUE9SVFJBSVQpIHsKICAgICAgICAgICAgICAgIC8vIFRoZSB3aW5kb3dSZWN0LnRvcCBvZiB0aGUgd2luZG93IGF0IHRoZSBvZiBzcGxpdCBzY3JlZW4gbW9kZSBzaG91bGQgc3RhcnQgcmlnaHQKICAgICAgICAgICAgICAgIC8vIGJlbG93IHRoZSBzdGF0dXMgYmFyCiAgICAgICAgICAgICAgICBpZiAoc3RhdHVzQmFySGVpZ2h0ICE9IHdpbmRvd1JlY3QudG9wKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHZpZXdfdXRpbHNfbG9nZ2luZ19lbmFibGVkKQogICAgICAgICAgICAgICAgICAgICAgICBMb2dnZXIubG9nVmVyYm9zZShMT0dfVEFHLCAiV2luZG93IHRvcCBkb2VzIG5vdCBlcXVhbCBzdGF0dXNCYXJIZWlnaHQgIiArIHN0YXR1c0JhckhlaWdodCArICIgaW4gbXVsdGktd2luZG93IHBvcnRyYWl0IG1vZGUuIFdpbmRvdyBpcyBwb3NzaWJseSBib3R0b20gYXBwIGluIHNwbGl0IHNjcmVlbiBtb2RlLiBBZGRpbmcgd2luZG93UmVjdC50b3AgIiArIHdpbmRvd1JlY3QudG9wICsgIiB0byB2aWV3VG9wLiIpOwogICAgICAgICAgICAgICAgICAgIHZpZXdUb3AgKz0gd2luZG93UmVjdC50b3A7CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGlmICh2aWV3X3V0aWxzX2xvZ2dpbmdfZW5hYmxlZCkKICAgICAgICAgICAgICAgICAgICAgICAgTG9nZ2VyLmxvZ1ZlcmJvc2UoTE9HX1RBRywgIndpbmRvd1JlY3QudG9wIGVxdWFscyBzdGF0dXNCYXJIZWlnaHQgIiArIHN0YXR1c0JhckhlaWdodCArICIgaW4gbXVsdGktd2luZG93IHBvcnRyYWl0IG1vZGUuIFdpbmRvdyBpcyBwb3NzaWJseSB0b3AgYXBwIGluIHNwbGl0IHNjcmVlbiBtb2RlLiIpOwogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgfSBlbHNlIGlmIChkaXNwbGF5T3JpZW50YXRpb24gPT0gQ29uZmlndXJhdGlvbi5PUklFTlRBVElPTl9MQU5EU0NBUEUpIHsKICAgICAgICAgICAgICAgIC8vIElmIHdpbmRvdyBpcyBvbiB0aGUgcmlnaHQgaW4gbGFuZHNjYXBlIG1vZGUgb2Ygc3BsaXQgc2NyZWVuLCB0aGUgdmlld0xlZnQgYWN0dWFsbHkKICAgICAgICAgICAgICAgIC8vIHN0YXJ0cyBhdCB3aW5kb3dSZWN0LmxlZnQgaW5zdGVhZCBvZiAwIHJldHVybmVkIGJ5IGdldExvY2F0aW9uSW5XaW5kb3cKICAgICAgICAgICAgICAgIHZpZXdMZWZ0ICs9IHdpbmRvd1JlY3QubGVmdDsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgaW50IHZpZXdSaWdodCA9IHZpZXdMZWZ0ICsgdmlldy5nZXRXaWR0aCgpOwogICAgICAgIGludCB2aWV3Qm90dG9tID0gdmlld1RvcCArIHZpZXcuZ2V0SGVpZ2h0KCk7CiAgICAgICAgdmlld1JlY3QgPSBuZXcgUmVjdCh2aWV3TGVmdCwgdmlld1RvcCwgdmlld1JpZ2h0LCB2aWV3Qm90dG9tKTsKCiAgICAgICAgaWYgKGRpc3BsYXlPcmllbnRhdGlvbiA9PSBDb25maWd1cmF0aW9uLk9SSUVOVEFUSU9OX0xBTkRTQ0FQRSAmJiB2aWV3UmlnaHQgPiB3aW5kb3dBdmFpbGFibGVSZWN0LnJpZ2h0KSB7CiAgICAgICAgICAgIGlmICh2aWV3X3V0aWxzX2xvZ2dpbmdfZW5hYmxlZCkKICAgICAgICAgICAgICAgIExvZ2dlci5sb2dWZXJib3NlKExPR19UQUcsICJ2aWV3UmlnaHQgIiArIHZpZXdSaWdodCArICIgaXMgZ3JlYXRlciB0aGFuIHdpbmRvd0F2YWlsYWJsZVJlY3QucmlnaHQgIiArIHdpbmRvd0F2YWlsYWJsZVJlY3QucmlnaHQgKyAiIGluIGxhbmRzY2FwZSBtb2RlLiBTZXR0aW5nIHdpbmRvd0F2YWlsYWJsZVJlY3QucmlnaHQgdG8gdmlld1JpZ2h0IHNpbmNlIGl0IG1heSBub3QgaW5jbHVkZSBuYXZiYXIgaGVpZ2h0LiIpOwogICAgICAgICAgICB3aW5kb3dBdmFpbGFibGVSZWN0LnJpZ2h0ID0gdmlld1JpZ2h0OwogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIG5ldyBSZWN0W117d2luZG93QXZhaWxhYmxlUmVjdCwgdmlld1JlY3R9OwogICAgfQoKICAgIC8qKgogICAgICogQ2hlY2sgaWYge0BsaW5rIFJlY3R9IHIyIGlzIGFib3ZlIHIyLiBBbiBlbXB0eSByZWN0YW5nbGUgbmV2ZXIgY29udGFpbnMgYW5vdGhlciByZWN0YW5nbGUuCiAgICAgKgogICAgICogQHBhcmFtIHIxIFRoZSBiYXNlIHJlY3RhbmdsZS4KICAgICAqIEBwYXJhbSByMiBUaGUgcmVjdGFuZ2xlIGJlaW5nIHRlc3RlZCB0aGF0IHNob3VsZCBiZSBhYm92ZS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB7QGNvZGUgdHJ1ZX0gaWYgcjIgaXMgYWJvdmUgcjEuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBpc1JlY3RBYm92ZShATm9uTnVsbCBSZWN0IHIxLCBATm9uTnVsbCBSZWN0IHIyKSB7CiAgICAgICAgLy8gY2hlY2sgZm9yIGVtcHR5IGZpcnN0CiAgICAgICAgcmV0dXJuIHIxLmxlZnQgPCByMS5yaWdodCAmJiByMS50b3AgPCByMS5ib3R0b20KICAgICAgICAgICAgLy8gbm93IGNoZWNrIGlmIGFib3ZlCiAgICAgICAgICAgICYmIHIxLmxlZnQgPD0gcjIubGVmdCAmJiByMS5ib3R0b20gPj0gcjIuYm90dG9tOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IGRldmljZSBvcmllbnRhdGlvbi4KICAgICAqCiAgICAgKiBSZWxhdGVkOiBodHRwczovL3N0YWNrb3ZlcmZsb3cuY29tL2EvMjkzOTI1OTMvMTQ2ODY5NTgKICAgICAqCiAgICAgKiBAcGFyYW0gY29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IHRvIGNoZWNrIHdpdGguCiAgICAgKiBAcmV0dXJuIHtAbGluayBDb25maWd1cmF0aW9uI09SSUVOVEFUSU9OX1BPUlRSQUlUfSBvciB7QGxpbmsgQ29uZmlndXJhdGlvbiNPUklFTlRBVElPTl9MQU5EU0NBUEV9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGludCBnZXREaXNwbGF5T3JpZW50YXRpb24oQE5vbk51bGwgQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgUG9pbnQgc2l6ZSA9IGdldERpc3BsYXlTaXplKGNvbnRleHQsIGZhbHNlKTsKICAgICAgICByZXR1cm4gKHNpemUueCA8IHNpemUueSkgPyBDb25maWd1cmF0aW9uLk9SSUVOVEFUSU9OX1BPUlRSQUlUIDogQ29uZmlndXJhdGlvbi5PUklFTlRBVElPTl9MQU5EU0NBUEU7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgZGV2aWNlIGRpc3BsYXkgc2l6ZS4KICAgICAqCiAgICAgKiBAcGFyYW0gY29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IHRvIGNoZWNrIHdpdGguIEl0IG11c3QgYmUge0BsaW5rIEFjdGl2aXR5fSBjb250ZXh0LCBvdGhlcndpc2UKICAgICAqICAgICAgICAgICAgICAgIGFuZHJvaWQgd2lsbCB0aHJvdzoKICAgICAqICAgICAgICAgICAgICAgIGBqYXZhLmxhbmcuSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOiBVc2VkIG5vbi12aXN1YWwgQ29udGV4dCB0byBvYnRhaW4gYW4gaW5zdGFuY2Ugb2YgV2luZG93TWFuYWdlci4gUGxlYXNlIHVzZSBhbiBBY3Rpdml0eSBvciBhIENvbnRleHRXcmFwcGVyIGFyb3VuZCBvbmUgaW5zdGVhZC5gCiAgICAgKiBAcGFyYW0gYWN0aXZpdHlTaXplIFRoZSBzZXQgdG8ge0BsaW5rIHRydWV9LCB0aGVuIHNpemUgcmV0dXJuZWQgd2lsbCBiZSB0aGF0IG9mIHRoZSBhY3Rpdml0eQogICAgICogICAgICAgICAgICAgICAgICAgICBhbmQgY2FuIGJlIHNtYWxsZXIgdGhhbiBwaHlzaWNhbCBkaXNwbGF5IHNpemUgaW4gbXVsdGktd2luZG93IG1vZGUuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIGRpc3BsYXkgc2l6ZSBhcyB7QGxpbmsgUG9pbnR9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFBvaW50IGdldERpc3BsYXlTaXplKCBATm9uTnVsbCBDb250ZXh0IGNvbnRleHQsIGJvb2xlYW4gYWN0aXZpdHlTaXplKSB7CiAgICAgICAgLy8gYW5kcm9pZC52aWV3LldpbmRvd01hbmFnZXIuZ2V0RGVmYXVsdERpc3BsYXkoKSBhbmQgRGlzcGxheS5nZXRTaXplKCkgYXJlIGRlcHJlY2F0ZWQgaW4KICAgICAgICAvLyBBUEkgMzAgYW5kIGdpdmUgd3JvbmcgdmFsdWVzIGluIEFQSSAzMCBmb3IgYWN0aXZpdHlTaXplPWZhbHNlIGluIG11bHRpLXdpbmRvdwogICAgICAgIGFuZHJvaWR4LndpbmRvdy5sYXlvdXQuV2luZG93TWV0cmljcyB3aW5kb3dNZXRyaWNzOwogICAgICAgIGlmIChhY3Rpdml0eVNpemUpCiAgICAgICAgICAgIHdpbmRvd01ldHJpY3MgPSBhbmRyb2lkeC53aW5kb3cubGF5b3V0LldpbmRvd01ldHJpY3NDYWxjdWxhdG9yLmdldE9yQ3JlYXRlKCkuY29tcHV0ZUN1cnJlbnRXaW5kb3dNZXRyaWNzKGNvbnRleHQpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgd2luZG93TWV0cmljcyA9IGFuZHJvaWR4LndpbmRvdy5sYXlvdXQuV2luZG93TWV0cmljc0NhbGN1bGF0b3IuZ2V0T3JDcmVhdGUoKS5jb21wdXRlTWF4aW11bVdpbmRvd01ldHJpY3MoY29udGV4dCk7CiAgICAgICAgcmV0dXJuIG5ldyBQb2ludCh3aW5kb3dNZXRyaWNzLmdldEJvdW5kcygpLndpZHRoKCksIHdpbmRvd01ldHJpY3MuZ2V0Qm91bmRzKCkuaGVpZ2h0KCkpOwogICAgfQoKICAgIC8qKiBDb252ZXJ0IHtAbGluayBSZWN0fSB0byB7QGxpbmsgU3RyaW5nfS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHRvUmVjdFN0cmluZyhSZWN0IHJlY3QpIHsKICAgICAgICBpZiAocmVjdCA9PSBudWxsKSByZXR1cm4gIm51bGwiOwogICAgICAgIHJldHVybiAiKCIgKyByZWN0LmxlZnQgKyAiLCIgKyByZWN0LnRvcCArICIpLCAoIiArIHJlY3QucmlnaHQgKyAiLCIgKyByZWN0LmJvdHRvbSArICIpIjsKICAgIH0KCiAgICAvKiogQ29udmVydCB7QGxpbmsgUG9pbnR9IHRvIHtAbGluayBTdHJpbmd9LiAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgdG9Qb2ludFN0cmluZyhQb2ludCBwb2ludCkgewogICAgICAgIGlmIChwb2ludCA9PSBudWxsKSByZXR1cm4gIm51bGwiOwogICAgICAgIHJldHVybiAiKCIgKyBwb2ludC54ICsgIiwiICsgcG9pbnQueSArICIpIjsKICAgIH0KCiAgICAvKiogR2V0IHRoZSB7QGxpbmsgQWN0aXZpdHl9IGFzc29jaWF0ZWQgd2l0aCB0aGUge0BsaW5rIENvbnRleHR9IGlmIGF2YWlsYWJsZS4gKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBBY3Rpdml0eSBnZXRBY3Rpdml0eShDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICB3aGlsZSAoY29udGV4dCBpbnN0YW5jZW9mIENvbnRleHRXcmFwcGVyKSB7CiAgICAgICAgICAgIGlmIChjb250ZXh0IGluc3RhbmNlb2YgQWN0aXZpdHkpIHsKICAgICAgICAgICAgICAgIHJldHVybiAoQWN0aXZpdHkpY29udGV4dDsKICAgICAgICAgICAgfQogICAgICAgICAgICBjb250ZXh0ID0gKChDb250ZXh0V3JhcHBlciljb250ZXh0KS5nZXRCYXNlQ29udGV4dCgpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KCgogICAgLyoqIENvbnZlcnQgdmFsdWUgaW4gZGV2aWNlIGluZGVwZW5kZW50IHBpeGVscyAoZHApIHRvIHBpeGVscyAocHgpIHVuaXRzLiAqLwogICAgcHVibGljIHN0YXRpYyBmbG9hdCBkcFRvUHgoQ29udGV4dCBjb250ZXh0LCBmbG9hdCBkcCkgewogICAgICAgIHJldHVybiBUeXBlZFZhbHVlLmFwcGx5RGltZW5zaW9uKFR5cGVkVmFsdWUuQ09NUExFWF9VTklUX0RJUCwgZHAsIGNvbnRleHQuZ2V0UmVzb3VyY2VzKCkuZ2V0RGlzcGxheU1ldHJpY3MoKSk7CiAgICB9CgogICAgLyoqIENvbnZlcnQgdmFsdWUgaW4gcGl4ZWxzIChweCkgdG8gZGV2aWNlIGluZGVwZW5kZW50IHBpeGVscyAoZHApIHVuaXRzLiAqLwogICAgcHVibGljIHN0YXRpYyBmbG9hdCBweFRvRHAoQ29udGV4dCBjb250ZXh0LCBmbG9hdCBweCkgewogICAgICAgIHJldHVybiBweCAvIGNvbnRleHQuZ2V0UmVzb3VyY2VzKCkuZ2V0RGlzcGxheU1ldHJpY3MoKS5kZW5zaXR5OwogICAgfQoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2V0TGF5b3V0TWFyZ2luc0luRHAoQE5vbk51bGwgVmlldyB2aWV3LCBpbnQgbGVmdCwgaW50IHRvcCwgaW50IHJpZ2h0LCBpbnQgYm90dG9tKSB7CiAgICAgICAgQ29udGV4dCBjb250ZXh0ID0gdmlldy5nZXRDb250ZXh0KCk7CiAgICAgICAgc2V0TGF5b3V0TWFyZ2luc0luUGl4ZWxzKHZpZXcsIChpbnQpIGRwVG9QeChjb250ZXh0LCBsZWZ0KSwgKGludCkgZHBUb1B4KGNvbnRleHQsIHRvcCksCiAgICAgICAgICAgIChpbnQpIGRwVG9QeChjb250ZXh0LCByaWdodCksIChpbnQpIGRwVG9QeChjb250ZXh0LCBib3R0b20pKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2V0TGF5b3V0TWFyZ2luc0luUGl4ZWxzKEBOb25OdWxsIFZpZXcgdmlldywgaW50IGxlZnQsIGludCB0b3AsIGludCByaWdodCwgaW50IGJvdHRvbSkgewogICAgICAgIGlmICh2aWV3LmdldExheW91dFBhcmFtcygpIGluc3RhbmNlb2YgVmlld0dyb3VwLk1hcmdpbkxheW91dFBhcmFtcykgewogICAgICAgICAgICBWaWV3R3JvdXAuTWFyZ2luTGF5b3V0UGFyYW1zIHBhcmFtcyA9IChWaWV3R3JvdXAuTWFyZ2luTGF5b3V0UGFyYW1zKSB2aWV3LmdldExheW91dFBhcmFtcygpOwogICAgICAgICAgICBwYXJhbXMuc2V0TWFyZ2lucyhsZWZ0LCB0b3AsIHJpZ2h0LCBib3R0b20pOwogICAgICAgICAgICB2aWV3LnNldExheW91dFBhcmFtcyhwYXJhbXMpOwogICAgICAgIH0KICAgIH0KCn0K
+package com.termux.shared.view;
+
+import android.app.Activity;
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.content.res.Configuration;
+import android.graphics.Point;
+import android.graphics.Rect;
+import android.os.Build;
+import android.util.TypedValue;
+import android.view.View;
+import android.view.ViewGroup;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.appcompat.app.ActionBar;
+import androidx.appcompat.app.AppCompatActivity;
+
+import com.termux.shared.logger.Logger;
+
+public class ViewUtils {
+
+    /** Log root view events. */
+    public static boolean VIEW_UTILS_LOGGING_ENABLED = false;
+
+    private static final String LOG_TAG = "ViewUtils";
+
+    /**
+     * Sets whether view utils logging is enabled or not.
+     *
+     * @param value The boolean value that defines the state.
+     */
+    public static void setIsViewUtilsLoggingEnabled(boolean value) {
+        VIEW_UTILS_LOGGING_ENABLED = value;
+    }
+
+    /**
+     * Check if a {@link View} is fully visible and not hidden or partially covered by another view.
+     *
+     * https://stackoverflow.com/a/51078418/14686958
+     *
+     * @param view The {@link View} to check.
+     * @param statusBarHeight The status bar height received by {@link View.OnApplyWindowInsetsListener}.
+     * @return Returns {@code true} if view is fully visible.
+     */
+    public static boolean isViewFullyVisible(View view, int statusBarHeight) {
+        Rect[] windowAndViewRects = getWindowAndViewRects(view, statusBarHeight);
+        if (windowAndViewRects == null)
+            return false;
+        return windowAndViewRects[0].contains(windowAndViewRects[1]);
+    }
+
+    /**
+     * Get the {@link Rect} of a {@link View} and the  {@link Rect} of the window inside which it
+     * exists.
+     *
+     * https://stackoverflow.com/a/51078418/14686958
+     *
+     * @param view The {@link View} inside the window whose {@link Rect} to get.
+     * @param statusBarHeight The status bar height received by {@link View.OnApplyWindowInsetsListener}.
+     * @return Returns {@link Rect[]} if view is visible where Rect[0] will contain window
+     * {@link Rect} and Rect[1] will contain view {@link Rect}. This will be {@code null}
+     * if view is not visible.
+     */
+    @Nullable
+    public static Rect[] getWindowAndViewRects(View view, int statusBarHeight) {
+        if (view == null || !view.isShown())
+            return null;
+
+        boolean view_utils_logging_enabled = VIEW_UTILS_LOGGING_ENABLED;
+
+        // windowRect - will hold available area where content remain visible to users
+        // Takes into account screen decorations (e.g. statusbar)
+        Rect windowRect = new Rect();
+        view.getWindowVisibleDisplayFrame(windowRect);
+
+        // If there is actionbar, get his height
+        int actionBarHeight = 0;
+        boolean isInMultiWindowMode = false;
+        Context context = view.getContext();
+        if (context instanceof AppCompatActivity) {
+            ActionBar actionBar = ((AppCompatActivity) context).getSupportActionBar();
+            if (actionBar != null) actionBarHeight = actionBar.getHeight();
+            isInMultiWindowMode = (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) && ((AppCompatActivity) context).isInMultiWindowMode();
+        } else if (context instanceof Activity) {
+            android.app.ActionBar actionBar = ((Activity) context).getActionBar();
+            if (actionBar != null) actionBarHeight = actionBar.getHeight();
+            isInMultiWindowMode = (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) && ((Activity) context).isInMultiWindowMode();
+        }
+
+        int displayOrientation = getDisplayOrientation(context);
+
+        // windowAvailableRect - takes into account actionbar and statusbar height
+        Rect windowAvailableRect;
+        windowAvailableRect = new Rect(windowRect.left, windowRect.top + actionBarHeight, windowRect.right, windowRect.bottom);
+
+        // viewRect - holds position of the view in window
+        // (methods as getGlobalVisibleRect, getHitRect, getDrawingRect can return different result,
+        // when partialy visible)
+        Rect viewRect;
+        final int[] viewsLocationInWindow = new int[2];
+        view.getLocationInWindow(viewsLocationInWindow);
+        int viewLeft = viewsLocationInWindow[0];
+        int viewTop = viewsLocationInWindow[1];
+
+        if (view_utils_logging_enabled) {
+            Logger.logVerbose(LOG_TAG, "getWindowAndViewRects:");
+            Logger.logVerbose(LOG_TAG, "windowRect: " + toRectString(windowRect) + ", windowAvailableRect: " + toRectString(windowAvailableRect));
+            Logger.logVerbose(LOG_TAG, "viewsLocationInWindow: " + toPointString(new Point(viewLeft, viewTop)));
+            Logger.logVerbose(LOG_TAG, "activitySize: " + toPointString(getDisplaySize(context, true)) +
+                ", displaySize: " + toPointString(getDisplaySize(context, false)) +
+                ", displayOrientation=" + displayOrientation);
+        }
+
+        if (isInMultiWindowMode) {
+            if (displayOrientation == Configuration.ORIENTATION_PORTRAIT) {
+                // The windowRect.top of the window at the of split screen mode should start right
+                // below the status bar
+                if (statusBarHeight != windowRect.top) {
+                    if (view_utils_logging_enabled)
+                        Logger.logVerbose(LOG_TAG, "Window top does not equal statusBarHeight " + statusBarHeight + " in multi-window portrait mode. Window is possibly bottom app in split screen mode. Adding windowRect.top " + windowRect.top + " to viewTop.");
+                    viewTop += windowRect.top;
+                } else {
+                    if (view_utils_logging_enabled)
+                        Logger.logVerbose(LOG_TAG, "windowRect.top equals statusBarHeight " + statusBarHeight + " in multi-window portrait mode. Window is possibly top app in split screen mode.");
+                }
+
+            } else if (displayOrientation == Configuration.ORIENTATION_LANDSCAPE) {
+                // If window is on the right in landscape mode of split screen, the viewLeft actually
+                // starts at windowRect.left instead of 0 returned by getLocationInWindow
+                viewLeft += windowRect.left;
+            }
+        }
+
+        int viewRight = viewLeft + view.getWidth();
+        int viewBottom = viewTop + view.getHeight();
+        viewRect = new Rect(viewLeft, viewTop, viewRight, viewBottom);
+
+        if (displayOrientation == Configuration.ORIENTATION_LANDSCAPE && viewRight > windowAvailableRect.right) {
+            if (view_utils_logging_enabled)
+                Logger.logVerbose(LOG_TAG, "viewRight " + viewRight + " is greater than windowAvailableRect.right " + windowAvailableRect.right + " in landscape mode. Setting windowAvailableRect.right to viewRight since it may not include navbar height.");
+            windowAvailableRect.right = viewRight;
+        }
+
+        return new Rect[]{windowAvailableRect, viewRect};
+    }
+
+    /**
+     * Check if {@link Rect} r2 is above r2. An empty rectangle never contains another rectangle.
+     *
+     * @param r1 The base rectangle.
+     * @param r2 The rectangle being tested that should be above.
+     * @return Returns {@code true} if r2 is above r1.
+     */
+    public static boolean isRectAbove(@NonNull Rect r1, @NonNull Rect r2) {
+        // check for empty first
+        return r1.left < r1.right && r1.top < r1.bottom
+            // now check if above
+            && r1.left <= r2.left && r1.bottom >= r2.bottom;
+    }
+
+    /**
+     * Get device orientation.
+     *
+     * Related: https://stackoverflow.com/a/29392593/14686958
+     *
+     * @param context The {@link Context} to check with.
+     * @return {@link Configuration#ORIENTATION_PORTRAIT} or {@link Configuration#ORIENTATION_LANDSCAPE}.
+     */
+    public static int getDisplayOrientation(@NonNull Context context) {
+        Point size = getDisplaySize(context, false);
+        return (size.x < size.y) ? Configuration.ORIENTATION_PORTRAIT : Configuration.ORIENTATION_LANDSCAPE;
+    }
+
+    /**
+     * Get device display size.
+     *
+     * @param context The {@link Context} to check with. It must be {@link Activity} context, otherwise
+     *                android will throw:
+     *                `java.lang.IllegalArgumentException: Used non-visual Context to obtain an instance of WindowManager. Please use an Activity or a ContextWrapper around one instead.`
+     * @param activitySize The set to {@link true}, then size returned will be that of the activity
+     *                     and can be smaller than physical display size in multi-window mode.
+     * @return Returns the display size as {@link Point}.
+     */
+    public static Point getDisplaySize( @NonNull Context context, boolean activitySize) {
+        // android.view.WindowManager.getDefaultDisplay() and Display.getSize() are deprecated in
+        // API 30 and give wrong values in API 30 for activitySize=false in multi-window
+        androidx.window.layout.WindowMetrics windowMetrics;
+        if (activitySize)
+            windowMetrics = androidx.window.layout.WindowMetricsCalculator.getOrCreate().computeCurrentWindowMetrics(context);
+        else
+            windowMetrics = androidx.window.layout.WindowMetricsCalculator.getOrCreate().computeMaximumWindowMetrics(context);
+        return new Point(windowMetrics.getBounds().width(), windowMetrics.getBounds().height());
+    }
+
+    /** Convert {@link Rect} to {@link String}. */
+    public static String toRectString(Rect rect) {
+        if (rect == null) return "null";
+        return "(" + rect.left + "," + rect.top + "), (" + rect.right + "," + rect.bottom + ")";
+    }
+
+    /** Convert {@link Point} to {@link String}. */
+    public static String toPointString(Point point) {
+        if (point == null) return "null";
+        return "(" + point.x + "," + point.y + ")";
+    }
+
+    /** Get the {@link Activity} associated with the {@link Context} if available. */
+    @Nullable
+    public static Activity getActivity(Context context) {
+        while (context instanceof ContextWrapper) {
+            if (context instanceof Activity) {
+                return (Activity)context;
+            }
+            context = ((ContextWrapper)context).getBaseContext();
+        }
+        return null;
+    }
+
+
+    /** Convert value in device independent pixels (dp) to pixels (px) units. */
+    public static float dpToPx(Context context, float dp) {
+        return TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, dp, context.getResources().getDisplayMetrics());
+    }
+
+    /** Convert value in pixels (px) to device independent pixels (dp) units. */
+    public static float pxToDp(Context context, float px) {
+        return px / context.getResources().getDisplayMetrics().density;
+    }
+
+
+    public static void setLayoutMarginsInDp(@NonNull View view, int left, int top, int right, int bottom) {
+        Context context = view.getContext();
+        setLayoutMarginsInPixels(view, (int) dpToPx(context, left), (int) dpToPx(context, top),
+            (int) dpToPx(context, right), (int) dpToPx(context, bottom));
+    }
+
+    public static void setLayoutMarginsInPixels(@NonNull View view, int left, int top, int right, int bottom) {
+        if (view.getLayoutParams() instanceof ViewGroup.MarginLayoutParams) {
+            ViewGroup.MarginLayoutParams params = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
+            params.setMargins(left, top, right, bottom);
+            view.setLayoutParams(params);
+        }
+    }
+
+}

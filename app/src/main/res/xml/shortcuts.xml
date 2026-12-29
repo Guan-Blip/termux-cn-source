@@ -1,1 +1,57 @@
-PHNob3J0Y3V0cyB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiCiAgICB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiPgoKICAgIDwhLS0KICAgICAgICBGb3Igc2hvcnRjdXQueG1sOgogICAgICAgIElmIGFwcGxpY2F0aW9uSWQgaW4gYnVpbGQuZ3JhZGxlIGlzIGNoYW5nZWQgZnJvbSAiY29tLnRlcm11eCIsIHRoZW4gdGFyZ2V0UGFja2FnZSB3aWxsCiAgICAgICAgbmVlZCB0byBiZSBtYW51YWxseSBwYXRjaGVkIHNpbmNlICR7YXBwbGljYXRpb25JZH0gdmFyaWFibGUgb3IgcmVzb3VyY2Ugc3RyaW5nIGRvZXMgbm90IHdvcmsuCiAgICAgICAgSWYgcGFja2FnZSBuYW1lIGluIEFuZHJvaWRNYW5pZmVzdCBpcyBjaGFuZ2VkIGZyb20gImNvbS50ZXJtdXgiLCB0aGVuIHRhcmdldENsYXNzIHdpbGwKICAgICAgICBuZWVkIHRvIGJlIG1hbnVhbGx5IHBhdGNoZWQgc2luY2UgZG90ICguKSBwcmVmaXggZG9lcyBub3Qgd29yayB0byBhdXRvbWF0aWNhbGx5IHByZWZpeCB0aGUKICAgICAgICBwYWNrYWdlIG5hbWUuCiAgICAtLT4KCiAgICA8c2hvcnRjdXQKICAgICAgICBhbmRyb2lkOnNob3J0Y3V0SWQ9Im5ld19zZXNzaW9uIgogICAgICAgIGFuZHJvaWQ6ZW5hYmxlZD0idHJ1ZSIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19uZXdfc2Vzc2lvbiIKICAgICAgICBhbmRyb2lkOnNob3J0Y3V0U2hvcnRMYWJlbD0iQHN0cmluZy9hY3Rpb25fbmV3X3Nlc3Npb24iCiAgICAgICAgdG9vbHM6dGFyZ2V0QXBpPSJuX21yMSI+CiAgICAgICAgPGludGVudAogICAgICAgICAgICBhbmRyb2lkOmFjdGlvbj0iYW5kcm9pZC5pbnRlbnQuYWN0aW9uLlJVTiIKICAgICAgICAgICAgYW5kcm9pZDp0YXJnZXRQYWNrYWdlPSJjb20udmlvbGV0IgogICAgICAgICAgICBhbmRyb2lkOnRhcmdldENsYXNzPSJjb20udGVybXV4LmFwcC5UZXJtdXhBY3Rpdml0eSIKICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnNob3J0Y3V0LmNvbnZlcnNhdGlvbiIvPgogICAgPC9zaG9ydGN1dD4KCiAgICA8c2hvcnRjdXQKICAgICAgICBhbmRyb2lkOnNob3J0Y3V0SWQ9Im5ld19mYWlsc2FmZV9zZXNzaW9uIgogICAgICAgIGFuZHJvaWQ6ZW5hYmxlZD0idHJ1ZSIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19uZXdfc2Vzc2lvbiIKICAgICAgICBhbmRyb2lkOnNob3J0Y3V0U2hvcnRMYWJlbD0iQHN0cmluZy9hY3Rpb25fbmV3X3Nlc3Npb25fZmFpbHNhZmUiCiAgICAgICAgdG9vbHM6dGFyZ2V0QXBpPSJuX21yMSI+CiAgICAgICAgPGludGVudAogICAgICAgICAgICBhbmRyb2lkOmFjdGlvbj0iYW5kcm9pZC5pbnRlbnQuYWN0aW9uLlJVTiIKICAgICAgICAgICAgYW5kcm9pZDp0YXJnZXRQYWNrYWdlPSJjb20udmlvbGV0IgogICAgICAgICAgICBhbmRyb2lkOnRhcmdldENsYXNzPSJjb20udGVybXV4LmFwcC5UZXJtdXhBY3Rpdml0eSIKICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnNob3J0Y3V0LmNvbnZlcnNhdGlvbiI+CiAgICAgICAgICAgIDxleHRyYSBhbmRyb2lkOm5hbWU9ImNvbS52aW9sZXQuYXBwLmZhaWxzYWZlX3Nlc3Npb24iIGFuZHJvaWQ6dmFsdWU9InRydWUiLz4KICAgICAgICA8L2ludGVudD4KICAgIDwvc2hvcnRjdXQ+CgogICAgPCEtLSDkuK3mlofniYg6IOaNoua6kC/mtYvpgJ/lv6vmjbfmjIfku6QgLS0+CiAgICA8c2hvcnRjdXQKICAgICAgICBhbmRyb2lkOnNob3J0Y3V0SWQ9ImNoYW5nZV9yZXBvIgogICAgICAgIGFuZHJvaWQ6ZW5hYmxlZD0idHJ1ZSIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19uZXdfc2Vzc2lvbiIKICAgICAgICBhbmRyb2lkOnNob3J0Y3V0U2hvcnRMYWJlbD0iQHN0cmluZy9hY3Rpb25fY2hhbmdlX3JlcG8iCiAgICAgICAgdG9vbHM6dGFyZ2V0QXBpPSJuX21yMSI+CiAgICAgICAgPGludGVudAogICAgICAgICAgICBhbmRyb2lkOmFjdGlvbj0iYW5kcm9pZC5pbnRlbnQuYWN0aW9uLlJVTiIKICAgICAgICAgICAgYW5kcm9pZDp0YXJnZXRQYWNrYWdlPSJjb20udmlvbGV0IgogICAgICAgICAgICBhbmRyb2lkOnRhcmdldENsYXNzPSJjb20udGVybXV4LmFwcC5UZXJtdXhBY3Rpdml0eSIKICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnNob3J0Y3V0LmNvbnZlcnNhdGlvbiI+CiAgICAgICAgICAgIDxleHRyYSBhbmRyb2lkOm5hbWU9ImNvbS50ZXJtdXguYXBwLnJ1bl9zcGVlZHRlc3QiIGFuZHJvaWQ6dmFsdWU9InRydWUiLz4KICAgICAgICA8L2ludGVudD4KICAgIDwvc2hvcnRjdXQ+Cgo8L3Nob3J0Y3V0cz4K
+<shortcuts xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        For shortcut.xml:
+        If applicationId in build.gradle is changed from "com.termux", then targetPackage will
+        need to be manually patched since ${applicationId} variable or resource string does not work.
+        If package name in AndroidManifest is changed from "com.termux", then targetClass will
+        need to be manually patched since dot (.) prefix does not work to automatically prefix the
+        package name.
+    -->
+
+    <shortcut
+        android:shortcutId="new_session"
+        android:enabled="true"
+        android:icon="@drawable/ic_new_session"
+        android:shortcutShortLabel="@string/action_new_session"
+        tools:targetApi="n_mr1">
+        <intent
+            android:action="android.intent.action.RUN"
+            android:targetPackage="com.violet"
+            android:targetClass="com.termux.app.TermuxActivity"
+            android:name="android.shortcut.conversation"/>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="new_failsafe_session"
+        android:enabled="true"
+        android:icon="@drawable/ic_new_session"
+        android:shortcutShortLabel="@string/action_new_session_failsafe"
+        tools:targetApi="n_mr1">
+        <intent
+            android:action="android.intent.action.RUN"
+            android:targetPackage="com.violet"
+            android:targetClass="com.termux.app.TermuxActivity"
+            android:name="android.shortcut.conversation">
+            <extra android:name="com.violet.app.failsafe_session" android:value="true"/>
+        </intent>
+    </shortcut>
+
+    <!-- 中文版: 换源/测速快捷指令 -->
+    <shortcut
+        android:shortcutId="change_repo"
+        android:enabled="true"
+        android:icon="@drawable/ic_new_session"
+        android:shortcutShortLabel="@string/action_change_repo"
+        tools:targetApi="n_mr1">
+        <intent
+            android:action="android.intent.action.RUN"
+            android:targetPackage="com.violet"
+            android:targetClass="com.termux.app.TermuxActivity"
+            android:name="android.shortcut.conversation">
+            <extra android:name="com.termux.app.run_speedtest" android:value="true"/>
+        </intent>
+    </shortcut>
+
+</shortcuts>

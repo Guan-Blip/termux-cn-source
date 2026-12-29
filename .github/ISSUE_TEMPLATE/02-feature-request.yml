@@ -1,1 +1,19 @@
-bmFtZTogIkZlYXR1cmUgcmVxdWVzdCIKZGVzY3JpcHRpb246ICJTdWdnZXN0IGEgbmV3IGZlYXR1cmUgZm9yIFRlcm11eCBhcHBsaWNhdGlvbiIKdGl0bGU6ICJbRmVhdHVyZV06ICIKbGFiZWxzOiBbImZlYXR1cmUgcmVxdWVzdCJdCmJvZHk6CiAgLSB0eXBlOiB0ZXh0YXJlYQogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IEZlYXR1cmUgZGVzY3JpcHRpb24KICAgICAgZGVzY3JpcHRpb246IERlc2NyaWJlIHRoZSBmZWF0dXJlIGFuZCB3aHkgeW91IHdhbnQgaXQuCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKICAtIHR5cGU6IHRleHRhcmVhCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDogQWRkaXRpb25hbCBpbmZvcm1hdGlvbgogICAgICBkZXNjcmlwdGlvbjogfAogICAgICAgIERvZXMgYW5vdGhlciBhcHAvdGVybWluYWwgZW11bGF0b3IgaGF2ZSB0aGlzIGZlYXR1cmU/CiAgICAgICAgUHJvdmlkZSBsaW5rcyB0byBtb3JlIGJhY2tncm91bmQgaW5mb3JtYXRpb24uCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUK
+name: "Feature request"
+description: "Suggest a new feature for Termux application"
+title: "[Feature]: "
+labels: ["feature request"]
+body:
+  - type: textarea
+    attributes:
+      label: Feature description
+      description: Describe the feature and why you want it.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Additional information
+      description: |
+        Does another app/terminal emulator have this feature?
+        Provide links to more background information.
+    validations:
+      required: true

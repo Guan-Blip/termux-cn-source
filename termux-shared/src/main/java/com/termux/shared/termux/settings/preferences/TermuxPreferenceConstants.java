@@ -1,1 +1,319 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJlZmVyZW5jZXM7CgovKgogKiBWZXJzaW9uOiB2MC4xNi4wCiAqCiAqIENoYW5nZWxvZwogKgogKiAtIDAuMS4wICgyMDIxLTAzLTEyKQogKiAgICAgIC0gSW5pdGlhbCBSZWxlYXNlLgogKgogKiAtIDAuMi4wICgyMDIxLTAzLTEzKQogKiAgICAgIC0gQWRkZWQgYEtFWV9MT0dfTEVWRUxgIGFuZCBgS0VZX1RFUk1JTkFMX1ZJRVdfTE9HR0lOR19FTkFCTEVEYC4KICoKICogLSAwLjMuMCAoMjAyMS0wMy0xNikKICogICAgICAtIENoYW5nZWQgdG8gcGVyIGFwcCBzY29waW5nIG9mIHZhcmlhYmxlcyBzbyB0aGF0IHRoZSBzYW1lIGZpbGUgY2FuIHN0b3JlIGFsbCBjb25zdGFudHMgb2YKICogICAgICAgICAgVGVybXV4IGFwcCBhbmQgaXRzIHBsdWdpbnMuIFRoaXMgd2lsbCBhbGxvdyB7QGxpbmsgY29tLnRlcm11eC5hcHAuVGVybXV4U2V0dGluZ3N9IHRvCiAqICAgICAgICAgIG1hbmFnZSBwcmVmZXJlbmNlcyBvZiBwbHVnaW5zIGFzIHdlbGwgaWYgdGhleSBkb24ndCBoYXZlIGxhdW5jaGVyIGFjdGl2aXR5IHRoZW1zZWx2ZXMKICogICAgICAgICAgYW5kIGFsc28gYWxsb3cgcGx1Z2luIGFwcHMgdG8gbWFrZSBjaGFuZ2VzIHRvIHByZWZlcmVuY2VzIGZyb20gYmFja2dyb3VuZC4KICogICAgICAtIEFkZGVkIGZvbGxvd2luZyB0byBgVEVSTVVYX1RBU0tFUl9BUFBgOgogKiAgICAgICAgICAgYEtFWV9MT0dfTEVWRUxgLgogKgogKiAtIDAuNC4wICgyMDIxLTAzLTEzKQogKiAgICAgIC0gQWRkZWQgZm9sbG93aW5nIHRvIGBURVJNVVhfQVBQYDoKICogICAgICAgICAgYEtFWV9QTFVHSU5fRVJST1JfTk9USUZJQ0FUSU9OU19FTkFCTEVEYCBhbmQgYERFRkFVTFRfVkFMVUVfUExVR0lOX0VSUk9SX05PVElGSUNBVElPTlNfRU5BQkxFRGAuCiAqCiAqIC0gMC41LjAgKDIwMjEtMDMtMjQpCiAqICAgICAgLSBBZGRlZCBmb2xsb3dpbmcgdG8gYFRFUk1VWF9BUFBgOgogKiAgICAgICAgICBgS0VZX0xBU1RfTk9USUZJQ0FUSU9OX0lEYCBhbmQgYERFRkFVTFRfVkFMVUVfS0VZX0xBU1RfTk9USUZJQ0FUSU9OX0lEYC4KICoKICogLSAwLjYuMCAoMjAyMS0wMy0yNCkKICogICAgICAtIENoYW5nZSBgREVGQVVMVF9WQUxVRV9LRUVQX1NDUkVFTl9PTmAgdmFsdWUgdG8gYGZhbHNlYCBpbiBgVEVSTVVYX0FQUGAuCiAqCiAqIC0gMC43LjAgKDIwMjEtMDMtMjcpCiAqICAgICAgLSBBZGRlZCBmb2xsb3dpbmcgdG8gYFRFUk1VWF9BUFBgOgogKiAgICAgICAgICBgS0VZX1NPRlRfS0VZQk9BUkRfRU5BQkxFRGAgYW5kIGBERUZBVUxUX1ZBTFVFX0tFWV9TT0ZUX0tFWUJPQVJEX0VOQUJMRURgLgogKgogKiAtIDAuOC4wICgyMDIxLTA0LTA2KQogKiAgICAgIC0gQWRkZWQgZm9sbG93aW5nIHRvIGBURVJNVVhfQVBQYDoKICogICAgICAgICAgYEtFWV9DUkFTSF9SRVBPUlRfTk9USUZJQ0FUSU9OU19FTkFCTEVEYCBhbmQgYERFRkFVTFRfVkFMVUVfQ1JBU0hfUkVQT1JUX05PVElGSUNBVElPTlNfRU5BQkxFRGAuCiAqCiAqIC0gMC45LjAgKDIwMjEtMDQtMDcpCiAqICAgICAgLSBVcGRhdGVkIGphdmFkb2NzLgogKgogKiAtIDAuMTAuMCAoMjAyMS0wNS0xMikKICogICAgICAtIEFkZGVkIGZvbGxvd2luZyB0byBgVEVSTVVYX0FQUGA6CiAqICAgICAgICAgIGBLRVlfU09GVF9LRVlCT0FSRF9FTkFCTEVEX09OTFlfSUZfTk9fSEFSRFdBUkVgIGFuZCBgREVGQVVMVF9WQUxVRV9LRVlfU09GVF9LRVlCT0FSRF9FTkFCTEVEX09OTFlfSUZfTk9fSEFSRFdBUkVgLgogKgogKiAtIDAuMTEuMCAoMjAyMS0wNy0wOCkKICogICAgICAtIEFkZGVkIGZvbGxvd2luZyB0byBgVEVSTVVYX0FQUGA6CiAqICAgICAgICAgIGBLRVlfRElTQUJMRV9URVJNSU5BTF9NQVJHSU5fQURKVVNUTUVOVGAuCiAqCiAqIC0gMC4xMi4wICgyMDIxLTA4LTI3KQogKiAgICAgIC0gQWRkZWQgYFRFUk1VWF9BUElfQVBQLktFWV9MT0dfTEVWRUxgLCBgVEVSTVVYX0JPT1RfQVBQLktFWV9MT0dfTEVWRUxgLAogKiAgICAgICAgICBgVEVSTVVYX0ZMT0FUX0FQUC5LRVlfTE9HX0xFVkVMYCwgYFRFUk1VWF9TVFlMSU5HX0FQUC5LRVlfTE9HX0xFVkVMYCwKICogICAgICAgICAgYFRFUk1VWF9XaWRnZXRfQVBQLktFWV9MT0dfTEVWRUxgLgogKgogKiAtIDAuMTMuMCAoMjAyMS0wOS0wMikKICogICAgICAtIEFkZGVkIGZvbGxvd2luZyB0byBgVEVSTVVYX0ZMT0FUX0FQUGA6CiAqICAgICAgICAgIGBLRVlfV0lORE9XX1hgLCBgS0VZX1dJTkRPV19ZYCwgYEtFWV9XSU5ET1dfV0lEVEhgLCBgS0VZX1dJTkRPV19IRUlHSFRgLCBgS0VZX0ZPTlRTSVpFYCwKICogICAgICAgICAgYEtFWV9URVJNSU5BTF9WSUVXX0tFWV9MT0dHSU5HX0VOQUJMRURgLgogKgogKiAtIDAuMTQuMCAoMjAyMS0wOS0wNCkKICogICAgICAtIEFkZGVkIGBURVJNVVhfV0lER0VUX0FQUC5LRVlfVE9LRU5gLgogKgogKiAtIDAuMTUuMCAoMjAyMS0wOS0wNSkKICogICAgICAtIEFkZGVkIGZvbGxvd2luZyB0byBgVEVSTVVYX1RBU0tFUl9BUFBgOgogKiAgICAgICAgICBgS0VZX0xBU1RfUEVORElOR19JTlRFTlRfUkVRVUVTVF9DT0RFYCBhbmQgYERFRkFVTFRfVkFMVUVfS0VZX0xBU1RfUEVORElOR19JTlRFTlRfUkVRVUVTVF9DT0RFYC4KICoKICogLSAwLjE2LjAgKDIwMjItMDYtMTEpCiAqICAgICAgLSBBZGRlZCBmb2xsb3dpbmcgdG8gYFRFUk1VWF9BUFBgOgogKiAgICAgICAgICBgS0VZX0FQUF9TSEVMTF9OVU1CRVJfU0lOQ0VfQk9PVGAgYW5kIGBLRVlfVEVSTUlOQUxfU0VTU0lPTl9OVU1CRVJfU0lOQ0VfQk9PVGAuCiAqLwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNoZWxsLmNvbW1hbmQuRXhlY3V0aW9uQ29tbWFuZDsKCi8qKgogKiBBIGNsYXNzIHRoYXQgZGVmaW5lcyBzaGFyZWQgY29uc3RhbnRzIG9mIHRoZSBTaGFyZWRQcmVmZXJlbmNlcyB1c2VkIGJ5IFRlcm11eCBhcHAgYW5kIGl0cyBwbHVnaW5zLgogKiBUaGlzIGNsYXNzIHdpbGwgYmUgaG9zdGVkIGJ5IHRlcm11eC1zaGFyZWQgbGliIGFuZCBzaG91bGQgYmUgaW1wb3J0ZWQgYnkgb3RoZXIgdGVybXV4IHBsdWdpbgogKiBhcHBzIGFzIGlzIGluc3RlYWQgb2YgY29weWluZyBjb25zdGFudHMgdG8gcmFuZG9tIGNsYXNzZXMuIFRoZSAzcmQgcGFydHkgYXBwcyBjYW4gYWxzbyBpbXBvcnQKICogaXQgZm9yIGludGVyYWN0aW5nIHdpdGggdGVybXV4IGFwcHMuIElmIGNoYW5nZXMgYXJlIG1hZGUgdG8gdGhpcyBmaWxlLCBpbmNyZW1lbnQgdGhlIHZlcnNpb24gbnVtYmVyCiAqIGFuZCBhZGQgYW4gZW50cnkgaW4gdGhlIENoYW5nZWxvZyBzZWN0aW9uIGFib3ZlLgogKi8KcHVibGljIGZpbmFsIGNsYXNzIFRlcm11eFByZWZlcmVuY2VDb25zdGFudHMgewoKICAgIC8qKgogICAgICogVGVybXV4IGFwcCBjb25zdGFudHMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgVEVSTVVYX0FQUCB7CgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3Igd2hldGhlciB0ZXJtaW5hbCB2aWV3IG1hcmdpbiBhZGp1c3RtZW50IHRoYXQgaXMgZG9uZSB0byBwcmV2ZW50IHNvZnQKICAgICAgICAgKiBrZXlib2FyZCBmcm9tIGNvdmVyaW5nIGJvdHRvbSBwYXJ0IG9mIHRlcm1pbmFsIHZpZXcgb24gc29tZSBkZXZpY2VzIGlzIGVuYWJsZWQgb3Igbm90LgogICAgICAgICAqIE1hcmdpbiBhZGp1c3RtZW50IG1heSBjYXVzZSBzY3JlZW4gZmxpY2tlcmluZyBvbiBzb21lIGRldmljZXMgYW5kIHNvIHNob3VsZCBiZSBkaXNhYmxlZC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfVEVSTUlOQUxfTUFSR0lOX0FESlVTVE1FTlQgPSAgInRlcm1pbmFsX21hcmdpbl9hZGp1c3RtZW50IjsKICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGJvb2xlYW4gREVGQVVMVF9URVJNSU5BTF9NQVJHSU5fQURKVVNUTUVOVCA9IHRydWU7CgoKICAgICAgICAvKioKICAgICAgICAgKiBEZWZpbmVzIHRoZSBrZXkgZm9yIHdoZXRoZXIgdG8gc2hvdyB0ZXJtaW5hbCB0b29sYmFyIGNvbnRhaW5pbmcgZXh0cmEga2V5cyBhbmQgdGV4dCBpbnB1dCBmaWVsZC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfU0hPV19URVJNSU5BTF9UT09MQkFSID0gInNob3dfZXh0cmFfa2V5cyI7CiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBib29sZWFuIERFRkFVTFRfVkFMVUVfU0hPV19URVJNSU5BTF9UT09MQkFSID0gdHJ1ZTsKCgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3Igd2hldGhlciB0aGUgc29mdCBrZXlib2FyZCB3aWxsIGJlIGVuYWJsZWQsIGZvciBjYXNlcyB3aGVyZSB1c2VycyB3YW50CiAgICAgICAgICogdG8gdXNlIGEgaGFyZHdhcmUga2V5Ym9hcmQgaW5zdGVhZC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfU09GVF9LRVlCT0FSRF9FTkFCTEVEID0gInNvZnRfa2V5Ym9hcmRfZW5hYmxlZCI7CiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBib29sZWFuIERFRkFVTFRfVkFMVUVfS0VZX1NPRlRfS0VZQk9BUkRfRU5BQkxFRCA9IHRydWU7CgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3Igd2hldGhlciB0aGUgc29mdCBrZXlib2FyZCB3aWxsIGJlIGVuYWJsZWQgb25seSBpZiBubyBoYXJkd2FyZSBrZXlib2FyZAogICAgICAgICAqIGF0dGFjaGVkLCBmb3IgY2FzZXMgd2hlcmUgdXNlcnMgd2FudCB0byB1c2UgYSBoYXJkd2FyZSBrZXlib2FyZCBpbnN0ZWFkLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9TT0ZUX0tFWUJPQVJEX0VOQUJMRURfT05MWV9JRl9OT19IQVJEV0FSRSA9ICJzb2Z0X2tleWJvYXJkX2VuYWJsZWRfb25seV9pZl9ub19oYXJkd2FyZSI7CiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBib29sZWFuIERFRkFVTFRfVkFMVUVfS0VZX1NPRlRfS0VZQk9BUkRfRU5BQkxFRF9PTkxZX0lGX05PX0hBUkRXQVJFID0gZmFsc2U7CgoKICAgICAgICAvKioKICAgICAgICAgKiBEZWZpbmVzIHRoZSBrZXkgZm9yIHdoZXRoZXIgdG8gYWx3YXlzIGtlZXAgc2NyZWVuIG9uLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9LRUVQX1NDUkVFTl9PTiA9ICJzY3JlZW5fYWx3YXlzX29uIjsKICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGJvb2xlYW4gREVGQVVMVF9WQUxVRV9LRUVQX1NDUkVFTl9PTiA9IGZhbHNlOwoKCiAgICAgICAgLyoqCiAgICAgICAgICogRGVmaW5lcyB0aGUga2V5IGZvciBmb250IHNpemUgb2YgdGVybXV4IHRlcm1pbmFsIHZpZXcuCiAgICAgICAgICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgS0VZX0ZPTlRTSVpFID0gImZvbnRzaXplIjsKCgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3IgY3VycmVudCB0ZXJtdXggdGVybWluYWwgc2Vzc2lvbi4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfQ1VSUkVOVF9TRVNTSU9OID0gImN1cnJlbnRfc2Vzc2lvbiI7CgoKICAgICAgICAvKioKICAgICAgICAgKiBEZWZpbmVzIHRoZSBrZXkgZm9yIGN1cnJlbnQgbG9nIGxldmVsLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9MT0dfTEVWRUwgPSAibG9nX2xldmVsIjsKCgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3IgbGFzdCB1c2VkIG5vdGlmaWNhdGlvbiBpZC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfTEFTVF9OT1RJRklDQVRJT05fSUQgPSAibGFzdF9ub3RpZmljYXRpb25faWQiOwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IERFRkFVTFRfVkFMVUVfS0VZX0xBU1RfTk9USUZJQ0FUSU9OX0lEID0gMDsKCiAgICAgICAgLyoqCiAgICAgICAgICogVGhlIHtAbGluayBFeGVjdXRpb25Db21tYW5kLlJ1bm5lciNBUFBfU0hFTEx9IG51bWJlciBhZnRlciB0ZXJtdXggYXBwIHByb2Nlc3Mgc2luY2UgYm9vdC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfQVBQX1NIRUxMX05VTUJFUl9TSU5DRV9CT09UID0gImFwcF9zaGVsbF9udW1iZXJfc2luY2VfYm9vdCI7CiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgREVGQVVMVF9WQUxVRV9BUFBfU0hFTExfTlVNQkVSX1NJTkNFX0JPT1QgPSAwOwoKICAgICAgICAvKioKICAgICAgICAgKiBUaGUge0BsaW5rIEV4ZWN1dGlvbkNvbW1hbmQuUnVubmVyI1RFUk1JTkFMX1NFU1NJT059IG51bWJlciBhZnRlciB0ZXJtdXggYXBwIHByb2Nlc3Mgc2luY2UgYm9vdC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfVEVSTUlOQUxfU0VTU0lPTl9OVU1CRVJfU0lOQ0VfQk9PVCA9ICJ0ZXJtaW5hbF9zZXNzaW9uX251bWJlcl9zaW5jZV9ib290IjsKICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBERUZBVUxUX1ZBTFVFX1RFUk1JTkFMX1NFU1NJT05fTlVNQkVSX1NJTkNFX0JPT1QgPSAwOwoKCiAgICAgICAgLyoqCiAgICAgICAgICogRGVmaW5lcyB0aGUga2V5IGZvciB3aGV0aGVyIHRlcm11eCB0ZXJtaW5hbCB2aWV3IGtleSBsb2dnaW5nIGlzIGVuYWJsZWQgb3Igbm90CiAgICAgICAgICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgS0VZX1RFUk1JTkFMX1ZJRVdfS0VZX0xPR0dJTkdfRU5BQkxFRCA9ICJ0ZXJtaW5hbF92aWV3X2tleV9sb2dnaW5nX2VuYWJsZWQiOwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgYm9vbGVhbiBERUZBVUxUX1ZBTFVFX1RFUk1JTkFMX1ZJRVdfS0VZX0xPR0dJTkdfRU5BQkxFRCA9IGZhbHNlOwoKICAgICAgICAvKioKICAgICAgICAgKiBEZWZpbmVzIHRoZSBrZXkgZm9yIHdoZXRoZXIgZmxhc2hlcyBhbmQgbm90aWZpY2F0aW9ucyBmb3IgcGx1Z2luIGVycm9ycyBhcmUgZW5hYmxlZCBvciBub3QuCiAgICAgICAgICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgS0VZX1BMVUdJTl9FUlJPUl9OT1RJRklDQVRJT05TX0VOQUJMRUQgPSAicGx1Z2luX2Vycm9yX25vdGlmaWNhdGlvbnNfZW5hYmxlZCI7CiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBib29sZWFuIERFRkFVTFRfVkFMVUVfUExVR0lOX0VSUk9SX05PVElGSUNBVElPTlNfRU5BQkxFRCA9IHRydWU7CgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3Igd2hldGhlciBub3RpZmljYXRpb25zIGZvciBjcmFzaCByZXBvcnRzIGFyZSBlbmFibGVkIG9yIG5vdC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfQ1JBU0hfUkVQT1JUX05PVElGSUNBVElPTlNfRU5BQkxFRCA9ICJjcmFzaF9yZXBvcnRfbm90aWZpY2F0aW9uc19lbmFibGVkIjsKICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGJvb2xlYW4gREVGQVVMVF9WQUxVRV9DUkFTSF9SRVBPUlRfTk9USUZJQ0FUSU9OU19FTkFCTEVEID0gdHJ1ZTsKCiAgICB9CgoKCiAgICAvKioKICAgICAqIFRlcm11eDpBUEkgYXBwIGNvbnN0YW50cy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBURVJNVVhfQVBJX0FQUCB7CgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3IgY3VycmVudCBsb2cgbGV2ZWwuCiAgICAgICAgICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgS0VZX0xPR19MRVZFTCA9ICJsb2dfbGV2ZWwiOwoKCiAgICAgICAgLyoqCiAgICAgICAgICogRGVmaW5lcyB0aGUga2V5IGZvciBsYXN0IHVzZWQgUGVuZGluZ0ludGVudCByZXF1ZXN0IGNvZGUuCiAgICAgICAgICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgS0VZX0xBU1RfUEVORElOR19JTlRFTlRfUkVRVUVTVF9DT0RFID0gImxhc3RfcGVuZGluZ19pbnRlbnRfcmVxdWVzdF9jb2RlIjsKICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBERUZBVUxUX1ZBTFVFX0tFWV9MQVNUX1BFTkRJTkdfSU5URU5UX1JFUVVFU1RfQ09ERSA9IDA7CgogICAgfQoKCgogICAgLyoqCiAgICAgKiBUZXJtdXg6Qm9vdCBhcHAgY29uc3RhbnRzLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGNsYXNzIFRFUk1VWF9CT09UX0FQUCB7CgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3IgY3VycmVudCBsb2cgbGV2ZWwuCiAgICAgICAgICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgS0VZX0xPR19MRVZFTCA9ICJsb2dfbGV2ZWwiOwoKICAgIH0KCgoKICAgIC8qKgogICAgICogVGVybXV4OkZsb2F0IGFwcCBjb25zdGFudHMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgVEVSTVVYX0ZMT0FUX0FQUCB7CgogICAgICAgIC8qKgogICAgICAgICAqIFRoZSBmbG9hdCB3aW5kb3cgeCBjb29yZGluYXRlLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9XSU5ET1dfWCA9ICJ3aW5kb3dfeCI7CgogICAgICAgIC8qKgogICAgICAgICAqIFRoZSBmbG9hdCB3aW5kb3cgeSBjb29yZGluYXRlLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9XSU5ET1dfWSA9ICJ3aW5kb3dfeSI7CgogICAgICAgIC8qKgogICAgICAgICAqIFRoZSBmbG9hdCB3aW5kb3cgd2lkdGguCiAgICAgICAgICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgS0VZX1dJTkRPV19XSURUSCA9ICJ3aW5kb3dfd2lkdGgiOwoKICAgICAgICAvKioKICAgICAgICAgKiBUaGUgZmxvYXQgd2luZG93IGhlaWdodC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfV0lORE9XX0hFSUdIVCA9ICJ3aW5kb3dfaGVpZ2h0IjsKCiAgICAgICAgLyoqCiAgICAgICAgICogRGVmaW5lcyB0aGUga2V5IGZvciBmb250IHNpemUgb2YgdGVybXV4IHRlcm1pbmFsIHZpZXcuCiAgICAgICAgICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgS0VZX0ZPTlRTSVpFID0gImZvbnRzaXplIjsKCiAgICAgICAgLyoqCiAgICAgICAgICogRGVmaW5lcyB0aGUga2V5IGZvciBjdXJyZW50IGxvZyBsZXZlbC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfTE9HX0xFVkVMID0gImxvZ19sZXZlbCI7CgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3Igd2hldGhlciB0ZXJtdXggdGVybWluYWwgdmlldyBrZXkgbG9nZ2luZyBpcyBlbmFibGVkIG9yIG5vdAogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9URVJNSU5BTF9WSUVXX0tFWV9MT0dHSU5HX0VOQUJMRUQgPSAidGVybWluYWxfdmlld19rZXlfbG9nZ2luZ19lbmFibGVkIjsKICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGJvb2xlYW4gREVGQVVMVF9WQUxVRV9URVJNSU5BTF9WSUVXX0tFWV9MT0dHSU5HX0VOQUJMRUQgPSBmYWxzZTsKCiAgICB9CgoKCiAgICAvKioKICAgICAqIFRlcm11eDpTdHlsaW5nIGFwcCBjb25zdGFudHMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgVEVSTVVYX1NUWUxJTkdfQVBQIHsKCiAgICAgICAgLyoqCiAgICAgICAgICogRGVmaW5lcyB0aGUga2V5IGZvciBjdXJyZW50IGxvZyBsZXZlbC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfTE9HX0xFVkVMID0gImxvZ19sZXZlbCI7CgogICAgfQoKCgogICAgLyoqCiAgICAgKiBUZXJtdXg6VGFza2VyIGFwcCBjb25zdGFudHMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgVEVSTVVYX1RBU0tFUl9BUFAgewoKICAgICAgICAvKioKICAgICAgICAgKiBEZWZpbmVzIHRoZSBrZXkgZm9yIGN1cnJlbnQgbG9nIGxldmVsLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9MT0dfTEVWRUwgPSAibG9nX2xldmVsIjsKCgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3IgbGFzdCB1c2VkIFBlbmRpbmdJbnRlbnQgcmVxdWVzdCBjb2RlLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9MQVNUX1BFTkRJTkdfSU5URU5UX1JFUVVFU1RfQ09ERSA9ICJsYXN0X3BlbmRpbmdfaW50ZW50X3JlcXVlc3RfY29kZSI7CiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgREVGQVVMVF9WQUxVRV9LRVlfTEFTVF9QRU5ESU5HX0lOVEVOVF9SRVFVRVNUX0NPREUgPSAwOwoKICAgIH0KCgoKICAgIC8qKgogICAgICogVGVybXV4OldpZGdldCBhcHAgY29uc3RhbnRzLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGNsYXNzIFRFUk1VWF9XSURHRVRfQVBQIHsKCiAgICAgICAgLyoqCiAgICAgICAgICogRGVmaW5lcyB0aGUga2V5IGZvciBjdXJyZW50IGxvZyBsZXZlbC4KICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfTE9HX0xFVkVMID0gImxvZ19sZXZlbCI7CgogICAgICAgIC8qKgogICAgICAgICAqIERlZmluZXMgdGhlIGtleSBmb3IgY3VycmVudCB0b2tlbiBmb3Igc2hvcnRjdXRzLgogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEtFWV9UT0tFTiA9ICJ0b2tlbiI7CgogICAgfQoKfQo=
+package com.termux.shared.termux.settings.preferences;
+
+/*
+ * Version: v0.16.0
+ *
+ * Changelog
+ *
+ * - 0.1.0 (2021-03-12)
+ *      - Initial Release.
+ *
+ * - 0.2.0 (2021-03-13)
+ *      - Added `KEY_LOG_LEVEL` and `KEY_TERMINAL_VIEW_LOGGING_ENABLED`.
+ *
+ * - 0.3.0 (2021-03-16)
+ *      - Changed to per app scoping of variables so that the same file can store all constants of
+ *          Termux app and its plugins. This will allow {@link com.termux.app.TermuxSettings} to
+ *          manage preferences of plugins as well if they don't have launcher activity themselves
+ *          and also allow plugin apps to make changes to preferences from background.
+ *      - Added following to `TERMUX_TASKER_APP`:
+ *           `KEY_LOG_LEVEL`.
+ *
+ * - 0.4.0 (2021-03-13)
+ *      - Added following to `TERMUX_APP`:
+ *          `KEY_PLUGIN_ERROR_NOTIFICATIONS_ENABLED` and `DEFAULT_VALUE_PLUGIN_ERROR_NOTIFICATIONS_ENABLED`.
+ *
+ * - 0.5.0 (2021-03-24)
+ *      - Added following to `TERMUX_APP`:
+ *          `KEY_LAST_NOTIFICATION_ID` and `DEFAULT_VALUE_KEY_LAST_NOTIFICATION_ID`.
+ *
+ * - 0.6.0 (2021-03-24)
+ *      - Change `DEFAULT_VALUE_KEEP_SCREEN_ON` value to `false` in `TERMUX_APP`.
+ *
+ * - 0.7.0 (2021-03-27)
+ *      - Added following to `TERMUX_APP`:
+ *          `KEY_SOFT_KEYBOARD_ENABLED` and `DEFAULT_VALUE_KEY_SOFT_KEYBOARD_ENABLED`.
+ *
+ * - 0.8.0 (2021-04-06)
+ *      - Added following to `TERMUX_APP`:
+ *          `KEY_CRASH_REPORT_NOTIFICATIONS_ENABLED` and `DEFAULT_VALUE_CRASH_REPORT_NOTIFICATIONS_ENABLED`.
+ *
+ * - 0.9.0 (2021-04-07)
+ *      - Updated javadocs.
+ *
+ * - 0.10.0 (2021-05-12)
+ *      - Added following to `TERMUX_APP`:
+ *          `KEY_SOFT_KEYBOARD_ENABLED_ONLY_IF_NO_HARDWARE` and `DEFAULT_VALUE_KEY_SOFT_KEYBOARD_ENABLED_ONLY_IF_NO_HARDWARE`.
+ *
+ * - 0.11.0 (2021-07-08)
+ *      - Added following to `TERMUX_APP`:
+ *          `KEY_DISABLE_TERMINAL_MARGIN_ADJUSTMENT`.
+ *
+ * - 0.12.0 (2021-08-27)
+ *      - Added `TERMUX_API_APP.KEY_LOG_LEVEL`, `TERMUX_BOOT_APP.KEY_LOG_LEVEL`,
+ *          `TERMUX_FLOAT_APP.KEY_LOG_LEVEL`, `TERMUX_STYLING_APP.KEY_LOG_LEVEL`,
+ *          `TERMUX_Widget_APP.KEY_LOG_LEVEL`.
+ *
+ * - 0.13.0 (2021-09-02)
+ *      - Added following to `TERMUX_FLOAT_APP`:
+ *          `KEY_WINDOW_X`, `KEY_WINDOW_Y`, `KEY_WINDOW_WIDTH`, `KEY_WINDOW_HEIGHT`, `KEY_FONTSIZE`,
+ *          `KEY_TERMINAL_VIEW_KEY_LOGGING_ENABLED`.
+ *
+ * - 0.14.0 (2021-09-04)
+ *      - Added `TERMUX_WIDGET_APP.KEY_TOKEN`.
+ *
+ * - 0.15.0 (2021-09-05)
+ *      - Added following to `TERMUX_TASKER_APP`:
+ *          `KEY_LAST_PENDING_INTENT_REQUEST_CODE` and `DEFAULT_VALUE_KEY_LAST_PENDING_INTENT_REQUEST_CODE`.
+ *
+ * - 0.16.0 (2022-06-11)
+ *      - Added following to `TERMUX_APP`:
+ *          `KEY_APP_SHELL_NUMBER_SINCE_BOOT` and `KEY_TERMINAL_SESSION_NUMBER_SINCE_BOOT`.
+ */
+
+import com.termux.shared.shell.command.ExecutionCommand;
+
+/**
+ * A class that defines shared constants of the SharedPreferences used by Termux app and its plugins.
+ * This class will be hosted by termux-shared lib and should be imported by other termux plugin
+ * apps as is instead of copying constants to random classes. The 3rd party apps can also import
+ * it for interacting with termux apps. If changes are made to this file, increment the version number
+ * and add an entry in the Changelog section above.
+ */
+public final class TermuxPreferenceConstants {
+
+    /**
+     * Termux app constants.
+     */
+    public static final class TERMUX_APP {
+
+        /**
+         * Defines the key for whether terminal view margin adjustment that is done to prevent soft
+         * keyboard from covering bottom part of terminal view on some devices is enabled or not.
+         * Margin adjustment may cause screen flickering on some devices and so should be disabled.
+         */
+        public static final String KEY_TERMINAL_MARGIN_ADJUSTMENT =  "terminal_margin_adjustment";
+        public static final boolean DEFAULT_TERMINAL_MARGIN_ADJUSTMENT = true;
+
+
+        /**
+         * Defines the key for whether to show terminal toolbar containing extra keys and text input field.
+         */
+        public static final String KEY_SHOW_TERMINAL_TOOLBAR = "show_extra_keys";
+        public static final boolean DEFAULT_VALUE_SHOW_TERMINAL_TOOLBAR = true;
+
+
+        /**
+         * Defines the key for whether the soft keyboard will be enabled, for cases where users want
+         * to use a hardware keyboard instead.
+         */
+        public static final String KEY_SOFT_KEYBOARD_ENABLED = "soft_keyboard_enabled";
+        public static final boolean DEFAULT_VALUE_KEY_SOFT_KEYBOARD_ENABLED = true;
+
+        /**
+         * Defines the key for whether the soft keyboard will be enabled only if no hardware keyboard
+         * attached, for cases where users want to use a hardware keyboard instead.
+         */
+        public static final String KEY_SOFT_KEYBOARD_ENABLED_ONLY_IF_NO_HARDWARE = "soft_keyboard_enabled_only_if_no_hardware";
+        public static final boolean DEFAULT_VALUE_KEY_SOFT_KEYBOARD_ENABLED_ONLY_IF_NO_HARDWARE = false;
+
+
+        /**
+         * Defines the key for whether to always keep screen on.
+         */
+        public static final String KEY_KEEP_SCREEN_ON = "screen_always_on";
+        public static final boolean DEFAULT_VALUE_KEEP_SCREEN_ON = false;
+
+
+        /**
+         * Defines the key for font size of termux terminal view.
+         */
+        public static final String KEY_FONTSIZE = "fontsize";
+
+
+        /**
+         * Defines the key for current termux terminal session.
+         */
+        public static final String KEY_CURRENT_SESSION = "current_session";
+
+
+        /**
+         * Defines the key for current log level.
+         */
+        public static final String KEY_LOG_LEVEL = "log_level";
+
+
+        /**
+         * Defines the key for last used notification id.
+         */
+        public static final String KEY_LAST_NOTIFICATION_ID = "last_notification_id";
+        public static final int DEFAULT_VALUE_KEY_LAST_NOTIFICATION_ID = 0;
+
+        /**
+         * The {@link ExecutionCommand.Runner#APP_SHELL} number after termux app process since boot.
+         */
+        public static final String KEY_APP_SHELL_NUMBER_SINCE_BOOT = "app_shell_number_since_boot";
+        public static final int DEFAULT_VALUE_APP_SHELL_NUMBER_SINCE_BOOT = 0;
+
+        /**
+         * The {@link ExecutionCommand.Runner#TERMINAL_SESSION} number after termux app process since boot.
+         */
+        public static final String KEY_TERMINAL_SESSION_NUMBER_SINCE_BOOT = "terminal_session_number_since_boot";
+        public static final int DEFAULT_VALUE_TERMINAL_SESSION_NUMBER_SINCE_BOOT = 0;
+
+
+        /**
+         * Defines the key for whether termux terminal view key logging is enabled or not
+         */
+        public static final String KEY_TERMINAL_VIEW_KEY_LOGGING_ENABLED = "terminal_view_key_logging_enabled";
+        public static final boolean DEFAULT_VALUE_TERMINAL_VIEW_KEY_LOGGING_ENABLED = false;
+
+        /**
+         * Defines the key for whether flashes and notifications for plugin errors are enabled or not.
+         */
+        public static final String KEY_PLUGIN_ERROR_NOTIFICATIONS_ENABLED = "plugin_error_notifications_enabled";
+        public static final boolean DEFAULT_VALUE_PLUGIN_ERROR_NOTIFICATIONS_ENABLED = true;
+
+        /**
+         * Defines the key for whether notifications for crash reports are enabled or not.
+         */
+        public static final String KEY_CRASH_REPORT_NOTIFICATIONS_ENABLED = "crash_report_notifications_enabled";
+        public static final boolean DEFAULT_VALUE_CRASH_REPORT_NOTIFICATIONS_ENABLED = true;
+
+    }
+
+
+
+    /**
+     * Termux:API app constants.
+     */
+    public static final class TERMUX_API_APP {
+
+        /**
+         * Defines the key for current log level.
+         */
+        public static final String KEY_LOG_LEVEL = "log_level";
+
+
+        /**
+         * Defines the key for last used PendingIntent request code.
+         */
+        public static final String KEY_LAST_PENDING_INTENT_REQUEST_CODE = "last_pending_intent_request_code";
+        public static final int DEFAULT_VALUE_KEY_LAST_PENDING_INTENT_REQUEST_CODE = 0;
+
+    }
+
+
+
+    /**
+     * Termux:Boot app constants.
+     */
+    public static final class TERMUX_BOOT_APP {
+
+        /**
+         * Defines the key for current log level.
+         */
+        public static final String KEY_LOG_LEVEL = "log_level";
+
+    }
+
+
+
+    /**
+     * Termux:Float app constants.
+     */
+    public static final class TERMUX_FLOAT_APP {
+
+        /**
+         * The float window x coordinate.
+         */
+        public static final String KEY_WINDOW_X = "window_x";
+
+        /**
+         * The float window y coordinate.
+         */
+        public static final String KEY_WINDOW_Y = "window_y";
+
+        /**
+         * The float window width.
+         */
+        public static final String KEY_WINDOW_WIDTH = "window_width";
+
+        /**
+         * The float window height.
+         */
+        public static final String KEY_WINDOW_HEIGHT = "window_height";
+
+        /**
+         * Defines the key for font size of termux terminal view.
+         */
+        public static final String KEY_FONTSIZE = "fontsize";
+
+        /**
+         * Defines the key for current log level.
+         */
+        public static final String KEY_LOG_LEVEL = "log_level";
+
+        /**
+         * Defines the key for whether termux terminal view key logging is enabled or not
+         */
+        public static final String KEY_TERMINAL_VIEW_KEY_LOGGING_ENABLED = "terminal_view_key_logging_enabled";
+        public static final boolean DEFAULT_VALUE_TERMINAL_VIEW_KEY_LOGGING_ENABLED = false;
+
+    }
+
+
+
+    /**
+     * Termux:Styling app constants.
+     */
+    public static final class TERMUX_STYLING_APP {
+
+        /**
+         * Defines the key for current log level.
+         */
+        public static final String KEY_LOG_LEVEL = "log_level";
+
+    }
+
+
+
+    /**
+     * Termux:Tasker app constants.
+     */
+    public static final class TERMUX_TASKER_APP {
+
+        /**
+         * Defines the key for current log level.
+         */
+        public static final String KEY_LOG_LEVEL = "log_level";
+
+
+        /**
+         * Defines the key for last used PendingIntent request code.
+         */
+        public static final String KEY_LAST_PENDING_INTENT_REQUEST_CODE = "last_pending_intent_request_code";
+        public static final int DEFAULT_VALUE_KEY_LAST_PENDING_INTENT_REQUEST_CODE = 0;
+
+    }
+
+
+
+    /**
+     * Termux:Widget app constants.
+     */
+    public static final class TERMUX_WIDGET_APP {
+
+        /**
+         * Defines the key for current log level.
+         */
+        public static final String KEY_LOG_LEVEL = "log_level";
+
+        /**
+         * Defines the key for current token for shortcuts.
+         */
+        public static final String KEY_TOKEN = "token";
+
+    }
+
+}

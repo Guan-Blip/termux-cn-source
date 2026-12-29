@@ -1,1 +1,91 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC5ldmVudDsKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQnJvYWRjYXN0UmVjZWl2ZXI7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50RmlsdGVyOwppbXBvcnQgYW5kcm9pZC5uZXQuVXJpOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuZGF0YS5JbnRlbnRVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguVGVybXV4VXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguZmlsZS5UZXJtdXhGaWxlVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2hlbGwuY29tbWFuZC5lbnZpcm9ubWVudC5UZXJtdXhTaGVsbEVudmlyb25tZW50OwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnNoZWxsLlRlcm11eFNoZWxsTWFuYWdlcjsKCnB1YmxpYyBjbGFzcyBTeXN0ZW1FdmVudFJlY2VpdmVyIGV4dGVuZHMgQnJvYWRjYXN0UmVjZWl2ZXIgewoKICAgIHByaXZhdGUgc3RhdGljIFN5c3RlbUV2ZW50UmVjZWl2ZXIgbUluc3RhbmNlOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIlN5c3RlbUV2ZW50UmVjZWl2ZXIiOwoKICAgIHB1YmxpYyBzdGF0aWMgc3luY2hyb25pemVkIFN5c3RlbUV2ZW50UmVjZWl2ZXIgZ2V0SW5zdGFuY2UoKSB7CiAgICAgICAgaWYgKG1JbnN0YW5jZSA9PSBudWxsKSB7CiAgICAgICAgICAgIG1JbnN0YW5jZSA9IG5ldyBTeXN0ZW1FdmVudFJlY2VpdmVyKCk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBtSW5zdGFuY2U7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBvblJlY2VpdmUoQE5vbk51bGwgQ29udGV4dCBjb250ZXh0LCBATnVsbGFibGUgSW50ZW50IGludGVudCkgewogICAgICAgIGlmIChpbnRlbnQgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgIExvZ2dlci5sb2dEZWJ1ZyhMT0dfVEFHLCAiSW50ZW50IFJlY2VpdmVkOlxuIiArIEludGVudFV0aWxzLmdldEludGVudFN0cmluZyhpbnRlbnQpKTsKCiAgICAgICAgU3RyaW5nIGFjdGlvbiA9IGludGVudC5nZXRBY3Rpb24oKTsKICAgICAgICBpZiAoYWN0aW9uID09IG51bGwpIHJldHVybjsKCiAgICAgICAgc3dpdGNoIChhY3Rpb24pIHsKICAgICAgICAgICAgY2FzZSBJbnRlbnQuQUNUSU9OX0JPT1RfQ09NUExFVEVEOgogICAgICAgICAgICAgICAgb25BY3Rpb25Cb290Q29tcGxldGVkKGNvbnRleHQsIGludGVudCk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSBJbnRlbnQuQUNUSU9OX1BBQ0tBR0VfQURERUQ6CiAgICAgICAgICAgIGNhc2UgSW50ZW50LkFDVElPTl9QQUNLQUdFX1JFTU9WRUQ6CiAgICAgICAgICAgIGNhc2UgSW50ZW50LkFDVElPTl9QQUNLQUdFX1JFUExBQ0VEOgogICAgICAgICAgICAgICAgb25BY3Rpb25QYWNrYWdlVXBkYXRlZChjb250ZXh0LCBpbnRlbnQpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIkludmFsaWQgYWN0aW9uIFwiIiArIGFjdGlvbiArICJcIiBwYXNzZWQgdG8gIiArIExPR19UQUcpOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgc3luY2hyb25pemVkIHZvaWQgb25BY3Rpb25Cb290Q29tcGxldGVkKEBOb25OdWxsIENvbnRleHQgY29udGV4dCwgQE5vbk51bGwgSW50ZW50IGludGVudCkgewogICAgICAgIFRlcm11eFNoZWxsTWFuYWdlci5vbkFjdGlvbkJvb3RDb21wbGV0ZWQoY29udGV4dCwgaW50ZW50KTsKICAgIH0KCiAgICBwdWJsaWMgc3luY2hyb25pemVkIHZvaWQgb25BY3Rpb25QYWNrYWdlVXBkYXRlZChATm9uTnVsbCBDb250ZXh0IGNvbnRleHQsIEBOb25OdWxsIEludGVudCBpbnRlbnQpIHsKICAgICAgICBVcmkgZGF0YSA9IGludGVudC5nZXREYXRhKCk7CiAgICAgICAgaWYgKGRhdGEgIT0gbnVsbCAmJiBUZXJtdXhVdGlscy5pc1VyaURhdGFGb3JUZXJtdXhQbHVnaW5QYWNrYWdlKGRhdGEpKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dEZWJ1ZyhMT0dfVEFHLCBpbnRlbnQuZ2V0QWN0aW9uKCkucmVwbGFjZUFsbCgiXmFuZHJvaWQuaW50ZW50LmFjdGlvbi4iLCAiIikgKwogICAgICAgICAgICAgICAgIiBldmVudCByZWNlaXZlZCBmb3IgXCIiICsgZGF0YS50b1N0cmluZygpLnJlcGxhY2VBbGwoIl5wYWNrYWdlOiIsICIiKSArICJcIiIpOwogICAgICAgICAgICBpZiAoVGVybXV4RmlsZVV0aWxzLmlzVGVybXV4RmlsZXNEaXJlY3RvcnlBY2Nlc3NpYmxlKGNvbnRleHQsIGZhbHNlLCBmYWxzZSkgPT0gbnVsbCkKICAgICAgICAgICAgICAgIFRlcm11eFNoZWxsRW52aXJvbm1lbnQud3JpdGVFbnZpcm9ubWVudFRvRmlsZShjb250ZXh0KTsKICAgICAgICB9CiAgICB9CgoKCiAgICAvKioKICAgICAqIFJlZ2lzdGVyIHtAbGluayBTeXN0ZW1FdmVudFJlY2VpdmVyfSB0byBsaXN0ZW4gdG8ge0BsaW5rIEludGVudCNBQ1RJT05fUEFDS0FHRV9BRERFRH0sCiAgICAgKiB7QGxpbmsgSW50ZW50I0FDVElPTl9QQUNLQUdFX1JFTU9WRUR9IGFuZCB7QGxpbmsgSW50ZW50I0FDVElPTl9QQUNLQUdFX1JFUExBQ0VEfSBicm9hZGNhc3RzLgogICAgICogVGhleSBtdXN0IGJlIHJlZ2lzdGVyZWQgZHluYW1pY2FsbHkgYW5kIGNhbm5vdCBiZSByZWdpc3RlcmVkIGltcGxpY2l0bHkgaW4KICAgICAqIHRoZSBBbmRyb2lkTWFuaWZlc3QueG1sIGR1ZSB0byBBbmRyb2lkIDgrIHJlc3RyaWN0aW9ucy4KICAgICAqCiAgICAgKiAgaHR0cHM6Ly9kZXZlbG9wZXIuYW5kcm9pZC5jb20vZ3VpZGUvY29tcG9uZW50cy9icm9hZGNhc3QtZXhjZXB0aW9ucwogICAgICovCiAgICBwdWJsaWMgc3luY2hyb25pemVkIHN0YXRpYyB2b2lkIHJlZ2lzdGVyUGFja2FnZVVwZGF0ZUV2ZW50cyhATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBJbnRlbnRGaWx0ZXIgaW50ZW50RmlsdGVyID0gbmV3IEludGVudEZpbHRlcigpOwogICAgICAgIGludGVudEZpbHRlci5hZGRBY3Rpb24oSW50ZW50LkFDVElPTl9QQUNLQUdFX0FEREVEKTsKICAgICAgICBpbnRlbnRGaWx0ZXIuYWRkQWN0aW9uKEludGVudC5BQ1RJT05fUEFDS0FHRV9SRU1PVkVEKTsKICAgICAgICBpbnRlbnRGaWx0ZXIuYWRkQWN0aW9uKEludGVudC5BQ1RJT05fUEFDS0FHRV9SRVBMQUNFRCk7CiAgICAgICAgaW50ZW50RmlsdGVyLmFkZERhdGFTY2hlbWUoInBhY2thZ2UiKTsKICAgICAgICBjb250ZXh0LnJlZ2lzdGVyUmVjZWl2ZXIoZ2V0SW5zdGFuY2UoKSwgaW50ZW50RmlsdGVyKTsKICAgIH0KCiAgICBwdWJsaWMgc3luY2hyb25pemVkIHN0YXRpYyB2b2lkIHVucmVnaXN0ZXJQYWNrYWdlVXBkYXRlRXZlbnRzKEBOb25OdWxsIENvbnRleHQgY29udGV4dCkgewogICAgICAgIGNvbnRleHQudW5yZWdpc3RlclJlY2VpdmVyKGdldEluc3RhbmNlKCkpOwogICAgfQoKfQo=
+package com.termux.app.event;
+
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.net.Uri;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.data.IntentUtils;
+import com.termux.shared.logger.Logger;
+import com.termux.shared.termux.TermuxUtils;
+import com.termux.shared.termux.file.TermuxFileUtils;
+import com.termux.shared.termux.shell.command.environment.TermuxShellEnvironment;
+import com.termux.shared.termux.shell.TermuxShellManager;
+
+public class SystemEventReceiver extends BroadcastReceiver {
+
+    private static SystemEventReceiver mInstance;
+
+    private static final String LOG_TAG = "SystemEventReceiver";
+
+    public static synchronized SystemEventReceiver getInstance() {
+        if (mInstance == null) {
+            mInstance = new SystemEventReceiver();
+        }
+        return mInstance;
+    }
+
+    @Override
+    public void onReceive(@NonNull Context context, @Nullable Intent intent) {
+        if (intent == null) return;
+        Logger.logDebug(LOG_TAG, "Intent Received:\n" + IntentUtils.getIntentString(intent));
+
+        String action = intent.getAction();
+        if (action == null) return;
+
+        switch (action) {
+            case Intent.ACTION_BOOT_COMPLETED:
+                onActionBootCompleted(context, intent);
+                break;
+            case Intent.ACTION_PACKAGE_ADDED:
+            case Intent.ACTION_PACKAGE_REMOVED:
+            case Intent.ACTION_PACKAGE_REPLACED:
+                onActionPackageUpdated(context, intent);
+                break;
+            default:
+                Logger.logError(LOG_TAG, "Invalid action \"" + action + "\" passed to " + LOG_TAG);
+        }
+    }
+
+    public synchronized void onActionBootCompleted(@NonNull Context context, @NonNull Intent intent) {
+        TermuxShellManager.onActionBootCompleted(context, intent);
+    }
+
+    public synchronized void onActionPackageUpdated(@NonNull Context context, @NonNull Intent intent) {
+        Uri data = intent.getData();
+        if (data != null && TermuxUtils.isUriDataForTermuxPluginPackage(data)) {
+            Logger.logDebug(LOG_TAG, intent.getAction().replaceAll("^android.intent.action.", "") +
+                " event received for \"" + data.toString().replaceAll("^package:", "") + "\"");
+            if (TermuxFileUtils.isTermuxFilesDirectoryAccessible(context, false, false) == null)
+                TermuxShellEnvironment.writeEnvironmentToFile(context);
+        }
+    }
+
+
+
+    /**
+     * Register {@link SystemEventReceiver} to listen to {@link Intent#ACTION_PACKAGE_ADDED},
+     * {@link Intent#ACTION_PACKAGE_REMOVED} and {@link Intent#ACTION_PACKAGE_REPLACED} broadcasts.
+     * They must be registered dynamically and cannot be registered implicitly in
+     * the AndroidManifest.xml due to Android 8+ restrictions.
+     *
+     *  https://developer.android.com/guide/components/broadcast-exceptions
+     */
+    public synchronized static void registerPackageUpdateEvents(@NonNull Context context) {
+        IntentFilter intentFilter = new IntentFilter();
+        intentFilter.addAction(Intent.ACTION_PACKAGE_ADDED);
+        intentFilter.addAction(Intent.ACTION_PACKAGE_REMOVED);
+        intentFilter.addAction(Intent.ACTION_PACKAGE_REPLACED);
+        intentFilter.addDataScheme("package");
+        context.registerReceiver(getInstance(), intentFilter);
+    }
+
+    public synchronized static void unregisterPackageUpdateEvents(@NonNull Context context) {
+        context.unregisterReceiver(getInstance());
+    }
+
+}

@@ -1,1 +1,127 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXgudGVybWluYWw7CgppbXBvcnQgYW5kcm9pZC52aWV3LktleUV2ZW50OwppbXBvcnQgYW5kcm9pZC52aWV3Lk1vdGlvbkV2ZW50OwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CmltcG9ydCBjb20udGVybXV4LnRlcm1pbmFsLlRlcm1pbmFsU2Vzc2lvbjsKaW1wb3J0IGNvbS50ZXJtdXgudmlldy5UZXJtaW5hbFZpZXdDbGllbnQ7CgpwdWJsaWMgY2xhc3MgVGVybXV4VGVybWluYWxWaWV3Q2xpZW50QmFzZSBpbXBsZW1lbnRzIFRlcm1pbmFsVmlld0NsaWVudCB7CgogICAgcHVibGljIFRlcm11eFRlcm1pbmFsVmlld0NsaWVudEJhc2UoKSB7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgZmxvYXQgb25TY2FsZShmbG9hdCBzY2FsZSkgewogICAgICAgIHJldHVybiAxLjBmOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgb25TaW5nbGVUYXBVcChNb3Rpb25FdmVudCBlKSB7CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gc2hvdWxkQmFja0J1dHRvbkJlTWFwcGVkVG9Fc2NhcGUoKSB7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQoKICAgIHB1YmxpYyBib29sZWFuIHNob3VsZEVuZm9yY2VDaGFyQmFzZWRJbnB1dCgpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gc2hvdWxkVXNlQ3RybFNwYWNlV29ya2Fyb3VuZCgpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiBpc1Rlcm1pbmFsVmlld1NlbGVjdGVkKCkgewogICAgICAgIHJldHVybiB0cnVlOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgY29weU1vZGVDaGFuZ2VkKGJvb2xlYW4gY29weU1vZGUpIHsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBib29sZWFuIG9uS2V5RG93bihpbnQga2V5Q29kZSwgS2V5RXZlbnQgZSwgVGVybWluYWxTZXNzaW9uIHNlc3Npb24pIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiBvbktleVVwKGludCBrZXlDb2RlLCBLZXlFdmVudCBlKSB7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIGJvb2xlYW4gb25Mb25nUHJlc3MoTW90aW9uRXZlbnQgZXZlbnQpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiByZWFkQ29udHJvbEtleSgpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiByZWFkQWx0S2V5KCkgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBib29sZWFuIHJlYWRTaGlmdEtleSgpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiByZWFkRm5LZXkoKSB7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQoKCgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiBvbkNvZGVQb2ludChpbnQgY29kZVBvaW50LCBib29sZWFuIGN0cmxEb3duLCBUZXJtaW5hbFNlc3Npb24gc2Vzc2lvbikgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIG9uRW11bGF0b3JTZXQoKSB7CgogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgbG9nRXJyb3IoU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBMb2dnZXIubG9nRXJyb3IodGFnLCBtZXNzYWdlKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIGxvZ1dhcm4oU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBMb2dnZXIubG9nV2Fybih0YWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgbG9nSW5mbyhTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIExvZ2dlci5sb2dJbmZvKHRhZywgbWVzc2FnZSk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBsb2dEZWJ1ZyhTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIExvZ2dlci5sb2dEZWJ1Zyh0YWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgbG9nVmVyYm9zZShTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIExvZ2dlci5sb2dWZXJib3NlKHRhZywgbWVzc2FnZSk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBsb2dTdGFja1RyYWNlV2l0aE1lc3NhZ2UoU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UsIEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZSh0YWcsIG1lc3NhZ2UsIGUpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgbG9nU3RhY2tUcmFjZShTdHJpbmcgdGFnLCBFeGNlcHRpb24gZSkgewogICAgICAgIExvZ2dlci5sb2dTdGFja1RyYWNlKHRhZywgZSk7CiAgICB9Cgp9Cg==
+package com.termux.shared.termux.terminal;
+
+import android.view.KeyEvent;
+import android.view.MotionEvent;
+
+import com.termux.shared.logger.Logger;
+import com.termux.terminal.TerminalSession;
+import com.termux.view.TerminalViewClient;
+
+public class TermuxTerminalViewClientBase implements TerminalViewClient {
+
+    public TermuxTerminalViewClientBase() {
+    }
+
+    @Override
+    public float onScale(float scale) {
+        return 1.0f;
+    }
+
+    @Override
+    public void onSingleTapUp(MotionEvent e) {
+    }
+
+    public boolean shouldBackButtonBeMappedToEscape() {
+        return false;
+    }
+
+    public boolean shouldEnforceCharBasedInput() {
+        return false;
+    }
+
+    public boolean shouldUseCtrlSpaceWorkaround() {
+        return false;
+    }
+
+    @Override
+    public boolean isTerminalViewSelected() {
+        return true;
+    }
+
+    @Override
+    public void copyModeChanged(boolean copyMode) {
+    }
+
+    @Override
+    public boolean onKeyDown(int keyCode, KeyEvent e, TerminalSession session) {
+        return false;
+    }
+
+    @Override
+    public boolean onKeyUp(int keyCode, KeyEvent e) {
+        return false;
+    }
+
+    @Override
+    public boolean onLongPress(MotionEvent event) {
+        return false;
+    }
+
+    @Override
+    public boolean readControlKey() {
+        return false;
+    }
+
+    @Override
+    public boolean readAltKey() {
+        return false;
+    }
+
+    @Override
+    public boolean readShiftKey() {
+        return false;
+    }
+
+    @Override
+    public boolean readFnKey() {
+        return false;
+    }
+
+
+
+    @Override
+    public boolean onCodePoint(int codePoint, boolean ctrlDown, TerminalSession session) {
+        return false;
+    }
+
+    @Override
+    public void onEmulatorSet() {
+
+    }
+
+    @Override
+    public void logError(String tag, String message) {
+        Logger.logError(tag, message);
+    }
+
+    @Override
+    public void logWarn(String tag, String message) {
+        Logger.logWarn(tag, message);
+    }
+
+    @Override
+    public void logInfo(String tag, String message) {
+        Logger.logInfo(tag, message);
+    }
+
+    @Override
+    public void logDebug(String tag, String message) {
+        Logger.logDebug(tag, message);
+    }
+
+    @Override
+    public void logVerbose(String tag, String message) {
+        Logger.logVerbose(tag, message);
+    }
+
+    @Override
+    public void logStackTraceWithMessage(String tag, String message, Exception e) {
+        Logger.logStackTraceWithMessage(tag, message, e);
+    }
+
+    @Override
+    public void logStackTrace(String tag, Exception e) {
+        Logger.logStackTrace(tag, e);
+    }
+
+}

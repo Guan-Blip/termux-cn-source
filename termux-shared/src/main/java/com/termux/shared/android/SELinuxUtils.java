@@ -1,1 +1,96 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5hbmRyb2lkOwoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQ7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQucmVmbGVjdGlvbi5SZWZsZWN0aW9uVXRpbHM7CgppbXBvcnQgamF2YS5sYW5nLnJlZmxlY3QuTWV0aG9kOwoKcHVibGljIGNsYXNzIFNFTGludXhVdGlscyB7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQU5EUk9JRF9PU19TRUxJTlVYX0NMQVNTID0gImFuZHJvaWQub3MuU0VMaW51eCI7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIExPR19UQUcgPSAiU0VMaW51eFV0aWxzIjsKCiAgICAvKioKICAgICAqIEdldHMgdGhlIHNlY3VyaXR5IGNvbnRleHQgb2YgdGhlIGN1cnJlbnQgcHJvY2Vzcy4KICAgICAqCiAgICAgKiBAcmV0dXJuIFJldHVybnMgYSB7QGxpbmsgU3RyaW5nfSByZXByZXNlbnRpbmcgdGhlIHNlY3VyaXR5IGNvbnRleHQgb2YgdGhlIGN1cnJlbnQgcHJvY2Vzcy4KICAgICAqIFRoaXMgd2lsbCBiZSB7QGNvZGUgbnVsbH0gaWYgYW4gZXhjZXB0aW9uIGlzIHJhaXNlZC4KICAgICAqLwogICAgQE51bGxhYmxlCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRDb250ZXh0KCkgewogICAgICAgIFJlZmxlY3Rpb25VdGlscy5ieXBhc3NIaWRkZW5BUElSZWZsZWN0aW9uUmVzdHJpY3Rpb25zKCk7CiAgICAgICAgU3RyaW5nIG1ldGhvZE5hbWUgPSAiZ2V0Q29udGV4dCI7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgQFN1cHByZXNzTGludCgiUHJpdmF0ZUFwaSIpIENsYXNzPD8+IGNsYXp6ID0gQ2xhc3MuZm9yTmFtZShBTkRST0lEX09TX1NFTElOVVhfQ0xBU1MpOwogICAgICAgICAgICBNZXRob2QgbWV0aG9kID0gUmVmbGVjdGlvblV0aWxzLmdldERlY2xhcmVkTWV0aG9kKGNsYXp6LCBtZXRob2ROYW1lKTsKICAgICAgICAgICAgaWYgKG1ldGhvZCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIkZhaWxlZCB0byBnZXQgIiArIG1ldGhvZE5hbWUgKyAiKCkgbWV0aG9kIG9mICIgKyBBTkRST0lEX09TX1NFTElOVVhfQ0xBU1MgKyAiIGNsYXNzIik7CiAgICAgICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgcmV0dXJuIChTdHJpbmcpIFJlZmxlY3Rpb25VdGlscy5pbnZva2VNZXRob2QobWV0aG9kLCBudWxsKS52YWx1ZTsKICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gZSkgewogICAgICAgICAgICBMb2dnZXIubG9nU3RhY2tUcmFjZVdpdGhNZXNzYWdlKExPR19UQUcsICJGYWlsZWQgdG8gY2FsbCAiICsgbWV0aG9kTmFtZSArICIoKSBtZXRob2Qgb2YgIiArIEFORFJPSURfT1NfU0VMSU5VWF9DTEFTUyArICIgY2xhc3MiLCBlKTsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogR2V0IHRoZSBzZWN1cml0eSBjb250ZXh0IG9mIGEgZ2l2ZW4gcHJvY2VzcyBpZC4KICAgICAqCiAgICAgKiBAcGFyYW0gcGlkIFRoZSBwaWQgb2YgcHJvY2Vzcy4KICAgICAqIEByZXR1cm4gUmV0dXJucyBhIHtAbGluayBTdHJpbmd9IHJlcHJlc2VudGluZyB0aGUgc2VjdXJpdHkgY29udGV4dCBvZiB0aGUgZ2l2ZW4gcGlkLgogICAgICogVGhpcyB3aWxsIGJlIHtAY29kZSBudWxsfSBpZiBhbiBleGNlcHRpb24gaXMgcmFpc2VkLgogICAgICovCiAgICBATnVsbGFibGUKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldFBpZENvbnRleHQoaW50IHBpZCkgewogICAgICAgIFJlZmxlY3Rpb25VdGlscy5ieXBhc3NIaWRkZW5BUElSZWZsZWN0aW9uUmVzdHJpY3Rpb25zKCk7CiAgICAgICAgU3RyaW5nIG1ldGhvZE5hbWUgPSAiZ2V0UGlkQ29udGV4dCI7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgQFN1cHByZXNzTGludCgiUHJpdmF0ZUFwaSIpIENsYXNzPD8+IGNsYXp6ID0gQ2xhc3MuZm9yTmFtZShBTkRST0lEX09TX1NFTElOVVhfQ0xBU1MpOwogICAgICAgICAgICBNZXRob2QgbWV0aG9kID0gUmVmbGVjdGlvblV0aWxzLmdldERlY2xhcmVkTWV0aG9kKGNsYXp6LCBtZXRob2ROYW1lLCBpbnQuY2xhc3MpOwogICAgICAgICAgICBpZiAobWV0aG9kID09IG51bGwpIHsKICAgICAgICAgICAgICAgIExvZ2dlci5sb2dFcnJvcihMT0dfVEFHLCAiRmFpbGVkIHRvIGdldCAiICsgbWV0aG9kTmFtZSArICIoKSBtZXRob2Qgb2YgIiArIEFORFJPSURfT1NfU0VMSU5VWF9DTEFTUyArICIgY2xhc3MiKTsKICAgICAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgICAgICB9CgogICAgICAgICAgICByZXR1cm4gKFN0cmluZykgUmVmbGVjdGlvblV0aWxzLmludm9rZU1ldGhvZChtZXRob2QsIG51bGwsIHBpZCkudmFsdWU7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRmFpbGVkIHRvIGNhbGwgIiArIG1ldGhvZE5hbWUgKyAiKCkgbWV0aG9kIG9mICIgKyBBTkRST0lEX09TX1NFTElOVVhfQ0xBU1MgKyAiIGNsYXNzIiwgZSk7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIEdldCB0aGUgc2VjdXJpdHkgY29udGV4dCBvZiBhIGZpbGUgb2JqZWN0LgogICAgICoKICAgICAqIEBwYXJhbSBwYXRoIFRoZSBwYXRobmFtZSBvZiB0aGUgZmlsZSBvYmplY3QuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgYSB7QGxpbmsgU3RyaW5nfSByZXByZXNlbnRpbmcgdGhlIHNlY3VyaXR5IGNvbnRleHQgb2YgdGhlIGZpbGUuCiAgICAgKiBUaGlzIHdpbGwgYmUge0Bjb2RlIG51bGx9IGlmIGFuIGV4Y2VwdGlvbiBpcyByYWlzZWQuCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0RmlsZUNvbnRleHQoQE5vbk51bGwgU3RyaW5nIHBhdGgpIHsKICAgICAgICBSZWZsZWN0aW9uVXRpbHMuYnlwYXNzSGlkZGVuQVBJUmVmbGVjdGlvblJlc3RyaWN0aW9ucygpOwogICAgICAgIFN0cmluZyBtZXRob2ROYW1lID0gImdldEZpbGVDb250ZXh0IjsKICAgICAgICB0cnkgewogICAgICAgICAgICBAU3VwcHJlc3NMaW50KCJQcml2YXRlQXBpIikgQ2xhc3M8Pz4gY2xhenogPSBDbGFzcy5mb3JOYW1lKEFORFJPSURfT1NfU0VMSU5VWF9DTEFTUyk7CiAgICAgICAgICAgIE1ldGhvZCBtZXRob2QgPSBSZWZsZWN0aW9uVXRpbHMuZ2V0RGVjbGFyZWRNZXRob2QoY2xhenosIG1ldGhvZE5hbWUsIFN0cmluZy5jbGFzcyk7CiAgICAgICAgICAgIGlmIChtZXRob2QgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKExPR19UQUcsICJGYWlsZWQgdG8gZ2V0ICIgKyBtZXRob2ROYW1lICsgIigpIG1ldGhvZCBvZiAiICsgQU5EUk9JRF9PU19TRUxJTlVYX0NMQVNTICsgIiBjbGFzcyIpOwogICAgICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHJldHVybiAoU3RyaW5nKSBSZWZsZWN0aW9uVXRpbHMuaW52b2tlTWV0aG9kKG1ldGhvZCwgbnVsbCwgcGF0aCkudmFsdWU7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRmFpbGVkIHRvIGNhbGwgIiArIG1ldGhvZE5hbWUgKyAiKCkgbWV0aG9kIG9mICIgKyBBTkRST0lEX09TX1NFTElOVVhfQ0xBU1MgKyAiIGNsYXNzIiwgZSk7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCn0K
+package com.termux.shared.android;
+
+import android.annotation.SuppressLint;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.logger.Logger;
+import com.termux.shared.reflection.ReflectionUtils;
+
+import java.lang.reflect.Method;
+
+public class SELinuxUtils {
+
+    public static final String ANDROID_OS_SELINUX_CLASS = "android.os.SELinux";
+
+    private static final String LOG_TAG = "SELinuxUtils";
+
+    /**
+     * Gets the security context of the current process.
+     *
+     * @return Returns a {@link String} representing the security context of the current process.
+     * This will be {@code null} if an exception is raised.
+     */
+    @Nullable
+    public static String getContext() {
+        ReflectionUtils.bypassHiddenAPIReflectionRestrictions();
+        String methodName = "getContext";
+        try {
+            @SuppressLint("PrivateApi") Class<?> clazz = Class.forName(ANDROID_OS_SELINUX_CLASS);
+            Method method = ReflectionUtils.getDeclaredMethod(clazz, methodName);
+            if (method == null) {
+                Logger.logError(LOG_TAG, "Failed to get " + methodName + "() method of " + ANDROID_OS_SELINUX_CLASS + " class");
+                return null;
+            }
+
+            return (String) ReflectionUtils.invokeMethod(method, null).value;
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to call " + methodName + "() method of " + ANDROID_OS_SELINUX_CLASS + " class", e);
+            return null;
+        }
+    }
+
+    /**
+     * Get the security context of a given process id.
+     *
+     * @param pid The pid of process.
+     * @return Returns a {@link String} representing the security context of the given pid.
+     * This will be {@code null} if an exception is raised.
+     */
+    @Nullable
+    public static String getPidContext(int pid) {
+        ReflectionUtils.bypassHiddenAPIReflectionRestrictions();
+        String methodName = "getPidContext";
+        try {
+            @SuppressLint("PrivateApi") Class<?> clazz = Class.forName(ANDROID_OS_SELINUX_CLASS);
+            Method method = ReflectionUtils.getDeclaredMethod(clazz, methodName, int.class);
+            if (method == null) {
+                Logger.logError(LOG_TAG, "Failed to get " + methodName + "() method of " + ANDROID_OS_SELINUX_CLASS + " class");
+                return null;
+            }
+
+            return (String) ReflectionUtils.invokeMethod(method, null, pid).value;
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to call " + methodName + "() method of " + ANDROID_OS_SELINUX_CLASS + " class", e);
+            return null;
+        }
+    }
+
+    /**
+     * Get the security context of a file object.
+     *
+     * @param path The pathname of the file object.
+     * @return Returns a {@link String} representing the security context of the file.
+     * This will be {@code null} if an exception is raised.
+     */
+    @Nullable
+    public static String getFileContext(@NonNull String path) {
+        ReflectionUtils.bypassHiddenAPIReflectionRestrictions();
+        String methodName = "getFileContext";
+        try {
+            @SuppressLint("PrivateApi") Class<?> clazz = Class.forName(ANDROID_OS_SELINUX_CLASS);
+            Method method = ReflectionUtils.getDeclaredMethod(clazz, methodName, String.class);
+            if (method == null) {
+                Logger.logError(LOG_TAG, "Failed to get " + methodName + "() method of " + ANDROID_OS_SELINUX_CLASS + " class");
+                return null;
+            }
+
+            return (String) ReflectionUtils.invokeMethod(method, null, path).value;
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to call " + methodName + "() method of " + ANDROID_OS_SELINUX_CLASS + " class", e);
+            return null;
+        }
+    }
+
+}

@@ -1,1 +1,40 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDwhLS0KICAgICBodHRwczovL21hdGVyaWFsLmlvL2RldmVsb3AvYW5kcm9pZC90aGVtaW5nL2RhcmsKICAgIC0tPgoKICAgIDwhLS0gVGVybXV4QWN0aXZpdHkgRGF5TmlnaHQgTm9BY3Rpb25CYXIgdGhlbWUuIC0tPgogICAgPCEtLSBTZWUgaHR0cHM6Ly9kZXZlbG9wZXIuYW5kcm9pZC5jb20vdHJhaW5pbmcvbWF0ZXJpYWwvdGhlbWUuaHRtbCBmb3IgaG93IHRvIGN1c3RvbWl6ZSB0aGUgTWF0ZXJpYWwgdGhlbWUuIC0tPgogICAgPCEtLSBOT1RFOiBDYW5ub3QgdXNlICJMaWdodC4iIHNpbmNlIGl0IGhpZGVzIHRoZSB0ZXJtaW5hbCBzY3JvbGxiYXIgb24gdGhlIGRlZmF1bHQgYmxhY2sgYmFja2dyb3VuZC4gLS0+CiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuVGVybXV4QWN0aXZpdHkuRGF5TmlnaHQuTm9BY3Rpb25CYXIiIHBhcmVudD0iVGhlbWUuVGVybXV4QXBwLkRheU5pZ2h0Lk5vQWN0aW9uQmFyIj4KICAgICAgICA8IS0tIFByaW1hcnkgYnJhbmQgY29sb3IuIC0tPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yUHJpbWFyeSI+QGNvbG9yL2JsYWNrPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yUHJpbWFyeVZhcmlhbnQiPkBjb2xvci9ibGFjazwvaXRlbT4KCiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dCYWNrZ3JvdW5kIj5AY29sb3IvYmxhY2s8L2l0ZW0+CgogICAgICAgIDwhLS0gQXZvaWQgYWN0aW9uIG1vZGUgdG9vbGJhciBwdXNoaW5nIGRvd24gdGVybWluYWwgY29udGVudCB3aGVuCiAgICAgICAgICAgICBzZWxlY3RpbmcgdGV4dCBvbiBwcmUtNi4wIChub24tZmxvYXRpbmcgdG9vbGJhcikuIC0tPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93QWN0aW9uTW9kZU92ZXJsYXkiPnRydWU8L2l0ZW0+CgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93VHJhbnNsdWNlbnRTdGF0dXMiPnRydWU8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dUcmFuc2x1Y2VudE5hdmlnYXRpb24iPnRydWU8L2l0ZW0+CgogICAgICAgIDwhLS0gaHR0cHM6Ly9kZXZlbG9wZXIuYW5kcm9pZC5jb20vdHJhaW5pbmcvdHYvc3RhcnQvc3RhcnQuaHRtbCN0cmFuc2l0aW9uLWNvbG9yIC0tPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93QWxsb3dSZXR1cm5UcmFuc2l0aW9uT3ZlcmxhcCI+dHJ1ZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0FsbG93RW50ZXJUcmFuc2l0aW9uT3ZlcmxhcCI+dHJ1ZTwvaXRlbT4KCiAgICAgICAgPCEtLSBMZWZ0IGRyYXdlci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYnV0dG9uQmFyQnV0dG9uU3R5bGUiPkBzdHlsZS9UZXJtdXhBY3Rpdml0eS5EcmF3ZXIuQnV0dG9uQmFyU3R5bGUuRGFyazwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJ0ZXJtdXhBY3Rpdml0eURyYXdlckJhY2tncm91bmQiPkBjb2xvci9ibGFjazwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJ0ZXJtdXhBY3Rpdml0eURyYXdlckltYWdlVGludCI+QGNvbG9yL3doaXRlPC9pdGVtPgoKICAgICAgICA8IS0tIEV4dHJhIGtleXMgY29sb3JzLiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJleHRyYUtleXNCdXR0b25UZXh0Q29sb3IiPkBjb2xvci93aGl0ZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJleHRyYUtleXNCdXR0b25BY3RpdmVUZXh0Q29sb3IiPkBjb2xvci9yZWRfNDAwPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImV4dHJhS2V5c0J1dHRvbkJhY2tncm91bmRDb2xvciI+QGNvbG9yL2JsYWNrPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImV4dHJhS2V5c0J1dHRvbkFjdGl2ZUJhY2tncm91bmRDb2xvciI+QGNvbG9yL2dyZXlfNTAwPC9pdGVtPgogICAgPC9zdHlsZT4KCjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+     https://material.io/develop/android/theming/dark
+    -->
+
+    <!-- TermuxActivity DayNight NoActionBar theme. -->
+    <!-- See https://developer.android.com/training/material/theme.html for how to customize the Material theme. -->
+    <!-- NOTE: Cannot use "Light." since it hides the terminal scrollbar on the default black background. -->
+    <style name="Theme.TermuxActivity.DayNight.NoActionBar" parent="Theme.TermuxApp.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorPrimaryVariant">@color/black</item>
+
+        <item name="android:windowBackground">@color/black</item>
+
+        <!-- Avoid action mode toolbar pushing down terminal content when
+             selecting text on pre-6.0 (non-floating toolbar). -->
+        <item name="android:windowActionModeOverlay">true</item>
+
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+
+        <!-- https://developer.android.com/training/tv/start/start.html#transition-color -->
+        <item name="android:windowAllowReturnTransitionOverlap">true</item>
+        <item name="android:windowAllowEnterTransitionOverlap">true</item>
+
+        <!-- Left drawer. -->
+        <item name="buttonBarButtonStyle">@style/TermuxActivity.Drawer.ButtonBarStyle.Dark</item>
+        <item name="termuxActivityDrawerBackground">@color/black</item>
+        <item name="termuxActivityDrawerImageTint">@color/white</item>
+
+        <!-- Extra keys colors. -->
+        <item name="extraKeysButtonTextColor">@color/white</item>
+        <item name="extraKeysButtonActiveTextColor">@color/red_400</item>
+        <item name="extraKeysButtonBackgroundColor">@color/black</item>
+        <item name="extraKeysButtonActiveBackgroundColor">@color/grey_500</item>
+    </style>
+
+</resources>

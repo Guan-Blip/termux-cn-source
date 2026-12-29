@@ -1,1 +1,9 @@
-dmVyc2lvbjogMgp1cGRhdGVzOgotIHBhY2thZ2UtZWNvc3lzdGVtOiBnaXRodWItYWN0aW9ucwogIGRpcmVjdG9yeTogLwogIHNjaGVkdWxlOgogICAgaW50ZXJ2YWw6IGRhaWx5CiAgY29tbWl0LW1lc3NhZ2U6CiAgICAjIFByZWZpeCBhbGwgY29tbWl0IG1lc3NhZ2VzIHdpdGggIkNoYW5nZWQ6ICIKICAgIHByZWZpeDogIkNoYW5nZWQiCg==
+version: 2
+updates:
+- package-ecosystem: github-actions
+  directory: /
+  schedule:
+    interval: daily
+  commit-message:
+    # Prefix all commit messages with "Changed: "
+    prefix: "Changed"

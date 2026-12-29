@@ -1,1 +1,33 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKCnB1YmxpYyBjbGFzcyBIaXN0b3J5VGVzdCBleHRlbmRzIFRlcm1pbmFsVGVzdENhc2UgewoKCXB1YmxpYyB2b2lkIHRlc3RIaXN0b3J5KCkgewoJCWZpbmFsIGludCByb3dzID0gMzsKCQlmaW5hbCBpbnQgY29scyA9IDM7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoY29scywgcm93cykuZW50ZXJTdHJpbmcoIjExMTIyMjMzMzQ0NDU1NTY2Njc3Nzg4ODk5OSIpOwoJCWFzc2VydEN1cnNvckF0KDIsIDIpOwoJCWFzc2VydExpbmVzQXJlKCI3NzciLCAiODg4IiwgIjk5OSIpOwoJCWFzc2VydEhpc3RvcnlTdGFydHNXaXRoKCI2NjYiLCAiNTU1Iik7CgoJCXJlc2l6ZShjb2xzLCAyKTsKCQlhc3NlcnRIaXN0b3J5U3RhcnRzV2l0aCgiNzc3IiwgIjY2NiIsICI1NTUiKTsKCgkJcmVzaXplKGNvbHMsIDMpOwoJCWFzc2VydEhpc3RvcnlTdGFydHNXaXRoKCI2NjYiLCAiNTU1Iik7Cgl9CgoJcHVibGljIHZvaWQgdGVzdEhpc3RvcnlXaXRoU2Nyb2xsUmVnaW9uKCkgewoJCS8vICJDU0kgUF9zIDsgUF9zIHIiIC0gc2V0IFNjcm9sbGluZyBSZWdpb24gW3RvcDtib3R0b21dIChkZWZhdWx0ID0gZnVsbCBzaXplIG9mIHdpbmRvdykgKERFQ1NUQk0pLgoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDQpLmVudGVyU3RyaW5nKCIxMTEyMjIzMzM0NDQiKTsKCQlhc3NlcnRMaW5lc0FyZSgiMTExIiwgIjIyMiIsICIzMzMiLCAiNDQ0Iik7CgkJZW50ZXJTdHJpbmcoIlwwMzNbMjszciIpOwoJCS8vIE5PVEU6ICJERUNTVEJNIG1vdmVzIHRoZSBjdXJzb3IgdG8gY29sdW1uIDEsIGxpbmUgMSBvZiB0aGUgcGFnZS4iCgkJYXNzZXJ0Q3Vyc29yQXQoMCwgMCk7CgkJZW50ZXJTdHJpbmcoIlxuQ0RFRkdIIikuYXNzZXJ0TGluZXNBcmUoIjExMSIsICJDREUiLCAiRkdIIiwgIjQ0NCIpOwoJCWVudGVyU3RyaW5nKCJJSksiKS5hc3NlcnRMaW5lc0FyZSgiMTExIiwgIkZHSCIsICJJSksiLCAiNDQ0IikuYXNzZXJ0SGlzdG9yeVN0YXJ0c1dpdGgoIkNERSIpOwoJCWVudGVyU3RyaW5nKCJMTU4iKS5hc3NlcnRMaW5lc0FyZSgiMTExIiwgIklKSyIsICJMTU4iLCAiNDQ0IikuYXNzZXJ0SGlzdG9yeVN0YXJ0c1dpdGgoIkZHSCIsICJDREUiKTsKCX0KCn0K
+package com.termux.terminal;
+
+
+public class HistoryTest extends TerminalTestCase {
+
+	public void testHistory() {
+		final int rows = 3;
+		final int cols = 3;
+		withTerminalSized(cols, rows).enterString("111222333444555666777888999");
+		assertCursorAt(2, 2);
+		assertLinesAre("777", "888", "999");
+		assertHistoryStartsWith("666", "555");
+
+		resize(cols, 2);
+		assertHistoryStartsWith("777", "666", "555");
+
+		resize(cols, 3);
+		assertHistoryStartsWith("666", "555");
+	}
+
+	public void testHistoryWithScrollRegion() {
+		// "CSI P_s ; P_s r" - set Scrolling Region [top;bottom] (default = full size of window) (DECSTBM).
+		withTerminalSized(3, 4).enterString("111222333444");
+		assertLinesAre("111", "222", "333", "444");
+		enterString("\033[2;3r");
+		// NOTE: "DECSTBM moves the cursor to column 1, line 1 of the page."
+		assertCursorAt(0, 0);
+		enterString("\nCDEFGH").assertLinesAre("111", "CDE", "FGH", "444");
+		enterString("IJK").assertLinesAre("111", "FGH", "IJK", "444").assertHistoryStartsWith("CDE");
+		enterString("LMN").assertLinesAre("111", "IJK", "LMN", "444").assertHistoryStartsWith("FGH", "CDE");
+	}
+
+}

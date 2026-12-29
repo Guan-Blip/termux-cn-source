@@ -1,1 +1,85 @@
-YXBwbHkgcGx1Z2luOiAnY29tLmFuZHJvaWQubGlicmFyeScKYXBwbHkgcGx1Z2luOiAnbWF2ZW4tcHVibGlzaCcKCmFuZHJvaWQgewogICAgbmFtZXNwYWNlICJjb20udGVybXV4LmVtdWxhdG9yIgoKICAgIGNvbXBpbGVTZGtWZXJzaW9uIHByb2plY3QucHJvcGVydGllcy5jb21waWxlU2RrVmVyc2lvbi50b0ludGVnZXIoKQogICAgbmRrVmVyc2lvbiA9IFN5c3RlbS5nZXRlbnYoIkpJVFBBQ0tfTkRLX1ZFUlNJT04iKSA/OiBwcm9qZWN0LnByb3BlcnRpZXMubmRrVmVyc2lvbgoKICAgIGRlZmF1bHRDb25maWcgewogICAgICAgIG1pblNka1ZlcnNpb24gcHJvamVjdC5wcm9wZXJ0aWVzLm1pblNka1ZlcnNpb24udG9JbnRlZ2VyKCkKICAgICAgICB0YXJnZXRTZGtWZXJzaW9uIHByb2plY3QucHJvcGVydGllcy50YXJnZXRTZGtWZXJzaW9uLnRvSW50ZWdlcigpCgogICAgICAgIGV4dGVybmFsTmF0aXZlQnVpbGQgewogICAgICAgICAgICBuZGtCdWlsZCB7CiAgICAgICAgICAgICAgICBjRmxhZ3MgIi1zdGQ9YzExIiwgIi1XYWxsIiwgIi1XZXh0cmEiLCAiLVdlcnJvciIsICItT3MiLCAiLWZuby1zdGFjay1wcm90ZWN0b3IiLCAiLVdsLC0tZ2Mtc2VjdGlvbnMiCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIG5kayB7CiAgICAgICAgICAgIGFiaUZpbHRlcnMgJ3g4NicsICd4ODZfNjQnLCAnYXJtZWFiaS12N2EnLCAnYXJtNjQtdjhhJwogICAgICAgIH0KICAgIH0KCiAgICBidWlsZFR5cGVzIHsKICAgICAgICByZWxlYXNlIHsKICAgICAgICAgICAgbWluaWZ5RW5hYmxlZCBmYWxzZQogICAgICAgICAgICBwcm9ndWFyZEZpbGVzIGdldERlZmF1bHRQcm9ndWFyZEZpbGUoJ3Byb2d1YXJkLWFuZHJvaWQudHh0JyksICdwcm9ndWFyZC1ydWxlcy5wcm8nCiAgICAgICAgfQogICAgfQoKICAgIGV4dGVybmFsTmF0aXZlQnVpbGQgewogICAgICAgIG5ka0J1aWxkIHsKICAgICAgICAgICAgcGF0aCAic3JjL21haW4vam5pL0FuZHJvaWQubWsiCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBpbGVPcHRpb25zIHsKICAgICAgICBzb3VyY2VDb21wYXRpYmlsaXR5IEphdmFWZXJzaW9uLlZFUlNJT05fMV84CiAgICAgICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSBKYXZhVmVyc2lvbi5WRVJTSU9OXzFfOAogICAgfQoKICAgIHRlc3RPcHRpb25zIHsKICAgICAgICB1bml0VGVzdHMucmV0dXJuRGVmYXVsdFZhbHVlcyA9IHRydWUKICAgIH0KCiAgICBwdWJsaXNoaW5nIHsKICAgICAgICBtdWx0aXBsZVZhcmlhbnRzIHsKICAgICAgICAgICAgd2l0aFNvdXJjZXNKYXIoKQogICAgICAgICAgICB3aXRoSmF2YWRvY0phcigpCiAgICAgICAgICAgIGFsbFZhcmlhbnRzKCkKICAgICAgICB9CiAgICB9Cn0KCnRhc2tzLndpdGhUeXBlKFRlc3QpIHsKICAgIHRlc3RMb2dnaW5nIHsKICAgICAgICBldmVudHMgInN0YXJ0ZWQiLCAicGFzc2VkIiwgInNraXBwZWQiLCAiZmFpbGVkIgogICAgfQp9CgpkZXBlbmRlbmNpZXMgewogICAgaW1wbGVtZW50YXRpb24gImFuZHJvaWR4LmFubm90YXRpb246YW5ub3RhdGlvbjoxLjkuMCIKICAgIHRlc3RJbXBsZW1lbnRhdGlvbiAianVuaXQ6anVuaXQ6NC4xMy4yIgp9Cgp0YXNrIHNvdXJjZUphcih0eXBlOiBKYXIpIHsKICAgIGZyb20gYW5kcm9pZC5zb3VyY2VTZXRzLm1haW4uamF2YS5zcmNEaXJzCiAgICBhcmNoaXZlQ2xhc3NpZmllciA9ICJzb3VyY2VzIgp9CgphZnRlckV2YWx1YXRlIHsKICAgIHB1Ymxpc2hpbmcgewogICAgICAgIHB1YmxpY2F0aW9ucyB7CiAgICAgICAgICAgIC8vIENyZWF0ZXMgYSBNYXZlbiBwdWJsaWNhdGlvbiBjYWxsZWQgInJlbGVhc2UiLgogICAgICAgICAgICByZWxlYXNlKE1hdmVuUHVibGljYXRpb24pIHsKICAgICAgICAgICAgICAgIGZyb20gY29tcG9uZW50cy5kZWZhdWx0CiAgICAgICAgICAgICAgICBncm91cElkID0gJ2NvbS50ZXJtdXgnCiAgICAgICAgICAgICAgICBhcnRpZmFjdElkID0gJ3Rlcm1pbmFsLWVtdWxhdG9yJwogICAgICAgICAgICAgICAgdmVyc2lvbiA9ICcwLjExOC4wJwogICAgICAgICAgICAgICAgYXJ0aWZhY3Qoc291cmNlSmFyKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+apply plugin: 'com.android.library'
+apply plugin: 'maven-publish'
+
+android {
+    namespace "com.termux.emulator"
+
+    compileSdkVersion project.properties.compileSdkVersion.toInteger()
+    ndkVersion = System.getenv("JITPACK_NDK_VERSION") ?: project.properties.ndkVersion
+
+    defaultConfig {
+        minSdkVersion project.properties.minSdkVersion.toInteger()
+        targetSdkVersion project.properties.targetSdkVersion.toInteger()
+
+        externalNativeBuild {
+            ndkBuild {
+                cFlags "-std=c11", "-Wall", "-Wextra", "-Werror", "-Os", "-fno-stack-protector", "-Wl,--gc-sections"
+            }
+        }
+
+        ndk {
+            abiFilters 'x86', 'x86_64', 'armeabi-v7a', 'arm64-v8a'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            path "src/main/jni/Android.mk"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+
+    publishing {
+        multipleVariants {
+            withSourcesJar()
+            withJavadocJar()
+            allVariants()
+        }
+    }
+}
+
+tasks.withType(Test) {
+    testLogging {
+        events "started", "passed", "skipped", "failed"
+    }
+}
+
+dependencies {
+    implementation "androidx.annotation:annotation:1.9.0"
+    testImplementation "junit:junit:4.13.2"
+}
+
+task sourceJar(type: Jar) {
+    from android.sourceSets.main.java.srcDirs
+    archiveClassifier = "sources"
+}
+
+afterEvaluate {
+    publishing {
+        publications {
+            // Creates a Maven publication called "release".
+            release(MavenPublication) {
+                from components.default
+                groupId = 'com.termux'
+                artifactId = 'terminal-emulator'
+                version = '0.118.0'
+                artifact(sourceJar)
+            }
+        }
+    }
+}

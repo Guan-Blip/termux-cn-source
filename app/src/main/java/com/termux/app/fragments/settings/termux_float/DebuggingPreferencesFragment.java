@@ -1,1 +1,126 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC5mcmFnbWVudHMuc2V0dGluZ3MudGVybXV4X2Zsb2F0OwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGU7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKaW1wb3J0IGFuZHJvaWR4LnByZWZlcmVuY2UuTGlzdFByZWZlcmVuY2U7CmltcG9ydCBhbmRyb2lkeC5wcmVmZXJlbmNlLlByZWZlcmVuY2VDYXRlZ29yeTsKaW1wb3J0IGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZURhdGFTdG9yZTsKaW1wb3J0IGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZUZyYWdtZW50Q29tcGF0OwppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlTWFuYWdlcjsKCmltcG9ydCBjb20udGVybXV4LlI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJlZmVyZW5jZXMuVGVybXV4RmxvYXRBcHBTaGFyZWRQcmVmZXJlbmNlczsKCkBLZWVwCnB1YmxpYyBjbGFzcyBEZWJ1Z2dpbmdQcmVmZXJlbmNlc0ZyYWdtZW50IGV4dGVuZHMgUHJlZmVyZW5jZUZyYWdtZW50Q29tcGF0IHsKCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIG9uQ3JlYXRlUHJlZmVyZW5jZXMoQnVuZGxlIHNhdmVkSW5zdGFuY2VTdGF0ZSwgU3RyaW5nIHJvb3RLZXkpIHsKICAgICAgICBDb250ZXh0IGNvbnRleHQgPSBnZXRDb250ZXh0KCk7CiAgICAgICAgaWYgKGNvbnRleHQgPT0gbnVsbCkgcmV0dXJuOwoKICAgICAgICBQcmVmZXJlbmNlTWFuYWdlciBwcmVmZXJlbmNlTWFuYWdlciA9IGdldFByZWZlcmVuY2VNYW5hZ2VyKCk7CiAgICAgICAgcHJlZmVyZW5jZU1hbmFnZXIuc2V0UHJlZmVyZW5jZURhdGFTdG9yZShEZWJ1Z2dpbmdQcmVmZXJlbmNlc0RhdGFTdG9yZS5nZXRJbnN0YW5jZShjb250ZXh0KSk7CgogICAgICAgIHNldFByZWZlcmVuY2VzRnJvbVJlc291cmNlKFIueG1sLnRlcm11eF9mbG9hdF9kZWJ1Z2dpbmdfcHJlZmVyZW5jZXMsIHJvb3RLZXkpOwoKICAgICAgICBjb25maWd1cmVMb2dnaW5nUHJlZmVyZW5jZXMoY29udGV4dCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGNvbmZpZ3VyZUxvZ2dpbmdQcmVmZXJlbmNlcyhATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBQcmVmZXJlbmNlQ2F0ZWdvcnkgbG9nZ2luZ0NhdGVnb3J5ID0gZmluZFByZWZlcmVuY2UoImxvZ2dpbmciKTsKICAgICAgICBpZiAobG9nZ2luZ0NhdGVnb3J5ID09IG51bGwpIHJldHVybjsKCiAgICAgICAgTGlzdFByZWZlcmVuY2UgbG9nTGV2ZWxMaXN0UHJlZmVyZW5jZSA9IGZpbmRQcmVmZXJlbmNlKCJsb2dfbGV2ZWwiKTsKICAgICAgICBpZiAobG9nTGV2ZWxMaXN0UHJlZmVyZW5jZSAhPSBudWxsKSB7CiAgICAgICAgICAgIFRlcm11eEZsb2F0QXBwU2hhcmVkUHJlZmVyZW5jZXMgcHJlZmVyZW5jZXMgPSBUZXJtdXhGbG9hdEFwcFNoYXJlZFByZWZlcmVuY2VzLmJ1aWxkKGNvbnRleHQsIHRydWUpOwogICAgICAgICAgICBpZiAocHJlZmVyZW5jZXMgPT0gbnVsbCkgcmV0dXJuOwoKICAgICAgICAgICAgY29tLnRlcm11eC5hcHAuZnJhZ21lbnRzLnNldHRpbmdzLnRlcm11eC5EZWJ1Z2dpbmdQcmVmZXJlbmNlc0ZyYWdtZW50LgogICAgICAgICAgICAgICAgc2V0TG9nTGV2ZWxMaXN0UHJlZmVyZW5jZURhdGEobG9nTGV2ZWxMaXN0UHJlZmVyZW5jZSwgY29udGV4dCwgcHJlZmVyZW5jZXMuZ2V0TG9nTGV2ZWwodHJ1ZSkpOwogICAgICAgICAgICBsb2dnaW5nQ2F0ZWdvcnkuYWRkUHJlZmVyZW5jZShsb2dMZXZlbExpc3RQcmVmZXJlbmNlKTsKICAgICAgICB9CiAgICB9Cn0KCmNsYXNzIERlYnVnZ2luZ1ByZWZlcmVuY2VzRGF0YVN0b3JlIGV4dGVuZHMgUHJlZmVyZW5jZURhdGFTdG9yZSB7CgogICAgcHJpdmF0ZSBmaW5hbCBDb250ZXh0IG1Db250ZXh0OwogICAgcHJpdmF0ZSBmaW5hbCBUZXJtdXhGbG9hdEFwcFNoYXJlZFByZWZlcmVuY2VzIG1QcmVmZXJlbmNlczsKCiAgICBwcml2YXRlIHN0YXRpYyBEZWJ1Z2dpbmdQcmVmZXJlbmNlc0RhdGFTdG9yZSBtSW5zdGFuY2U7CgogICAgcHJpdmF0ZSBEZWJ1Z2dpbmdQcmVmZXJlbmNlc0RhdGFTdG9yZShDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBtQ29udGV4dCA9IGNvbnRleHQ7CiAgICAgICAgbVByZWZlcmVuY2VzID0gVGVybXV4RmxvYXRBcHBTaGFyZWRQcmVmZXJlbmNlcy5idWlsZChjb250ZXh0LCB0cnVlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHN5bmNocm9uaXplZCBEZWJ1Z2dpbmdQcmVmZXJlbmNlc0RhdGFTdG9yZSBnZXRJbnN0YW5jZShDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBpZiAobUluc3RhbmNlID09IG51bGwpIHsKICAgICAgICAgICAgbUluc3RhbmNlID0gbmV3IERlYnVnZ2luZ1ByZWZlcmVuY2VzRGF0YVN0b3JlKGNvbnRleHQpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbUluc3RhbmNlOwogICAgfQoKCgogICAgQE92ZXJyaWRlCiAgICBATnVsbGFibGUKICAgIHB1YmxpYyBTdHJpbmcgZ2V0U3RyaW5nKFN0cmluZyBrZXksIEBOdWxsYWJsZSBTdHJpbmcgZGVmVmFsdWUpIHsKICAgICAgICBpZiAobVByZWZlcmVuY2VzID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgIGlmIChrZXkgPT0gbnVsbCkgcmV0dXJuIG51bGw7CgogICAgICAgIHN3aXRjaCAoa2V5KSB7CiAgICAgICAgICAgIGNhc2UgImxvZ19sZXZlbCI6CiAgICAgICAgICAgICAgICByZXR1cm4gU3RyaW5nLnZhbHVlT2YobVByZWZlcmVuY2VzLmdldExvZ0xldmVsKHRydWUpKTsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIHB1dFN0cmluZyhTdHJpbmcga2V5LCBATnVsbGFibGUgU3RyaW5nIHZhbHVlKSB7CiAgICAgICAgaWYgKG1QcmVmZXJlbmNlcyA9PSBudWxsKSByZXR1cm47CiAgICAgICAgaWYgKGtleSA9PSBudWxsKSByZXR1cm47CgogICAgICAgIHN3aXRjaCAoa2V5KSB7CiAgICAgICAgICAgIGNhc2UgImxvZ19sZXZlbCI6CiAgICAgICAgICAgICAgICBpZiAodmFsdWUgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIG1QcmVmZXJlbmNlcy5zZXRMb2dMZXZlbChtQ29udGV4dCwgSW50ZWdlci5wYXJzZUludCh2YWx1ZSksIHRydWUpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICB9CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBwdXRCb29sZWFuKFN0cmluZyBrZXksIGJvb2xlYW4gdmFsdWUpIHsKICAgICAgICBpZiAobVByZWZlcmVuY2VzID09IG51bGwpIHJldHVybjsKICAgICAgICBpZiAoa2V5ID09IG51bGwpIHJldHVybjsKCiAgICAgICAgc3dpdGNoIChrZXkpIHsKICAgICAgICAgICAgY2FzZSAidGVybWluYWxfdmlld19rZXlfbG9nZ2luZ19lbmFibGVkIjoKICAgICAgICAgICAgICAgIG1QcmVmZXJlbmNlcy5zZXRUZXJtaW5hbFZpZXdLZXlMb2dnaW5nRW5hYmxlZCh2YWx1ZSwgdHJ1ZSk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBib29sZWFuIGdldEJvb2xlYW4oU3RyaW5nIGtleSwgYm9vbGVhbiBkZWZWYWx1ZSkgewogICAgICAgIGlmIChtUHJlZmVyZW5jZXMgPT0gbnVsbCkgcmV0dXJuIGZhbHNlOwogICAgICAgIHN3aXRjaCAoa2V5KSB7CiAgICAgICAgICAgIGNhc2UgInRlcm1pbmFsX3ZpZXdfa2V5X2xvZ2dpbmdfZW5hYmxlZCI6CiAgICAgICAgICAgICAgICByZXR1cm4gbVByZWZlcmVuY2VzLmlzVGVybWluYWxWaWV3S2V5TG9nZ2luZ0VuYWJsZWQodHJ1ZSk7CiAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgfQoKfQo=
+package com.termux.app.fragments.settings.termux_float;
+
+import android.content.Context;
+import android.os.Bundle;
+
+import androidx.annotation.Keep;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.preference.ListPreference;
+import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceDataStore;
+import androidx.preference.PreferenceFragmentCompat;
+import androidx.preference.PreferenceManager;
+
+import com.termux.R;
+import com.termux.shared.termux.settings.preferences.TermuxFloatAppSharedPreferences;
+
+@Keep
+public class DebuggingPreferencesFragment extends PreferenceFragmentCompat {
+
+    @Override
+    public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
+        Context context = getContext();
+        if (context == null) return;
+
+        PreferenceManager preferenceManager = getPreferenceManager();
+        preferenceManager.setPreferenceDataStore(DebuggingPreferencesDataStore.getInstance(context));
+
+        setPreferencesFromResource(R.xml.termux_float_debugging_preferences, rootKey);
+
+        configureLoggingPreferences(context);
+    }
+
+    private void configureLoggingPreferences(@NonNull Context context) {
+        PreferenceCategory loggingCategory = findPreference("logging");
+        if (loggingCategory == null) return;
+
+        ListPreference logLevelListPreference = findPreference("log_level");
+        if (logLevelListPreference != null) {
+            TermuxFloatAppSharedPreferences preferences = TermuxFloatAppSharedPreferences.build(context, true);
+            if (preferences == null) return;
+
+            com.termux.app.fragments.settings.termux.DebuggingPreferencesFragment.
+                setLogLevelListPreferenceData(logLevelListPreference, context, preferences.getLogLevel(true));
+            loggingCategory.addPreference(logLevelListPreference);
+        }
+    }
+}
+
+class DebuggingPreferencesDataStore extends PreferenceDataStore {
+
+    private final Context mContext;
+    private final TermuxFloatAppSharedPreferences mPreferences;
+
+    private static DebuggingPreferencesDataStore mInstance;
+
+    private DebuggingPreferencesDataStore(Context context) {
+        mContext = context;
+        mPreferences = TermuxFloatAppSharedPreferences.build(context, true);
+    }
+
+    public static synchronized DebuggingPreferencesDataStore getInstance(Context context) {
+        if (mInstance == null) {
+            mInstance = new DebuggingPreferencesDataStore(context);
+        }
+        return mInstance;
+    }
+
+
+
+    @Override
+    @Nullable
+    public String getString(String key, @Nullable String defValue) {
+        if (mPreferences == null) return null;
+        if (key == null) return null;
+
+        switch (key) {
+            case "log_level":
+                return String.valueOf(mPreferences.getLogLevel(true));
+            default:
+                return null;
+        }
+    }
+
+    @Override
+    public void putString(String key, @Nullable String value) {
+        if (mPreferences == null) return;
+        if (key == null) return;
+
+        switch (key) {
+            case "log_level":
+                if (value != null) {
+                    mPreferences.setLogLevel(mContext, Integer.parseInt(value), true);
+                }
+                break;
+            default:
+                break;
+        }
+    }
+
+    @Override
+    public void putBoolean(String key, boolean value) {
+        if (mPreferences == null) return;
+        if (key == null) return;
+
+        switch (key) {
+            case "terminal_view_key_logging_enabled":
+                mPreferences.setTerminalViewKeyLoggingEnabled(value, true);
+                break;
+            default:
+                break;
+        }
+    }
+
+    @Override
+    public boolean getBoolean(String key, boolean defValue) {
+        if (mPreferences == null) return false;
+        switch (key) {
+            case "terminal_view_key_logging_enabled":
+                return mPreferences.isTerminalViewKeyLoggingEnabled(true);
+            default:
+                return false;
+        }
+    }
+
+}

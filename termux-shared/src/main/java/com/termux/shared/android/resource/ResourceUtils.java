@@ -1,1 +1,136 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5hbmRyb2lkLnJlc291cmNlOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuZGF0YS5EYXRhVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwoKcHVibGljIGNsYXNzIFJlc291cmNlVXRpbHMgewoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFJFU19UWVBFX0NPTE9SID0gImNvbG9yIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFJFU19UWVBFX0RSQVdBQkxFID0gImRyYXdhYmxlIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFJFU19UWVBFX0lEID0gImlkIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFJFU19UWVBFX0xBWU9VVCA9ICJsYXlvdXQiOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUkVTX1RZUEVfU1RSSU5HID0gInN0cmluZyI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBSRVNfVFlQRV9TVFlMRSA9ICJzdHlsZSI7CgoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIlJlc291cmNlVXRpbHMiOwoKCiAgICAvKiogV3JhcHBlciBmb3Ige0BsaW5rICNnZXRSZXNvdXJjZUlkKENvbnRleHQsIFN0cmluZywgU3RyaW5nLCBTdHJpbmcsIGJvb2xlYW4pfSB3aXRob3V0IHtAY29kZSBkZWZQYWNrYWdlfS4gKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBJbnRlZ2VyIGdldFJlc291cmNlSWQoQE5vbk51bGwgQ29udGV4dCBjb250ZXh0LCBTdHJpbmcgbmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEBOdWxsYWJsZSBTdHJpbmcgZGVmVHlwZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJvb2xlYW4gbG9nRXJyb3JNZXNzYWdlKSB7CiAgICAgICAgcmV0dXJuIGdldFJlc291cmNlSWQoY29udGV4dCwgbmFtZSwgZGVmVHlwZSwgbnVsbCwgbG9nRXJyb3JNZXNzYWdlKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCByZXNvdXJjZSBpZGVudGlmaWVyIGZvciB0aGUgZ2l2ZW4gcmVzb3VyY2UgbmFtZS4gQSBmdWxseSBxdWFsaWZpZWQgcmVzb3VyY2UgbmFtZSBpcyBvZgogICAgICogdGhlIGZvcm0gInBhY2thZ2U6dHlwZS9lbnRyeSIuICBUaGUgZmlyc3QgdHdvIGNvbXBvbmVudHMgKHBhY2thZ2UgYW5kIHR5cGUpIGFyZSBvcHRpb25hbCBpZgogICAgICogZGVmVHlwZSBhbmQgZGVmUGFja2FnZSwgcmVzcGVjdGl2ZWx5LCBhcmUgc3BlY2lmaWVkIGhlcmUuCiAgICAgKgogICAgICogQHBhcmFtIGNvbnRleHQgVGhlIHtAbGluayBDb250ZXh0fSBmb3Igb3BlcmF0aW9ucy4KICAgICAqIEBwYXJhbSBuYW1lIFRoZSBuYW1lIG9mIHRoZSBkZXNpcmVkIHJlc291cmNlLgogICAgICogQHBhcmFtIGRlZlR5cGUgT3B0aW9uYWwgZGVmYXVsdCByZXNvdXJjZSB0eXBlIHRvIGZpbmQsIGlmICJ0eXBlLyIgaXMgbm90IGluY2x1ZGVkIGluIHRoZSBuYW1lLgogICAgICogICAgICAgICAgICAgICAgQ2FuIGJlIG51bGwgdG8gcmVxdWlyZSBhbiBleHBsaWNpdCB0eXBlLgogICAgICogQHBhcmFtIGRlZlBhY2thZ2UgT3B0aW9uYWwgZGVmYXVsdCBwYWNrYWdlIHRvIGZpbmQsIGlmICJwYWNrYWdlOiIgaXMgbm90IGluY2x1ZGVkIGluIHRoZSBuYW1lLgogICAgICogICAgICAgICAgICAgICAgICAgQ2FuIGJlIG51bGwgdG8gcmVxdWlyZSBhbiBleHBsaWNpdCBwYWNrYWdlLgogICAgICogQHBhcmFtIGxvZ0Vycm9yTWVzc2FnZSBJZiBhbiBlcnJvciBtZXNzYWdlIHNob3VsZCBiZSBsb2dnZWQgaWYgZmFpbGVkIHRvIGZpbmQgcmVzb3VyY2UuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIHJlc291cmNlIGlkZW50aWZpZXIgaWYgZm91bmQuIE90aGVyd2lzZSB7QGNvZGUgbnVsbH0gaWYgYW4gZXhjZXB0aW9uIHdhcwogICAgICogcmFpc2VkIG9yIHJlc291cmNlIHdhcyBub3QgZm91bmQuCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBJbnRlZ2VyIGdldFJlc291cmNlSWQoQE5vbk51bGwgQ29udGV4dCBjb250ZXh0LCBTdHJpbmcgbmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEBOdWxsYWJsZSBTdHJpbmcgZGVmVHlwZSwgQE51bGxhYmxlIFN0cmluZyBkZWZQYWNrYWdlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYm9vbGVhbiBsb2dFcnJvck1lc3NhZ2UpIHsKICAgICAgICBpZiAoRGF0YVV0aWxzLmlzTnVsbE9yRW1wdHkobmFtZSkpIHJldHVybiBudWxsOwoKICAgICAgICBJbnRlZ2VyIHJlc291cmNlSWQgPSBudWxsOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJlc291cmNlSWQgPSBjb250ZXh0LmdldFJlc291cmNlcygpLmdldElkZW50aWZpZXIobmFtZSwgZGVmVHlwZSwgZGVmUGFja2FnZSk7CiAgICAgICAgICAgIGlmIChyZXNvdXJjZUlkID09IDApIHJlc291cmNlSWQgPSBudWxsOwogICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIC8vIElnbm9yZQogICAgICAgIH0KCiAgICAgICAgaWYgKHJlc291cmNlSWQgPT0gbnVsbCAmJiBsb2dFcnJvck1lc3NhZ2UpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKExPR19UQUcsICJSZXNvdXJjZSBpZCBub3QgZm91bmQuIG5hbWU6IFwiIiArIG5hbWUgKyAiXCIsIHR5cGU6IFwiIiArIGRlZlR5cGUrICJcIiwgcGFja2FnZTogXCIiICsgZGVmUGFja2FnZSArICJcIiwgY29tcG9uZW50IFwiIiArIGNvbnRleHQuZ2V0Q2xhc3MoKS5nZXROYW1lKCkgKyAiXCIiKTsKICAgICAgICB9CgogICAgICAgIHJldHVybiByZXNvdXJjZUlkOwogICAgfQoKCgogICAgLyoqCiAgICAgKiBHZXQgcmVzb3VyY2UgaWRlbnRpZmllciBmb3IgdGhlIGdpdmVuIHtAbGluayAjUkVTX1RZUEVfQ09MT1J9IHJlc291cmNlIG5hbWUuCiAgICAgKgogICAgICogVGhpcyBpcyBhIHdyYXBwZXIgZm9yIHtAbGluayAjZ2V0UmVzb3VyY2VJZChDb250ZXh0LCBTdHJpbmcsIFN0cmluZywgU3RyaW5nLCBib29sZWFuKX0uCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBJbnRlZ2VyIGdldENvbG9yUmVzb3VyY2VJZChATm9uTnVsbCBDb250ZXh0IGNvbnRleHQsIFN0cmluZyBuYW1lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATnVsbGFibGUgU3RyaW5nIGRlZlBhY2thZ2UsIGJvb2xlYW4gbG9nRXJyb3JNZXNzYWdlKSB7CiAgICAgICAgcmV0dXJuIGdldFJlc291cmNlSWQoY29udGV4dCwgbmFtZSwgUkVTX1RZUEVfQ09MT1IsIGRlZlBhY2thZ2UsIGxvZ0Vycm9yTWVzc2FnZSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgcmVzb3VyY2UgaWRlbnRpZmllciBmb3IgdGhlIGdpdmVuIHtAbGluayAjUkVTX1RZUEVfRFJBV0FCTEV9IHJlc291cmNlIG5hbWUuCiAgICAgKgogICAgICogVGhpcyBpcyBhIHdyYXBwZXIgZm9yIHtAbGluayAjZ2V0UmVzb3VyY2VJZChDb250ZXh0LCBTdHJpbmcsIFN0cmluZywgU3RyaW5nLCBib29sZWFuKX0uCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBJbnRlZ2VyIGdldERyYXdhYmxlUmVzb3VyY2VJZChATm9uTnVsbCBDb250ZXh0IGNvbnRleHQsIFN0cmluZyBuYW1lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATnVsbGFibGUgU3RyaW5nIGRlZlBhY2thZ2UsIGJvb2xlYW4gbG9nRXJyb3JNZXNzYWdlKSB7CiAgICAgICAgcmV0dXJuIGdldFJlc291cmNlSWQoY29udGV4dCwgbmFtZSwgUkVTX1RZUEVfRFJBV0FCTEUsIGRlZlBhY2thZ2UsIGxvZ0Vycm9yTWVzc2FnZSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgcmVzb3VyY2UgaWRlbnRpZmllciBmb3IgdGhlIGdpdmVuIHtAbGluayAjUkVTX1RZUEVfSUR9IHJlc291cmNlIG5hbWUuCiAgICAgKgogICAgICogVGhpcyBpcyBhIHdyYXBwZXIgZm9yIHtAbGluayAjZ2V0UmVzb3VyY2VJZChDb250ZXh0LCBTdHJpbmcsIFN0cmluZywgU3RyaW5nLCBib29sZWFuKX0uCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBJbnRlZ2VyIGdldElkUmVzb3VyY2VJZChATm9uTnVsbCBDb250ZXh0IGNvbnRleHQsIFN0cmluZyBuYW1lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATnVsbGFibGUgU3RyaW5nIGRlZlBhY2thZ2UsIGJvb2xlYW4gbG9nRXJyb3JNZXNzYWdlKSB7CiAgICAgICAgcmV0dXJuIGdldFJlc291cmNlSWQoY29udGV4dCwgbmFtZSwgUkVTX1RZUEVfSUQsIGRlZlBhY2thZ2UsIGxvZ0Vycm9yTWVzc2FnZSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgcmVzb3VyY2UgaWRlbnRpZmllciBmb3IgdGhlIGdpdmVuIHtAbGluayAjUkVTX1RZUEVfTEFZT1VUfSByZXNvdXJjZSBuYW1lLgogICAgICoKICAgICAqIFRoaXMgaXMgYSB3cmFwcGVyIGZvciB7QGxpbmsgI2dldFJlc291cmNlSWQoQ29udGV4dCwgU3RyaW5nLCBTdHJpbmcsIFN0cmluZywgYm9vbGVhbil9LgogICAgICovCiAgICBATnVsbGFibGUKICAgIHB1YmxpYyBzdGF0aWMgSW50ZWdlciBnZXRMYXlvdXRSZXNvdXJjZUlkKEBOb25OdWxsIENvbnRleHQgY29udGV4dCwgU3RyaW5nIG5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATnVsbGFibGUgU3RyaW5nIGRlZlBhY2thZ2UsIGJvb2xlYW4gbG9nRXJyb3JNZXNzYWdlKSB7CiAgICAgICAgcmV0dXJuIGdldFJlc291cmNlSWQoY29udGV4dCwgbmFtZSwgUkVTX1RZUEVfTEFZT1VULCBkZWZQYWNrYWdlLCBsb2dFcnJvck1lc3NhZ2UpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IHJlc291cmNlIGlkZW50aWZpZXIgZm9yIHRoZSBnaXZlbiB7QGxpbmsgI1JFU19UWVBFX1NUUklOR30gcmVzb3VyY2UgbmFtZS4KICAgICAqCiAgICAgKiBUaGlzIGlzIGEgd3JhcHBlciBmb3Ige0BsaW5rICNnZXRSZXNvdXJjZUlkKENvbnRleHQsIFN0cmluZywgU3RyaW5nLCBTdHJpbmcsIGJvb2xlYW4pfS4KICAgICAqLwogICAgQE51bGxhYmxlCiAgICBwdWJsaWMgc3RhdGljIEludGVnZXIgZ2V0U3RyaW5nUmVzb3VyY2VJZChATm9uTnVsbCBDb250ZXh0IGNvbnRleHQsIFN0cmluZyBuYW1lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQE51bGxhYmxlIFN0cmluZyBkZWZQYWNrYWdlLCBib29sZWFuIGxvZ0Vycm9yTWVzc2FnZSkgewogICAgICAgIHJldHVybiBnZXRSZXNvdXJjZUlkKGNvbnRleHQsIG5hbWUsIFJFU19UWVBFX1NUUklORywgZGVmUGFja2FnZSwgbG9nRXJyb3JNZXNzYWdlKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCByZXNvdXJjZSBpZGVudGlmaWVyIGZvciB0aGUgZ2l2ZW4ge0BsaW5rICNSRVNfVFlQRV9TVFlMRX0gcmVzb3VyY2UgbmFtZS4KICAgICAqCiAgICAgKiBUaGlzIGlzIGEgd3JhcHBlciBmb3Ige0BsaW5rICNnZXRSZXNvdXJjZUlkKENvbnRleHQsIFN0cmluZywgU3RyaW5nLCBTdHJpbmcsIGJvb2xlYW4pfS4KICAgICAqLwogICAgQE51bGxhYmxlCiAgICBwdWJsaWMgc3RhdGljIEludGVnZXIgZ2V0U3R5bGVSZXNvdXJjZUlkKEBOb25OdWxsIENvbnRleHQgY29udGV4dCwgU3RyaW5nIG5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEBOdWxsYWJsZSBTdHJpbmcgZGVmUGFja2FnZSwgYm9vbGVhbiBsb2dFcnJvck1lc3NhZ2UpIHsKICAgICAgICByZXR1cm4gZ2V0UmVzb3VyY2VJZChjb250ZXh0LCBuYW1lLCBSRVNfVFlQRV9TVFlMRSwgZGVmUGFja2FnZSwgbG9nRXJyb3JNZXNzYWdlKTsKICAgIH0KCn0K
+package com.termux.shared.android.resource;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.data.DataUtils;
+import com.termux.shared.logger.Logger;
+
+public class ResourceUtils {
+
+    public static final String RES_TYPE_COLOR = "color";
+    public static final String RES_TYPE_DRAWABLE = "drawable";
+    public static final String RES_TYPE_ID = "id";
+    public static final String RES_TYPE_LAYOUT = "layout";
+    public static final String RES_TYPE_STRING = "string";
+    public static final String RES_TYPE_STYLE = "style";
+
+
+    private static final String LOG_TAG = "ResourceUtils";
+
+
+    /** Wrapper for {@link #getResourceId(Context, String, String, String, boolean)} without {@code defPackage}. */
+    @Nullable
+    public static Integer getResourceId(@NonNull Context context, String name,
+                                        @Nullable String defType,
+                                        boolean logErrorMessage) {
+        return getResourceId(context, name, defType, null, logErrorMessage);
+    }
+
+    /**
+     * Get resource identifier for the given resource name. A fully qualified resource name is of
+     * the form "package:type/entry".  The first two components (package and type) are optional if
+     * defType and defPackage, respectively, are specified here.
+     *
+     * @param context The {@link Context} for operations.
+     * @param name The name of the desired resource.
+     * @param defType Optional default resource type to find, if "type/" is not included in the name.
+     *                Can be null to require an explicit type.
+     * @param defPackage Optional default package to find, if "package:" is not included in the name.
+     *                   Can be null to require an explicit package.
+     * @param logErrorMessage If an error message should be logged if failed to find resource.
+     * @return Returns the resource identifier if found. Otherwise {@code null} if an exception was
+     * raised or resource was not found.
+     */
+    @Nullable
+    public static Integer getResourceId(@NonNull Context context, String name,
+                                        @Nullable String defType, @Nullable String defPackage,
+                                        boolean logErrorMessage) {
+        if (DataUtils.isNullOrEmpty(name)) return null;
+
+        Integer resourceId = null;
+        try {
+            resourceId = context.getResources().getIdentifier(name, defType, defPackage);
+            if (resourceId == 0) resourceId = null;
+        } catch (Exception e) {
+            // Ignore
+        }
+
+        if (resourceId == null && logErrorMessage) {
+            Logger.logError(LOG_TAG, "Resource id not found. name: \"" + name + "\", type: \"" + defType+ "\", package: \"" + defPackage + "\", component \"" + context.getClass().getName() + "\"");
+        }
+
+        return resourceId;
+    }
+
+
+
+    /**
+     * Get resource identifier for the given {@link #RES_TYPE_COLOR} resource name.
+     *
+     * This is a wrapper for {@link #getResourceId(Context, String, String, String, boolean)}.
+     */
+    @Nullable
+    public static Integer getColorResourceId(@NonNull Context context, String name,
+                                             @Nullable String defPackage, boolean logErrorMessage) {
+        return getResourceId(context, name, RES_TYPE_COLOR, defPackage, logErrorMessage);
+    }
+
+    /**
+     * Get resource identifier for the given {@link #RES_TYPE_DRAWABLE} resource name.
+     *
+     * This is a wrapper for {@link #getResourceId(Context, String, String, String, boolean)}.
+     */
+    @Nullable
+    public static Integer getDrawableResourceId(@NonNull Context context, String name,
+                                                @Nullable String defPackage, boolean logErrorMessage) {
+        return getResourceId(context, name, RES_TYPE_DRAWABLE, defPackage, logErrorMessage);
+    }
+
+    /**
+     * Get resource identifier for the given {@link #RES_TYPE_ID} resource name.
+     *
+     * This is a wrapper for {@link #getResourceId(Context, String, String, String, boolean)}.
+     */
+    @Nullable
+    public static Integer getIdResourceId(@NonNull Context context, String name,
+                                          @Nullable String defPackage, boolean logErrorMessage) {
+        return getResourceId(context, name, RES_TYPE_ID, defPackage, logErrorMessage);
+    }
+
+    /**
+     * Get resource identifier for the given {@link #RES_TYPE_LAYOUT} resource name.
+     *
+     * This is a wrapper for {@link #getResourceId(Context, String, String, String, boolean)}.
+     */
+    @Nullable
+    public static Integer getLayoutResourceId(@NonNull Context context, String name,
+                                              @Nullable String defPackage, boolean logErrorMessage) {
+        return getResourceId(context, name, RES_TYPE_LAYOUT, defPackage, logErrorMessage);
+    }
+
+    /**
+     * Get resource identifier for the given {@link #RES_TYPE_STRING} resource name.
+     *
+     * This is a wrapper for {@link #getResourceId(Context, String, String, String, boolean)}.
+     */
+    @Nullable
+    public static Integer getStringResourceId(@NonNull Context context, String name,
+                                              @Nullable String defPackage, boolean logErrorMessage) {
+        return getResourceId(context, name, RES_TYPE_STRING, defPackage, logErrorMessage);
+    }
+
+    /**
+     * Get resource identifier for the given {@link #RES_TYPE_STYLE} resource name.
+     *
+     * This is a wrapper for {@link #getResourceId(Context, String, String, String, boolean)}.
+     */
+    @Nullable
+    public static Integer getStyleResourceId(@NonNull Context context, String name,
+                                             @Nullable String defPackage, boolean logErrorMessage) {
+        return getResourceId(context, name, RES_TYPE_STYLE, defPackage, logErrorMessage);
+    }
+
+}

@@ -1,1 +1,161 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJlZmVyZW5jZXM7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5kYXRhLkRhdGFVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5hbmRyb2lkLlBhY2thZ2VVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNldHRpbmdzLnByZWZlcmVuY2VzLkFwcFNoYXJlZFByZWZlcmVuY2VzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2V0dGluZ3MucHJlZmVyZW5jZXMuU2hhcmVkUHJlZmVyZW5jZVV0aWxzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LlRlcm11eFV0aWxzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnNldHRpbmdzLnByZWZlcmVuY2VzLlRlcm11eFByZWZlcmVuY2VDb25zdGFudHMuVEVSTVVYX0ZMT0FUX0FQUDsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5UZXJtdXhDb25zdGFudHM7CgpwdWJsaWMgY2xhc3MgVGVybXV4RmxvYXRBcHBTaGFyZWRQcmVmZXJlbmNlcyBleHRlbmRzIEFwcFNoYXJlZFByZWZlcmVuY2VzIHsKCiAgICBwcml2YXRlIGludCBNSU5fRk9OVFNJWkU7CiAgICBwcml2YXRlIGludCBNQVhfRk9OVFNJWkU7CiAgICBwcml2YXRlIGludCBERUZBVUxUX0ZPTlRTSVpFOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIlRlcm11eEZsb2F0QXBwU2hhcmVkUHJlZmVyZW5jZXMiOwoKICAgIHByaXZhdGUgVGVybXV4RmxvYXRBcHBTaGFyZWRQcmVmZXJlbmNlcyhATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBzdXBlcihjb250ZXh0LAogICAgICAgICAgICBTaGFyZWRQcmVmZXJlbmNlVXRpbHMuZ2V0UHJpdmF0ZVNoYXJlZFByZWZlcmVuY2VzKGNvbnRleHQsCiAgICAgICAgICAgICAgICBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0ZMT0FUX0RFRkFVTFRfUFJFRkVSRU5DRVNfRklMRV9CQVNFTkFNRV9XSVRIT1VUX0VYVEVOU0lPTiksCiAgICAgICAgICAgIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRQcml2YXRlQW5kTXVsdGlQcm9jZXNzU2hhcmVkUHJlZmVyZW5jZXMoY29udGV4dCwKICAgICAgICAgICAgICAgIFRlcm11eENvbnN0YW50cy5URVJNVVhfRkxPQVRfREVGQVVMVF9QUkVGRVJFTkNFU19GSUxFX0JBU0VOQU1FX1dJVEhPVVRfRVhURU5TSU9OKSk7CgogICAgICAgIHNldEZvbnRWYXJpYWJsZXMoY29udGV4dCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQge0BsaW5rIFRlcm11eEZsb2F0QXBwU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gdG8gdXNlIHRvIGdldCB0aGUge0BsaW5rIENvbnRleHR9IG9mIHRoZQogICAgICogICAgICAgICAgICAgICAge0BsaW5rIFRlcm11eENvbnN0YW50cyNURVJNVVhfRkxPQVRfUEFDS0FHRV9OQU1FfS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFRlcm11eEZsb2F0QXBwU2hhcmVkUHJlZmVyZW5jZXN9LiBUaGlzIHdpbGwge0Bjb2RlIG51bGx9IGlmIGFuIGV4Y2VwdGlvbiBpcyByYWlzZWQuCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBUZXJtdXhGbG9hdEFwcFNoYXJlZFByZWZlcmVuY2VzIGJ1aWxkKEBOb25OdWxsIGZpbmFsIENvbnRleHQgY29udGV4dCkgewogICAgICAgIENvbnRleHQgdGVybXV4RmxvYXRQYWNrYWdlQ29udGV4dCA9IFBhY2thZ2VVdGlscy5nZXRDb250ZXh0Rm9yUGFja2FnZShjb250ZXh0LCBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0ZMT0FUX1BBQ0tBR0VfTkFNRSk7CiAgICAgICAgaWYgKHRlcm11eEZsb2F0UGFja2FnZUNvbnRleHQgPT0gbnVsbCkKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgZWxzZQogICAgICAgICAgICByZXR1cm4gbmV3IFRlcm11eEZsb2F0QXBwU2hhcmVkUHJlZmVyZW5jZXModGVybXV4RmxvYXRQYWNrYWdlQ29udGV4dCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQge0BsaW5rIFRlcm11eEZsb2F0QXBwU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gdG8gdXNlIHRvIGdldCB0aGUge0BsaW5rIENvbnRleHR9IG9mIHRoZQogICAgICogICAgICAgICAgICAgICAge0BsaW5rIFRlcm11eENvbnN0YW50cyNURVJNVVhfRkxPQVRfUEFDS0FHRV9OQU1FfS4KICAgICAqIEBwYXJhbSBleGl0QXBwT25FcnJvciBJZiB7QGNvZGUgdHJ1ZX0gYW5kIGZhaWxlZCB0byBnZXQgcGFja2FnZSBjb250ZXh0LCB0aGVuIGEgZGlhbG9nIHdpbGwKICAgICAqICAgICAgICAgICAgICAgICAgICAgICBiZSBzaG93biB3aGljaCB3aGVuIGRpc21pc3NlZCB3aWxsIGV4aXQgdGhlIGFwcC4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFRlcm11eEZsb2F0QXBwU2hhcmVkUHJlZmVyZW5jZXN9LiBUaGlzIHdpbGwge0Bjb2RlIG51bGx9IGlmIGFuIGV4Y2VwdGlvbiBpcyByYWlzZWQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgVGVybXV4RmxvYXRBcHBTaGFyZWRQcmVmZXJlbmNlcyBidWlsZChATm9uTnVsbCBmaW5hbCBDb250ZXh0IGNvbnRleHQsIGZpbmFsIGJvb2xlYW4gZXhpdEFwcE9uRXJyb3IpIHsKICAgICAgICBDb250ZXh0IHRlcm11eEZsb2F0UGFja2FnZUNvbnRleHQgPSBUZXJtdXhVdGlscy5nZXRDb250ZXh0Rm9yUGFja2FnZU9yRXhpdEFwcChjb250ZXh0LCBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0ZMT0FUX1BBQ0tBR0VfTkFNRSwgZXhpdEFwcE9uRXJyb3IpOwogICAgICAgIGlmICh0ZXJtdXhGbG9hdFBhY2thZ2VDb250ZXh0ID09IG51bGwpCiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIGVsc2UKICAgICAgICAgICAgcmV0dXJuIG5ldyBUZXJtdXhGbG9hdEFwcFNoYXJlZFByZWZlcmVuY2VzKHRlcm11eEZsb2F0UGFja2FnZUNvbnRleHQpOwogICAgfQoKCgogICAgcHVibGljIGludCBnZXRXaW5kb3dYKCkgewogICAgICAgIHJldHVybiBTaGFyZWRQcmVmZXJlbmNlVXRpbHMuZ2V0SW50KG1TaGFyZWRQcmVmZXJlbmNlcywgVEVSTVVYX0ZMT0FUX0FQUC5LRVlfV0lORE9XX1gsIDIwMCk7CgogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFdpbmRvd1goaW50IHZhbHVlKSB7CiAgICAgICAgU2hhcmVkUHJlZmVyZW5jZVV0aWxzLnNldEludChtU2hhcmVkUHJlZmVyZW5jZXMsIFRFUk1VWF9GTE9BVF9BUFAuS0VZX1dJTkRPV19YLCB2YWx1ZSwgZmFsc2UpOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0V2luZG93WSgpIHsKICAgICAgICByZXR1cm4gU2hhcmVkUHJlZmVyZW5jZVV0aWxzLmdldEludChtU2hhcmVkUHJlZmVyZW5jZXMsIFRFUk1VWF9GTE9BVF9BUFAuS0VZX1dJTkRPV19ZLCAyMDApOwoKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRXaW5kb3dZKGludCB2YWx1ZSkgewogICAgICAgIFNoYXJlZFByZWZlcmVuY2VVdGlscy5zZXRJbnQobVNoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfRkxPQVRfQVBQLktFWV9XSU5ET1dfWSwgdmFsdWUsIGZhbHNlKTsKICAgIH0KCgoKICAgIHB1YmxpYyBpbnQgZ2V0V2luZG93V2lkdGgoKSB7CiAgICAgICAgcmV0dXJuIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRJbnQobVNoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfRkxPQVRfQVBQLktFWV9XSU5ET1dfV0lEVEgsIDUwMCk7CgogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFdpbmRvd1dpZHRoKGludCB2YWx1ZSkgewogICAgICAgIFNoYXJlZFByZWZlcmVuY2VVdGlscy5zZXRJbnQobVNoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfRkxPQVRfQVBQLktFWV9XSU5ET1dfV0lEVEgsIHZhbHVlLCBmYWxzZSk7CiAgICB9CgogICAgcHVibGljIGludCBnZXRXaW5kb3dIZWlnaHQoKSB7CiAgICAgICAgcmV0dXJuIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRJbnQobVNoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfRkxPQVRfQVBQLktFWV9XSU5ET1dfSEVJR0hULCA1MDApOwoKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRXaW5kb3dIZWlnaHQoaW50IHZhbHVlKSB7CiAgICAgICAgU2hhcmVkUHJlZmVyZW5jZVV0aWxzLnNldEludChtU2hhcmVkUHJlZmVyZW5jZXMsIFRFUk1VWF9GTE9BVF9BUFAuS0VZX1dJTkRPV19IRUlHSFQsIHZhbHVlLCBmYWxzZSk7CiAgICB9CgoKCiAgICBwdWJsaWMgdm9pZCBzZXRGb250VmFyaWFibGVzKENvbnRleHQgY29udGV4dCkgewogICAgICAgIGludFtdIHNpemVzID0gVGVybXV4QXBwU2hhcmVkUHJlZmVyZW5jZXMuZ2V0RGVmYXVsdEZvbnRTaXplcyhjb250ZXh0KTsKCiAgICAgICAgREVGQVVMVF9GT05UU0laRSA9IHNpemVzWzBdOwogICAgICAgIE1JTl9GT05UU0laRSA9IHNpemVzWzFdOwogICAgICAgIE1BWF9GT05UU0laRSA9IHNpemVzWzJdOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0Rm9udFNpemUoKSB7CiAgICAgICAgaW50IGZvbnRTaXplID0gU2hhcmVkUHJlZmVyZW5jZVV0aWxzLmdldEludFN0b3JlZEFzU3RyaW5nKG1TaGFyZWRQcmVmZXJlbmNlcywgVEVSTVVYX0ZMT0FUX0FQUC5LRVlfRk9OVFNJWkUsIERFRkFVTFRfRk9OVFNJWkUpOwogICAgICAgIHJldHVybiBEYXRhVXRpbHMuY2xhbXAoZm9udFNpemUsIE1JTl9GT05UU0laRSwgTUFYX0ZPTlRTSVpFKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRGb250U2l6ZShpbnQgdmFsdWUpIHsKICAgICAgICBTaGFyZWRQcmVmZXJlbmNlVXRpbHMuc2V0SW50U3RvcmVkQXNTdHJpbmcobVNoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfRkxPQVRfQVBQLktFWV9GT05UU0laRSwgdmFsdWUsIGZhbHNlKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBjaGFuZ2VGb250U2l6ZShib29sZWFuIGluY3JlYXNlKSB7CiAgICAgICAgaW50IGZvbnRTaXplID0gZ2V0Rm9udFNpemUoKTsKCiAgICAgICAgZm9udFNpemUgKz0gKGluY3JlYXNlID8gMSA6IC0xKSAqIDI7CiAgICAgICAgZm9udFNpemUgPSBNYXRoLm1heChNSU5fRk9OVFNJWkUsIE1hdGgubWluKGZvbnRTaXplLCBNQVhfRk9OVFNJWkUpKTsKCiAgICAgICAgc2V0Rm9udFNpemUoZm9udFNpemUpOwogICAgfQoKCiAgICBwdWJsaWMgaW50IGdldExvZ0xldmVsKGJvb2xlYW4gcmVhZEZyb21GaWxlKSB7CiAgICAgICAgaWYgKHJlYWRGcm9tRmlsZSkKICAgICAgICAgICAgcmV0dXJuIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRJbnQobU11bHRpUHJvY2Vzc1NoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfRkxPQVRfQVBQLktFWV9MT0dfTEVWRUwsIExvZ2dlci5ERUZBVUxUX0xPR19MRVZFTCk7CiAgICAgICAgZWxzZQogICAgICAgICAgICByZXR1cm4gU2hhcmVkUHJlZmVyZW5jZVV0aWxzLmdldEludChtU2hhcmVkUHJlZmVyZW5jZXMsIFRFUk1VWF9GTE9BVF9BUFAuS0VZX0xPR19MRVZFTCwgTG9nZ2VyLkRFRkFVTFRfTE9HX0xFVkVMKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRMb2dMZXZlbChDb250ZXh0IGNvbnRleHQsIGludCBsb2dMZXZlbCwgYm9vbGVhbiBjb21taXRUb0ZpbGUpIHsKICAgICAgICBsb2dMZXZlbCA9IExvZ2dlci5zZXRMb2dMZXZlbChjb250ZXh0LCBsb2dMZXZlbCk7CiAgICAgICAgU2hhcmVkUHJlZmVyZW5jZVV0aWxzLnNldEludChtU2hhcmVkUHJlZmVyZW5jZXMsIFRFUk1VWF9GTE9BVF9BUFAuS0VZX0xPR19MRVZFTCwgbG9nTGV2ZWwsIGNvbW1pdFRvRmlsZSk7CiAgICB9CgoKICAgIHB1YmxpYyBib29sZWFuIGlzVGVybWluYWxWaWV3S2V5TG9nZ2luZ0VuYWJsZWQoYm9vbGVhbiByZWFkRnJvbUZpbGUpIHsKICAgICAgICBpZiAocmVhZEZyb21GaWxlKQogICAgICAgICAgICByZXR1cm4gU2hhcmVkUHJlZmVyZW5jZVV0aWxzLmdldEJvb2xlYW4obU11bHRpUHJvY2Vzc1NoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfRkxPQVRfQVBQLktFWV9URVJNSU5BTF9WSUVXX0tFWV9MT0dHSU5HX0VOQUJMRUQsIFRFUk1VWF9GTE9BVF9BUFAuREVGQVVMVF9WQUxVRV9URVJNSU5BTF9WSUVXX0tFWV9MT0dHSU5HX0VOQUJMRUQpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgcmV0dXJuIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRCb29sZWFuKG1TaGFyZWRQcmVmZXJlbmNlcywgVEVSTVVYX0ZMT0FUX0FQUC5LRVlfVEVSTUlOQUxfVklFV19LRVlfTE9HR0lOR19FTkFCTEVELCBURVJNVVhfRkxPQVRfQVBQLkRFRkFVTFRfVkFMVUVfVEVSTUlOQUxfVklFV19LRVlfTE9HR0lOR19FTkFCTEVEKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRUZXJtaW5hbFZpZXdLZXlMb2dnaW5nRW5hYmxlZChib29sZWFuIHZhbHVlLCBib29sZWFuIGNvbW1pdFRvRmlsZSkgewogICAgICAgIFNoYXJlZFByZWZlcmVuY2VVdGlscy5zZXRCb29sZWFuKG1TaGFyZWRQcmVmZXJlbmNlcywgVEVSTVVYX0ZMT0FUX0FQUC5LRVlfVEVSTUlOQUxfVklFV19LRVlfTE9HR0lOR19FTkFCTEVELCB2YWx1ZSwgY29tbWl0VG9GaWxlKTsKICAgIH0KCn0K
+package com.termux.shared.termux.settings.preferences;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.data.DataUtils;
+import com.termux.shared.logger.Logger;
+import com.termux.shared.android.PackageUtils;
+import com.termux.shared.settings.preferences.AppSharedPreferences;
+import com.termux.shared.settings.preferences.SharedPreferenceUtils;
+import com.termux.shared.termux.TermuxUtils;
+import com.termux.shared.termux.settings.preferences.TermuxPreferenceConstants.TERMUX_FLOAT_APP;
+import com.termux.shared.termux.TermuxConstants;
+
+public class TermuxFloatAppSharedPreferences extends AppSharedPreferences {
+
+    private int MIN_FONTSIZE;
+    private int MAX_FONTSIZE;
+    private int DEFAULT_FONTSIZE;
+
+    private static final String LOG_TAG = "TermuxFloatAppSharedPreferences";
+
+    private TermuxFloatAppSharedPreferences(@NonNull Context context) {
+        super(context,
+            SharedPreferenceUtils.getPrivateSharedPreferences(context,
+                TermuxConstants.TERMUX_FLOAT_DEFAULT_PREFERENCES_FILE_BASENAME_WITHOUT_EXTENSION),
+            SharedPreferenceUtils.getPrivateAndMultiProcessSharedPreferences(context,
+                TermuxConstants.TERMUX_FLOAT_DEFAULT_PREFERENCES_FILE_BASENAME_WITHOUT_EXTENSION));
+
+        setFontVariables(context);
+    }
+
+    /**
+     * Get {@link TermuxFloatAppSharedPreferences}.
+     *
+     * @param context The {@link Context} to use to get the {@link Context} of the
+     *                {@link TermuxConstants#TERMUX_FLOAT_PACKAGE_NAME}.
+     * @return Returns the {@link TermuxFloatAppSharedPreferences}. This will {@code null} if an exception is raised.
+     */
+    @Nullable
+    public static TermuxFloatAppSharedPreferences build(@NonNull final Context context) {
+        Context termuxFloatPackageContext = PackageUtils.getContextForPackage(context, TermuxConstants.TERMUX_FLOAT_PACKAGE_NAME);
+        if (termuxFloatPackageContext == null)
+            return null;
+        else
+            return new TermuxFloatAppSharedPreferences(termuxFloatPackageContext);
+    }
+
+    /**
+     * Get {@link TermuxFloatAppSharedPreferences}.
+     *
+     * @param context The {@link Context} to use to get the {@link Context} of the
+     *                {@link TermuxConstants#TERMUX_FLOAT_PACKAGE_NAME}.
+     * @param exitAppOnError If {@code true} and failed to get package context, then a dialog will
+     *                       be shown which when dismissed will exit the app.
+     * @return Returns the {@link TermuxFloatAppSharedPreferences}. This will {@code null} if an exception is raised.
+     */
+    public static TermuxFloatAppSharedPreferences build(@NonNull final Context context, final boolean exitAppOnError) {
+        Context termuxFloatPackageContext = TermuxUtils.getContextForPackageOrExitApp(context, TermuxConstants.TERMUX_FLOAT_PACKAGE_NAME, exitAppOnError);
+        if (termuxFloatPackageContext == null)
+            return null;
+        else
+            return new TermuxFloatAppSharedPreferences(termuxFloatPackageContext);
+    }
+
+
+
+    public int getWindowX() {
+        return SharedPreferenceUtils.getInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_WINDOW_X, 200);
+
+    }
+
+    public void setWindowX(int value) {
+        SharedPreferenceUtils.setInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_WINDOW_X, value, false);
+    }
+
+    public int getWindowY() {
+        return SharedPreferenceUtils.getInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_WINDOW_Y, 200);
+
+    }
+
+    public void setWindowY(int value) {
+        SharedPreferenceUtils.setInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_WINDOW_Y, value, false);
+    }
+
+
+
+    public int getWindowWidth() {
+        return SharedPreferenceUtils.getInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_WINDOW_WIDTH, 500);
+
+    }
+
+    public void setWindowWidth(int value) {
+        SharedPreferenceUtils.setInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_WINDOW_WIDTH, value, false);
+    }
+
+    public int getWindowHeight() {
+        return SharedPreferenceUtils.getInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_WINDOW_HEIGHT, 500);
+
+    }
+
+    public void setWindowHeight(int value) {
+        SharedPreferenceUtils.setInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_WINDOW_HEIGHT, value, false);
+    }
+
+
+
+    public void setFontVariables(Context context) {
+        int[] sizes = TermuxAppSharedPreferences.getDefaultFontSizes(context);
+
+        DEFAULT_FONTSIZE = sizes[0];
+        MIN_FONTSIZE = sizes[1];
+        MAX_FONTSIZE = sizes[2];
+    }
+
+    public int getFontSize() {
+        int fontSize = SharedPreferenceUtils.getIntStoredAsString(mSharedPreferences, TERMUX_FLOAT_APP.KEY_FONTSIZE, DEFAULT_FONTSIZE);
+        return DataUtils.clamp(fontSize, MIN_FONTSIZE, MAX_FONTSIZE);
+    }
+
+    public void setFontSize(int value) {
+        SharedPreferenceUtils.setIntStoredAsString(mSharedPreferences, TERMUX_FLOAT_APP.KEY_FONTSIZE, value, false);
+    }
+
+    public void changeFontSize(boolean increase) {
+        int fontSize = getFontSize();
+
+        fontSize += (increase ? 1 : -1) * 2;
+        fontSize = Math.max(MIN_FONTSIZE, Math.min(fontSize, MAX_FONTSIZE));
+
+        setFontSize(fontSize);
+    }
+
+
+    public int getLogLevel(boolean readFromFile) {
+        if (readFromFile)
+            return SharedPreferenceUtils.getInt(mMultiProcessSharedPreferences, TERMUX_FLOAT_APP.KEY_LOG_LEVEL, Logger.DEFAULT_LOG_LEVEL);
+        else
+            return SharedPreferenceUtils.getInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_LOG_LEVEL, Logger.DEFAULT_LOG_LEVEL);
+    }
+
+    public void setLogLevel(Context context, int logLevel, boolean commitToFile) {
+        logLevel = Logger.setLogLevel(context, logLevel);
+        SharedPreferenceUtils.setInt(mSharedPreferences, TERMUX_FLOAT_APP.KEY_LOG_LEVEL, logLevel, commitToFile);
+    }
+
+
+    public boolean isTerminalViewKeyLoggingEnabled(boolean readFromFile) {
+        if (readFromFile)
+            return SharedPreferenceUtils.getBoolean(mMultiProcessSharedPreferences, TERMUX_FLOAT_APP.KEY_TERMINAL_VIEW_KEY_LOGGING_ENABLED, TERMUX_FLOAT_APP.DEFAULT_VALUE_TERMINAL_VIEW_KEY_LOGGING_ENABLED);
+        else
+            return SharedPreferenceUtils.getBoolean(mSharedPreferences, TERMUX_FLOAT_APP.KEY_TERMINAL_VIEW_KEY_LOGGING_ENABLED, TERMUX_FLOAT_APP.DEFAULT_VALUE_TERMINAL_VIEW_KEY_LOGGING_ENABLED);
+    }
+
+    public void setTerminalViewKeyLoggingEnabled(boolean value, boolean commitToFile) {
+        SharedPreferenceUtils.setBoolean(mSharedPreferences, TERMUX_FLOAT_APP.KEY_TERMINAL_VIEW_KEY_LOGGING_ENABLED, value, commitToFile);
+    }
+
+}

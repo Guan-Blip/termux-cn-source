@@ -1,1 +1,169 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5hbmRyb2lkOwoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk5vbk51bGw7CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk51bGxhYmxlOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5yZWZsZWN0aW9uLlJlZmxlY3Rpb25VdGlsczsKCmltcG9ydCBqYXZhLmxhbmcucmVmbGVjdC5NZXRob2Q7CmltcG9ydCBqYXZhLnV0aWwuTWFwOwoKLyoqCiAqIFV0aWxzIGZvciBEZXZlbG9wZXIgT3B0aW9ucyAtPiBGZWF0dXJlIEZsYWdzLiBUaGUgcGFnZSB3b24ndCBzaG93IGluIHVzZXIvcHJvZHVjdGlvbiBidWlsZHMgYW5kCiAqIGlzIG9ubHkgc2hvd24gaW4gdXNlcmRlYnVnIGJ1aWxkcy4KICogaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL18vYW5kcm9pZC9wbGF0Zm9ybS9mcmFtZXdvcmtzL2Jhc2UvKy8wOWRjZGFkNWViYzE1OTg2MTkyMGYwOTBlMDdkYTYwZmFjNzFhYzBhOmNvcmUvamF2YS9hbmRyb2lkL3V0aWwvRmVhdHVyZUZsYWdVdGlscy5qYXZhCiAqIGh0dHBzOi8vY3MuYW5kcm9pZC5jb20vYW5kcm9pZC9wbGF0Zm9ybS9zdXBlcnByb2plY3QvKy9hbmRyb2lkLTEyLjAuMF9yMzE6cGFja2FnZXMvYXBwcy9TZXR0aW5ncy9zcmMvY29tL2FuZHJvaWQvc2V0dGluZ3MvZGV2ZWxvcG1lbnQvZmVhdHVyZWZsYWdzL0ZlYXR1cmVGbGFnc1ByZWZlcmVuY2VDb250cm9sbGVyLmphdmE7bD00MgogKgogKiBUaGUgZmVhdHVyZSBmbGFncyB2YWx1ZSBjYW4gYmUgbW9kaWZpZWQgaW4gdHdvIHdheXMuCiAqCiAqIDEuIHN5c3Byb3BzIHdpdGggYHNldHByb3BgIGNvbW1hbmQgd2l0aCByb290LiBXaWxsIGJlIHVuc2V0IGJ5IGRlZmF1bHQuCiAqICBTZXQgdmFsdWU6IGBzZXRwcm9wIHBlcnNpc3Quc3lzLmZmbGFnLm92ZXJyaWRlLnNldHRpbmdzX2VuYWJsZV9tb25pdG9yX3BoYW50b21fcHJvY3MgZmFsc2VgCiAqICBHZXQgdmFsdWU6IGBnZXRwcm9wIHBlcnNpc3Quc3lzLmZmbGFnLm92ZXJyaWRlLnNldHRpbmdzX2VuYWJsZV9tb25pdG9yX3BoYW50b21fcHJvY3NgCiAqICBVbnNldCB2YWx1ZTogYHNldHByb3AgcGVyc2lzdC5zeXMuZmZsYWcub3ZlcnJpZGUuc2V0dGluZ3NfZW5hYmxlX21vbml0b3JfcGhhbnRvbV9wcm9jcyAiImAKICogUnVubmluZyBgc2V0cHJvcGAgY29tbWFuZCByZXF1aXJlcyByb290IGFuZCBldmVuIGFkYiBgc2hlbGxgIHVzZXIgY2Fubm90IG1vZGlmeSB0aGUgdmFsdWVzCiAqIHNpbmNlIHNlbGludXggd2lsbCBub3QgYWxsb3cgaXQgYnkgZGVmYXVsdC4gU29tZSBwcm9wcyBsaWtlIGBzZXR0aW5nc19keW5hbWljX3N5c3RlbWAgY2FuIGJlCiAqIHNldCBzaW5jZSB0aGV5IGFyZSBleGVtcHRlZCBmb3IgYHNoZWxsYCBpbiBzZXBvbGljeS4KICoKICogaW5pdDogVW5hYmxlIHRvIHNldCBwcm9wZXJ0eSAncGVyc2lzdC5zeXMuZmZsYWcub3ZlcnJpZGUuc2V0dGluZ3NfZW5hYmxlX21vbml0b3JfcGhhbnRvbV9wcm9jcycgZnJvbSB1aWQ6MjAwMCBnaWQ6MjAwMCBwaWQ6OTU3NjogU0VMaW51eCBwZXJtaXNzaW9uIGNoZWNrIGZhaWxlZAogKiBbIDEwMzQuODc3MDY3XSB0eXBlPTExMDcgYXVkaXQoMTY0NDQzNjgwOS42Mzc6MzQpOiB1aWQ9MCBhdWlkPTQyOTQ5NjcyOTUgc2VzPTQyOTQ5NjcyOTUgc3Viaj11OnI6aW5pdDpzMCBtc2c9J2F2YzogZGVuaWVkIHsgc2V0IH0gZm9yIHByb3BlcnR5PXBlcnNpc3Quc3lzLmZmbGFnLm92ZXJyaWRlLnNldHRpbmdzX2VuYWJsZV9tb25pdG9yX3BoYW50b21fcHJvY3MgcGlkPTk1NzYgdWlkPTIwMDAgZ2lkPTIwMDAgc2NvbnRleHQ9dTpyOnNoZWxsOnMwIHRjb250ZXh0PXU6b2JqZWN0X3I6c3lzdGVtX3Byb3A6czAgdGNsYXNzPXByb3BlcnR5X3NlcnZpY2UgcGVybWlzc2l2ZT0wJwogKgogKiBodHRwczovL2NzLmFuZHJvaWQuY29tL2FuZHJvaWQvcGxhdGZvcm0vc3VwZXJwcm9qZWN0LysvYW5kcm9pZC0xMi4wLjBfcjQ6c3lzdGVtL3NlcG9saWN5L3ByaXZhdGUvcHJvcGVydHlfY29udGV4dHM7bD03MQogKiBodHRwczovL2NzLmFuZHJvaWQuY29tL2FuZHJvaWQvcGxhdGZvcm0vc3VwZXJwcm9qZWN0LysvYW5kcm9pZC0xMi4wLjBfcjQ6c3lzdGVtL3NlcG9saWN5L3ByaXZhdGUvc2hlbGwudGU7bD0xNDkKICoKICogMi4gc2V0dGluZ3MgZ2xvYmFsIGxpc3Qgd2l0aCBhZGIgb3Igcm9vdC4gV2lsbCBiZSB1bnNldCBieSBkZWZhdWx0LiBUaGlzIHRha2VzIHByZWNlZGVuY2Ugb3ZlcgogKiBzeXNwcm9wIHZhbHVlIHNpbmNlIGBGZWF0dXJlRmxhZ1V0aWxzLmlzRW5hYmxlZCgpYAogKiBjaGVja3MgaXRzIHZhbHVlIGZpcnN0LiBPdmVycmlkZSBwcmVjZWRlbmNlOiBTZXR0aW5ncy5HbG9iYWwgLT4gc3lzLmZmbGFnLm92ZXJyaWRlLiogLT4gc3RhdGljIGxpc3QuCiAqIFNldCB2YWx1ZTogYGFkYiBzaGVsbCBzZXR0aW5ncyBwdXQgZ2xvYmFsIHNldHRpbmdzX2VuYWJsZV9tb25pdG9yX3BoYW50b21fcHJvY3MgZmFsc2VgCiAqIEdldCB2YWx1ZTogYWRiIHNoZWxsIHNldHRpbmdzIGdldCBnbG9iYWwgc2V0dGluZ3NfZW5hYmxlX21vbml0b3JfcGhhbnRvbV9wcm9jc2AKICogVW5zZXQgdmFsdWU6IGBhZGIgc2hlbGwgc2V0dGluZ3MgZGVsZXRlIGdsb2JhbCBzZXR0aW5nc19lbmFibGVfbW9uaXRvcl9waGFudG9tX3Byb2NzYAogKgogKiBodHRwczovL2NzLmFuZHJvaWQuY29tL2FuZHJvaWQvXy9hbmRyb2lkL3BsYXRmb3JtL2ZyYW1ld29ya3MvYmFzZS8rL3JlZnMvdGFncy9hbmRyb2lkLTEyLjAuMF9yMzE6Y29yZS9qYXZhL2FuZHJvaWQvdXRpbC9GZWF0dXJlRmxhZ1V0aWxzLmphdmE7bD0xMTMKICoKICogVGhlIGZlYXR1cmUgZmxhZyB2YWx1ZXMgY2FuIGJlIG1vZGlmaWVkIGluIHVzZXIgYnVpbGRzIHdpdGggc2V0dGluZ3MgZ2xvYmFsIGxpc3QsIGJ1dCBzaW5jZSB0aGUKICogZGV2ZWxvcGVyIG9wdGlvbnMgZmVhdHVyZSBmbGFncyBwYWdlIGlzIG5vdCBzaG93biBhbmQgY29uc2lkZXJpbmcgdGhhdCBnZXRwcm9wIHZhbHVlcyBmb3IgZmVhdHVyZXMKICogd2lsbCBiZSB1bnNldCBieSBkZWZhdWx0IGFuZCBzZXR0aW5ncyBnbG9iYWwgbGlzdCB3aWxsIG5vdCBiZSBzZXQgZWl0aGVyIGFuZCB0aGVyZSBpcyBubyBzaGVsbCBBUEksCiAqIGl0IHdpbGwgcmVxdWlyZSBhbiBhbmRyb2lkIGFwcCBwcm9jZXNzIHRvIGNoZWNrIGlmIGZlYXR1cmUgaXMgc3VwcG9ydGVkIG9uIGEgZGV2aWNlIGFuZCB3aGF0IGl0cwogKiBkZWZhdWx0IHZhbHVlIGlzIHdpdGggcmVmbGVjdGlvbiBhZnRlciBieXBhc3NpbmcgaGlkZGVuIGFwaSByZXN0cmljdGlvbnMgc2luY2Uge0BsaW5rICNGRUFUVVJFX0ZMQUdTX0NMQVNTfQogKiBpcyBhbm5vdGF0ZWQgYXMgYEBoaWRlYC4KICovCnB1YmxpYyBjbGFzcyBGZWF0dXJlRmxhZ1V0aWxzIHsKCiAgICBwdWJsaWMgZW51bSBGZWF0dXJlRmxhZ1ZhbHVlIHsKCiAgICAgICAgLyoqIFVua25vd24gbGlrZSBkdWUgdG8gZXhjZXB0aW9uIHJhaXNlZCB3aGlsZSBnZXR0aW5nIHZhbHVlLiAqLwogICAgICAgIFVOS05PV04oIjx1bmtub3duPiIpLAoKICAgICAgICAvKiogRmxhZyBpcyB1bnN1cHBvcnRlZCBvbiBjdXJyZW50IGFuZHJvaWQgYnVpbGQuICovCiAgICAgICAgVU5TVVBQT1JURUQoIjx1bnN1cHBvcnRlZD4iKSwKCiAgICAgICAgLyoqIEZsYWcgaXMgZW5hYmxlZC4gKi8KICAgICAgICBUUlVFKCJ0cnVlIiksCgogICAgICAgIC8qKiBGbGFnIGlzIG5vdCBlbmFibGVkLiAqLwogICAgICAgIEZBTFNFKCJmYWxzZSIpOwoKICAgICAgICBwcml2YXRlIGZpbmFsIFN0cmluZyBuYW1lOwoKICAgICAgICBGZWF0dXJlRmxhZ1ZhbHVlKGZpbmFsIFN0cmluZyBuYW1lKSB7CiAgICAgICAgICAgIHRoaXMubmFtZSA9IG5hbWU7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgU3RyaW5nIGdldE5hbWUoKSB7CiAgICAgICAgICAgIHJldHVybiBuYW1lOwogICAgICAgIH0KCiAgICB9CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRkVBVFVSRV9GTEFHU19DTEFTUyA9ICJhbmRyb2lkLnV0aWwuRmVhdHVyZUZsYWdVdGlscyI7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIExPR19UQUcgPSAiRmVhdHVyZUZsYWdVdGlscyI7CgogICAgLyoqCiAgICAgKiBHZXQgYWxsIGZlYXR1cmUgZmxhZ3MgaW4gdGhlaXIgcmF3IGZvcm0uCiAgICAgKi8KICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bmNoZWNrZWQiKQogICAgcHVibGljIHN0YXRpYyBNYXA8U3RyaW5nLCBTdHJpbmc+IGdldEFsbEZlYXR1cmVGbGFncygpIHsKICAgICAgICBSZWZsZWN0aW9uVXRpbHMuYnlwYXNzSGlkZGVuQVBJUmVmbGVjdGlvblJlc3RyaWN0aW9ucygpOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEBTdXBwcmVzc0xpbnQoIlByaXZhdGVBcGkiKSBDbGFzczw/PiBjbGF6eiA9IENsYXNzLmZvck5hbWUoRkVBVFVSRV9GTEFHU19DTEFTUyk7CiAgICAgICAgICAgIE1ldGhvZCBnZXRBbGxGZWF0dXJlRmxhZ3NNZXRob2QgPSBSZWZsZWN0aW9uVXRpbHMuZ2V0RGVjbGFyZWRNZXRob2QoY2xhenosICJnZXRBbGxGZWF0dXJlRmxhZ3MiKTsKICAgICAgICAgICAgaWYgKGdldEFsbEZlYXR1cmVGbGFnc01ldGhvZCA9PSBudWxsKSByZXR1cm4gbnVsbDsKICAgICAgICAgICAgcmV0dXJuIChNYXA8U3RyaW5nLCBTdHJpbmc+KSBSZWZsZWN0aW9uVXRpbHMuaW52b2tlTWV0aG9kKGdldEFsbEZlYXR1cmVGbGFnc01ldGhvZCwgbnVsbCkudmFsdWU7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgLy8gQ2xhc3NDYXN0RXhjZXB0aW9uIG1heSBiZSB0aHJvd24KICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRmFpbGVkIHRvIGdldCBhbGwgZmVhdHVyZSBmbGFncyIsIGUpOwogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBDaGVjayBpZiBhIGZlYXR1cmUgZmxhZyBleGlzdHMuCiAgICAgKgogICAgICogQHJldHVybiBSZXR1cm5zIHtAY29kZSB0cnVlfSBpZiBmbGFnIGV4aXN0cywgb3RoZXJ3aXNlIHtAY29kZSBmYWxzZX0uIFRoaXMgd2lsbCBiZQogICAgICoge0Bjb2RlIG51bGx9IGlmIGFuIGV4Y2VwdGlvbiBpcyByYWlzZWQuCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBCb29sZWFuIGZlYXR1cmVGbGFnRXhpc3RzKEBOb25OdWxsIFN0cmluZyBmZWF0dXJlKSB7CiAgICAgICAgTWFwPFN0cmluZywgU3RyaW5nPiBmZWF0dXJlRmxhZ3MgPSBnZXRBbGxGZWF0dXJlRmxhZ3MoKTsKICAgICAgICBpZiAoZmVhdHVyZUZsYWdzID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgIHJldHVybiBmZWF0dXJlRmxhZ3MuY29udGFpbnNLZXkoZmVhdHVyZSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQge0BsaW5rIEZlYXR1cmVGbGFnVmFsdWV9IGZvciBhIGZlYXR1cmUuCiAgICAgKgogICAgICogQHBhcmFtIGNvbnRleHQgVGhlIHtAbGluayBDb250ZXh0fSBmb3Igb3BlcmF0aW9ucy4KICAgICAqIEBwYXJhbSBmZWF0dXJlIFRoZSB7QGxpbmsgU3RyaW5nfSBuYW1lIGZvciBmZWF0dXJlLgogICAgICogQHJldHVybiBSZXR1cm5zIHtAbGluayBGZWF0dXJlRmxhZ1ZhbHVlfS4KICAgICAqLwogICAgQE5vbk51bGwKICAgIHB1YmxpYyBzdGF0aWMgRmVhdHVyZUZsYWdWYWx1ZSBnZXRGZWF0dXJlRmxhZ1ZhbHVlU3RyaW5nKEBOb25OdWxsIENvbnRleHQgY29udGV4dCwgQE5vbk51bGwgU3RyaW5nIGZlYXR1cmUpIHsKICAgICAgICBCb29sZWFuIGZlYXR1cmVGbGFnRXhpc3RzID0gZmVhdHVyZUZsYWdFeGlzdHMoZmVhdHVyZSk7CiAgICAgICAgaWYgKGZlYXR1cmVGbGFnRXhpc3RzID09IG51bGwpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKExPR19UQUcsICJGYWlsZWQgdG8gZ2V0IGZlYXR1cmUgZmxhZ3MgXCIiICsgZmVhdHVyZSArICJcIiB2YWx1ZSIpOwogICAgICAgICAgICByZXR1cm4gRmVhdHVyZUZsYWdWYWx1ZS5VTktOT1dOOwogICAgICAgIH0gZWxzZSBpZiAoIWZlYXR1cmVGbGFnRXhpc3RzKSB7CiAgICAgICAgICAgIHJldHVybiBGZWF0dXJlRmxhZ1ZhbHVlLlVOU1VQUE9SVEVEOwogICAgICAgIH0KCiAgICAgICAgQm9vbGVhbiBmZWF0dXJlRmxhZ1ZhbHVlID0gaXNGZWF0dXJlRW5hYmxlZChjb250ZXh0LCBmZWF0dXJlKTsKICAgICAgICBpZiAoZmVhdHVyZUZsYWdWYWx1ZSA9PSBudWxsKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dFcnJvcihMT0dfVEFHLCAiRmFpbGVkIHRvIGdldCBmZWF0dXJlIGZsYWdzIFwiIiArIGZlYXR1cmUgKyAiXCIgdmFsdWUiKTsKICAgICAgICAgICAgcmV0dXJuIEZlYXR1cmVGbGFnVmFsdWUuVU5LTk9XTjsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXR1cm4gZmVhdHVyZUZsYWdWYWx1ZSA/IEZlYXR1cmVGbGFnVmFsdWUuVFJVRSA6IEZlYXR1cmVGbGFnVmFsdWUuRkFMU0U7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogQ2hlY2sgaWYgYSBmZWF0dXJlIGZsYWcgZXhpc3RzLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gZm9yIG9wZXJhdGlvbnMuCiAgICAgKiBAcGFyYW0gZmVhdHVyZSBUaGUge0BsaW5rIFN0cmluZ30gbmFtZSBmb3IgZmVhdHVyZS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB7QGNvZGUgdHJ1ZX0gaWYgZmxhZyBleGlzdHMsIG90aGVyd2lzZSB7QGNvZGUgZmFsc2V9LiBUaGlzIHdpbGwgYmUKICAgICAqIHtAY29kZSBudWxsfSBpZiBhbiBleGNlcHRpb24gaXMgcmFpc2VkLgogICAgICovCiAgICBATnVsbGFibGUKICAgIHB1YmxpYyBzdGF0aWMgQm9vbGVhbiBpc0ZlYXR1cmVFbmFibGVkKEBOb25OdWxsIENvbnRleHQgY29udGV4dCwgQE5vbk51bGwgU3RyaW5nIGZlYXR1cmUpIHsKICAgICAgICBSZWZsZWN0aW9uVXRpbHMuYnlwYXNzSGlkZGVuQVBJUmVmbGVjdGlvblJlc3RyaWN0aW9ucygpOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEBTdXBwcmVzc0xpbnQoIlByaXZhdGVBcGkiKSBDbGFzczw/PiBjbGF6eiA9IENsYXNzLmZvck5hbWUoRkVBVFVSRV9GTEFHU19DTEFTUyk7CiAgICAgICAgICAgIE1ldGhvZCBpc0ZlYXR1cmVFbmFibGVkTWV0aG9kID0gUmVmbGVjdGlvblV0aWxzLmdldERlY2xhcmVkTWV0aG9kKGNsYXp6LCAiaXNFbmFibGVkIiwgQ29udGV4dC5jbGFzcywgU3RyaW5nLmNsYXNzKTsKICAgICAgICAgICAgaWYgKGlzRmVhdHVyZUVuYWJsZWRNZXRob2QgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKExPR19UQUcsICJGYWlsZWQgdG8gY2hlY2sgaWYgZmVhdHVyZSBmbGFnIFwiIiArIGZlYXR1cmUgKyAiXCIgaXMgZW5hYmxlZCIpOwogICAgICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHJldHVybiAoYm9vbGVhbikgUmVmbGVjdGlvblV0aWxzLmludm9rZU1ldGhvZChpc0ZlYXR1cmVFbmFibGVkTWV0aG9kLCBudWxsLCBjb250ZXh0LCBmZWF0dXJlKS52YWx1ZTsKICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gZSkgewogICAgICAgICAgICAvLyBDbGFzc0Nhc3RFeGNlcHRpb24gbWF5IGJlIHRocm93bgogICAgICAgICAgICBMb2dnZXIubG9nU3RhY2tUcmFjZVdpdGhNZXNzYWdlKExPR19UQUcsICJGYWlsZWQgdG8gY2hlY2sgaWYgZmVhdHVyZSBmbGFnIFwiIiArIGZlYXR1cmUgKyAiXCIgaXMgZW5hYmxlZCIsIGUpOwogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICB9Cgp9Cg==
+package com.termux.shared.android;
+
+import android.annotation.SuppressLint;
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.logger.Logger;
+import com.termux.shared.reflection.ReflectionUtils;
+
+import java.lang.reflect.Method;
+import java.util.Map;
+
+/**
+ * Utils for Developer Options -> Feature Flags. The page won't show in user/production builds and
+ * is only shown in userdebug builds.
+ * https://cs.android.com/android/_/android/platform/frameworks/base/+/09dcdad5ebc159861920f090e07da60fac71ac0a:core/java/android/util/FeatureFlagUtils.java
+ * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r31:packages/apps/Settings/src/com/android/settings/development/featureflags/FeatureFlagsPreferenceController.java;l=42
+ *
+ * The feature flags value can be modified in two ways.
+ *
+ * 1. sysprops with `setprop` command with root. Will be unset by default.
+ *  Set value: `setprop persist.sys.fflag.override.settings_enable_monitor_phantom_procs false`
+ *  Get value: `getprop persist.sys.fflag.override.settings_enable_monitor_phantom_procs`
+ *  Unset value: `setprop persist.sys.fflag.override.settings_enable_monitor_phantom_procs ""`
+ * Running `setprop` command requires root and even adb `shell` user cannot modify the values
+ * since selinux will not allow it by default. Some props like `settings_dynamic_system` can be
+ * set since they are exempted for `shell` in sepolicy.
+ *
+ * init: Unable to set property 'persist.sys.fflag.override.settings_enable_monitor_phantom_procs' from uid:2000 gid:2000 pid:9576: SELinux permission check failed
+ * [ 1034.877067] type=1107 audit(1644436809.637:34): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=persist.sys.fflag.override.settings_enable_monitor_phantom_procs pid=9576 uid=2000 gid=2000 scontext=u:r:shell:s0 tcontext=u:object_r:system_prop:s0 tclass=property_service permissive=0'
+ *
+ * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:system/sepolicy/private/property_contexts;l=71
+ * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:system/sepolicy/private/shell.te;l=149
+ *
+ * 2. settings global list with adb or root. Will be unset by default. This takes precedence over
+ * sysprop value since `FeatureFlagUtils.isEnabled()`
+ * checks its value first. Override precedence: Settings.Global -> sys.fflag.override.* -> static list.
+ * Set value: `adb shell settings put global settings_enable_monitor_phantom_procs false`
+ * Get value: adb shell settings get global settings_enable_monitor_phantom_procs`
+ * Unset value: `adb shell settings delete global settings_enable_monitor_phantom_procs`
+ *
+ * https://cs.android.com/android/_/android/platform/frameworks/base/+/refs/tags/android-12.0.0_r31:core/java/android/util/FeatureFlagUtils.java;l=113
+ *
+ * The feature flag values can be modified in user builds with settings global list, but since the
+ * developer options feature flags page is not shown and considering that getprop values for features
+ * will be unset by default and settings global list will not be set either and there is no shell API,
+ * it will require an android app process to check if feature is supported on a device and what its
+ * default value is with reflection after bypassing hidden api restrictions since {@link #FEATURE_FLAGS_CLASS}
+ * is annotated as `@hide`.
+ */
+public class FeatureFlagUtils {
+
+    public enum FeatureFlagValue {
+
+        /** Unknown like due to exception raised while getting value. */
+        UNKNOWN("<unknown>"),
+
+        /** Flag is unsupported on current android build. */
+        UNSUPPORTED("<unsupported>"),
+
+        /** Flag is enabled. */
+        TRUE("true"),
+
+        /** Flag is not enabled. */
+        FALSE("false");
+
+        private final String name;
+
+        FeatureFlagValue(final String name) {
+            this.name = name;
+        }
+
+        public String getName() {
+            return name;
+        }
+
+    }
+
+    public static final String FEATURE_FLAGS_CLASS = "android.util.FeatureFlagUtils";
+
+    private static final String LOG_TAG = "FeatureFlagUtils";
+
+    /**
+     * Get all feature flags in their raw form.
+     */
+    @SuppressWarnings("unchecked")
+    public static Map<String, String> getAllFeatureFlags() {
+        ReflectionUtils.bypassHiddenAPIReflectionRestrictions();
+        try {
+            @SuppressLint("PrivateApi") Class<?> clazz = Class.forName(FEATURE_FLAGS_CLASS);
+            Method getAllFeatureFlagsMethod = ReflectionUtils.getDeclaredMethod(clazz, "getAllFeatureFlags");
+            if (getAllFeatureFlagsMethod == null) return null;
+            return (Map<String, String>) ReflectionUtils.invokeMethod(getAllFeatureFlagsMethod, null).value;
+        } catch (Exception e) {
+            // ClassCastException may be thrown
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to get all feature flags", e);
+            return null;
+        }
+    }
+
+    /**
+     * Check if a feature flag exists.
+     *
+     * @return Returns {@code true} if flag exists, otherwise {@code false}. This will be
+     * {@code null} if an exception is raised.
+     */
+    @Nullable
+    public static Boolean featureFlagExists(@NonNull String feature) {
+        Map<String, String> featureFlags = getAllFeatureFlags();
+        if (featureFlags == null) return null;
+        return featureFlags.containsKey(feature);
+    }
+
+    /**
+     * Get {@link FeatureFlagValue} for a feature.
+     *
+     * @param context The {@link Context} for operations.
+     * @param feature The {@link String} name for feature.
+     * @return Returns {@link FeatureFlagValue}.
+     */
+    @NonNull
+    public static FeatureFlagValue getFeatureFlagValueString(@NonNull Context context, @NonNull String feature) {
+        Boolean featureFlagExists = featureFlagExists(feature);
+        if (featureFlagExists == null) {
+            Logger.logError(LOG_TAG, "Failed to get feature flags \"" + feature + "\" value");
+            return FeatureFlagValue.UNKNOWN;
+        } else if (!featureFlagExists) {
+            return FeatureFlagValue.UNSUPPORTED;
+        }
+
+        Boolean featureFlagValue = isFeatureEnabled(context, feature);
+        if (featureFlagValue == null) {
+            Logger.logError(LOG_TAG, "Failed to get feature flags \"" + feature + "\" value");
+            return FeatureFlagValue.UNKNOWN;
+        } else {
+            return featureFlagValue ? FeatureFlagValue.TRUE : FeatureFlagValue.FALSE;
+        }
+    }
+
+    /**
+     * Check if a feature flag exists.
+     *
+     * @param context The {@link Context} for operations.
+     * @param feature The {@link String} name for feature.
+     * @return Returns {@code true} if flag exists, otherwise {@code false}. This will be
+     * {@code null} if an exception is raised.
+     */
+    @Nullable
+    public static Boolean isFeatureEnabled(@NonNull Context context, @NonNull String feature) {
+        ReflectionUtils.bypassHiddenAPIReflectionRestrictions();
+        try {
+            @SuppressLint("PrivateApi") Class<?> clazz = Class.forName(FEATURE_FLAGS_CLASS);
+            Method isFeatureEnabledMethod = ReflectionUtils.getDeclaredMethod(clazz, "isEnabled", Context.class, String.class);
+            if (isFeatureEnabledMethod == null) {
+                Logger.logError(LOG_TAG, "Failed to check if feature flag \"" + feature + "\" is enabled");
+                return null;
+            }
+
+            return (boolean) ReflectionUtils.invokeMethod(isFeatureEnabledMethod, null, context, feature).value;
+        } catch (Exception e) {
+            // ClassCastException may be thrown
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to check if feature flag \"" + feature + "\" is enabled", e);
+            return null;
+        }
+    }
+
+}

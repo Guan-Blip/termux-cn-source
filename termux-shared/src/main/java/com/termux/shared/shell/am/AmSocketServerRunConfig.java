@@ -1,1 +1,108 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5hbTsKCmltcG9ydCBhbmRyb2lkLk1hbmlmZXN0OwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubWFya2Rvd24uTWFya2Rvd25VdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLm5ldC5zb2NrZXQubG9jYWwuSUxvY2FsU29ja2V0TWFuYWdlcjsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLm5ldC5zb2NrZXQubG9jYWwuTG9jYWxTb2NrZXRSdW5Db25maWc7CgppbXBvcnQgamF2YS5pby5TZXJpYWxpemFibGU7CgovKioKICogUnVuIGNvbmZpZyBmb3Ige0BsaW5rIEFtU29ja2V0U2VydmVyfS4KICovCnB1YmxpYyBjbGFzcyBBbVNvY2tldFNlcnZlclJ1bkNvbmZpZyBleHRlbmRzIExvY2FsU29ja2V0UnVuQ29uZmlnIGltcGxlbWVudHMgU2VyaWFsaXphYmxlIHsKCiAgICAvKioKICAgICAqIENoZWNrIGlmIHtAbGluayBNYW5pZmVzdC5wZXJtaXNzaW9uI1NZU1RFTV9BTEVSVF9XSU5ET1d9IGhhcyBiZWVuIGdyYW50ZWQgaWYgcnVubmluZyBvbiBBbmRyb2lkIGA+PSAxMGAKICAgICAqIGlmIHN0YXJ0aW5nIGFjdGl2aXRpZXMuIFdpbGwgYWxzbyBjaGVjayB3aGVuIHN0YXJ0aW5nIHNlcnZpY2VzIGluIGNhc2Ugc3RhcnRpbmcgZm9yZWdyb3VuZAogICAgICogc2VydmljZSBpcyBub3QgYWxsb3dlZC4KICAgICAqCiAgICAgKiBodHRwczovL2RldmVsb3Blci5hbmRyb2lkLmNvbS9ndWlkZS9jb21wb25lbnRzL2FjdGl2aXRpZXMvYmFja2dyb3VuZC1zdGFydHMKICAgICAqLwogICAgcHJpdmF0ZSBCb29sZWFuIG1DaGVja0Rpc3BsYXlPdmVyQXBwc1Blcm1pc3Npb247CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGJvb2xlYW4gREVGQVVMVF9DSEVDS19ESVNQTEFZX09WRVJfQVBQU19QRVJNSVNTSU9OID0gdHJ1ZTsKCiAgICAvKioKICAgICAqIENyZWF0ZSBhbiBuZXcgaW5zdGFuY2Ugb2Yge0BsaW5rIEFtU29ja2V0U2VydmVyUnVuQ29uZmlnfS4KICAgICAqCiAgICAgKiBAcGFyYW0gdGl0bGUgVGhlIHtAbGluayAjbVRpdGxlfSB2YWx1ZS4KICAgICAqIEBwYXJhbSBwYXRoIFRoZSB7QGxpbmsgI21QYXRofSB2YWx1ZS4KICAgICAqIEBwYXJhbSBsb2NhbFNvY2tldE1hbmFnZXJDbGllbnQgVGhlIHtAbGluayAjbUxvY2FsU29ja2V0TWFuYWdlckNsaWVudH0gdmFsdWUuCiAgICAgKi8KICAgIHB1YmxpYyBBbVNvY2tldFNlcnZlclJ1bkNvbmZpZyhATm9uTnVsbCBTdHJpbmcgdGl0bGUsIEBOb25OdWxsIFN0cmluZyBwYXRoLCBATm9uTnVsbCBJTG9jYWxTb2NrZXRNYW5hZ2VyIGxvY2FsU29ja2V0TWFuYWdlckNsaWVudCkgewogICAgICAgIHN1cGVyKHRpdGxlLCBwYXRoLCBsb2NhbFNvY2tldE1hbmFnZXJDbGllbnQpOwogICAgfQoKCiAgICAvKiogR2V0IHtAbGluayAjbUNoZWNrRGlzcGxheU92ZXJBcHBzUGVybWlzc2lvbn0gaWYgc2V0LCBvdGhlcndpc2Uge0BsaW5rICNERUZBVUxUX0NIRUNLX0RJU1BMQVlfT1ZFUl9BUFBTX1BFUk1JU1NJT059LiAqLwogICAgcHVibGljIGJvb2xlYW4gc2hvdWxkQ2hlY2tEaXNwbGF5T3ZlckFwcHNQZXJtaXNzaW9uKCkgewogICAgICAgIHJldHVybiBtQ2hlY2tEaXNwbGF5T3ZlckFwcHNQZXJtaXNzaW9uICE9IG51bGwgPyBtQ2hlY2tEaXNwbGF5T3ZlckFwcHNQZXJtaXNzaW9uIDogREVGQVVMVF9DSEVDS19ESVNQTEFZX09WRVJfQVBQU19QRVJNSVNTSU9OOwogICAgfQoKICAgIC8qKiBTZXQge0BsaW5rICNtQ2hlY2tEaXNwbGF5T3ZlckFwcHNQZXJtaXNzaW9ufS4gKi8KICAgIHB1YmxpYyB2b2lkIHNldENoZWNrRGlzcGxheU92ZXJBcHBzUGVybWlzc2lvbihCb29sZWFuIGNoZWNrRGlzcGxheU92ZXJBcHBzUGVybWlzc2lvbikgewogICAgICAgIG1DaGVja0Rpc3BsYXlPdmVyQXBwc1Blcm1pc3Npb24gPSBjaGVja0Rpc3BsYXlPdmVyQXBwc1Blcm1pc3Npb247CiAgICB9CgoKCiAgICAvKioKICAgICAqIEdldCBhIGxvZyB7QGxpbmsgU3RyaW5nfSBmb3Ige0BsaW5rIEFtU29ja2V0U2VydmVyUnVuQ29uZmlnfS4KICAgICAqCiAgICAgKiBAcGFyYW0gY29uZmlnIFRoZSB7QGxpbmsgQW1Tb2NrZXRTZXJ2ZXJSdW5Db25maWd9IHRvIGdldCBpbmZvIG9mLgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSBsb2cge0BsaW5rIFN0cmluZ30uCiAgICAgKi8KICAgIEBOb25OdWxsCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRSdW5Db25maWdMb2dTdHJpbmcoZmluYWwgQW1Tb2NrZXRTZXJ2ZXJSdW5Db25maWcgY29uZmlnKSB7CiAgICAgICAgaWYgKGNvbmZpZyA9PSBudWxsKSByZXR1cm4gIm51bGwiOwogICAgICAgIHJldHVybiBjb25maWcuZ2V0TG9nU3RyaW5nKCk7CiAgICB9CgogICAgLyoqIEdldCBhIGxvZyB7QGxpbmsgU3RyaW5nfSBmb3IgdGhlIHtAbGluayBBbVNvY2tldFNlcnZlclJ1bkNvbmZpZ30uICovCiAgICBATm9uTnVsbAogICAgcHVibGljIFN0cmluZyBnZXRMb2dTdHJpbmcoKSB7CiAgICAgICAgU3RyaW5nQnVpbGRlciBsb2dTdHJpbmcgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoc3VwZXIuZ2V0TG9nU3RyaW5nKCkpLmFwcGVuZCgiXG5cblxuIik7CgogICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoIkFtIENvbW1hbmQ6Iik7CiAgICAgICAgbG9nU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTG9nZ2VyLmdldFNpbmdsZUxpbmVMb2dTdHJpbmdFbnRyeSgiQ2hlY2tEaXNwbGF5T3ZlckFwcHNQZXJtaXNzaW9uIiwgc2hvdWxkQ2hlY2tEaXNwbGF5T3ZlckFwcHNQZXJtaXNzaW9uKCksICItIikpOwoKICAgICAgICByZXR1cm4gbG9nU3RyaW5nLnRvU3RyaW5nKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgYSBtYXJrZG93biB7QGxpbmsgU3RyaW5nfSBmb3Ige0BsaW5rIEFtU29ja2V0U2VydmVyUnVuQ29uZmlnfS4KICAgICAqCiAgICAgKiBAcGFyYW0gY29uZmlnIFRoZSB7QGxpbmsgQW1Tb2NrZXRTZXJ2ZXJSdW5Db25maWd9IHRvIGdldCBpbmZvIG9mLgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSBtYXJrZG93biB7QGxpbmsgU3RyaW5nfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0UnVuQ29uZmlnTWFya2Rvd25TdHJpbmcoZmluYWwgQW1Tb2NrZXRTZXJ2ZXJSdW5Db25maWcgY29uZmlnKSB7CiAgICAgICAgaWYgKGNvbmZpZyA9PSBudWxsKSByZXR1cm4gIm51bGwiOwogICAgICAgIHJldHVybiBjb25maWcuZ2V0TWFya2Rvd25TdHJpbmcoKTsKICAgIH0KCiAgICAvKiogR2V0IGEgbWFya2Rvd24ge0BsaW5rIFN0cmluZ30gZm9yIHRoZSB7QGxpbmsgQW1Tb2NrZXRTZXJ2ZXJSdW5Db25maWd9LiAqLwogICAgQE5vbk51bGwKICAgIHB1YmxpYyBTdHJpbmcgZ2V0TWFya2Rvd25TdHJpbmcoKSB7CiAgICAgICAgU3RyaW5nQnVpbGRlciBtYXJrZG93blN0cmluZyA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKHN1cGVyLmdldE1hcmtkb3duU3RyaW5nKCkpLmFwcGVuZCgiXG5cblxuIik7CgogICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZCgiIyMgIikuYXBwZW5kKCJBbSBDb21tYW5kIik7CiAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChNYXJrZG93blV0aWxzLmdldFNpbmdsZUxpbmVNYXJrZG93blN0cmluZ0VudHJ5KCJDaGVja0Rpc3BsYXlPdmVyQXBwc1Blcm1pc3Npb24iLCBzaG91bGRDaGVja0Rpc3BsYXlPdmVyQXBwc1Blcm1pc3Npb24oKSwgIi0iKSk7CgogICAgICAgIHJldHVybiBtYXJrZG93blN0cmluZy50b1N0cmluZygpOwogICAgfQoKCgogICAgQE5vbk51bGwKICAgIEBPdmVycmlkZQogICAgcHVibGljIFN0cmluZyB0b1N0cmluZygpIHsKICAgICAgICByZXR1cm4gZ2V0TG9nU3RyaW5nKCk7CiAgICB9Cgp9Cg==
+package com.termux.shared.shell.am;
+
+import android.Manifest;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.logger.Logger;
+import com.termux.shared.markdown.MarkdownUtils;
+import com.termux.shared.net.socket.local.ILocalSocketManager;
+import com.termux.shared.net.socket.local.LocalSocketRunConfig;
+
+import java.io.Serializable;
+
+/**
+ * Run config for {@link AmSocketServer}.
+ */
+public class AmSocketServerRunConfig extends LocalSocketRunConfig implements Serializable {
+
+    /**
+     * Check if {@link Manifest.permission#SYSTEM_ALERT_WINDOW} has been granted if running on Android `>= 10`
+     * if starting activities. Will also check when starting services in case starting foreground
+     * service is not allowed.
+     *
+     * https://developer.android.com/guide/components/activities/background-starts
+     */
+    private Boolean mCheckDisplayOverAppsPermission;
+    public static final boolean DEFAULT_CHECK_DISPLAY_OVER_APPS_PERMISSION = true;
+
+    /**
+     * Create an new instance of {@link AmSocketServerRunConfig}.
+     *
+     * @param title The {@link #mTitle} value.
+     * @param path The {@link #mPath} value.
+     * @param localSocketManagerClient The {@link #mLocalSocketManagerClient} value.
+     */
+    public AmSocketServerRunConfig(@NonNull String title, @NonNull String path, @NonNull ILocalSocketManager localSocketManagerClient) {
+        super(title, path, localSocketManagerClient);
+    }
+
+
+    /** Get {@link #mCheckDisplayOverAppsPermission} if set, otherwise {@link #DEFAULT_CHECK_DISPLAY_OVER_APPS_PERMISSION}. */
+    public boolean shouldCheckDisplayOverAppsPermission() {
+        return mCheckDisplayOverAppsPermission != null ? mCheckDisplayOverAppsPermission : DEFAULT_CHECK_DISPLAY_OVER_APPS_PERMISSION;
+    }
+
+    /** Set {@link #mCheckDisplayOverAppsPermission}. */
+    public void setCheckDisplayOverAppsPermission(Boolean checkDisplayOverAppsPermission) {
+        mCheckDisplayOverAppsPermission = checkDisplayOverAppsPermission;
+    }
+
+
+
+    /**
+     * Get a log {@link String} for {@link AmSocketServerRunConfig}.
+     *
+     * @param config The {@link AmSocketServerRunConfig} to get info of.
+     * @return Returns the log {@link String}.
+     */
+    @NonNull
+    public static String getRunConfigLogString(final AmSocketServerRunConfig config) {
+        if (config == null) return "null";
+        return config.getLogString();
+    }
+
+    /** Get a log {@link String} for the {@link AmSocketServerRunConfig}. */
+    @NonNull
+    public String getLogString() {
+        StringBuilder logString = new StringBuilder();
+        logString.append(super.getLogString()).append("\n\n\n");
+
+        logString.append("Am Command:");
+        logString.append("\n").append(Logger.getSingleLineLogStringEntry("CheckDisplayOverAppsPermission", shouldCheckDisplayOverAppsPermission(), "-"));
+
+        return logString.toString();
+    }
+
+    /**
+     * Get a markdown {@link String} for {@link AmSocketServerRunConfig}.
+     *
+     * @param config The {@link AmSocketServerRunConfig} to get info of.
+     * @return Returns the markdown {@link String}.
+     */
+    public static String getRunConfigMarkdownString(final AmSocketServerRunConfig config) {
+        if (config == null) return "null";
+        return config.getMarkdownString();
+    }
+
+    /** Get a markdown {@link String} for the {@link AmSocketServerRunConfig}. */
+    @NonNull
+    public String getMarkdownString() {
+        StringBuilder markdownString = new StringBuilder();
+        markdownString.append(super.getMarkdownString()).append("\n\n\n");
+
+        markdownString.append("## ").append("Am Command");
+        markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("CheckDisplayOverAppsPermission", shouldCheckDisplayOverAppsPermission(), "-"));
+
+        return markdownString.toString();
+    }
+
+
+
+    @NonNull
+    @Override
+    public String toString() {
+        return getLogString();
+    }
+
+}

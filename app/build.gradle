@@ -1,1 +1,245 @@
-cGx1Z2lucyB7CiAgICBpZCAiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iCn0KCmV4dCB7CiAgICAvLyBUaGUgcGFja2FnZVZhcmlhbnQgZGVmaW5lcyB0aGUgYm9vdHN0cmFwIHZhcmlhbnQgdGhhdCB3aWxsIGJlIGluY2x1ZGVkIGluIHRoZSBhcHAgQVBLLgogICAgLy8gVGhpcyBtdXN0IGJlIHN1cHBvcnRlZCBieSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguVGVybXV4Qm9vdHN0cmFwLlBhY2thZ2VWYXJpYW50IG9yIGFwcCB3aWxsCiAgICAvLyBjcmFzaCBhdCBzdGFydHVwLgogICAgLy8gQm9vdHN0cmFwIG9mIGEgZGlmZmVyZW50IHZhcmlhbnQgbXVzdCBub3QgYmUgbWFudWFsbHkgaW5zdGFsbGVkIGJ5IHRoZSB1c2VyIGFmdGVyIGFwcCBpbnN0YWxsYXRpb24KICAgIC8vIGJ5IHJlcGxhY2luZyAkUFJFRklYIHNpbmNlIGFwcCBjb2RlIGlzIGRlcGVuZGFudCBvbiB0aGUgdmFyaWFudCB1c2VkIHRvIGJ1aWxkIHRoZSBBUEsuCiAgICAvLyBDdXJyZW50bHkgc3VwcG9ydGVkIHZhbHVlcyBhcmU6IFsgImFwdC1hbmRyb2lkLTciICJhcHQtYW5kcm9pZC01IiBdCiAgICBwYWNrYWdlVmFyaWFudCA9IFN5c3RlbS5nZXRlbnYoIlRFUk1VWF9QQUNLQUdFX1ZBUklBTlQiKSA/OiAiYXB0LWFuZHJvaWQtNyIgLy8gRGVmYXVsdDogImFwdC1hbmRyb2lkLTciCn0KCmFuZHJvaWQgewogICAgbmFtZXNwYWNlICJjb20udGVybXV4IgoKICAgIGNvbXBpbGVTZGtWZXJzaW9uIHByb2plY3QucHJvcGVydGllcy5jb21waWxlU2RrVmVyc2lvbi50b0ludGVnZXIoKQogICAgbmRrVmVyc2lvbiA9IFN5c3RlbS5nZXRlbnYoIkpJVFBBQ0tfTkRLX1ZFUlNJT04iKSA/OiBwcm9qZWN0LnByb3BlcnRpZXMubmRrVmVyc2lvbgogICAgZGVmIGFwcFZlcnNpb25OYW1lID0gU3lzdGVtLmdldGVudigiVEVSTVVYX0FQUF9WRVJTSU9OX05BTUUiKSA/OiAiIgogICAgZGVmIGFwa1ZlcnNpb25UYWcgPSBTeXN0ZW0uZ2V0ZW52KCJURVJNVVhfQVBLX1ZFUlNJT05fVEFHIikgPzogIiIKICAgIGRlZiBzcGxpdEFQS3NGb3JEZWJ1Z0J1aWxkcyA9IFN5c3RlbS5nZXRlbnYoIlRFUk1VWF9TUExJVF9BUEtTX0ZPUl9ERUJVR19CVUlMRFMiKSA/OiAiMSIKICAgIGRlZiBzcGxpdEFQS3NGb3JSZWxlYXNlQnVpbGRzID0gU3lzdGVtLmdldGVudigiVEVSTVVYX1NQTElUX0FQS1NfRk9SX1JFTEVBU0VfQlVJTERTIikgPzogIjAiIC8vIEYtRHJvaWQgZG9lcyBub3Qgc3VwcG9ydCBzcGxpdCBBUEtzICMxOTA0CgogICAgZGVwZW5kZW5jaWVzIHsKICAgICAgICBpbXBsZW1lbnRhdGlvbiAiYW5kcm9pZHguYW5ub3RhdGlvbjphbm5vdGF0aW9uOjEuOS4wIgogICAgICAgIGltcGxlbWVudGF0aW9uICJhbmRyb2lkeC5jb3JlOmNvcmU6MS4xMy4xIgogICAgICAgIGltcGxlbWVudGF0aW9uICJhbmRyb2lkeC5kcmF3ZXJsYXlvdXQ6ZHJhd2VybGF5b3V0OjEuMi4wIgogICAgICAgIGltcGxlbWVudGF0aW9uICJhbmRyb2lkeC5wcmVmZXJlbmNlOnByZWZlcmVuY2U6MS4yLjEiCiAgICAgICAgaW1wbGVtZW50YXRpb24gImFuZHJvaWR4LnZpZXdwYWdlcjp2aWV3cGFnZXI6MS4wLjAiCiAgICAgICAgaW1wbGVtZW50YXRpb24gImNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbDptYXRlcmlhbDoxLjEyLjAiCiAgICAgICAgaW1wbGVtZW50YXRpb24gImNvbS5nb29nbGUuZ3VhdmE6Z3VhdmE6MjQuMS1qcmUiCiAgICAgICAgaW1wbGVtZW50YXRpb24gImlvLm5vdGllcy5tYXJrd29uOmNvcmU6JG1hcmt3b25WZXJzaW9uIgogICAgICAgIGltcGxlbWVudGF0aW9uICJpby5ub3RpZXMubWFya3dvbjpleHQtc3RyaWtldGhyb3VnaDokbWFya3dvblZlcnNpb24iCiAgICAgICAgaW1wbGVtZW50YXRpb24gImlvLm5vdGllcy5tYXJrd29uOmxpbmtpZnk6JG1hcmt3b25WZXJzaW9uIgogICAgICAgIGltcGxlbWVudGF0aW9uICJpby5ub3RpZXMubWFya3dvbjpyZWN5Y2xlcjokbWFya3dvblZlcnNpb24iCiAgICAgICAgaW1wbGVtZW50YXRpb24gJ2NvbS5nb29nbGUuZ3VhdmE6bGlzdGVuYWJsZWZ1dHVyZTo5OTk5LjAtZW1wdHktdG8tYXZvaWQtY29uZmxpY3Qtd2l0aC1ndWF2YScKCiAgICAgICAgaW1wbGVtZW50YXRpb24gcHJvamVjdCgiOnRlcm1pbmFsLXZpZXciKQogICAgICAgIGltcGxlbWVudGF0aW9uIHByb2plY3QoIjp0ZXJtdXgtc2hhcmVkIikKICAgIH0KCiAgICBkZWZhdWx0Q29uZmlnIHsKICAgICAgICAvLyDkuI7lrpjmlrkgVGVybXV4IChjb20udGVybXV4KSDlhbHlrZjvvJrni6znq4sgYXBwbGljYXRpb25JZCDkuI7ni6znq4vnrb7lkI0KICAgICAgICBhcHBsaWNhdGlvbklkICJjb20udmlvbGV0IgogICAgICAgIG1pblNka1ZlcnNpb24gcHJvamVjdC5wcm9wZXJ0aWVzLm1pblNka1ZlcnNpb24udG9JbnRlZ2VyKCkKICAgICAgICB0YXJnZXRTZGtWZXJzaW9uIHByb2plY3QucHJvcGVydGllcy50YXJnZXRTZGtWZXJzaW9uLnRvSW50ZWdlcigpCiAgICAgICAgdmVyc2lvbkNvZGUgMTE4CiAgICAgICAgdmVyc2lvbk5hbWUgIjAuMTE4LjAiCgogICAgICAgIGlmIChhcHBWZXJzaW9uTmFtZSkgdmVyc2lvbk5hbWUgPSBhcHBWZXJzaW9uTmFtZQogICAgICAgIHZhbGlkYXRlVmVyc2lvbk5hbWUodmVyc2lvbk5hbWUpCgogICAgICAgIGJ1aWxkQ29uZmlnRmllbGQgIlN0cmluZyIsICJURVJNVVhfUEFDS0FHRV9WQVJJQU5UIiwgIlwiIiArIHByb2plY3QuZXh0LnBhY2thZ2VWYXJpYW50ICsgIlwiIiAvLyBVc2VkIGJ5IFRlcm11eEFwcGxpY2F0aW9uIGNsYXNzCgogICAgICAgIG1hbmlmZXN0UGxhY2Vob2xkZXJzLlRFUk1VWF9QQUNLQUdFX05BTUUgPSAiY29tLnZpb2xldCIKICAgICAgICBtYW5pZmVzdFBsYWNlaG9sZGVycy5URVJNVVhfQVBQX05BTUUgPSAiVGVybXV4IgogICAgICAgIG1hbmlmZXN0UGxhY2Vob2xkZXJzLlRFUk1VWF9BUElfQVBQX05BTUUgPSAiVGVybXV4OkFQSSIKICAgICAgICBtYW5pZmVzdFBsYWNlaG9sZGVycy5URVJNVVhfQk9PVF9BUFBfTkFNRSA9ICJUZXJtdXg6Qm9vdCIKICAgICAgICBtYW5pZmVzdFBsYWNlaG9sZGVycy5URVJNVVhfRkxPQVRfQVBQX05BTUUgPSAiVGVybXV4OkZsb2F0IgogICAgICAgIG1hbmlmZXN0UGxhY2Vob2xkZXJzLlRFUk1VWF9TVFlMSU5HX0FQUF9OQU1FID0gIlRlcm11eDpTdHlsaW5nIgogICAgICAgIG1hbmlmZXN0UGxhY2Vob2xkZXJzLlRFUk1VWF9UQVNLRVJfQVBQX05BTUUgPSAiVGVybXV4OlRhc2tlciIKICAgICAgICBtYW5pZmVzdFBsYWNlaG9sZGVycy5URVJNVVhfV0lER0VUX0FQUF9OQU1FID0gIlRlcm11eDpXaWRnZXQiCgogICAgICAgIGV4dGVybmFsTmF0aXZlQnVpbGQgewogICAgICAgICAgICBuZGtCdWlsZCB7CiAgICAgICAgICAgICAgICBjRmxhZ3MgIi1zdGQ9YzExIiwgIi1XYWxsIiwgIi1XZXh0cmEiLCAiLVdlcnJvciIsICItT3MiLCAiLWZuby1zdGFjay1wcm90ZWN0b3IiLCAiLVdsLC0tZ2Mtc2VjdGlvbnMiCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHNwbGl0cyB7CiAgICAgICAgICAgIGFiaSB7CiAgICAgICAgICAgICAgICBlbmFibGUgKChncmFkbGUuc3RhcnRQYXJhbWV0ZXIudGFza05hbWVzLmFueSB7IGl0LmNvbnRhaW5zKCJEZWJ1ZyIpIH0gJiYgc3BsaXRBUEtzRm9yRGVidWdCdWlsZHMgPT0gIjEiKSB8fAogICAgICAgICAgICAgICAgICAgIChncmFkbGUuc3RhcnRQYXJhbWV0ZXIudGFza05hbWVzLmFueSB7IGl0LmNvbnRhaW5zKCJSZWxlYXNlIikgfSAmJiBzcGxpdEFQS3NGb3JSZWxlYXNlQnVpbGRzID09ICIxIikpCiAgICAgICAgICAgICAgICByZXNldCAoKQogICAgICAgICAgICAgICAgaW5jbHVkZSAneDg2JywgJ3g4Nl82NCcsICdhcm1lYWJpLXY3YScsICdhcm02NC12OGEnCiAgICAgICAgICAgICAgICB1bml2ZXJzYWxBcGsgdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHNpZ25pbmdDb25maWdzIHsKICAgICAgICBkZWJ1ZyB7CiAgICAgICAgICAgIHN0b3JlRmlsZSBmaWxlKCd0ZXN0a2V5X3VudHJ1c3RlZC5qa3MnKQogICAgICAgICAgICBrZXlBbGlhcyAnYWxpYXMnCiAgICAgICAgICAgIHN0b3JlUGFzc3dvcmQgJ3hyajQ1eVdHTGJzTzdXMHYnCiAgICAgICAgICAgIGtleVBhc3N3b3JkICd4cmo0NXlXR0xic083VzB2JwogICAgICAgIH0KICAgIH0KCiAgICBidWlsZFR5cGVzIHsKICAgICAgICByZWxlYXNlIHsKICAgICAgICAgICAgbWluaWZ5RW5hYmxlZCBmYWxzZQogICAgICAgICAgICBzaHJpbmtSZXNvdXJjZXMgZmFsc2UgLy8gUmVwcm9kdWNpYmxlIGJ1aWxkcwogICAgICAgICAgICBwcm9ndWFyZEZpbGVzIGdldERlZmF1bHRQcm9ndWFyZEZpbGUoJ3Byb2d1YXJkLWFuZHJvaWQudHh0JyksICdwcm9ndWFyZC1ydWxlcy5wcm8nCiAgICAgICAgfQoKICAgICAgICBkZWJ1ZyB7CiAgICAgICAgICAgIHNpZ25pbmdDb25maWcgc2lnbmluZ0NvbmZpZ3MuZGVidWcKICAgICAgICB9CiAgICB9CgogICAgY29tcGlsZU9wdGlvbnMgewogICAgICAgIC8vIEZsYWcgdG8gZW5hYmxlIHN1cHBvcnQgZm9yIHRoZSBuZXcgbGFuZ3VhZ2UgQVBJcwogICAgICAgIGNvcmVMaWJyYXJ5RGVzdWdhcmluZ0VuYWJsZWQgdHJ1ZQoKICAgICAgICBzb3VyY2VDb21wYXRpYmlsaXR5IEphdmFWZXJzaW9uLlZFUlNJT05fMV84CiAgICAgICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSBKYXZhVmVyc2lvbi5WRVJTSU9OXzFfOAogICAgfQoKICAgIGV4dGVybmFsTmF0aXZlQnVpbGQgewogICAgICAgIG5ka0J1aWxkIHsKICAgICAgICAgICAgcGF0aCAic3JjL21haW4vY3BwL0FuZHJvaWQubWsiCiAgICAgICAgfQogICAgfQoKICAgIGxpbnQgewogICAgICAgIGRpc2FibGUgJ1Byb3RlY3RlZFBlcm1pc3Npb25zJwogICAgfQoKICAgIHRlc3RPcHRpb25zIHsKICAgICAgICB1bml0VGVzdHMgewogICAgICAgICAgICBpbmNsdWRlQW5kcm9pZFJlc291cmNlcyA9IHRydWUKICAgICAgICB9CiAgICB9CgogICAgcGFja2FnaW5nT3B0aW9ucyB7CiAgICAgICAgam5pTGlicyB7CiAgICAgICAgICAgIHVzZUxlZ2FjeVBhY2thZ2luZyB0cnVlCiAgICAgICAgfQogICAgfQoKICAgIGFwcGxpY2F0aW9uVmFyaWFudHMuYWxsIHsgdmFyaWFudCAtPgogICAgICAgIHZhcmlhbnQub3V0cHV0cy5hbGwgeyBvdXRwdXQgLT4KICAgICAgICAgICAgaWYgKHZhcmlhbnQuYnVpbGRUeXBlLm5hbWUgPT0gImRlYnVnIikgewogICAgICAgICAgICAgICAgZGVmIGFiaSA9IG91dHB1dC5nZXRGaWx0ZXIoY29tLmFuZHJvaWQuYnVpbGQuT3V0cHV0RmlsZS5BQkkpCiAgICAgICAgICAgICAgICBvdXRwdXRGaWxlTmFtZSA9IG5ldyBGaWxlKCJ0ZXJtdXgtYXBwXyIgKyAoYXBrVmVyc2lvblRhZyA/IGFwa1ZlcnNpb25UYWcgOiBwcm9qZWN0LmV4dC5wYWNrYWdlVmFyaWFudCArICItIiArICJkZWJ1ZyIpICsgIl8iICsgKGFiaSA/IGFiaSA6ICJ1bml2ZXJzYWwiKSArICIuYXBrIikKICAgICAgICAgICAgfSBlbHNlIGlmICh2YXJpYW50LmJ1aWxkVHlwZS5uYW1lID09ICJyZWxlYXNlIikgewogICAgICAgICAgICAgICAgZGVmIGFiaSA9IG91dHB1dC5nZXRGaWx0ZXIoY29tLmFuZHJvaWQuYnVpbGQuT3V0cHV0RmlsZS5BQkkpCiAgICAgICAgICAgICAgICBvdXRwdXRGaWxlTmFtZSA9IG5ldyBGaWxlKCJ0ZXJtdXgtYXBwXyIgKyAoYXBrVmVyc2lvblRhZyA/IGFwa1ZlcnNpb25UYWcgOiBwcm9qZWN0LmV4dC5wYWNrYWdlVmFyaWFudCArICItIiArICJyZWxlYXNlIikgKyAiXyIgKyAoYWJpID8gYWJpIDogInVuaXZlcnNhbCIpICsgIi5hcGsiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGJ1aWxkRmVhdHVyZXMgewogICAgICAgIGJ1aWxkQ29uZmlnIHRydWUKICAgIH0KfQoKZGVwZW5kZW5jaWVzIHsKICAgIHRlc3RJbXBsZW1lbnRhdGlvbiAianVuaXQ6anVuaXQ6NC4xMy4yIgogICAgdGVzdEltcGxlbWVudGF0aW9uICJvcmcucm9ib2xlY3RyaWM6cm9ib2xlY3RyaWM6NC4xMCIKICAgIGNvcmVMaWJyYXJ5RGVzdWdhcmluZyAiY29tLmFuZHJvaWQudG9vbHM6ZGVzdWdhcl9qZGtfbGliczoxLjEuNSIKfQoKdGFzayB2ZXJzaW9uTmFtZSB7CiAgICBkb0xhc3QgewogICAgICAgIHByaW50IGFuZHJvaWQuZGVmYXVsdENvbmZpZy52ZXJzaW9uTmFtZQogICAgfQp9CgpkZWYgdmFsaWRhdGVWZXJzaW9uTmFtZShTdHJpbmcgdmVyc2lvbk5hbWUpIHsKICAgIC8vIGh0dHBzOi8vc2VtdmVyLm9yZy9zcGVjL3YyLjAuMC5odG1sI2lzLXRoZXJlLWEtc3VnZ2VzdGVkLXJlZ3VsYXItZXhwcmVzc2lvbi1yZWdleC10by1jaGVjay1hLXNlbXZlci1zdHJpbmcKICAgIC8vIF4oMHxbMS05XVxkKilcLigwfFsxLTldXGQqKVwuKDB8WzEtOV1cZCopKD86LSgoPzowfFsxLTldXGQqfFxkKlthLXpBLVotXVswLTlhLXpBLVotXSopKD86XC4oPzowfFsxLTldXGQqfFxkKlthLXpBLVotXVswLTlhLXpBLVotXSopKSopKT8oPzpcKyhbMC05YS16QS1aLV0rKD86XC5bMC05YS16QS1aLV0rKSopKT8kCiAgICBpZiAoIWphdmEudXRpbC5yZWdleC5QYXR0ZXJuLm1hdGNoZXMoIl4oMHxbMS05XVxcZCopXFwuKDB8WzEtOV1cXGQqKVxcLigwfFsxLTldXFxkKikoPzotKCg/OjB8WzEtOV1cXGQqfFxcZCpbYS16QS1aLV1bMC05YS16QS1aLV0qKSg/OlxcLig/OjB8WzEtOV1cXGQqfFxcZCpbYS16QS1aLV1bMC05YS16QS1aLV0qKSkqKSk/KD86XFwrKFswLTlhLXpBLVotXSsoPzpcXC5bMC05YS16QS1aLV0rKSopKT9cJCIsIHZlcnNpb25OYW1lKSkKICAgICAgICB0aHJvdyBuZXcgR3JhZGxlRXhjZXB0aW9uKCJUaGUgdmVyc2lvbk5hbWUgJyIgICsgdmVyc2lvbk5hbWUgKyAiJyBpcyBub3QgYSB2YWxpZCB2ZXJzaW9uIGFzIHBlciBzZW1hbnRpYyB2ZXJzaW9uICcyLjAuMCcgc3BlYyBpbiB0aGUgZm9ybWF0ICdtYWpvci5taW5vci5wYXRjaCgtcHJlcmVsZWFzZSkoK2J1aWxkbWV0YWRhdGEpJy4gaHR0cHM6Ly9zZW12ZXIub3JnL3NwZWMvdjIuMC4wLmh0bWwuIikKfQoKZGVmIGRvd25sb2FkQm9vdHN0cmFwKFN0cmluZyBhcmNoLCBTdHJpbmcgZXhwZWN0ZWRDaGVja3N1bSwgU3RyaW5nIHZlcnNpb24pIHsKICAgIGRlZiBkaWdlc3QgPSBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKQoKICAgIGRlZiBsb2NhbFVybCA9ICJzcmMvbWFpbi9jcHAvYm9vdHN0cmFwLSIgKyBhcmNoICsgIi56aXAiCiAgICBkZWYgZmlsZSA9IG5ldyBGaWxlKHByb2plY3REaXIsIGxvY2FsVXJsKQogICAgaWYgKGZpbGUuZXhpc3RzKCkpIHsKICAgICAgICBkZWYgYnVmZmVyID0gbmV3IGJ5dGVbODE5Ml0KICAgICAgICBkZWYgaW5wdXQgPSBuZXcgRmlsZUlucHV0U3RyZWFtKGZpbGUpCiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgZGVmIHJlYWRCeXRlcyA9IGlucHV0LnJlYWQoYnVmZmVyKQogICAgICAgICAgICBpZiAocmVhZEJ5dGVzIDwgMCkgYnJlYWsKICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShidWZmZXIsIDAsIHJlYWRCeXRlcykKICAgICAgICB9CiAgICAgICAgZGVmIGNoZWNrc3VtID0gbmV3IEJpZ0ludGVnZXIoMSwgZGlnZXN0LmRpZ2VzdCgpKS50b1N0cmluZygxNikKICAgICAgICB3aGlsZSAoY2hlY2tzdW0ubGVuZ3RoKCkgPCA2NCkgeyBjaGVja3N1bSA9ICIwIiArIGNoZWNrc3VtIH0KICAgICAgICBpZiAoY2hlY2tzdW0gPT0gZXhwZWN0ZWRDaGVja3N1bSkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBsb2dnZXIucXVpZXQoIkRlbGV0aW5nIG9sZCBsb2NhbCBmaWxlIHdpdGggd3JvbmcgaGFzaDogIiArIGxvY2FsVXJsICsgIjogZXhwZWN0ZWQ6ICIgKyBleHBlY3RlZENoZWNrc3VtICsgIiwgYWN0dWFsOiAiICsgY2hlY2tzdW0pCiAgICAgICAgICAgIGZpbGUuZGVsZXRlKCkKICAgICAgICB9CiAgICB9CgogICAgZGVmIHJlbW90ZVVybCA9ICJodHRwczovL2dpdGh1Yi5jb20vdGVybXV4L3Rlcm11eC1wYWNrYWdlcy9yZWxlYXNlcy9kb3dubG9hZC9ib290c3RyYXAtIiArIHZlcnNpb24gKyAiL2Jvb3RzdHJhcC0iICsgYXJjaCArICIuemlwIgogICAgbG9nZ2VyLnF1aWV0KCJEb3dubG9hZGluZyAiICsgcmVtb3RlVXJsICsgIiAuLi4iKQoKICAgIGZpbGUucGFyZW50RmlsZS5ta2RpcnMoKQogICAgZGVmIG91dCA9IG5ldyBCdWZmZXJlZE91dHB1dFN0cmVhbShuZXcgRmlsZU91dHB1dFN0cmVhbShmaWxlKSkKCiAgICBkZWYgY29ubmVjdGlvbiA9IG5ldyBVUkwocmVtb3RlVXJsKS5vcGVuQ29ubmVjdGlvbigpCiAgICBjb25uZWN0aW9uLnNldEluc3RhbmNlRm9sbG93UmVkaXJlY3RzKHRydWUpCiAgICBkZWYgZGlnZXN0U3RyZWFtID0gbmV3IGphdmEuc2VjdXJpdHkuRGlnZXN0SW5wdXRTdHJlYW0oY29ubmVjdGlvbi5pbnB1dFN0cmVhbSwgZGlnZXN0KQogICAgb3V0IDw8IGRpZ2VzdFN0cmVhbQogICAgb3V0LmNsb3NlKCkKCiAgICBkZWYgY2hlY2tzdW0gPSBuZXcgQmlnSW50ZWdlcigxLCBkaWdlc3QuZGlnZXN0KCkpLnRvU3RyaW5nKDE2KQogICAgd2hpbGUgKGNoZWNrc3VtLmxlbmd0aCgpIDwgNjQpIHsgY2hlY2tzdW0gPSAiMCIgKyBjaGVja3N1bSB9CiAgICBpZiAoY2hlY2tzdW0gIT0gZXhwZWN0ZWRDaGVja3N1bSkgewogICAgICAgIGZpbGUuZGVsZXRlKCkKICAgICAgICB0aHJvdyBuZXcgR3JhZGxlRXhjZXB0aW9uKCJXcm9uZyBjaGVja3N1bSBmb3IgIiArIHJlbW90ZVVybCArICI6IGV4cGVjdGVkOiAiICsgZXhwZWN0ZWRDaGVja3N1bSArICIsIGFjdHVhbDogIiArIGNoZWNrc3VtKQogICAgfQp9CgpjbGVhbiB7CiAgICBkb0xhc3QgewogICAgICAgIGRlZiB0cmVlID0gZmlsZVRyZWUobmV3IEZpbGUocHJvamVjdERpciwgJ3NyYy9tYWluL2NwcCcpKQogICAgICAgIHRyZWUuaW5jbHVkZSAnYm9vdHN0cmFwLSouemlwJwogICAgICAgIHRyZWUuZWFjaCB7IGl0LmRlbGV0ZSgpIH0KICAgIH0KfQoKdGFzayBkb3dubG9hZEJvb3RzdHJhcHMoKSB7CiAgICBkb0xhc3QgewogICAgICAgIGRlZiBwYWNrYWdlVmFyaWFudCA9IHByb2plY3QuZXh0LnBhY2thZ2VWYXJpYW50CiAgICAgICAgaWYgKHBhY2thZ2VWYXJpYW50ID09ICJhcHQtYW5kcm9pZC03IikgewogICAgICAgICAgICBkZWYgdmVyc2lvbiA9ICIyMDI2LjAyLjEyLXIxIiArICIlMkIiICsgImFwdC5hbmRyb2lkLTciCiAgICAgICAgICAgIGRvd25sb2FkQm9vdHN0cmFwKCJhYXJjaDY0IiwgImVhMmFlYmE4ODE5ZTUxN2RiNzExZjhjMzIzNjllODllN2M1MmNlZTczZTA3OTMwZmY5MTE4NWUxYWI5M2Y0ZjMiLCB2ZXJzaW9uKQogICAgICAgICAgICBkb3dubG9hZEJvb3RzdHJhcCgiYXJtIiwgImEzOGY0ZDNiMmY3MzVmODNiZTJiZjU0ZWZmNDYzZTg2ZGMzMmEzZTJmOWY4NjFjMTU1N2M0Mzc4ZDI0OWMwMTgiLCB2ZXJzaW9uKQogICAgICAgICAgICBkb3dubG9hZEJvb3RzdHJhcCgiaTY4NiIsICJmNWJjMGIwMjViOWYzYjQyMGI1ZmNhZWVmYzA2NGY4ODhmNWYyMmEwZDZmZDcwOTBmNGFhYzBjMzNlYjM1NTViIiwgdmVyc2lvbikKICAgICAgICAgICAgZG93bmxvYWRCb290c3RyYXAoIng4Nl82NCIsICJiN2ZkMGYyZTNhNGRlNTM0YmUzMTQ0ZjlmOTFhY2M3Njg2MzBmYzQ2M2VhZjEzNGFiMmU2NGM1NDVlODM0ZjdhIiwgdmVyc2lvbikKICAgICAgICB9IGVsc2UgaWYgKHBhY2thZ2VWYXJpYW50ID09ICJhcHQtYW5kcm9pZC01IikgewogICAgICAgICAgICBkZWYgdmVyc2lvbiA9ICIyMDIyLjA0LjI4LXI2IiArICIrIiArIHBhY2thZ2VWYXJpYW50CiAgICAgICAgICAgIGRvd25sb2FkQm9vdHN0cmFwKCJhYXJjaDY0IiwgIjkxMzYwOWQ0Mzk0MTVjODI4YzU2NDBiZTFiMDU2MTQ2N2U1MzljYjFjNzA4MDY2MmRlY2FhY2EyZmI0ODIwZTciLCB2ZXJzaW9uKQogICAgICAgICAgICBkb3dubG9hZEJvb3RzdHJhcCgiYXJtIiwgIjI2YmZiNDUzMDRjOTQ2MTcwZGI2OTEwOGU1ZWI2ZTM2NDFhYWQ3NTE0MDZjZTEwNmM4MGRmODBjYWQyZWNjZjgiLCB2ZXJzaW9uKQogICAgICAgICAgICBkb3dubG9hZEJvb3RzdHJhcCgiaTY4NiIsICI0NmRjZmViNWVlZjY3YmE3NjU0OThkYjlmZTRjNTBkYzQ2OTA4MDUxMzlhYTBkZDE0MWE5ZDhlZTA2OTNjZDI3IiwgdmVyc2lvbikKICAgICAgICAgICAgZG93bmxvYWRCb290c3RyYXAoIng4Nl82NCIsICI2MTViNTkwNjc5ZWU2Y2Q4ODViN2ZkMmZmOTQ3M2M4NDVlOTIwZjliNDIyZjc5MGJiMTU4YzYzZmU0MmI4NDgxIiwgdmVyc2lvbikKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB0aHJvdyBuZXcgR3JhZGxlRXhjZXB0aW9uKCJVbnN1cHBvcnRlZCBURVJNVVhfUEFDS0FHRV9WQVJJQU5UIFwiIiArIHBhY2thZ2VWYXJpYW50ICsgIlwiIikKICAgICAgICB9CiAgICB9Cn0KCmFmdGVyRXZhbHVhdGUgewogICAgYW5kcm9pZC5hcHBsaWNhdGlvblZhcmlhbnRzLmFsbCB7IHZhcmlhbnQgLT4KICAgICAgICB2YXJpYW50LmphdmFDb21waWxlUHJvdmlkZXIuZ2V0KCkuZGVwZW5kc09uKGRvd25sb2FkQm9vdHN0cmFwcykKICAgIH0KfQo=
+plugins {
+    id "com.android.application"
+}
+
+ext {
+    // The packageVariant defines the bootstrap variant that will be included in the app APK.
+    // This must be supported by com.termux.shared.termux.TermuxBootstrap.PackageVariant or app will
+    // crash at startup.
+    // Bootstrap of a different variant must not be manually installed by the user after app installation
+    // by replacing $PREFIX since app code is dependant on the variant used to build the APK.
+    // Currently supported values are: [ "apt-android-7" "apt-android-5" ]
+    packageVariant = System.getenv("TERMUX_PACKAGE_VARIANT") ?: "apt-android-7" // Default: "apt-android-7"
+}
+
+android {
+    namespace "com.termux"
+
+    compileSdkVersion project.properties.compileSdkVersion.toInteger()
+    ndkVersion = System.getenv("JITPACK_NDK_VERSION") ?: project.properties.ndkVersion
+    def appVersionName = System.getenv("TERMUX_APP_VERSION_NAME") ?: ""
+    def apkVersionTag = System.getenv("TERMUX_APK_VERSION_TAG") ?: ""
+    def splitAPKsForDebugBuilds = System.getenv("TERMUX_SPLIT_APKS_FOR_DEBUG_BUILDS") ?: "1"
+    def splitAPKsForReleaseBuilds = System.getenv("TERMUX_SPLIT_APKS_FOR_RELEASE_BUILDS") ?: "0" // F-Droid does not support split APKs #1904
+
+    dependencies {
+        implementation "androidx.annotation:annotation:1.9.0"
+        implementation "androidx.core:core:1.13.1"
+        implementation "androidx.drawerlayout:drawerlayout:1.2.0"
+        implementation "androidx.preference:preference:1.2.1"
+        implementation "androidx.viewpager:viewpager:1.0.0"
+        implementation "com.google.android.material:material:1.12.0"
+        implementation "com.google.guava:guava:24.1-jre"
+        implementation "io.noties.markwon:core:$markwonVersion"
+        implementation "io.noties.markwon:ext-strikethrough:$markwonVersion"
+        implementation "io.noties.markwon:linkify:$markwonVersion"
+        implementation "io.noties.markwon:recycler:$markwonVersion"
+        implementation 'com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava'
+
+        implementation project(":terminal-view")
+        implementation project(":termux-shared")
+    }
+
+    defaultConfig {
+        // 与官方 Termux (com.termux) 共存：独立 applicationId 与独立签名
+        applicationId "com.violet"
+        minSdkVersion project.properties.minSdkVersion.toInteger()
+        targetSdkVersion project.properties.targetSdkVersion.toInteger()
+        versionCode 118
+        versionName "0.118.0"
+
+        if (appVersionName) versionName = appVersionName
+        validateVersionName(versionName)
+
+        buildConfigField "String", "TERMUX_PACKAGE_VARIANT", "\"" + project.ext.packageVariant + "\"" // Used by TermuxApplication class
+
+        manifestPlaceholders.TERMUX_PACKAGE_NAME = "com.violet"
+        manifestPlaceholders.TERMUX_APP_NAME = "Termux"
+        manifestPlaceholders.TERMUX_API_APP_NAME = "Termux:API"
+        manifestPlaceholders.TERMUX_BOOT_APP_NAME = "Termux:Boot"
+        manifestPlaceholders.TERMUX_FLOAT_APP_NAME = "Termux:Float"
+        manifestPlaceholders.TERMUX_STYLING_APP_NAME = "Termux:Styling"
+        manifestPlaceholders.TERMUX_TASKER_APP_NAME = "Termux:Tasker"
+        manifestPlaceholders.TERMUX_WIDGET_APP_NAME = "Termux:Widget"
+
+        externalNativeBuild {
+            ndkBuild {
+                cFlags "-std=c11", "-Wall", "-Wextra", "-Werror", "-Os", "-fno-stack-protector", "-Wl,--gc-sections"
+            }
+        }
+
+        splits {
+            abi {
+                enable ((gradle.startParameter.taskNames.any { it.contains("Debug") } && splitAPKsForDebugBuilds == "1") ||
+                    (gradle.startParameter.taskNames.any { it.contains("Release") } && splitAPKsForReleaseBuilds == "1"))
+                reset ()
+                include 'x86', 'x86_64', 'armeabi-v7a', 'arm64-v8a'
+                universalApk true
+            }
+        }
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file('testkey_untrusted.jks')
+            keyAlias 'alias'
+            storePassword 'xrj45yWGLbsO7W0v'
+            keyPassword 'xrj45yWGLbsO7W0v'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false // Reproducible builds
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+
+        debug {
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        // Flag to enable support for the new language APIs
+        coreLibraryDesugaringEnabled true
+
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            path "src/main/cpp/Android.mk"
+        }
+    }
+
+    lint {
+        disable 'ProtectedPermissions'
+    }
+
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            if (variant.buildType.name == "debug") {
+                def abi = output.getFilter(com.android.build.OutputFile.ABI)
+                outputFileName = new File("termux-app_" + (apkVersionTag ? apkVersionTag : project.ext.packageVariant + "-" + "debug") + "_" + (abi ? abi : "universal") + ".apk")
+            } else if (variant.buildType.name == "release") {
+                def abi = output.getFilter(com.android.build.OutputFile.ABI)
+                outputFileName = new File("termux-app_" + (apkVersionTag ? apkVersionTag : project.ext.packageVariant + "-" + "release") + "_" + (abi ? abi : "universal") + ".apk")
+            }
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+}
+
+dependencies {
+    testImplementation "junit:junit:4.13.2"
+    testImplementation "org.robolectric:robolectric:4.10"
+    coreLibraryDesugaring "com.android.tools:desugar_jdk_libs:1.1.5"
+}
+
+task versionName {
+    doLast {
+        print android.defaultConfig.versionName
+    }
+}
+
+def validateVersionName(String versionName) {
+    // https://semver.org/spec/v2.0.0.html#is-there-a-suggested-regular-expression-regex-to-check-a-semver-string
+    // ^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+([0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*))?$
+    if (!java.util.regex.Pattern.matches("^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-((?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\\.(?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\\+([0-9a-zA-Z-]+(?:\\.[0-9a-zA-Z-]+)*))?\$", versionName))
+        throw new GradleException("The versionName '"  + versionName + "' is not a valid version as per semantic version '2.0.0' spec in the format 'major.minor.patch(-prerelease)(+buildmetadata)'. https://semver.org/spec/v2.0.0.html.")
+}
+
+def downloadBootstrap(String arch, String expectedChecksum, String version) {
+    def digest = java.security.MessageDigest.getInstance("SHA-256")
+
+    def localUrl = "src/main/cpp/bootstrap-" + arch + ".zip"
+    def file = new File(projectDir, localUrl)
+    if (file.exists()) {
+        def buffer = new byte[8192]
+        def input = new FileInputStream(file)
+        while (true) {
+            def readBytes = input.read(buffer)
+            if (readBytes < 0) break
+            digest.update(buffer, 0, readBytes)
+        }
+        def checksum = new BigInteger(1, digest.digest()).toString(16)
+        while (checksum.length() < 64) { checksum = "0" + checksum }
+        if (checksum == expectedChecksum) {
+            return
+        } else {
+            logger.quiet("Deleting old local file with wrong hash: " + localUrl + ": expected: " + expectedChecksum + ", actual: " + checksum)
+            file.delete()
+        }
+    }
+
+    def remoteUrl = "https://github.com/termux/termux-packages/releases/download/bootstrap-" + version + "/bootstrap-" + arch + ".zip"
+    logger.quiet("Downloading " + remoteUrl + " ...")
+
+    file.parentFile.mkdirs()
+    def out = new BufferedOutputStream(new FileOutputStream(file))
+
+    def connection = new URL(remoteUrl).openConnection()
+    connection.setInstanceFollowRedirects(true)
+    def digestStream = new java.security.DigestInputStream(connection.inputStream, digest)
+    out << digestStream
+    out.close()
+
+    def checksum = new BigInteger(1, digest.digest()).toString(16)
+    while (checksum.length() < 64) { checksum = "0" + checksum }
+    if (checksum != expectedChecksum) {
+        file.delete()
+        throw new GradleException("Wrong checksum for " + remoteUrl + ": expected: " + expectedChecksum + ", actual: " + checksum)
+    }
+}
+
+clean {
+    doLast {
+        def tree = fileTree(new File(projectDir, 'src/main/cpp'))
+        tree.include 'bootstrap-*.zip'
+        tree.each { it.delete() }
+    }
+}
+
+task downloadBootstraps() {
+    doLast {
+        def packageVariant = project.ext.packageVariant
+        if (packageVariant == "apt-android-7") {
+            def version = "2026.02.12-r1" + "%2B" + "apt.android-7"
+            downloadBootstrap("aarch64", "ea2aeba8819e517db711f8c32369e89e7c52cee73e07930ff91185e1ab93f4f3", version)
+            downloadBootstrap("arm", "a38f4d3b2f735f83be2bf54eff463e86dc32a3e2f9f861c1557c4378d249c018", version)
+            downloadBootstrap("i686", "f5bc0b025b9f3b420b5fcaeefc064f888f5f22a0d6fd7090f4aac0c33eb3555b", version)
+            downloadBootstrap("x86_64", "b7fd0f2e3a4de534be3144f9f91acc768630fc463eaf134ab2e64c545e834f7a", version)
+        } else if (packageVariant == "apt-android-5") {
+            def version = "2022.04.28-r6" + "+" + packageVariant
+            downloadBootstrap("aarch64", "913609d439415c828c5640be1b0561467e539cb1c7080662decaaca2fb4820e7", version)
+            downloadBootstrap("arm", "26bfb45304c946170db69108e5eb6e3641aad751406ce106c80df80cad2eccf8", version)
+            downloadBootstrap("i686", "46dcfeb5eef67ba765498db9fe4c50dc4690805139aa0dd141a9d8ee0693cd27", version)
+            downloadBootstrap("x86_64", "615b590679ee6cd885b7fd2ff9473c845e920f9b422f790bb158c63fe42b8481", version)
+        } else {
+            throw new GradleException("Unsupported TERMUX_PACKAGE_VARIANT \"" + packageVariant + "\"")
+        }
+    }
+}
+
+afterEvaluate {
+    android.applicationVariants.all { variant ->
+        variant.javaCompileProvider.get().dependsOn(downloadBootstraps)
+    }
+}

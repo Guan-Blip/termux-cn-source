@@ -1,1 +1,213 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguZXh0cmFrZXlzOwoKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3OwppbXBvcnQgYW5kcm9pZC53aWRnZXQuQnV0dG9uOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwuYnV0dG9uLk1hdGVyaWFsQnV0dG9uOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LmV4dHJha2V5cy5FeHRyYUtleXNDb25zdGFudHMuRVhUUkFfS0VZX0RJU1BMQVlfTUFQUzsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC50ZXJtaW5hbC5pby5UZXJtaW5hbEV4dHJhS2V5czsKCmltcG9ydCBvcmcuanNvbi5KU09OQXJyYXk7CmltcG9ydCBvcmcuanNvbi5KU09ORXhjZXB0aW9uOwppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdDsKCi8qKgogKiBBIHtAbGluayBDbGFzc30gdGhhdCBkZWZpbmVzIHRoZSBpbmZvIG5lZWRlZCBieSB7QGxpbmsgRXh0cmFLZXlzVmlld30gdG8gZGlzcGxheSB0aGUgZXh0cmEga2V5CiAqIHZpZXdzLgogKgogKiBUaGUge0Bjb2RlIHByb3BlcnRpZXNJbmZvfSBwYXNzZWQgdG8gdGhlIGNvbnN0cnVjdG9ycyBvZiB0aGlzIGNsYXNzIG11c3QgYmUganNvbiBhcnJheSBvZiBhcnJheXMuCiAqIEVhY2ggYXJyYXkgZWxlbWVudCBvZiB0aGUganNvbiBhcnJheSB3aWxsIGJlIGNvbnNpZGVyZWQgYSBzZXBhcmF0ZSByb3cgb2Yga2V5cy4KICogRWFjaCBrZXkgY2FuIGVpdGhlciBiZSBzaW1wbGUgc3RyaW5nIHRoYXQgZGVmaW5lcyB0aGUgbmFtZSBvZiB0aGUga2V5IG9yIGEganNvbiBkaWN0IHRoYXQgZGVmaW5lcwogKiBhZHZhbmNlIGluZm8gZm9yIHRoZSBrZXkuIFRoZSBzeW50YXggY2FuIGJlIGAnS0VZJ2Agb3IgYHtrZXk6ICdLRVknfWAuCiAqIEZvciBleGFtcGxlIGBIT01FYCBvciBge2tleTogJ0hPTUUnLCAuLi59LgogKgogKiBJbiBhZHZhbmNlIGpzb24gZGljdCBtb2RlLCB0aGUga2V5IGNhbiBhbHNvIGJlIGEgc2VxdWVuY2Ugb2Ygc3BhY2Ugc2VwYXJhdGVkIGtleXMgaW5zdGVhZCBvZiBvbmUKICoga2V5LiBUaGlzIGNhbiBiZSBkb25lIGJ5IHJlcGxhY2luZyBga2V5YCBrZXkvdmFsdWUgcGFpciBvZiB0aGUgZGljdCB3aXRoIGEgYG1hY3JvYCBrZXkvdmFsdWUgcGFpci4KICogVGhlIHN5bnRheCBpcyBge21hY3JvOiAnS0VZIENPTUJJTkFUSU9OJ31gLiBGb3IgZXhhbXBsZSB7bWFjcm86ICdIT01FIFJJR0hUJywgLi4ufS4KICoKICogSW4gYWR2YW5jZSBqc29uIGRpY3QgbW9kZSwgeW91IGNhbiBkZWZpbmUgYSBuZXN0ZWQganNvbiBkaWN0IHdpdGggdGhlIGBwb3B1cGAga2V5IHdoaWNoIHdpbGwgYmUKICogdXNlZCBhcyB0aGUgcG9wdXAga2V5IGFuZCB3aWxsIGJlIHRyaWdnZXJlZCBvbiBzd2lwZSB1cC4gVGhlIHN5bnRheCBjYW4gYmUKICogYHtrZXk6ICdLRVknLCBwb3B1cDogJ1BPUFVQX0tFWSd9YCBvciBge2tleTogJ0tFWScsIHBvcHVwOiB7bWFjcm86ICdLRVkgQ09NQklOQVRJT04nLCBkaXNwbGF5OiAnS2V5IGNvbWJvJ319YC4KICogRm9yIGV4YW1wbGUgYHtrZXk6ICdIT01FJywgcG9wdXA6IHtLRVk6ICdFTkQnLCAuLi59LCAuLi59YC4KICoKICogSW4gYWR2YW5jZSBqc29uIGRpY3QgbW9kZSwgdGhlIGtleSBjYW4gYWxzbyBoYXZlIGEgY3VzdG9tIGRpc3BsYXkgbmFtZSB0aGF0IGNhbiBiZSB1c2VkIGFzIHRoZQogKiB0ZXh0IHRvIGRpc3BsYXkgb24gdGhlIGJ1dHRvbiBieSBkZWZpbmluZyB0aGUgYGRpc3BsYXlgIGtleS4gVGhlIHN5bnRheCBpcyBge2Rpc3BsYXk6ICdESVNQTEFZJ31gLgogKiBGb3IgZXhhbXBsZSB7ZGlzcGxheTogJ0N1c3RvbSBuYW1lJywgLi4ufS4KICoKICogRXhhbXBsZXM6CiAqIHtAY29kZQogKiAjIEVtcHR5OgogKiBbXQogKgogKiAjIFNpbmdsZSByb3c6CiAqIFtbRVNDLCBUQUIsIENUUkwsIEFMVCwge2tleTogJy0nLCBwb3B1cDogJ3wnfSwgRE9XTiwgVVBdXQogKgogKiAjIDIgcm93OgogKiBbWydFU0MnLCcvJyx7a2V5OiAnLScsIHBvcHVwOiAnfCd9LCdIT01FJywnVVAnLCdFTkQnLCdQR1VQJ10sCiAqIFsnVEFCJywnQ1RSTCcsJ0FMVCcsJ0xFRlQnLCdET1dOJywnUklHSFQnLCdQR0ROJ11dCiAqCiAqICMgQWR2YW5jZToKICogW1sKICogICB7a2V5OiBFU0MsIHBvcHVwOiB7bWFjcm86ICJDVFJMIGYgZCIsIGRpc3BsYXk6ICJ0bXV4IGV4aXQifX0sCiAqICAge2tleTogQ1RSTCwgcG9wdXA6IHttYWNybzogIkNUUkwgZiBCS1NQIiwgZGlzcGxheTogInRtdXgg4oaQIn19LAogKiAgIHtrZXk6IEFMVCwgcG9wdXA6IHttYWNybzogIkNUUkwgZiBUQUIiLCBkaXNwbGF5OiAidG11eCDihpIifX0sCiAqICAge2tleTogVEFCLCBwb3B1cDoge21hY3JvOiAiQUxUIGEiLCBkaXNwbGF5OiBBLWF9fSwKICogICB7a2V5OiBMRUZULCBwb3B1cDogSE9NRX0sCiAqICAge2tleTogRE9XTiwgcG9wdXA6IFBHRE59LAogKiAgIHtrZXk6IFVQLCBwb3B1cDogUEdVUH0sCiAqICAge2tleTogUklHSFQsIHBvcHVwOiBFTkR9LAogKiAgIHttYWNybzogIkFMVCBqIiwgZGlzcGxheTogQS1qLCBwb3B1cDoge21hY3JvOiAiQUxUIGciLCBkaXNwbGF5OiBBLWd9fSwKICogICB7a2V5OiBLRVlCT0FSRCwgcG9wdXA6IHttYWNybzogIkNUUkwgZCIsIGRpc3BsYXk6IGV4aXR9fQogKiBdXQogKgogKiB9CiAqCiAqIEFsaWFzZXMgYXJlIGFsc28gYWxsb3dlZCBmb3IgdGhlIGtleXMgdGhhdCB5b3UgY2FuIHBhc3MgYXMge0Bjb2RlIGV4dHJhS2V5QWxpYXNNYXB9LiBDaGVjawogKiB7QGxpbmsgRXh0cmFLZXlzQ29uc3RhbnRzI0NPTlRST0xfQ0hBUlNfQUxJQVNFU30uCiAqCiAqIEl0cyB1cCB0byB0aGUge0BsaW5rIEV4dHJhS2V5c1ZpZXcuSUV4dHJhS2V5c1ZpZXd9IGNsaWVudCBvbiBob3cgdG8gaGFuZGxlIGluZGl2aWR1YWwga2V5IHZhbHVlcwogKiBvZiBhbiB7QGxpbmsgRXh0cmFLZXlCdXR0b259LiBUaGV5IGFyZSBzZW50IGFzIGlzIHZpYQogKiB7QGxpbmsgRXh0cmFLZXlzVmlldy5JRXh0cmFLZXlzVmlldyNvbkV4dHJhS2V5QnV0dG9uQ2xpY2soVmlldywgRXh0cmFLZXlCdXR0b24sIE1hdGVyaWFsQnV0dG9uKX0uIFRoZQogKiB7QGxpbmsgVGVybWluYWxFeHRyYUtleXN9IHdoaWNoIGlzIGFuIGltcGxlbWVudGF0aW9uIG9mIHRoZSBpbnRlcmZhY2UsCiAqIGNoZWNrcyBpZiB0aGUga2V5IGlzIG9uZSBvZiB7QGxpbmsgRXh0cmFLZXlzQ29uc3RhbnRzI1BSSU1BUllfS0VZX0NPREVTX0ZPUl9TVFJJTkdTfSBhbmQgZ2VuZXJhdGVzCiAqIGEge0BsaW5rIGFuZHJvaWQudmlldy5LZXlFdmVudH0gZm9yIGl0LCBhbmQgaWYgaXRzIG5vdCwgdGhlbiBjb252ZXJ0cyB0aGUga2V5IHRvIGNvZGUgcG9pbnRzIGJ5CiAqIGNhbGxpbmcge0BsaW5rIENoYXJTZXF1ZW5jZSNjb2RlUG9pbnRzKCl9IGFuZCBwYXNzZXMgdGhlbSB0byB0aGUgdGVybWluYWwgYXMgbGl0ZXJhbCBzdHJpbmdzLgogKgogKiBFeGFtcGxlczoKICoge0Bjb2RlCiAqICJFTlRFUiIgd2lsbCB0cmlnZ2VyIHRoZSBFTlRFUiBrZXljb2RlCiAqICJMRUZUIiB3aWxsIHRyaWdnZXIgdGhlIExFRlQga2V5Y29kZSBhbmQgYmUgZGlzcGxheWVkIGFzICLihpAiCiAqICLihpIiIHdpbGwgaW5wdXQgYSAi4oaSIiBjaGFyYWN0ZXIKICogIuKIkiIgd2lsbCBpbnB1dCBhICLiiJIiIGNoYXJhY3RlcgogKiAiLV8tIiB3aWxsIGlucHV0IHRoZSBzdHJpbmcgIi1fLSIKICogfQogKgogKiBGb3IgbW9yZSBpbmZvLCBjaGVjayBodHRwczovL3dpa2kudGVybXV4LmNvbS93aWtpL1RvdWNoX0tleWJvYXJkLgogKi8KcHVibGljIGNsYXNzIEV4dHJhS2V5c0luZm8gewoKICAgIC8qKgogICAgICogTWF0cml4IG9mIGJ1dHRvbnMgdG8gYmUgZGlzcGxheWVkIGluIHtAbGluayBFeHRyYUtleXNWaWV3fS4KICAgICAqLwogICAgcHJpdmF0ZSBmaW5hbCBFeHRyYUtleUJ1dHRvbltdW10gbUJ1dHRvbnM7CgogICAgLyoqCiAgICAgKiBJbml0aWFsaXplIHtAbGluayBFeHRyYUtleXNJbmZvfS4KICAgICAqCiAgICAgKiBAcGFyYW0gcHJvcGVydGllc0luZm8gVGhlIHtAbGluayBTdHJpbmd9IGNvbnRhaW5pbmcgdGhlIGluZm8gdG8gY3JlYXRlIHRoZSB7QGxpbmsgRXh0cmFLZXlzSW5mb30uCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgQ2hlY2sgdGhlIGNsYXNzIGphdmFkb2MgZm9yIGRldGFpbHMuCiAgICAgKiBAcGFyYW0gc3R5bGUgVGhlIHN0eWxlIHRvIHBhc3MgdG8ge0BsaW5rICNnZXRDaGFyRGlzcGxheU1hcEZvclN0eWxlKFN0cmluZyl9IHRvIGdldCB0aGUKICAgICAqICAgICAgICAgICAgICB7QGxpbmsgRXh0cmFLZXlzQ29uc3RhbnRzLkV4dHJhS2V5RGlzcGxheU1hcH0gdGhhdCBkZWZpbmVzIHRoZSBkaXNwbGF5IHRleHQKICAgICAqICAgICAgICAgICAgICBtYXBwaW5nIGZvciB0aGUga2V5cyBpZiBhIGN1c3RvbSB2YWx1ZSBpcyBub3QgZGVmaW5lZCBieQogICAgICogICAgICAgICAgICAgIHtAbGluayBFeHRyYUtleUJ1dHRvbiNLRVlfRElTUExBWV9OQU1FfSBmb3IgYSBrZXkuCiAgICAgKiBAcGFyYW0gZXh0cmFLZXlBbGlhc01hcCBUaGUge0BsaW5rIEV4dHJhS2V5c0NvbnN0YW50cy5FeHRyYUtleURpc3BsYXlNYXB9IHRoYXQgZGVmaW5lcyB0aGUKICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgICAgYWxpYXNlcyBmb3IgdGhlIGFjdHVhbCBrZXkgbmFtZXMuIFlvdSBjYW4gY3JlYXRlIHlvdXIgb3duIG9yCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbmFsbHkgcGFzcyB7QGxpbmsgRXh0cmFLZXlzQ29uc3RhbnRzI0NPTlRST0xfQ0hBUlNfQUxJQVNFU30uCiAgICAgKi8KICAgIHB1YmxpYyBFeHRyYUtleXNJbmZvKEBOb25OdWxsIFN0cmluZyBwcm9wZXJ0aWVzSW5mbywgU3RyaW5nIHN0eWxlLAogICAgICAgICAgICAgICAgICAgICAgICAgQE5vbk51bGwgRXh0cmFLZXlzQ29uc3RhbnRzLkV4dHJhS2V5RGlzcGxheU1hcCBleHRyYUtleUFsaWFzTWFwKSB0aHJvd3MgSlNPTkV4Y2VwdGlvbiB7CiAgICAgICAgbUJ1dHRvbnMgPSBpbml0RXh0cmFLZXlzSW5mbyhwcm9wZXJ0aWVzSW5mbywgZ2V0Q2hhckRpc3BsYXlNYXBGb3JTdHlsZShzdHlsZSksIGV4dHJhS2V5QWxpYXNNYXApOwogICAgfQoKICAgIC8qKgogICAgICogSW5pdGlhbGl6ZSB7QGxpbmsgRXh0cmFLZXlzSW5mb30uCiAgICAgKgogICAgICogQHBhcmFtIHByb3BlcnRpZXNJbmZvIFRoZSB7QGxpbmsgU3RyaW5nfSBjb250YWluaW5nIHRoZSBpbmZvIHRvIGNyZWF0ZSB0aGUge0BsaW5rIEV4dHJhS2V5c0luZm99LgogICAgICogICAgICAgICAgICAgICAgICAgICAgIENoZWNrIHRoZSBjbGFzcyBqYXZhZG9jIGZvciBkZXRhaWxzLgogICAgICogQHBhcmFtIGV4dHJhS2V5RGlzcGxheU1hcCBUaGUge0BsaW5rIEV4dHJhS2V5c0NvbnN0YW50cy5FeHRyYUtleURpc3BsYXlNYXB9IHRoYXQgZGVmaW5lcyB0aGUKICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgICAgZGlzcGxheSB0ZXh0IG1hcHBpbmcgZm9yIHRoZSBrZXlzIGlmIGEgY3VzdG9tIHZhbHVlIGlzIG5vdCBkZWZpbmVkCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICAgIGJ5IHtAbGluayBFeHRyYUtleUJ1dHRvbiNLRVlfRElTUExBWV9OQU1FfSBmb3IgYSBrZXkuIFlvdSBjYW4gY3JlYXRlCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICAgIHlvdXIgb3duIG9yIG9wdGlvbmFsbHkgcGFzcyBvbmUgb2YgdGhlIHZhbHVlcyBkZWZpbmVkIGluCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICAgIHtAbGluayAjZ2V0Q2hhckRpc3BsYXlNYXBGb3JTdHlsZShTdHJpbmcpfS4KICAgICAqIEBwYXJhbSBleHRyYUtleUFsaWFzTWFwIFRoZSB7QGxpbmsgRXh0cmFLZXlzQ29uc3RhbnRzLkV4dHJhS2V5RGlzcGxheU1hcH0gdGhhdCBkZWZpbmVzIHRoZQogICAgICogICAgICAgICAgICAgICAgICAgICAgICAgICBhbGlhc2VzIGZvciB0aGUgYWN0dWFsIGtleSBuYW1lcy4gWW91IGNhbiBjcmVhdGUgeW91ciBvd24gb3IKICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgICAgb3B0aW9uYWxseSBwYXNzIHtAbGluayBFeHRyYUtleXNDb25zdGFudHMjQ09OVFJPTF9DSEFSU19BTElBU0VTfS4KICAgICAqLwogICAgcHVibGljIEV4dHJhS2V5c0luZm8oQE5vbk51bGwgU3RyaW5nIHByb3BlcnRpZXNJbmZvLAogICAgICAgICAgICAgICAgICAgICAgICAgQE5vbk51bGwgRXh0cmFLZXlzQ29uc3RhbnRzLkV4dHJhS2V5RGlzcGxheU1hcCBleHRyYUtleURpc3BsYXlNYXAsCiAgICAgICAgICAgICAgICAgICAgICAgICBATm9uTnVsbCBFeHRyYUtleXNDb25zdGFudHMuRXh0cmFLZXlEaXNwbGF5TWFwIGV4dHJhS2V5QWxpYXNNYXApIHRocm93cyBKU09ORXhjZXB0aW9uIHsKICAgICAgICBtQnV0dG9ucyA9IGluaXRFeHRyYUtleXNJbmZvKHByb3BlcnRpZXNJbmZvLCBleHRyYUtleURpc3BsYXlNYXAsIGV4dHJhS2V5QWxpYXNNYXApOwogICAgfQoKICAgIHByaXZhdGUgRXh0cmFLZXlCdXR0b25bXVtdIGluaXRFeHRyYUtleXNJbmZvKEBOb25OdWxsIFN0cmluZyBwcm9wZXJ0aWVzSW5mbywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEBOb25OdWxsIEV4dHJhS2V5c0NvbnN0YW50cy5FeHRyYUtleURpc3BsYXlNYXAgZXh0cmFLZXlEaXNwbGF5TWFwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQE5vbk51bGwgRXh0cmFLZXlzQ29uc3RhbnRzLkV4dHJhS2V5RGlzcGxheU1hcCBleHRyYUtleUFsaWFzTWFwKSB0aHJvd3MgSlNPTkV4Y2VwdGlvbiB7CiAgICAgICAgLy8gQ29udmVydCBTdHJpbmcgcHJvcGVydGllc0luZm8gdG8gQXJyYXkgb2YgQXJyYXlzCiAgICAgICAgSlNPTkFycmF5IGFyciA9IG5ldyBKU09OQXJyYXkocHJvcGVydGllc0luZm8pOwogICAgICAgIE9iamVjdFtdW10gbWF0cml4ID0gbmV3IE9iamVjdFthcnIubGVuZ3RoKCldW107CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBhcnIubGVuZ3RoKCk7IGkrKykgewogICAgICAgICAgICBKU09OQXJyYXkgbGluZSA9IGFyci5nZXRKU09OQXJyYXkoaSk7CiAgICAgICAgICAgIG1hdHJpeFtpXSA9IG5ldyBPYmplY3RbbGluZS5sZW5ndGgoKV07CiAgICAgICAgICAgIGZvciAoaW50IGogPSAwOyBqIDwgbGluZS5sZW5ndGgoKTsgaisrKSB7CiAgICAgICAgICAgICAgICBtYXRyaXhbaV1bal0gPSBsaW5lLmdldChqKTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgLy8gY29udmVydCBtYXRyaXggdG8gYnV0dG9ucwogICAgICAgIEV4dHJhS2V5QnV0dG9uW11bXSBidXR0b25zID0gbmV3IEV4dHJhS2V5QnV0dG9uW21hdHJpeC5sZW5ndGhdW107CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBtYXRyaXgubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgYnV0dG9uc1tpXSA9IG5ldyBFeHRyYUtleUJ1dHRvblttYXRyaXhbaV0ubGVuZ3RoXTsKICAgICAgICAgICAgZm9yIChpbnQgaiA9IDA7IGogPCBtYXRyaXhbaV0ubGVuZ3RoOyBqKyspIHsKICAgICAgICAgICAgICAgIE9iamVjdCBrZXkgPSBtYXRyaXhbaV1bal07CgogICAgICAgICAgICAgICAgSlNPTk9iamVjdCBqb2JqZWN0ID0gbm9ybWFsaXplS2V5Q29uZmlnKGtleSk7CgogICAgICAgICAgICAgICAgRXh0cmFLZXlCdXR0b24gYnV0dG9uOwoKICAgICAgICAgICAgICAgIGlmICgham9iamVjdC5oYXMoRXh0cmFLZXlCdXR0b24uS0VZX1BPUFVQKSkgewogICAgICAgICAgICAgICAgICAgIC8vIG5vIHBvcHVwCiAgICAgICAgICAgICAgICAgICAgYnV0dG9uID0gbmV3IEV4dHJhS2V5QnV0dG9uKGpvYmplY3QsIGV4dHJhS2V5RGlzcGxheU1hcCwgZXh0cmFLZXlBbGlhc01hcCk7CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIC8vIGEgcG9wdXAKICAgICAgICAgICAgICAgICAgICBKU09OT2JqZWN0IHBvcHVwSm9iamVjdCA9IG5vcm1hbGl6ZUtleUNvbmZpZyhqb2JqZWN0LmdldChFeHRyYUtleUJ1dHRvbi5LRVlfUE9QVVApKTsKICAgICAgICAgICAgICAgICAgICBFeHRyYUtleUJ1dHRvbiBwb3B1cCA9IG5ldyBFeHRyYUtleUJ1dHRvbihwb3B1cEpvYmplY3QsIGV4dHJhS2V5RGlzcGxheU1hcCwgZXh0cmFLZXlBbGlhc01hcCk7CiAgICAgICAgICAgICAgICAgICAgYnV0dG9uID0gbmV3IEV4dHJhS2V5QnV0dG9uKGpvYmplY3QsIHBvcHVwLCBleHRyYUtleURpc3BsYXlNYXAsIGV4dHJhS2V5QWxpYXNNYXApOwogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGJ1dHRvbnNbaV1bal0gPSBidXR0b247CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBidXR0b25zOwogICAgfQoKICAgIC8qKgogICAgICogQ29udmVydCAidmFsdWUiIC0+IHsia2V5IjogInZhbHVlIn0uIFJlcXVpcmVkIGJ5CiAgICAgKiB7QGxpbmsgRXh0cmFLZXlCdXR0b24jRXh0cmFLZXlCdXR0b24oSlNPTk9iamVjdCwgRXh0cmFLZXlCdXR0b24sIEV4dHJhS2V5c0NvbnN0YW50cy5FeHRyYUtleURpc3BsYXlNYXAsIEV4dHJhS2V5c0NvbnN0YW50cy5FeHRyYUtleURpc3BsYXlNYXApfS4KICAgICAqLwogICAgcHJpdmF0ZSBzdGF0aWMgSlNPTk9iamVjdCBub3JtYWxpemVLZXlDb25maWcoT2JqZWN0IGtleSkgdGhyb3dzIEpTT05FeGNlcHRpb24gewogICAgICAgIEpTT05PYmplY3Qgam9iamVjdDsKICAgICAgICBpZiAoa2V5IGluc3RhbmNlb2YgU3RyaW5nKSB7CiAgICAgICAgICAgIGpvYmplY3QgPSBuZXcgSlNPTk9iamVjdCgpOwogICAgICAgICAgICBqb2JqZWN0LnB1dChFeHRyYUtleUJ1dHRvbi5LRVlfS0VZX05BTUUsIGtleSk7CiAgICAgICAgfSBlbHNlIGlmIChrZXkgaW5zdGFuY2VvZiBKU09OT2JqZWN0KSB7CiAgICAgICAgICAgIGpvYmplY3QgPSAoSlNPTk9iamVjdCkga2V5OwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRocm93IG5ldyBKU09ORXhjZXB0aW9uKCJBbiBrZXkgaW4gdGhlIGV4dHJhLWtleSBtYXRyaXggbXVzdCBiZSBhIHN0cmluZyBvciBhbiBvYmplY3QiKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGpvYmplY3Q7CiAgICB9CgogICAgcHVibGljIEV4dHJhS2V5QnV0dG9uW11bXSBnZXRNYXRyaXgoKSB7CiAgICAgICAgcmV0dXJuIG1CdXR0b25zOwogICAgfQoKICAgIEBOb25OdWxsCiAgICBwdWJsaWMgc3RhdGljIEV4dHJhS2V5c0NvbnN0YW50cy5FeHRyYUtleURpc3BsYXlNYXAgZ2V0Q2hhckRpc3BsYXlNYXBGb3JTdHlsZShTdHJpbmcgc3R5bGUpIHsKICAgICAgICBzd2l0Y2ggKHN0eWxlKSB7CiAgICAgICAgICAgIGNhc2UgImFycm93cy1vbmx5IjoKICAgICAgICAgICAgICAgIHJldHVybiBFWFRSQV9LRVlfRElTUExBWV9NQVBTLkFSUk9XU19PTkxZX0NIQVJfRElTUExBWTsKICAgICAgICAgICAgY2FzZSAiYXJyb3dzLWFsbCI6CiAgICAgICAgICAgICAgICByZXR1cm4gRVhUUkFfS0VZX0RJU1BMQVlfTUFQUy5MT1RTX09GX0FSUk9XU19DSEFSX0RJU1BMQVk7CiAgICAgICAgICAgIGNhc2UgImFsbCI6CiAgICAgICAgICAgICAgICByZXR1cm4gRVhUUkFfS0VZX0RJU1BMQVlfTUFQUy5GVUxMX0lTT19DSEFSX0RJU1BMQVk7CiAgICAgICAgICAgIGNhc2UgIm5vbmUiOgogICAgICAgICAgICAgICAgcmV0dXJuIG5ldyBFeHRyYUtleXNDb25zdGFudHMuRXh0cmFLZXlEaXNwbGF5TWFwKCk7CiAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICByZXR1cm4gRVhUUkFfS0VZX0RJU1BMQVlfTUFQUy5ERUZBVUxUX0NIQVJfRElTUExBWTsKICAgICAgICB9CiAgICB9Cgp9Cg==
+package com.termux.shared.termux.extrakeys;
+
+import android.view.View;
+import android.widget.Button;
+
+import androidx.annotation.NonNull;
+
+import com.google.android.material.button.MaterialButton;
+import com.termux.shared.termux.extrakeys.ExtraKeysConstants.EXTRA_KEY_DISPLAY_MAPS;
+import com.termux.shared.termux.terminal.io.TerminalExtraKeys;
+
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/**
+ * A {@link Class} that defines the info needed by {@link ExtraKeysView} to display the extra key
+ * views.
+ *
+ * The {@code propertiesInfo} passed to the constructors of this class must be json array of arrays.
+ * Each array element of the json array will be considered a separate row of keys.
+ * Each key can either be simple string that defines the name of the key or a json dict that defines
+ * advance info for the key. The syntax can be `'KEY'` or `{key: 'KEY'}`.
+ * For example `HOME` or `{key: 'HOME', ...}.
+ *
+ * In advance json dict mode, the key can also be a sequence of space separated keys instead of one
+ * key. This can be done by replacing `key` key/value pair of the dict with a `macro` key/value pair.
+ * The syntax is `{macro: 'KEY COMBINATION'}`. For example {macro: 'HOME RIGHT', ...}.
+ *
+ * In advance json dict mode, you can define a nested json dict with the `popup` key which will be
+ * used as the popup key and will be triggered on swipe up. The syntax can be
+ * `{key: 'KEY', popup: 'POPUP_KEY'}` or `{key: 'KEY', popup: {macro: 'KEY COMBINATION', display: 'Key combo'}}`.
+ * For example `{key: 'HOME', popup: {KEY: 'END', ...}, ...}`.
+ *
+ * In advance json dict mode, the key can also have a custom display name that can be used as the
+ * text to display on the button by defining the `display` key. The syntax is `{display: 'DISPLAY'}`.
+ * For example {display: 'Custom name', ...}.
+ *
+ * Examples:
+ * {@code
+ * # Empty:
+ * []
+ *
+ * # Single row:
+ * [[ESC, TAB, CTRL, ALT, {key: '-', popup: '|'}, DOWN, UP]]
+ *
+ * # 2 row:
+ * [['ESC','/',{key: '-', popup: '|'},'HOME','UP','END','PGUP'],
+ * ['TAB','CTRL','ALT','LEFT','DOWN','RIGHT','PGDN']]
+ *
+ * # Advance:
+ * [[
+ *   {key: ESC, popup: {macro: "CTRL f d", display: "tmux exit"}},
+ *   {key: CTRL, popup: {macro: "CTRL f BKSP", display: "tmux ←"}},
+ *   {key: ALT, popup: {macro: "CTRL f TAB", display: "tmux →"}},
+ *   {key: TAB, popup: {macro: "ALT a", display: A-a}},
+ *   {key: LEFT, popup: HOME},
+ *   {key: DOWN, popup: PGDN},
+ *   {key: UP, popup: PGUP},
+ *   {key: RIGHT, popup: END},
+ *   {macro: "ALT j", display: A-j, popup: {macro: "ALT g", display: A-g}},
+ *   {key: KEYBOARD, popup: {macro: "CTRL d", display: exit}}
+ * ]]
+ *
+ * }
+ *
+ * Aliases are also allowed for the keys that you can pass as {@code extraKeyAliasMap}. Check
+ * {@link ExtraKeysConstants#CONTROL_CHARS_ALIASES}.
+ *
+ * Its up to the {@link ExtraKeysView.IExtraKeysView} client on how to handle individual key values
+ * of an {@link ExtraKeyButton}. They are sent as is via
+ * {@link ExtraKeysView.IExtraKeysView#onExtraKeyButtonClick(View, ExtraKeyButton, MaterialButton)}. The
+ * {@link TerminalExtraKeys} which is an implementation of the interface,
+ * checks if the key is one of {@link ExtraKeysConstants#PRIMARY_KEY_CODES_FOR_STRINGS} and generates
+ * a {@link android.view.KeyEvent} for it, and if its not, then converts the key to code points by
+ * calling {@link CharSequence#codePoints()} and passes them to the terminal as literal strings.
+ *
+ * Examples:
+ * {@code
+ * "ENTER" will trigger the ENTER keycode
+ * "LEFT" will trigger the LEFT keycode and be displayed as "←"
+ * "→" will input a "→" character
+ * "−" will input a "−" character
+ * "-_-" will input the string "-_-"
+ * }
+ *
+ * For more info, check https://wiki.termux.com/wiki/Touch_Keyboard.
+ */
+public class ExtraKeysInfo {
+
+    /**
+     * Matrix of buttons to be displayed in {@link ExtraKeysView}.
+     */
+    private final ExtraKeyButton[][] mButtons;
+
+    /**
+     * Initialize {@link ExtraKeysInfo}.
+     *
+     * @param propertiesInfo The {@link String} containing the info to create the {@link ExtraKeysInfo}.
+     *                       Check the class javadoc for details.
+     * @param style The style to pass to {@link #getCharDisplayMapForStyle(String)} to get the
+     *              {@link ExtraKeysConstants.ExtraKeyDisplayMap} that defines the display text
+     *              mapping for the keys if a custom value is not defined by
+     *              {@link ExtraKeyButton#KEY_DISPLAY_NAME} for a key.
+     * @param extraKeyAliasMap The {@link ExtraKeysConstants.ExtraKeyDisplayMap} that defines the
+     *                           aliases for the actual key names. You can create your own or
+     *                           optionally pass {@link ExtraKeysConstants#CONTROL_CHARS_ALIASES}.
+     */
+    public ExtraKeysInfo(@NonNull String propertiesInfo, String style,
+                         @NonNull ExtraKeysConstants.ExtraKeyDisplayMap extraKeyAliasMap) throws JSONException {
+        mButtons = initExtraKeysInfo(propertiesInfo, getCharDisplayMapForStyle(style), extraKeyAliasMap);
+    }
+
+    /**
+     * Initialize {@link ExtraKeysInfo}.
+     *
+     * @param propertiesInfo The {@link String} containing the info to create the {@link ExtraKeysInfo}.
+     *                       Check the class javadoc for details.
+     * @param extraKeyDisplayMap The {@link ExtraKeysConstants.ExtraKeyDisplayMap} that defines the
+     *                           display text mapping for the keys if a custom value is not defined
+     *                           by {@link ExtraKeyButton#KEY_DISPLAY_NAME} for a key. You can create
+     *                           your own or optionally pass one of the values defined in
+     *                           {@link #getCharDisplayMapForStyle(String)}.
+     * @param extraKeyAliasMap The {@link ExtraKeysConstants.ExtraKeyDisplayMap} that defines the
+     *                           aliases for the actual key names. You can create your own or
+     *                           optionally pass {@link ExtraKeysConstants#CONTROL_CHARS_ALIASES}.
+     */
+    public ExtraKeysInfo(@NonNull String propertiesInfo,
+                         @NonNull ExtraKeysConstants.ExtraKeyDisplayMap extraKeyDisplayMap,
+                         @NonNull ExtraKeysConstants.ExtraKeyDisplayMap extraKeyAliasMap) throws JSONException {
+        mButtons = initExtraKeysInfo(propertiesInfo, extraKeyDisplayMap, extraKeyAliasMap);
+    }
+
+    private ExtraKeyButton[][] initExtraKeysInfo(@NonNull String propertiesInfo,
+                                                 @NonNull ExtraKeysConstants.ExtraKeyDisplayMap extraKeyDisplayMap,
+                                                 @NonNull ExtraKeysConstants.ExtraKeyDisplayMap extraKeyAliasMap) throws JSONException {
+        // Convert String propertiesInfo to Array of Arrays
+        JSONArray arr = new JSONArray(propertiesInfo);
+        Object[][] matrix = new Object[arr.length()][];
+        for (int i = 0; i < arr.length(); i++) {
+            JSONArray line = arr.getJSONArray(i);
+            matrix[i] = new Object[line.length()];
+            for (int j = 0; j < line.length(); j++) {
+                matrix[i][j] = line.get(j);
+            }
+        }
+
+        // convert matrix to buttons
+        ExtraKeyButton[][] buttons = new ExtraKeyButton[matrix.length][];
+        for (int i = 0; i < matrix.length; i++) {
+            buttons[i] = new ExtraKeyButton[matrix[i].length];
+            for (int j = 0; j < matrix[i].length; j++) {
+                Object key = matrix[i][j];
+
+                JSONObject jobject = normalizeKeyConfig(key);
+
+                ExtraKeyButton button;
+
+                if (!jobject.has(ExtraKeyButton.KEY_POPUP)) {
+                    // no popup
+                    button = new ExtraKeyButton(jobject, extraKeyDisplayMap, extraKeyAliasMap);
+                } else {
+                    // a popup
+                    JSONObject popupJobject = normalizeKeyConfig(jobject.get(ExtraKeyButton.KEY_POPUP));
+                    ExtraKeyButton popup = new ExtraKeyButton(popupJobject, extraKeyDisplayMap, extraKeyAliasMap);
+                    button = new ExtraKeyButton(jobject, popup, extraKeyDisplayMap, extraKeyAliasMap);
+                }
+
+                buttons[i][j] = button;
+            }
+        }
+
+        return buttons;
+    }
+
+    /**
+     * Convert "value" -> {"key": "value"}. Required by
+     * {@link ExtraKeyButton#ExtraKeyButton(JSONObject, ExtraKeyButton, ExtraKeysConstants.ExtraKeyDisplayMap, ExtraKeysConstants.ExtraKeyDisplayMap)}.
+     */
+    private static JSONObject normalizeKeyConfig(Object key) throws JSONException {
+        JSONObject jobject;
+        if (key instanceof String) {
+            jobject = new JSONObject();
+            jobject.put(ExtraKeyButton.KEY_KEY_NAME, key);
+        } else if (key instanceof JSONObject) {
+            jobject = (JSONObject) key;
+        } else {
+            throw new JSONException("An key in the extra-key matrix must be a string or an object");
+        }
+        return jobject;
+    }
+
+    public ExtraKeyButton[][] getMatrix() {
+        return mButtons;
+    }
+
+    @NonNull
+    public static ExtraKeysConstants.ExtraKeyDisplayMap getCharDisplayMapForStyle(String style) {
+        switch (style) {
+            case "arrows-only":
+                return EXTRA_KEY_DISPLAY_MAPS.ARROWS_ONLY_CHAR_DISPLAY;
+            case "arrows-all":
+                return EXTRA_KEY_DISPLAY_MAPS.LOTS_OF_ARROWS_CHAR_DISPLAY;
+            case "all":
+                return EXTRA_KEY_DISPLAY_MAPS.FULL_ISO_CHAR_DISPLAY;
+            case "none":
+                return new ExtraKeysConstants.ExtraKeyDisplayMap();
+            default:
+                return EXTRA_KEY_DISPLAY_MAPS.DEFAULT_CHAR_DISPLAY;
+        }
+    }
+
+}

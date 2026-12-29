@@ -1,1 +1,55 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CgovKioKICogVGhlIGludGVyZmFjZSBmb3IgY29tbXVuaWNhdGlvbiBiZXR3ZWVuIHtAbGluayBUZXJtaW5hbFNlc3Npb259IGFuZCBpdHMgY2xpZW50LiBJdCBpcyB1c2VkIHRvCiAqIHNlbmQgY2FsbGJhY2tzIHRvIHRoZSBjbGllbnQgd2hlbiB7QGxpbmsgVGVybWluYWxTZXNzaW9ufSBjaGFuZ2VzIG9yIGZvciBzZW5kaW5nIG90aGVyCiAqIGJhY2sgZGF0YSB0byB0aGUgY2xpZW50IGxpa2UgbG9ncy4KICovCnB1YmxpYyBpbnRlcmZhY2UgVGVybWluYWxTZXNzaW9uQ2xpZW50IHsKCiAgICB2b2lkIG9uVGV4dENoYW5nZWQoQE5vbk51bGwgVGVybWluYWxTZXNzaW9uIGNoYW5nZWRTZXNzaW9uKTsKCiAgICB2b2lkIG9uVGl0bGVDaGFuZ2VkKEBOb25OdWxsIFRlcm1pbmFsU2Vzc2lvbiBjaGFuZ2VkU2Vzc2lvbik7CgogICAgdm9pZCBvblNlc3Npb25GaW5pc2hlZChATm9uTnVsbCBUZXJtaW5hbFNlc3Npb24gZmluaXNoZWRTZXNzaW9uKTsKCiAgICB2b2lkIG9uQ29weVRleHRUb0NsaXBib2FyZChATm9uTnVsbCBUZXJtaW5hbFNlc3Npb24gc2Vzc2lvbiwgU3RyaW5nIHRleHQpOwoKICAgIHZvaWQgb25QYXN0ZVRleHRGcm9tQ2xpcGJvYXJkKEBOdWxsYWJsZSBUZXJtaW5hbFNlc3Npb24gc2Vzc2lvbik7CgogICAgdm9pZCBvbkJlbGwoQE5vbk51bGwgVGVybWluYWxTZXNzaW9uIHNlc3Npb24pOwoKICAgIHZvaWQgb25Db2xvcnNDaGFuZ2VkKEBOb25OdWxsIFRlcm1pbmFsU2Vzc2lvbiBzZXNzaW9uKTsKCiAgICB2b2lkIG9uVGVybWluYWxDdXJzb3JTdGF0ZUNoYW5nZShib29sZWFuIHN0YXRlKTsKCiAgICB2b2lkIHNldFRlcm1pbmFsU2hlbGxQaWQoQE5vbk51bGwgVGVybWluYWxTZXNzaW9uIHNlc3Npb24sIGludCBwaWQpOwoKCgogICAgSW50ZWdlciBnZXRUZXJtaW5hbEN1cnNvclN0eWxlKCk7CgoKCiAgICB2b2lkIGxvZ0Vycm9yKFN0cmluZyB0YWcsIFN0cmluZyBtZXNzYWdlKTsKCiAgICB2b2lkIGxvZ1dhcm4oU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UpOwoKICAgIHZvaWQgbG9nSW5mbyhTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSk7CgogICAgdm9pZCBsb2dEZWJ1ZyhTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSk7CgogICAgdm9pZCBsb2dWZXJib3NlKFN0cmluZyB0YWcsIFN0cmluZyBtZXNzYWdlKTsKCiAgICB2b2lkIGxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSwgRXhjZXB0aW9uIGUpOwoKICAgIHZvaWQgbG9nU3RhY2tUcmFjZShTdHJpbmcgdGFnLCBFeGNlcHRpb24gZSk7CgogICAgYm9vbGVhbiBoYXNMb2dMZXZlbERlYnVnKCk7CgogICAgYm9vbGVhbiBoYXNMb2dMZXZlbFZlcmJvc2UoKTsKCn0K
+package com.termux.terminal;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+/**
+ * The interface for communication between {@link TerminalSession} and its client. It is used to
+ * send callbacks to the client when {@link TerminalSession} changes or for sending other
+ * back data to the client like logs.
+ */
+public interface TerminalSessionClient {
+
+    void onTextChanged(@NonNull TerminalSession changedSession);
+
+    void onTitleChanged(@NonNull TerminalSession changedSession);
+
+    void onSessionFinished(@NonNull TerminalSession finishedSession);
+
+    void onCopyTextToClipboard(@NonNull TerminalSession session, String text);
+
+    void onPasteTextFromClipboard(@Nullable TerminalSession session);
+
+    void onBell(@NonNull TerminalSession session);
+
+    void onColorsChanged(@NonNull TerminalSession session);
+
+    void onTerminalCursorStateChange(boolean state);
+
+    void setTerminalShellPid(@NonNull TerminalSession session, int pid);
+
+
+
+    Integer getTerminalCursorStyle();
+
+
+
+    void logError(String tag, String message);
+
+    void logWarn(String tag, String message);
+
+    void logInfo(String tag, String message);
+
+    void logDebug(String tag, String message);
+
+    void logVerbose(String tag, String message);
+
+    void logStackTraceWithMessage(String tag, String message, Exception e);
+
+    void logStackTrace(String tag, Exception e);
+
+    boolean hasLogLevelDebug();
+
+    boolean hasLogLevelVerbose();
+
+}

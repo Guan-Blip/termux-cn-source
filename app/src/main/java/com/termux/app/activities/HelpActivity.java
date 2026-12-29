@@ -1,1 +1,77 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC5hY3Rpdml0aWVzOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5BY3Rpdml0eU5vdEZvdW5kRXhjZXB0aW9uOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudDsKaW1wb3J0IGFuZHJvaWQubmV0LlVyaTsKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlOwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cDsKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlNldHRpbmdzOwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlldzsKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXdDbGllbnQ7CmltcG9ydCBhbmRyb2lkLndpZGdldC5Qcm9ncmVzc0JhcjsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlJlbGF0aXZlTGF5b3V0OwoKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQXBwQ29tcGF0QWN0aXZpdHk7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LlRlcm11eENvbnN0YW50czsKCi8qKiBCYXNpYyBlbWJlZGRlZCBicm93c2VyIGZvciB2aWV3aW5nIGhlbHAgcGFnZXMuICovCnB1YmxpYyBmaW5hbCBjbGFzcyBIZWxwQWN0aXZpdHkgZXh0ZW5kcyBBcHBDb21wYXRBY3Rpdml0eSB7CgogICAgV2ViVmlldyBtV2ViVmlldzsKCiAgICBAT3ZlcnJpZGUKICAgIHByb3RlY3RlZCB2b2lkIG9uQ3JlYXRlKEJ1bmRsZSBzYXZlZEluc3RhbmNlU3RhdGUpIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpOwoKICAgICAgICBmaW5hbCBSZWxhdGl2ZUxheW91dCBwcm9ncmVzc0xheW91dCA9IG5ldyBSZWxhdGl2ZUxheW91dCh0aGlzKTsKICAgICAgICBSZWxhdGl2ZUxheW91dC5MYXlvdXRQYXJhbXMgbFBhcmFtcyA9IG5ldyBSZWxhdGl2ZUxheW91dC5MYXlvdXRQYXJhbXMoVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKTsKICAgICAgICBsUGFyYW1zLmFkZFJ1bGUoUmVsYXRpdmVMYXlvdXQuQ0VOVEVSX0lOX1BBUkVOVCk7CiAgICAgICAgUHJvZ3Jlc3NCYXIgcHJvZ3Jlc3NCYXIgPSBuZXcgUHJvZ3Jlc3NCYXIodGhpcyk7CiAgICAgICAgcHJvZ3Jlc3NCYXIuc2V0SW5kZXRlcm1pbmF0ZSh0cnVlKTsKICAgICAgICBwcm9ncmVzc0Jhci5zZXRMYXlvdXRQYXJhbXMobFBhcmFtcyk7CiAgICAgICAgcHJvZ3Jlc3NMYXlvdXQuYWRkVmlldyhwcm9ncmVzc0Jhcik7CgogICAgICAgIG1XZWJWaWV3ID0gbmV3IFdlYlZpZXcodGhpcyk7CiAgICAgICAgV2ViU2V0dGluZ3Mgc2V0dGluZ3MgPSBtV2ViVmlldy5nZXRTZXR0aW5ncygpOwogICAgICAgIHNldHRpbmdzLnNldENhY2hlTW9kZShXZWJTZXR0aW5ncy5MT0FEX05PX0NBQ0hFKTsKICAgICAgICBzZXRDb250ZW50Vmlldyhwcm9ncmVzc0xheW91dCk7CiAgICAgICAgbVdlYlZpZXcuY2xlYXJDYWNoZSh0cnVlKTsKCiAgICAgICAgbVdlYlZpZXcuc2V0V2ViVmlld0NsaWVudChuZXcgV2ViVmlld0NsaWVudCgpIHsKICAgICAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgICAgIHB1YmxpYyBib29sZWFuIHNob3VsZE92ZXJyaWRlVXJsTG9hZGluZyhXZWJWaWV3IHZpZXcsIFN0cmluZyB1cmwpIHsKICAgICAgICAgICAgICAgIGlmICh1cmwuZXF1YWxzKFRlcm11eENvbnN0YW50cy5URVJNVVhfV0lLSV9VUkwpIHx8IHVybC5zdGFydHNXaXRoKFRlcm11eENvbnN0YW50cy5URVJNVVhfV0lLSV9VUkwgKyAiLyIpKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gSW5saW5lIGhlbHAuCiAgICAgICAgICAgICAgICAgICAgc2V0Q29udGVudFZpZXcocHJvZ3Jlc3NMYXlvdXQpOwogICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIHN0YXJ0QWN0aXZpdHkobmV3IEludGVudChJbnRlbnQuQUNUSU9OX1ZJRVcsIFVyaS5wYXJzZSh1cmwpKS5hZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykpOwogICAgICAgICAgICAgICAgfSBjYXRjaCAoQWN0aXZpdHlOb3RGb3VuZEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gQW5kcm9pZCBUViBkb2VzIG5vdCBoYXZlIGEgc3lzdGVtIGJyb3dzZXIuCiAgICAgICAgICAgICAgICAgICAgc2V0Q29udGVudFZpZXcocHJvZ3Jlc3NMYXlvdXQpOwogICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgICAgICB9CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIHZvaWQgb25QYWdlRmluaXNoZWQoV2ViVmlldyB2aWV3LCBTdHJpbmcgdXJsKSB7CiAgICAgICAgICAgICAgICBzZXRDb250ZW50VmlldyhtV2ViVmlldyk7CiAgICAgICAgICAgIH0KICAgICAgICB9KTsKICAgICAgICBtV2ViVmlldy5sb2FkVXJsKFRlcm11eENvbnN0YW50cy5URVJNVVhfV0lLSV9VUkwpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgb25CYWNrUHJlc3NlZCgpIHsKICAgICAgICBpZiAobVdlYlZpZXcuY2FuR29CYWNrKCkpIHsKICAgICAgICAgICAgbVdlYlZpZXcuZ29CYWNrKCk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc3VwZXIub25CYWNrUHJlc3NlZCgpOwogICAgICAgIH0KICAgIH0KCn0K
+package com.termux.app.activities;
+
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+import android.view.ViewGroup;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+import android.widget.ProgressBar;
+import android.widget.RelativeLayout;
+
+import androidx.appcompat.app.AppCompatActivity;
+
+import com.termux.shared.termux.TermuxConstants;
+
+/** Basic embedded browser for viewing help pages. */
+public final class HelpActivity extends AppCompatActivity {
+
+    WebView mWebView;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        final RelativeLayout progressLayout = new RelativeLayout(this);
+        RelativeLayout.LayoutParams lParams = new RelativeLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lParams.addRule(RelativeLayout.CENTER_IN_PARENT);
+        ProgressBar progressBar = new ProgressBar(this);
+        progressBar.setIndeterminate(true);
+        progressBar.setLayoutParams(lParams);
+        progressLayout.addView(progressBar);
+
+        mWebView = new WebView(this);
+        WebSettings settings = mWebView.getSettings();
+        settings.setCacheMode(WebSettings.LOAD_NO_CACHE);
+        setContentView(progressLayout);
+        mWebView.clearCache(true);
+
+        mWebView.setWebViewClient(new WebViewClient() {
+            @Override
+            public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                if (url.equals(TermuxConstants.TERMUX_WIKI_URL) || url.startsWith(TermuxConstants.TERMUX_WIKI_URL + "/")) {
+                    // Inline help.
+                    setContentView(progressLayout);
+                    return false;
+                }
+
+                try {
+                    startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+                } catch (ActivityNotFoundException e) {
+                    // Android TV does not have a system browser.
+                    setContentView(progressLayout);
+                    return false;
+                }
+                return true;
+            }
+
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                setContentView(mWebView);
+            }
+        });
+        mWebView.loadUrl(TermuxConstants.TERMUX_WIKI_URL);
+    }
+
+    @Override
+    public void onBackPressed() {
+        if (mWebView.canGoBack()) {
+            mWebView.goBack();
+        } else {
+            super.onBackPressed();
+        }
+    }
+
+}

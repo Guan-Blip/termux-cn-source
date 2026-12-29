@@ -1,1 +1,41 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKLyoqCiAqIE5hdGl2ZSBtZXRob2RzIGZvciBjcmVhdGluZyBhbmQgbWFuYWdpbmcgcHNldWRvdGVybWluYWwgc3VicHJvY2Vzc2VzLiBDIGNvZGUgaXMgaW4gam5pL3Rlcm11eC5jLgogKi8KZmluYWwgY2xhc3MgSk5JIHsKCiAgICBzdGF0aWMgewogICAgICAgIFN5c3RlbS5sb2FkTGlicmFyeSgidGVybXV4Iik7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGUgYSBzdWJwcm9jZXNzLiBEaWZmZXJzIGZyb20ge0BsaW5rIFByb2Nlc3NCdWlsZGVyfSBpbiB0aGF0IGEgcHNldWRvdGVybWluYWwgaXMgdXNlZCB0byBjb21tdW5pY2F0ZSB3aXRoIHRoZQogICAgICogc3VicHJvY2Vzcy4KICAgICAqIDxwLz4KICAgICAqIENhbGxlcnMgYXJlIHJlc3BvbnNpYmxlIGZvciBjYWxsaW5nIHtAbGluayAjY2xvc2UoaW50KX0gb24gdGhlIHJldHVybmVkIGZpbGUgZGVzY3JpcHRvci4KICAgICAqCiAgICAgKiBAcGFyYW0gY21kICAgICAgIFRoZSBjb21tYW5kIHRvIGV4ZWN1dGUKICAgICAqIEBwYXJhbSBjd2QgICAgICAgVGhlIGN1cnJlbnQgd29ya2luZyBkaXJlY3RvcnkgZm9yIHRoZSBleGVjdXRlZCBjb21tYW5kCiAgICAgKiBAcGFyYW0gYXJncyAgICAgIEFuIGFycmF5IG9mIGFyZ3VtZW50cyB0byB0aGUgY29tbWFuZAogICAgICogQHBhcmFtIGVudlZhcnMgICBBbiBhcnJheSBvZiBzdHJpbmdzIG9mIHRoZSBmb3JtICJWQVI9dmFsdWUiIHRvIGJlIGFkZGVkIHRvIHRoZSBlbnZpcm9ubWVudCBvZiB0aGUgcHJvY2VzcwogICAgICogQHBhcmFtIHByb2Nlc3NJZCBBIG9uZS1lbGVtZW50IGFycmF5IHRvIHdoaWNoIHRoZSBwcm9jZXNzIElEIG9mIHRoZSBzdGFydGVkIHByb2Nlc3Mgd2lsbCBiZSB3cml0dGVuLgogICAgICogQHJldHVybiB0aGUgZmlsZSBkZXNjcmlwdG9yIHJlc3VsdGluZyBmcm9tIG9wZW5pbmcgL2Rldi9wdG14IG1hc3RlciBkZXZpY2UuIFRoZSBzdWIgcHJvY2VzcyB3aWxsIGhhdmUgb3BlbmVkIHRoZQogICAgICogc2xhdmUgZGV2aWNlIGNvdW50ZXJwYXJ0ICgvZGV2L3B0cy8kTikgYW5kIGhhdmUgaXQgYXMgc3RkaW50LCBzdGRvdXQgYW5kIHN0ZGVyci4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBuYXRpdmUgaW50IGNyZWF0ZVN1YnByb2Nlc3MoU3RyaW5nIGNtZCwgU3RyaW5nIGN3ZCwgU3RyaW5nW10gYXJncywgU3RyaW5nW10gZW52VmFycywgaW50W10gcHJvY2Vzc0lkLCBpbnQgcm93cywgaW50IGNvbHVtbnMsIGludCBjZWxsV2lkdGgsIGludCBjZWxsSGVpZ2h0KTsKCiAgICAvKiogU2V0IHRoZSB3aW5kb3cgc2l6ZSBmb3IgYSBnaXZlbiBwdHksIHdoaWNoIGFsbG93cyBjb25uZWN0ZWQgcHJvZ3JhbXMgdG8gbGVhcm4gaG93IGxhcmdlIHRoZWlyIHNjcmVlbiBpcy4gKi8KICAgIHB1YmxpYyBzdGF0aWMgbmF0aXZlIHZvaWQgc2V0UHR5V2luZG93U2l6ZShpbnQgZmQsIGludCByb3dzLCBpbnQgY29scywgaW50IGNlbGxXaWR0aCwgaW50IGNlbGxIZWlnaHQpOwoKICAgIC8qKgogICAgICogQ2F1c2VzIHRoZSBjYWxsaW5nIHRocmVhZCB0byB3YWl0IGZvciB0aGUgcHJvY2VzcyBhc3NvY2lhdGVkIHdpdGggdGhlIHJlY2VpdmVyIHRvIGZpbmlzaCBleGVjdXRpbmcuCiAgICAgKgogICAgICogQHJldHVybiBpZiA+PSAwLCB0aGUgZXhpdCBzdGF0dXMgb2YgdGhlIHByb2Nlc3MuIElmIDwgMCwgdGhlIHNpZ25hbCBjYXVzaW5nIHRoZSBwcm9jZXNzIHRvIHN0b3AgbmVnYXRlZC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBuYXRpdmUgaW50IHdhaXRGb3IoaW50IHByb2Nlc3NJZCk7CgogICAgLyoqIENsb3NlIGEgZmlsZSBkZXNjcmlwdG9yIHRocm91Z2ggdGhlIGNsb3NlKDIpIHN5c3RlbSBjYWxsLiAqLwogICAgcHVibGljIHN0YXRpYyBuYXRpdmUgdm9pZCBjbG9zZShpbnQgZmlsZURlc2NyaXB0b3IpOwoKfQo=
+package com.termux.terminal;
+
+/**
+ * Native methods for creating and managing pseudoterminal subprocesses. C code is in jni/termux.c.
+ */
+final class JNI {
+
+    static {
+        System.loadLibrary("termux");
+    }
+
+    /**
+     * Create a subprocess. Differs from {@link ProcessBuilder} in that a pseudoterminal is used to communicate with the
+     * subprocess.
+     * <p/>
+     * Callers are responsible for calling {@link #close(int)} on the returned file descriptor.
+     *
+     * @param cmd       The command to execute
+     * @param cwd       The current working directory for the executed command
+     * @param args      An array of arguments to the command
+     * @param envVars   An array of strings of the form "VAR=value" to be added to the environment of the process
+     * @param processId A one-element array to which the process ID of the started process will be written.
+     * @return the file descriptor resulting from opening /dev/ptmx master device. The sub process will have opened the
+     * slave device counterpart (/dev/pts/$N) and have it as stdint, stdout and stderr.
+     */
+    public static native int createSubprocess(String cmd, String cwd, String[] args, String[] envVars, int[] processId, int rows, int columns, int cellWidth, int cellHeight);
+
+    /** Set the window size for a given pty, which allows connected programs to learn how large their screen is. */
+    public static native void setPtyWindowSize(int fd, int rows, int cols, int cellWidth, int cellHeight);
+
+    /**
+     * Causes the calling thread to wait for the process associated with the receiver to finish executing.
+     *
+     * @return if >= 0, the exit status of the process. If < 0, the signal causing the process to stop negated.
+     */
+    public static native int waitFor(int processId);
+
+    /** Close a file descriptor through the close(2) system call. */
+    public static native void close(int fileDescriptor);
+
+}

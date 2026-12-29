@@ -1,1 +1,298 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5lcnJvcnM7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5tYXJrZG93bi5NYXJrZG93blV0aWxzOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uczsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKcHVibGljIGNsYXNzIEVycm9yIGltcGxlbWVudHMgU2VyaWFsaXphYmxlIHsKCiAgICAvKiogVGhlIG9wdGlvbmFsIGVycm9yIGxhYmVsLiAqLwogICAgcHJpdmF0ZSBTdHJpbmcgbGFiZWw7CiAgICAvKiogVGhlIGVycm9yIHR5cGUuICovCiAgICBwcml2YXRlIFN0cmluZyB0eXBlOwogICAgLyoqIFRoZSBlcnJvciBjb2RlLiAqLwogICAgcHJpdmF0ZSBpbnQgY29kZTsKICAgIC8qKiBUaGUgZXJyb3IgbWVzc2FnZS4gKi8KICAgIHByaXZhdGUgU3RyaW5nIG1lc3NhZ2U7CiAgICAvKiogVGhlIGVycm9yIGV4Y2VwdGlvbnMuICovCiAgICBwcml2YXRlIExpc3Q8VGhyb3dhYmxlPiB0aHJvd2FibGVzTGlzdCA9IG5ldyBBcnJheUxpc3Q8PigpOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIkVycm9yIjsKCgogICAgcHVibGljIEVycm9yKCkgewogICAgICAgIEluaXRFcnJvcihudWxsLCBudWxsLCBudWxsLCBudWxsKTsKICAgIH0KCiAgICBwdWJsaWMgRXJyb3IoU3RyaW5nIHR5cGUsIEludGVnZXIgY29kZSwgU3RyaW5nIG1lc3NhZ2UsIExpc3Q8VGhyb3dhYmxlPiB0aHJvd2FibGVzTGlzdCkgewogICAgICAgIEluaXRFcnJvcih0eXBlLCBjb2RlLCBtZXNzYWdlLCB0aHJvd2FibGVzTGlzdCk7CiAgICB9CgogICAgcHVibGljIEVycm9yKFN0cmluZyB0eXBlLCBJbnRlZ2VyIGNvZGUsIFN0cmluZyBtZXNzYWdlLCBUaHJvd2FibGUgdGhyb3dhYmxlKSB7CiAgICAgICAgSW5pdEVycm9yKHR5cGUsIGNvZGUsIG1lc3NhZ2UsIENvbGxlY3Rpb25zLnNpbmdsZXRvbkxpc3QodGhyb3dhYmxlKSk7CiAgICB9CgogICAgcHVibGljIEVycm9yKFN0cmluZyB0eXBlLCBJbnRlZ2VyIGNvZGUsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgSW5pdEVycm9yKHR5cGUsIGNvZGUsIG1lc3NhZ2UsIG51bGwpOwogICAgfQoKICAgIHB1YmxpYyBFcnJvcihJbnRlZ2VyIGNvZGUsIFN0cmluZyBtZXNzYWdlLCBMaXN0PFRocm93YWJsZT4gdGhyb3dhYmxlc0xpc3QpIHsKICAgICAgICBJbml0RXJyb3IobnVsbCwgY29kZSwgbWVzc2FnZSwgdGhyb3dhYmxlc0xpc3QpOwogICAgfQoKICAgIHB1YmxpYyBFcnJvcihJbnRlZ2VyIGNvZGUsIFN0cmluZyBtZXNzYWdlLCBUaHJvd2FibGUgdGhyb3dhYmxlKSB7CiAgICAgICAgSW5pdEVycm9yKG51bGwsIGNvZGUsIG1lc3NhZ2UsIENvbGxlY3Rpb25zLnNpbmdsZXRvbkxpc3QodGhyb3dhYmxlKSk7CiAgICB9CgogICAgcHVibGljIEVycm9yKEludGVnZXIgY29kZSwgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBJbml0RXJyb3IobnVsbCwgY29kZSwgbWVzc2FnZSwgbnVsbCk7CiAgICB9CgogICAgcHVibGljIEVycm9yKFN0cmluZyBtZXNzYWdlLCBUaHJvd2FibGUgdGhyb3dhYmxlKSB7CiAgICAgICAgSW5pdEVycm9yKG51bGwsIG51bGwsIG1lc3NhZ2UsIENvbGxlY3Rpb25zLnNpbmdsZXRvbkxpc3QodGhyb3dhYmxlKSk7CiAgICB9CgogICAgcHVibGljIEVycm9yKFN0cmluZyBtZXNzYWdlLCBMaXN0PFRocm93YWJsZT4gdGhyb3dhYmxlc0xpc3QpIHsKICAgICAgICBJbml0RXJyb3IobnVsbCwgbnVsbCwgbWVzc2FnZSwgdGhyb3dhYmxlc0xpc3QpOwogICAgfQoKICAgIHB1YmxpYyBFcnJvcihTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIEluaXRFcnJvcihudWxsLCBudWxsLCBtZXNzYWdlLCBudWxsKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgSW5pdEVycm9yKFN0cmluZyB0eXBlLCBJbnRlZ2VyIGNvZGUsIFN0cmluZyBtZXNzYWdlLCBMaXN0PFRocm93YWJsZT4gdGhyb3dhYmxlc0xpc3QpIHsKICAgICAgICBpZiAodHlwZSAhPSBudWxsICYmICF0eXBlLmlzRW1wdHkoKSkKICAgICAgICAgICAgdGhpcy50eXBlID0gdHlwZTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHRoaXMudHlwZSA9IEVycm5vLlRZUEU7CgogICAgICAgIGlmIChjb2RlICE9IG51bGwgJiYgY29kZSA+IEVycm5vLkVSUk5PX1NVQ0NFU1MuZ2V0Q29kZSgpKQogICAgICAgICAgICB0aGlzLmNvZGUgPSBjb2RlOwogICAgICAgIGVsc2UKICAgICAgICAgICAgdGhpcy5jb2RlID0gRXJybm8uRVJSTk9fU1VDQ0VTUy5nZXRDb2RlKCk7CgogICAgICAgIHRoaXMubWVzc2FnZSA9IG1lc3NhZ2U7CgogICAgICAgIGlmICh0aHJvd2FibGVzTGlzdCAhPSBudWxsKQogICAgICAgICAgICB0aGlzLnRocm93YWJsZXNMaXN0ID0gdGhyb3dhYmxlc0xpc3Q7CiAgICB9CgogICAgcHVibGljIEVycm9yIHNldExhYmVsKFN0cmluZyBsYWJlbCkgewogICAgICAgIHRoaXMubGFiZWwgPSBsYWJlbDsKICAgICAgICByZXR1cm4gdGhpczsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldExhYmVsKCkgewogICAgICAgIHJldHVybiBsYWJlbDsKICAgIH0KCgogICAgcHVibGljIFN0cmluZyBnZXRUeXBlKCkgewogICAgICAgIHJldHVybiB0eXBlOwogICAgfQoKICAgIHB1YmxpYyBJbnRlZ2VyIGdldENvZGUoKSB7CiAgICAgICAgcmV0dXJuIGNvZGU7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXRNZXNzYWdlKCkgewogICAgICAgIHJldHVybiBtZXNzYWdlOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHByZXBlbmRNZXNzYWdlKFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgaWYgKG1lc3NhZ2UgIT0gbnVsbCAmJiBpc1N0YXRlRmFpbGVkKCkpCiAgICAgICAgICAgIHRoaXMubWVzc2FnZSA9IG1lc3NhZ2UgKyB0aGlzLm1lc3NhZ2U7CiAgICB9CgogICAgcHVibGljIHZvaWQgYXBwZW5kTWVzc2FnZShTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGlmIChtZXNzYWdlICE9IG51bGwgJiYgaXNTdGF0ZUZhaWxlZCgpKQogICAgICAgICAgICB0aGlzLm1lc3NhZ2UgPSB0aGlzLm1lc3NhZ2UgKyBtZXNzYWdlOwogICAgfQoKICAgIHB1YmxpYyBMaXN0PFRocm93YWJsZT4gZ2V0VGhyb3dhYmxlc0xpc3QoKSB7CiAgICAgICAgcmV0dXJuIENvbGxlY3Rpb25zLnVubW9kaWZpYWJsZUxpc3QodGhyb3dhYmxlc0xpc3QpOwogICAgfQoKCiAgICBwdWJsaWMgc3luY2hyb25pemVkIGJvb2xlYW4gc2V0U3RhdGVGYWlsZWQoQE5vbk51bGwgRXJyb3IgZXJyb3IpIHsKICAgICAgICByZXR1cm4gc2V0U3RhdGVGYWlsZWQoZXJyb3IuZ2V0VHlwZSgpLCBlcnJvci5nZXRDb2RlKCksIGVycm9yLmdldE1lc3NhZ2UoKSwgbnVsbCk7CiAgICB9CgogICAgcHVibGljIHN5bmNocm9uaXplZCBib29sZWFuIHNldFN0YXRlRmFpbGVkKEBOb25OdWxsIEVycm9yIGVycm9yLCBUaHJvd2FibGUgdGhyb3dhYmxlKSB7CiAgICAgICAgcmV0dXJuIHNldFN0YXRlRmFpbGVkKGVycm9yLmdldFR5cGUoKSwgZXJyb3IuZ2V0Q29kZSgpLCBlcnJvci5nZXRNZXNzYWdlKCksIENvbGxlY3Rpb25zLnNpbmdsZXRvbkxpc3QodGhyb3dhYmxlKSk7CiAgICB9CiAgICBwdWJsaWMgc3luY2hyb25pemVkIGJvb2xlYW4gc2V0U3RhdGVGYWlsZWQoQE5vbk51bGwgRXJyb3IgZXJyb3IsIExpc3Q8VGhyb3dhYmxlPiB0aHJvd2FibGVzTGlzdCkgewogICAgICAgIHJldHVybiBzZXRTdGF0ZUZhaWxlZChlcnJvci5nZXRUeXBlKCksIGVycm9yLmdldENvZGUoKSwgZXJyb3IuZ2V0TWVzc2FnZSgpLCB0aHJvd2FibGVzTGlzdCk7CiAgICB9CgogICAgcHVibGljIHN5bmNocm9uaXplZCBib29sZWFuIHNldFN0YXRlRmFpbGVkKGludCBjb2RlLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIHJldHVybiBzZXRTdGF0ZUZhaWxlZCh0aGlzLnR5cGUsIGNvZGUsIG1lc3NhZ2UsIG51bGwpOwogICAgfQoKICAgIHB1YmxpYyBzeW5jaHJvbml6ZWQgYm9vbGVhbiBzZXRTdGF0ZUZhaWxlZChpbnQgY29kZSwgU3RyaW5nIG1lc3NhZ2UsIFRocm93YWJsZSB0aHJvd2FibGUpIHsKICAgICAgICByZXR1cm4gc2V0U3RhdGVGYWlsZWQodGhpcy50eXBlLCBjb2RlLCBtZXNzYWdlLCBDb2xsZWN0aW9ucy5zaW5nbGV0b25MaXN0KHRocm93YWJsZSkpOwogICAgfQoKICAgIHB1YmxpYyBzeW5jaHJvbml6ZWQgYm9vbGVhbiBzZXRTdGF0ZUZhaWxlZChpbnQgY29kZSwgU3RyaW5nIG1lc3NhZ2UsIExpc3Q8VGhyb3dhYmxlPiB0aHJvd2FibGVzTGlzdCkgewogICAgICAgIHJldHVybiBzZXRTdGF0ZUZhaWxlZCh0aGlzLnR5cGUsIGNvZGUsIG1lc3NhZ2UsIHRocm93YWJsZXNMaXN0KTsKICAgIH0KCiAgICBwdWJsaWMgc3luY2hyb25pemVkIGJvb2xlYW4gc2V0U3RhdGVGYWlsZWQoU3RyaW5nIHR5cGUsIGludCBjb2RlLCBTdHJpbmcgbWVzc2FnZSwgTGlzdDxUaHJvd2FibGU+IHRocm93YWJsZXNMaXN0KSB7CiAgICAgICAgdGhpcy5tZXNzYWdlID0gbWVzc2FnZTsKICAgICAgICB0aGlzLnRocm93YWJsZXNMaXN0ID0gdGhyb3dhYmxlc0xpc3Q7CgogICAgICAgIGlmICh0eXBlICE9IG51bGwgJiYgIXR5cGUuaXNFbXB0eSgpKQogICAgICAgICAgICB0aGlzLnR5cGUgPSB0eXBlOwoKICAgICAgICBpZiAoY29kZSA+IEVycm5vLkVSUk5PX1NVQ0NFU1MuZ2V0Q29kZSgpKSB7CiAgICAgICAgICAgIHRoaXMuY29kZSA9IGNvZGU7CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dXYXJuKExPR19UQUcsICJJZ25vcmluZyBpbnZhbGlkIGVycm9yIGNvZGUgdmFsdWUgXCIiICsgY29kZSArICJcIi4gRm9yY2Ugc2V0dGluZyBpdCB0byBSRVNVTFRfQ09ERV9GQUlMRUQgXCIiICsgRXJybm8uRVJSTk9fRkFJTEVELmdldENvZGUoKSArICJcIiIpOwogICAgICAgICAgICB0aGlzLmNvZGUgPSBFcnJuby5FUlJOT19GQUlMRUQuZ2V0Q29kZSgpOwogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBib29sZWFuIGlzU3RhdGVGYWlsZWQoKSB7CiAgICAgICAgcmV0dXJuIGNvZGUgPiBFcnJuby5FUlJOT19TVUNDRVNTLmdldENvZGUoKTsKICAgIH0KCgogICAgQE5vbk51bGwKICAgIEBPdmVycmlkZQogICAgcHVibGljIFN0cmluZyB0b1N0cmluZygpIHsKICAgICAgICByZXR1cm4gZ2V0RXJyb3JMb2dTdHJpbmcodGhpcyk7CiAgICB9CgoKCiAgICAvKioKICAgICAqIExvZyB0aGUge0BsaW5rIEVycm9yfSBhbmQgc2hvdyBhIHRvYXN0IGZvciB0aGUgbWluaW1hbCB7QGxpbmsgU3RyaW5nfSBmb3IgdGhlIHtAbGluayBFcnJvcn0uCiAgICAgKgogICAgICogQHBhcmFtIGNvbnRleHQgVGhlIHtAbGluayBDb250ZXh0fSBmb3Igb3BlcmF0aW9ucy4KICAgICAqIEBwYXJhbSBsb2dUYWcgVGhlIGxvZyB0YWcgdG8gdXNlIGZvciBsb2dnaW5nLgogICAgICogQHBhcmFtIGVycm9yIFRoZSB7QGxpbmsgRXJyb3J9IHRvIGNvbnZlcnQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dFcnJvckFuZFNob3dUb2FzdChDb250ZXh0IGNvbnRleHQsIFN0cmluZyBsb2dUYWcsIEVycm9yIGVycm9yKSB7CiAgICAgICAgaWYgKGVycm9yID09IG51bGwpIHJldHVybjsKICAgICAgICBlcnJvci5sb2dFcnJvckFuZFNob3dUb2FzdChjb250ZXh0LCBsb2dUYWcpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIGxvZ0Vycm9yQW5kU2hvd1RvYXN0KENvbnRleHQgY29udGV4dCwgU3RyaW5nIGxvZ1RhZykgewogICAgICAgIExvZ2dlci5sb2dFcnJvckV4dGVuZGVkKGxvZ1RhZywgZ2V0RXJyb3JMb2dTdHJpbmcoKSk7CiAgICAgICAgTG9nZ2VyLnNob3dUb2FzdChjb250ZXh0LCBnZXRNaW5pbWFsRXJyb3JMb2dTdHJpbmcoKSwgdHJ1ZSk7CiAgICB9CgoKICAgIC8qKgogICAgICogR2V0IGEgbG9nIGZyaWVuZGx5IHtAbGluayBTdHJpbmd9IGZvciB7QGxpbmsgRXJyb3J9IGVycm9yIHBhcmFtZXRlcnMuCiAgICAgKgogICAgICogQHBhcmFtIGVycm9yIFRoZSB7QGxpbmsgRXJyb3J9IHRvIGNvbnZlcnQuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIGxvZyBmcmllbmRseSB7QGxpbmsgU3RyaW5nfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0RXJyb3JMb2dTdHJpbmcoZmluYWwgRXJyb3IgZXJyb3IpIHsKICAgICAgICBpZiAoZXJyb3IgPT0gbnVsbCkgcmV0dXJuICJudWxsIjsKICAgICAgICByZXR1cm4gZXJyb3IuZ2V0RXJyb3JMb2dTdHJpbmcoKTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldEVycm9yTG9nU3RyaW5nKCkgewogICAgICAgIFN0cmluZ0J1aWxkZXIgbG9nU3RyaW5nID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKCiAgICAgICAgbG9nU3RyaW5nLmFwcGVuZChnZXRDb2RlU3RyaW5nKCkpOwogICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKGdldFR5cGVBbmRNZXNzYWdlTG9nU3RyaW5nKCkpOwogICAgICAgIGlmICh0aHJvd2FibGVzTGlzdCAhPSBudWxsICYmIHRocm93YWJsZXNMaXN0LnNpemUoKSA+IDApCiAgICAgICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKGdlU3RhY2tUcmFjZXNMb2dTdHJpbmcoKSk7CgogICAgICAgIHJldHVybiBsb2dTdHJpbmcudG9TdHJpbmcoKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCBhIG1pbmltYWwgbG9nIGZyaWVuZGx5IHtAbGluayBTdHJpbmd9IGZvciB7QGxpbmsgRXJyb3J9IGVycm9yIHBhcmFtZXRlcnMuCiAgICAgKgogICAgICogQHBhcmFtIGVycm9yIFRoZSB7QGxpbmsgRXJyb3J9IHRvIGNvbnZlcnQuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIGxvZyBmcmllbmRseSB7QGxpbmsgU3RyaW5nfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0TWluaW1hbEVycm9yTG9nU3RyaW5nKGZpbmFsIEVycm9yIGVycm9yKSB7CiAgICAgICAgaWYgKGVycm9yID09IG51bGwpIHJldHVybiAibnVsbCI7CiAgICAgICAgcmV0dXJuIGVycm9yLmdldE1pbmltYWxFcnJvckxvZ1N0cmluZygpOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0TWluaW1hbEVycm9yTG9nU3RyaW5nKCkgewogICAgICAgIFN0cmluZ0J1aWxkZXIgbG9nU3RyaW5nID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKCiAgICAgICAgbG9nU3RyaW5nLmFwcGVuZChnZXRDb2RlU3RyaW5nKCkpOwogICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoZ2V0VHlwZUFuZE1lc3NhZ2VMb2dTdHJpbmcoKSk7CgogICAgICAgIHJldHVybiBsb2dTdHJpbmcudG9TdHJpbmcoKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCBhIG1pbmltYWwge0BsaW5rIFN0cmluZ30gZm9yIHtAbGluayBFcnJvcn0gZXJyb3IgcGFyYW1ldGVycy4KICAgICAqCiAgICAgKiBAcGFyYW0gZXJyb3IgVGhlIHtAbGluayBFcnJvcn0gdG8gY29udmVydC4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFN0cmluZ30uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldE1pbmltYWxFcnJvclN0cmluZyhmaW5hbCBFcnJvciBlcnJvcikgewogICAgICAgIGlmIChlcnJvciA9PSBudWxsKSByZXR1cm4gIm51bGwiOwogICAgICAgIHJldHVybiBlcnJvci5nZXRNaW5pbWFsRXJyb3JTdHJpbmcoKTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldE1pbmltYWxFcnJvclN0cmluZygpIHsKICAgICAgICBTdHJpbmdCdWlsZGVyIGxvZ1N0cmluZyA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CgogICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoIigiKS5hcHBlbmQoZ2V0Q29kZSgpKS5hcHBlbmQoIikgIik7CiAgICAgICAgbG9nU3RyaW5nLmFwcGVuZChnZXRUeXBlKCkpLmFwcGVuZCgiOiAiKS5hcHBlbmQoZ2V0TWVzc2FnZSgpKTsKCiAgICAgICAgcmV0dXJuIGxvZ1N0cmluZy50b1N0cmluZygpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IGEgbWFya2Rvd24ge0BsaW5rIFN0cmluZ30gZm9yIHtAbGluayBFcnJvcn0uCiAgICAgKgogICAgICogQHBhcmFtIGVycm9yIFRoZSB7QGxpbmsgRXJyb3J9IHRvIGNvbnZlcnQuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIG1hcmtkb3duIHtAbGluayBTdHJpbmd9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRFcnJvck1hcmtkb3duU3RyaW5nKGZpbmFsIEVycm9yIGVycm9yKSB7CiAgICAgICAgaWYgKGVycm9yID09IG51bGwpIHJldHVybiAibnVsbCI7CiAgICAgICAgcmV0dXJuIGVycm9yLmdldEVycm9yTWFya2Rvd25TdHJpbmcoKTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldEVycm9yTWFya2Rvd25TdHJpbmcoKSB7CiAgICAgICAgU3RyaW5nQnVpbGRlciBtYXJrZG93blN0cmluZyA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CgogICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZChNYXJrZG93blV0aWxzLmdldFNpbmdsZUxpbmVNYXJrZG93blN0cmluZ0VudHJ5KCJFcnJvciBDb2RlIiwgZ2V0Q29kZSgpLCAiLSIpKTsKICAgICAgICBtYXJrZG93blN0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKE1hcmtkb3duVXRpbHMuZ2V0TXVsdGlMaW5lTWFya2Rvd25TdHJpbmdFbnRyeSgKICAgICAgICAgICAgKEVycm5vLlRZUEUuZXF1YWxzKGdldFR5cGUoKSkgPyAiRXJyb3IgTWVzc2FnZSIgOiAiRXJyb3IgTWVzc2FnZSAoIiArIGdldFR5cGUoKSArICIpIiksIG1lc3NhZ2UsICItIikpOwogICAgICAgIGlmICh0aHJvd2FibGVzTGlzdCAhPSBudWxsICYmIHRocm93YWJsZXNMaXN0LnNpemUoKSA+IDApCiAgICAgICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZCgiXG5cbiIpLmFwcGVuZChnZVN0YWNrVHJhY2VzTWFya2Rvd25TdHJpbmcoKSk7CgogICAgICAgIHJldHVybiBtYXJrZG93blN0cmluZy50b1N0cmluZygpOwogICAgfQoKCiAgICBwdWJsaWMgU3RyaW5nIGdldENvZGVTdHJpbmcoKSB7CiAgICAgICAgcmV0dXJuIExvZ2dlci5nZXRTaW5nbGVMaW5lTG9nU3RyaW5nRW50cnkoIkVycm9yIENvZGUiLCBjb2RlLCAiLSIpOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0VHlwZUFuZE1lc3NhZ2VMb2dTdHJpbmcoKSB7CiAgICAgICAgcmV0dXJuIExvZ2dlci5nZXRNdWx0aUxpbmVMb2dTdHJpbmdFbnRyeShFcnJuby5UWVBFLmVxdWFscyh0eXBlKSA/ICJFcnJvciBNZXNzYWdlIiA6ICJFcnJvciBNZXNzYWdlICgiICsgdHlwZSArICIpIiwgbWVzc2FnZSwgIi0iKTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdlU3RhY2tUcmFjZXNMb2dTdHJpbmcoKSB7CiAgICAgICAgcmV0dXJuIExvZ2dlci5nZXRTdGFja1RyYWNlc1N0cmluZygiU3RhY2tUcmFjZXM6IiwgTG9nZ2VyLmdldFN0YWNrVHJhY2VzU3RyaW5nQXJyYXkodGhyb3dhYmxlc0xpc3QpKTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdlU3RhY2tUcmFjZXNNYXJrZG93blN0cmluZygpIHsKICAgICAgICByZXR1cm4gTG9nZ2VyLmdldFN0YWNrVHJhY2VzTWFya2Rvd25TdHJpbmcoIlN0YWNrVHJhY2VzIiwgTG9nZ2VyLmdldFN0YWNrVHJhY2VzU3RyaW5nQXJyYXkodGhyb3dhYmxlc0xpc3QpKTsKICAgIH0KCn0K
+package com.termux.shared.errors;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.logger.Logger;
+import com.termux.shared.markdown.MarkdownUtils;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+public class Error implements Serializable {
+
+    /** The optional error label. */
+    private String label;
+    /** The error type. */
+    private String type;
+    /** The error code. */
+    private int code;
+    /** The error message. */
+    private String message;
+    /** The error exceptions. */
+    private List<Throwable> throwablesList = new ArrayList<>();
+
+    private static final String LOG_TAG = "Error";
+
+
+    public Error() {
+        InitError(null, null, null, null);
+    }
+
+    public Error(String type, Integer code, String message, List<Throwable> throwablesList) {
+        InitError(type, code, message, throwablesList);
+    }
+
+    public Error(String type, Integer code, String message, Throwable throwable) {
+        InitError(type, code, message, Collections.singletonList(throwable));
+    }
+
+    public Error(String type, Integer code, String message) {
+        InitError(type, code, message, null);
+    }
+
+    public Error(Integer code, String message, List<Throwable> throwablesList) {
+        InitError(null, code, message, throwablesList);
+    }
+
+    public Error(Integer code, String message, Throwable throwable) {
+        InitError(null, code, message, Collections.singletonList(throwable));
+    }
+
+    public Error(Integer code, String message) {
+        InitError(null, code, message, null);
+    }
+
+    public Error(String message, Throwable throwable) {
+        InitError(null, null, message, Collections.singletonList(throwable));
+    }
+
+    public Error(String message, List<Throwable> throwablesList) {
+        InitError(null, null, message, throwablesList);
+    }
+
+    public Error(String message) {
+        InitError(null, null, message, null);
+    }
+
+    private void InitError(String type, Integer code, String message, List<Throwable> throwablesList) {
+        if (type != null && !type.isEmpty())
+            this.type = type;
+        else
+            this.type = Errno.TYPE;
+
+        if (code != null && code > Errno.ERRNO_SUCCESS.getCode())
+            this.code = code;
+        else
+            this.code = Errno.ERRNO_SUCCESS.getCode();
+
+        this.message = message;
+
+        if (throwablesList != null)
+            this.throwablesList = throwablesList;
+    }
+
+    public Error setLabel(String label) {
+        this.label = label;
+        return this;
+    }
+
+    public String getLabel() {
+        return label;
+    }
+
+
+    public String getType() {
+        return type;
+    }
+
+    public Integer getCode() {
+        return code;
+    }
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void prependMessage(String message) {
+        if (message != null && isStateFailed())
+            this.message = message + this.message;
+    }
+
+    public void appendMessage(String message) {
+        if (message != null && isStateFailed())
+            this.message = this.message + message;
+    }
+
+    public List<Throwable> getThrowablesList() {
+        return Collections.unmodifiableList(throwablesList);
+    }
+
+
+    public synchronized boolean setStateFailed(@NonNull Error error) {
+        return setStateFailed(error.getType(), error.getCode(), error.getMessage(), null);
+    }
+
+    public synchronized boolean setStateFailed(@NonNull Error error, Throwable throwable) {
+        return setStateFailed(error.getType(), error.getCode(), error.getMessage(), Collections.singletonList(throwable));
+    }
+    public synchronized boolean setStateFailed(@NonNull Error error, List<Throwable> throwablesList) {
+        return setStateFailed(error.getType(), error.getCode(), error.getMessage(), throwablesList);
+    }
+
+    public synchronized boolean setStateFailed(int code, String message) {
+        return setStateFailed(this.type, code, message, null);
+    }
+
+    public synchronized boolean setStateFailed(int code, String message, Throwable throwable) {
+        return setStateFailed(this.type, code, message, Collections.singletonList(throwable));
+    }
+
+    public synchronized boolean setStateFailed(int code, String message, List<Throwable> throwablesList) {
+        return setStateFailed(this.type, code, message, throwablesList);
+    }
+
+    public synchronized boolean setStateFailed(String type, int code, String message, List<Throwable> throwablesList) {
+        this.message = message;
+        this.throwablesList = throwablesList;
+
+        if (type != null && !type.isEmpty())
+            this.type = type;
+
+        if (code > Errno.ERRNO_SUCCESS.getCode()) {
+            this.code = code;
+            return true;
+        } else {
+            Logger.logWarn(LOG_TAG, "Ignoring invalid error code value \"" + code + "\". Force setting it to RESULT_CODE_FAILED \"" + Errno.ERRNO_FAILED.getCode() + "\"");
+            this.code = Errno.ERRNO_FAILED.getCode();
+            return false;
+        }
+    }
+
+    public boolean isStateFailed() {
+        return code > Errno.ERRNO_SUCCESS.getCode();
+    }
+
+
+    @NonNull
+    @Override
+    public String toString() {
+        return getErrorLogString(this);
+    }
+
+
+
+    /**
+     * Log the {@link Error} and show a toast for the minimal {@link String} for the {@link Error}.
+     *
+     * @param context The {@link Context} for operations.
+     * @param logTag The log tag to use for logging.
+     * @param error The {@link Error} to convert.
+     */
+    public static void logErrorAndShowToast(Context context, String logTag, Error error) {
+        if (error == null) return;
+        error.logErrorAndShowToast(context, logTag);
+    }
+
+    public void logErrorAndShowToast(Context context, String logTag) {
+        Logger.logErrorExtended(logTag, getErrorLogString());
+        Logger.showToast(context, getMinimalErrorLogString(), true);
+    }
+
+
+    /**
+     * Get a log friendly {@link String} for {@link Error} error parameters.
+     *
+     * @param error The {@link Error} to convert.
+     * @return Returns the log friendly {@link String}.
+     */
+    public static String getErrorLogString(final Error error) {
+        if (error == null) return "null";
+        return error.getErrorLogString();
+    }
+
+    public String getErrorLogString() {
+        StringBuilder logString = new StringBuilder();
+
+        logString.append(getCodeString());
+        logString.append("\n").append(getTypeAndMessageLogString());
+        if (throwablesList != null && throwablesList.size() > 0)
+            logString.append("\n").append(geStackTracesLogString());
+
+        return logString.toString();
+    }
+
+    /**
+     * Get a minimal log friendly {@link String} for {@link Error} error parameters.
+     *
+     * @param error The {@link Error} to convert.
+     * @return Returns the log friendly {@link String}.
+     */
+    public static String getMinimalErrorLogString(final Error error) {
+        if (error == null) return "null";
+        return error.getMinimalErrorLogString();
+    }
+
+    public String getMinimalErrorLogString() {
+        StringBuilder logString = new StringBuilder();
+
+        logString.append(getCodeString());
+        logString.append(getTypeAndMessageLogString());
+
+        return logString.toString();
+    }
+
+    /**
+     * Get a minimal {@link String} for {@link Error} error parameters.
+     *
+     * @param error The {@link Error} to convert.
+     * @return Returns the {@link String}.
+     */
+    public static String getMinimalErrorString(final Error error) {
+        if (error == null) return "null";
+        return error.getMinimalErrorString();
+    }
+
+    public String getMinimalErrorString() {
+        StringBuilder logString = new StringBuilder();
+
+        logString.append("(").append(getCode()).append(") ");
+        logString.append(getType()).append(": ").append(getMessage());
+
+        return logString.toString();
+    }
+
+    /**
+     * Get a markdown {@link String} for {@link Error}.
+     *
+     * @param error The {@link Error} to convert.
+     * @return Returns the markdown {@link String}.
+     */
+    public static String getErrorMarkdownString(final Error error) {
+        if (error == null) return "null";
+        return error.getErrorMarkdownString();
+    }
+
+    public String getErrorMarkdownString() {
+        StringBuilder markdownString = new StringBuilder();
+
+        markdownString.append(MarkdownUtils.getSingleLineMarkdownStringEntry("Error Code", getCode(), "-"));
+        markdownString.append("\n").append(MarkdownUtils.getMultiLineMarkdownStringEntry(
+            (Errno.TYPE.equals(getType()) ? "Error Message" : "Error Message (" + getType() + ")"), message, "-"));
+        if (throwablesList != null && throwablesList.size() > 0)
+            markdownString.append("\n\n").append(geStackTracesMarkdownString());
+
+        return markdownString.toString();
+    }
+
+
+    public String getCodeString() {
+        return Logger.getSingleLineLogStringEntry("Error Code", code, "-");
+    }
+
+    public String getTypeAndMessageLogString() {
+        return Logger.getMultiLineLogStringEntry(Errno.TYPE.equals(type) ? "Error Message" : "Error Message (" + type + ")", message, "-");
+    }
+
+    public String geStackTracesLogString() {
+        return Logger.getStackTracesString("StackTraces:", Logger.getStackTracesStringArray(throwablesList));
+    }
+
+    public String geStackTracesMarkdownString() {
+        return Logger.getStackTracesMarkdownString("StackTraces", Logger.getStackTracesStringArray(throwablesList));
+    }
+
+}

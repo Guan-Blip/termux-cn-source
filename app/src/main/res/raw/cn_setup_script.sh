@@ -1,1 +1,466 @@
-IyFAVEVSTVVYX1BSRUZJWEAvYmluL2Jhc2gKIyBUZXJtdXgg5Lit5paH54mIIC0g5Yid5aeL5YyW6ISa5pysICh2OSkKIyDnlLEgQXBwIOWGhee9ru+8jOWuieijhS/ljYfnuqflkI7miafooYzkuIDmrKEKIyDlip/og706IOS4ieaho+aYvuekuumjjuagvO+8iOS8mOWMlueJiC/nu4/lhbjkuK3mlofniYgv5Y6f55Sf77yJ44CB5ZG95Luk6K6h5pe244CBNyDkuKrlm73lhoXmupDjgIHmtYvpgJ/ohJrmnKzjgIHmuIXnkIbml6fmjInplK7phY3nva4KClBSRUZJWD0iQFRFUk1VWF9QUkVGSVhAIgpIT01FX0RJUj0iQFRFUk1VWF9IT01FQCIKTUFSS0VSPSIkUFJFRklYL2V0Yy8uY25fc2V0dXBfZG9uZV92OSIKCmlmIFsgLWYgIiRNQVJLRVIiIF07IHRoZW4KICAgIGV4aXQgMApmaQoKQVBUX0RJUj0iJFBSRUZJWC9ldGMvYXB0IgpMSVNUX0RJUj0iJEFQVF9ESVIvc291cmNlcy5saXN0LmQiCk1JUlJPUl9ESVI9IiRQUkVGSVgvZXRjL3Rlcm11eC9taXJyb3JzL2NoaW5lc2VfbWFpbmxhbmQiCkNOX0RJUj0iJFBSRUZJWC9ldGMvdGVybXV4LWNuIgpURVJNVVhfQ0FDSEVfRElSPSIkKGRpcm5hbWUgIiQoZGlybmFtZSAiJFBSRUZJWCIpIikvY2FjaGUiCkJBU0hSQz0iJEhPTUVfRElSLy5iYXNocmMiCgpta2RpciAtcCAiJExJU1RfRElSIiAiJFBSRUZJWC9ldGMvdGVybXV4IiAiJFBSRUZJWC9iaW4iICIkSE9NRV9ESVIvLnRlcm11eCIgIiRDTl9ESVIiCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIDEuIOS4ieaho+aYvuekuumjjuagvO+8iOS8mOWMlueJiC/nu4/lhbjkuK3mlofniYgv5Y6f55SfIFRlcm11eO+8iSsg5ZG95Luk6K6h5pe277yIc2hlbGxfaW5pdC5zaCDnlLEgQXBwIOWQjOatpeWGmeWFpe+8iQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOasoui/jumhtS/mj5DnpLrnrKYv6K6h5pe26ISa5pysIHNoZWxsX2luaXQuc2gg55SxIEFwcCDnmoQgQ25EaXNwbGF5IOS7jiByYXcvY25fc2hlbGxfaW5pdC5zaCDlkIzmraXlhpnlhaUKCnN0cmlwX2NuX2Jsb2NrKCkgewogICAgbG9jYWwgZmlsZT0iJDEiCiAgICBbIC1mICIkZmlsZSIgXSB8fCByZXR1cm4gMAogICAgYXdrICcKICAgICAgICAvXiMgPj4+IHRlcm11eC1jbi1wcm9tcHQgPj4+JC8geyBza2lwID0gMTsgbmV4dCB9CiAgICAgICAgL14jIDw8PCB0ZXJtdXgtY24tcHJvbXB0IDw8PCQvIHsgc2tpcCA9IDA7IG5leHQgfQogICAgICAgICFza2lwIHsgcHJpbnQgfQogICAgJyAiJGZpbGUiID4gIiRmaWxlLmNuX3RtcCIgMj4vZGV2L251bGwgJiYgbXYgIiRmaWxlLmNuX3RtcCIgIiRmaWxlIgogICAgcm0gLWYgIiRmaWxlLmNuX3RtcCIgMj4vZGV2L251bGwKfQoKZW5zdXJlX2NuX2Jsb2NrKCkgewogICAgbG9jYWwgZmlsZT0iJDEiCiAgICBzdHJpcF9jbl9ibG9jayAiJGZpbGUiCiAgICB7CiAgICAgICAgaWYgWyAtcyAiJGZpbGUiIF07IHRoZW4KICAgICAgICAgICAgZWNobyAiIgogICAgICAgIGZpCiAgICAgICAgZWNobyAiIyA+Pj4gdGVybXV4LWNuLXByb21wdCA+Pj4iCiAgICAgICAgZWNobyAnWyAtciAiJFBSRUZJWC9ldGMvdGVybXV4LWNuL3NoZWxsX2luaXQuc2giIF0gJiYgLiAiJFBSRUZJWC9ldGMvdGVybXV4LWNuL3NoZWxsX2luaXQuc2giJwogICAgICAgIGVjaG8gIiMgPDw8IHRlcm11eC1jbi1wcm9tcHQgPDw8IgogICAgfSA+PiAiJGZpbGUiCn0KCiMg5pi+56S65qih5byP77ya5pyq6K6w5b2V5pe26buY6K6k5L2/55So5Lit5paH54mI77ybbmF0aXZlIOihqOekuueUqOaIt+S4u+WKqOmAieaLqeWOn+eUnyBUZXJtdXgKRElTUExBWV9NT0RFPSJjbGFzc2ljIgppZiBbIC1mICIkQ05fRElSL2Rpc3BsYXlfbW9kZSIgXTsgdGhlbgogICAgRElTUExBWV9NT0RFPSQodHIgLWQgJ1s6c3BhY2U6XScgPCAiJENOX0RJUi9kaXNwbGF5X21vZGUiIDI+L2Rldi9udWxsKQogICAgWyAteiAiJERJU1BMQVlfTU9ERSIgXSAmJiBESVNQTEFZX01PREU9ImNsYXNzaWMiCmVsc2UKICAgIGVjaG8gImNsYXNzaWMiID4gIiRDTl9ESVIvZGlzcGxheV9tb2RlIgpmaQoKaWYgWyAiJERJU1BMQVlfTU9ERSIgPSAibmF0aXZlIiBdOyB0aGVuCiAgICAjIOWOn+eUn+aooeW8j++8muS4jeazqOWFpeaPkOekuuespu+8m21vdGQg55SxIEFwcCDnmoQgQ25EaXNwbGF5IOaBouWkjeS4uue7j+WFuCBUZXJtdXgg5paH5qGICiAgICBzdHJpcF9jbl9ibG9jayAiJEJBU0hSQyIKZWxzZQogICAgIyDkvJjljJbniYgv57uP5YW45Lit5paH54mI77ya5qyi6L+O6aG155SxIHNoZWxsX2luaXQuc2gg6L6T5Ye677yM6YG/5YWNIG1vdGQg6YeN5aSN5omT5Y2wCiAgICA6ID4gIiRQUkVGSVgvZXRjL21vdGQiCiAgICBlbnN1cmVfY25fYmxvY2sgIiRCQVNIUkMiCmZpCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIDIuIOaKiuaMh+WumumVnOWDj+aWh+S7tuecn+ato+WGmeWFpSBhcHQg6YWN572uCiMgICAg5paw54mIIFRlcm11eCAocGtnIDIueCkg5L2/55SoIHNvdXJjZXMubGlzdC5kL21haW4uc291cmNlcyAoZGViODIyIOagvOW8jynvvIwKIyAgICDml6fniYjmiY3kvb/nlKggc291cmNlcy5saXN077yM6L+Z6YeM57uf5LiA5aSE55CG44CCCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCmNsZWFyX2FwdF9saXN0cygpIHsKICAgIGlmIFsgLWQgIiRQUkVGSVgvdmFyL2xpYi9hcHQvbGlzdHMiIF07IHRoZW4KICAgICAgICBmb3IgZiBpbiAiJFBSRUZJWC92YXIvbGliL2FwdC9saXN0cyIvKjsgZG8KICAgICAgICAgICAgWyAtZSAiJGYiIF0gfHwgY29udGludWUKICAgICAgICAgICAgY2FzZSAiJHtmIyMqL30iIGluCiAgICAgICAgICAgICAgICBsb2NrfHBhcnRpYWx8YXV4ZmlsZXMpIGNvbnRpbnVlIDs7CiAgICAgICAgICAgIGVzYWMKICAgICAgICAgICAgcm0gLWYgIiRmIiAyPi9kZXYvbnVsbAogICAgICAgIGRvbmUKICAgICAgICBybSAtcmYgIiRQUkVGSVgvdmFyL2xpYi9hcHQvbGlzdHMvcGFydGlhbCIvKiAyPi9kZXYvbnVsbAogICAgZmkKICAgIHJtIC1mICIkVEVSTVVYX0NBQ0hFX0RJUi9hcHQvcGtnY2FjaGUuYmluIiAyPi9kZXYvbnVsbAp9CgphcHBseV9taXJyb3JfZmlsZSgpIHsKICAgIGxvY2FsIG1pcnJvcl9maWxlPSIkMSIKICAgIFsgLWYgIiRtaXJyb3JfZmlsZSIgXSB8fCByZXR1cm4gMQoKICAgIGxvY2FsIE1BSU49IiIgUk9PVD0iIiBYMTE9IiIgV0VJR0hUPSIiCiAgICAjIOmVnOWDj+aWh+S7tuaYryBzaGVsbCDniYfmrrU6IFdFSUdIVD0uLi4gTUFJTj0iLi4uIiBST09UPSIuLi4iIFgxMT0iLi4uIgogICAgIyBzaGVsbGNoZWNrIGRpc2FibGU9U0MxMDkwCiAgICAuICIkbWlycm9yX2ZpbGUiCiAgICBbIC16ICIkTUFJTiIgXSAmJiByZXR1cm4gMQoKICAgIGlmIFsgLWYgIiRMSVNUX0RJUi9tYWluLnNvdXJjZXMiIF07IHRoZW4KICAgICAgICBzZWQgLWkgLUUgInN8XltbOnNwYWNlOl1dKlVSSXM6Lip8VVJJczogJE1BSU58IiAiJExJU1RfRElSL21haW4uc291cmNlcyIKICAgICAgICAjIOaXp+eahCBzb3VyY2VzLmxpc3Qg5Lya5ZKMIG1haW4uc291cmNlcyDph43lpI3vvIzlr7zoh7TlkIzkuIDkuKrkuLvmupDlj5bkuKTmrKEKICAgICAgICBybSAtZiAiJEFQVF9ESVIvc291cmNlcy5saXN0IgogICAgZWxzZQogICAgICAgIHByaW50ZiAnZGViICVzIHN0YWJsZSBtYWluXG4nICIkTUFJTiIgPiAiJEFQVF9ESVIvc291cmNlcy5saXN0IgogICAgZmkKCiAgICAjIOWmguaenOijhei/hyByb290LXJlcG8gLyB4MTEtcmVwb++8jOWug+S7rOeahOa6kOS5n+S4gOW5tuaUueaIkOW9k+WJjemVnOWDjwogICAgaWYgWyAtZiAiJExJU1RfRElSL3Jvb3Quc291cmNlcyIgXSAmJiBbIC1uICIkUk9PVCIgXTsgdGhlbgogICAgICAgIHNlZCAtaSAtRSAic3xeW1s6c3BhY2U6XV0qVVJJczouKnxVUklzOiAkUk9PVHwiICIkTElTVF9ESVIvcm9vdC5zb3VyY2VzIgogICAgZmkKICAgIGlmIFsgLWYgIiRMSVNUX0RJUi94MTEuc291cmNlcyIgXSAmJiBbIC1uICIkWDExIiBdOyB0aGVuCiAgICAgICAgc2VkIC1pIC1FICJzfF5bWzpzcGFjZTpdXSpVUklzOi4qfFVSSXM6ICRYMTF8IiAiJExJU1RfRElSL3gxMS5zb3VyY2VzIgogICAgZmkKICAgIGlmIFsgLWYgIiRMSVNUX0RJUi9yb290Lmxpc3QiIF0gJiYgWyAtbiAiJFJPT1QiIF07IHRoZW4KICAgICAgICBwcmludGYgJ2RlYiAlcyByb290IHN0YWJsZVxuJyAiJFJPT1QiID4gIiRMSVNUX0RJUi9yb290Lmxpc3QiCiAgICBmaQogICAgaWYgWyAtZiAiJExJU1RfRElSL3gxMS5saXN0IiBdICYmIFsgLW4gIiRYMTEiIF07IHRoZW4KICAgICAgICBwcmludGYgJ2RlYiAlcyB4MTEgbWFpblxuJyAiJFgxMSIgPiAiJExJU1RfRElSL3gxMS5saXN0IgogICAgZmkKCiAgICAjIHBrZyDpgInmupDplIHlrprliLDor6XplZzlg4/vvIzpgb/lhY3lroPnu6fnu63lm57liLDmtbflpJbpu5jorqTmupAKICAgIHJtIC1mICIkUFJFRklYL2V0Yy90ZXJtdXgvY2hvc2VuX21pcnJvcnMiCiAgICBsbiAtcyAiJG1pcnJvcl9maWxlIiAiJFBSRUZJWC9ldGMvdGVybXV4L2Nob3Nlbl9taXJyb3JzIiAyPi9kZXYvbnVsbCBcCiAgICAgICAgfHwgY3AgIiRtaXJyb3JfZmlsZSIgIiRQUkVGSVgvZXRjL3Rlcm11eC9jaG9zZW5fbWlycm9ycyIKCiAgICAjIOa4heaOieaXp+a6kOeVmeS4i+eahOe0ouW8leWSjCBwa2cg57yT5a2Y77yM5LiL5qyhIHBrZyDkvJrlj6rmjInmlrDmupDph43mlrDmi4nlj5YKICAgIGNsZWFyX2FwdF9saXN0cwp9CgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIDMuIOS/neeVmeeUqOaIt+W9k+WJjeW3sumAieeahOWbveWGhea6kO+8m+ayoeacieiusOW9leaXtum7mOiupOa4heWNjua6kAojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpLRUVQX1VSTD0iIgppZiBbIC1mICIkTElTVF9ESVIvbWFpbi5zb3VyY2VzIiBdOyB0aGVuCiAgICBLRUVQX1VSTD0kKGdyZXAgLW0gMSAtRSAnXltbOnNwYWNlOl1dKlVSSXM6JyAiJExJU1RfRElSL21haW4uc291cmNlcyIgMj4vZGV2L251bGwgXAogICAgICAgIHwgc2VkIC1FICdzfF5bWzpzcGFjZTpdXSpVUklzOltbOnNwYWNlOl1dKnx8JyB8IGF3ayAne3ByaW50ICQxfScpCmZpCmlmIFsgLXogIiRLRUVQX1VSTCIgXSAmJiBbIC1mICIkQVBUX0RJUi9zb3VyY2VzLmxpc3QiIF07IHRoZW4KICAgIEtFRVBfVVJMPSQoZ3JlcCAtbSAxIC1FICdeW1s6c3BhY2U6XV0qZGViW1s6c3BhY2U6XV0nICIkQVBUX0RJUi9zb3VyY2VzLmxpc3QiIDI+L2Rldi9udWxsIHwgYXdrICd7cHJpbnQgJDJ9JykKZmkKCktFRVBfSE9TVD0kKHByaW50ZiAnJXMnICIkS0VFUF9VUkwiIHwgc2VkIC1FICdzfGh0dHBzPzovLyhbXi9dKykuKnxcMXwnKQppZiBbIC16ICIkS0VFUF9IT1NUIiBdIHx8IFsgISAtZiAiJE1JUlJPUl9ESVIvJEtFRVBfSE9TVCIgXTsgdGhlbgogICAgS0VFUF9IT1NUPSJtaXJyb3JzLnR1bmEudHNpbmdodWEuZWR1LmNuIgpmaQoKYXBwbHlfbWlycm9yX2ZpbGUgIiRNSVJST1JfRElSLyRLRUVQX0hPU1QiCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIDQuIOa1i+mAn+mAiea6kOiEmuacrCAoNyDkuKrlm73lhoXplZzlg4/mupDvvIzmjInnnJ/lrp7kuIvovb3pgJ/luqbor4TliIYpCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCmNhdCA+ICIkUFJFRklYL2Jpbi90ZXJtdXgtY24tc3BlZWR0ZXN0IiA8PCdTUEVFRFRFU1QnCiMhQFRFUk1VWF9QUkVGSVhAL2Jpbi9iYXNoCiMg5a6e5rWLIDcg5Liq5Zu95YaF6ZWc5YOP5rqQ5LiL6L296YCf5bqm77yI55yf5a6e5LiL6L29IFBhY2thZ2VzLmd677yJ77yM6Ieq5Yqo5ZCv55So5pyA5b+r55qE5LiA5LiqClBSRUZJWD0iQFRFUk1VWF9QUkVGSVhAIgpBUFRfRElSPSIkUFJFRklYL2V0Yy9hcHQiCkxJU1RfRElSPSIkQVBUX0RJUi9zb3VyY2VzLmxpc3QuZCIKTUlSUk9SX0RJUj0iJFBSRUZJWC9ldGMvdGVybXV4L21pcnJvcnMvY2hpbmVzZV9tYWlubGFuZCIKVE1QRklMRT0iJEFQVF9ESVIvLmNuX3NwZWVkdGVzdF9yZXN1bHRzIgpURVJNVVhfQ0FDSEVfRElSPSIkKGRpcm5hbWUgIiQoZGlybmFtZSAiJFBSRUZJWCIpIikvY2FjaGUiClJBVEVfRklMRT0iJFBSRUZJWC9ldGMvdGVybXV4LWNuLy5zcGVlZHRlc3Rfd2luZG93IgpDQUNIRV9GSUxFPSIkUFJFRklYL2V0Yy90ZXJtdXgtY24vLnNwZWVkdGVzdF9jYWNoZSIKUkFURV9XSU5ET1c9MTgwClJBVEVfTUFYPTIwCgojIOmikeeOh+S/neaKpO+8mjMg5YiG6ZKf5ruR5Yqo56qX5Y+j5YaF5pyA5aSa5ZCR6ZWc5YOP56uZ5Y+R5Ye6IDIwIOasoeWunua1i+ivt+axgu+8mwojIOi2heWHuuWQjuS4jeWGjeivt+axgu+8jOmdmem7mOWkjeeUqOivpea6kOS4iuasoeWunua1i+e7k+aenO+8iOi+k+WHuuS4jeaYvuekuuKAnOmZkOmAn+KAneWtl+agt++8iQp0YWtlX3JhdGVfc2xvdCgpIHsKICAgIGxvY2FsIG5vdyBrZXB0PTAgdHMgdG1wCiAgICBub3c9JChkYXRlICslcykKICAgIG1rZGlyIC1wICIke1JBVEVfRklMRSUvKn0iIDI+L2Rldi9udWxsCiAgICB0bXA9IiRSQVRFX0ZJTEUudG1wLiQkIgogICAgOiA+ICIkdG1wIiAyPi9kZXYvbnVsbCB8fCByZXR1cm4gMQogICAgaWYgWyAtZiAiJFJBVEVfRklMRSIgXTsgdGhlbgogICAgICAgIHdoaWxlIElGUz0gcmVhZCAtciB0czsgZG8KICAgICAgICAgICAgY2FzZSAiJHRzIiBpbiAnJ3wqWyEwLTldKikgY29udGludWUgOzsgZXNhYwogICAgICAgICAgICBpZiBbICQoKG5vdyAtIHRzKSkgLWdlIDAgXSAmJiBbICQoKG5vdyAtIHRzKSkgLWx0ICIkUkFURV9XSU5ET1ciIF07IHRoZW4KICAgICAgICAgICAgICAgIGtlcHQ9JCgoa2VwdCArIDEpKQogICAgICAgICAgICAgICAgcHJpbnRmICclc1xuJyAiJHRzIiA+PiAiJHRtcCIKICAgICAgICAgICAgZmkKICAgICAgICBkb25lIDwgIiRSQVRFX0ZJTEUiCiAgICBmaQogICAgaWYgWyAiJGtlcHQiIC1nZSAiJFJBVEVfTUFYIiBdOyB0aGVuCiAgICAgICAgcm0gLWYgIiR0bXAiCiAgICAgICAgcmV0dXJuIDEKICAgIGZpCiAgICBwcmludGYgJyVzXG4nICIkbm93IiA+PiAiJHRtcCIKICAgIG12ICIkdG1wIiAiJFJBVEVfRklMRSIgMj4vZGV2L251bGwKICAgIHJldHVybiAwCn0KCnNhdmVfc3BlZWRfY2FjaGUoKSB7CiAgICBsb2NhbCBob3N0PSIkMSIgdG1wCiAgICB0bXA9IiRDQUNIRV9GSUxFLnRtcC4kJCIKICAgIHsKICAgICAgICBbIC1mICIkQ0FDSEVfRklMRSIgXSAmJiBncmVwIC12ICJeJGhvc3R8IiAiJENBQ0hFX0ZJTEUiIDI+L2Rldi9udWxsCiAgICAgICAgcHJpbnRmICclc3wlc3wlc1xuJyAiJGhvc3QiICIkMiIgIiQzIgogICAgfSA+ICIkdG1wIgogICAgbXYgIiR0bXAiICIkQ0FDSEVfRklMRSIgMj4vZGV2L251bGwKfQoKTUlSUk9SUz0iCua4heWNjuWkp+WtpnxtaXJyb3JzLnR1bmEudHNpbmdodWEuZWR1LmNufGh0dHBzOi8vbWlycm9ycy50dW5hLnRzaW5naHVhLmVkdS5jbi90ZXJtdXgvYXB0L3Rlcm11eC1tYWluCuS4reWbveenkeWtpuaKgOacr+Wkp+WtpnxtaXJyb3JzLnVzdGMuZWR1LmNufGh0dHBzOi8vbWlycm9ycy51c3RjLmVkdS5jbi90ZXJtdXgvdGVybXV4LW1haW4K5YyX5Lqs5aSW5Zu96K+t5aSn5a2mfG1pcnJvcnMuYmZzdS5lZHUuY258aHR0cHM6Ly9taXJyb3JzLmJmc3UuZWR1LmNuL3Rlcm11eC9hcHQvdGVybXV4LW1haW4K5LiK5rW35Lqk6YCa5aSn5a2mfG1pcnJvci5zanR1LmVkdS5jbnxodHRwczovL21pcnJvci5zanR1LmVkdS5jbi90ZXJtdXgvdGVybXV4LW1haW4K5Y2X5Lqs5aSn5a2mfG1pcnJvcnMubmp1LmVkdS5jbnxodHRwczovL21pcnJvcnMubmp1LmVkdS5jbi90ZXJtdXgvYXB0L3Rlcm11eC1tYWluCuWMl+S6rOWkp+WtpnxtaXJyb3JzLnBrdS5lZHUuY258aHR0cHM6Ly9taXJyb3JzLnBrdS5lZHUuY24vdGVybXV4L2FwdC90ZXJtdXgtbWFpbgrmtZnmsZ/lpKflraZ8bWlycm9ycy56anUuZWR1LmNufGh0dHBzOi8vbWlycm9ycy56anUuZWR1LmNuL3Rlcm11eC9hcHQvdGVybXV4LW1haW4KIgoKY2xlYXJfYXB0X2xpc3RzKCkgewogICAgaWYgWyAtZCAiJFBSRUZJWC92YXIvbGliL2FwdC9saXN0cyIgXTsgdGhlbgogICAgICAgIGZvciBmIGluICIkUFJFRklYL3Zhci9saWIvYXB0L2xpc3RzIi8qOyBkbwogICAgICAgICAgICBbIC1lICIkZiIgXSB8fCBjb250aW51ZQogICAgICAgICAgICBjYXNlICIke2YjIyovfSIgaW4KICAgICAgICAgICAgICAgIGxvY2t8cGFydGlhbHxhdXhmaWxlcykgY29udGludWUgOzsKICAgICAgICAgICAgZXNhYwogICAgICAgICAgICBybSAtZiAiJGYiIDI+L2Rldi9udWxsCiAgICAgICAgZG9uZQogICAgICAgIHJtIC1yZiAiJFBSRUZJWC92YXIvbGliL2FwdC9saXN0cy9wYXJ0aWFsIi8qIDI+L2Rldi9udWxsCiAgICBmaQogICAgcm0gLWYgIiRURVJNVVhfQ0FDSEVfRElSL2FwdC9wa2djYWNoZS5iaW4iIDI+L2Rldi9udWxsCn0KCmFwcGx5X21pcnJvcl9maWxlKCkgewogICAgbG9jYWwgbWlycm9yX2ZpbGU9IiQxIgogICAgWyAtZiAiJG1pcnJvcl9maWxlIiBdIHx8IHJldHVybiAxCiAgICBsb2NhbCBNQUlOPSIiIFJPT1Q9IiIgWDExPSIiIFdFSUdIVD0iIgogICAgIyBzaGVsbGNoZWNrIGRpc2FibGU9U0MxMDkwCiAgICAuICIkbWlycm9yX2ZpbGUiCiAgICBbIC16ICIkTUFJTiIgXSAmJiByZXR1cm4gMQoKICAgIGlmIFsgLWYgIiRMSVNUX0RJUi9tYWluLnNvdXJjZXMiIF07IHRoZW4KICAgICAgICBzZWQgLWkgLUUgInN8XltbOnNwYWNlOl1dKlVSSXM6Lip8VVJJczogJE1BSU58IiAiJExJU1RfRElSL21haW4uc291cmNlcyIKICAgICAgICBybSAtZiAiJEFQVF9ESVIvc291cmNlcy5saXN0IgogICAgZWxzZQogICAgICAgIHByaW50ZiAnZGViICVzIHN0YWJsZSBtYWluXG4nICIkTUFJTiIgPiAiJEFQVF9ESVIvc291cmNlcy5saXN0IgogICAgZmkKCiAgICBpZiBbIC1mICIkTElTVF9ESVIvcm9vdC5zb3VyY2VzIiBdICYmIFsgLW4gIiRST09UIiBdOyB0aGVuCiAgICAgICAgc2VkIC1pIC1FICJzfF5bWzpzcGFjZTpdXSpVUklzOi4qfFVSSXM6ICRST09UfCIgIiRMSVNUX0RJUi9yb290LnNvdXJjZXMiCiAgICBmaQogICAgaWYgWyAtZiAiJExJU1RfRElSL3gxMS5zb3VyY2VzIiBdICYmIFsgLW4gIiRYMTEiIF07IHRoZW4KICAgICAgICBzZWQgLWkgLUUgInN8XltbOnNwYWNlOl1dKlVSSXM6Lip8VVJJczogJFgxMXwiICIkTElTVF9ESVIveDExLnNvdXJjZXMiCiAgICBmaQogICAgaWYgWyAtZiAiJExJU1RfRElSL3Jvb3QubGlzdCIgXSAmJiBbIC1uICIkUk9PVCIgXTsgdGhlbgogICAgICAgIHByaW50ZiAnZGViICVzIHJvb3Qgc3RhYmxlXG4nICIkUk9PVCIgPiAiJExJU1RfRElSL3Jvb3QubGlzdCIKICAgIGZpCiAgICBpZiBbIC1mICIkTElTVF9ESVIveDExLmxpc3QiIF0gJiYgWyAtbiAiJFgxMSIgXTsgdGhlbgogICAgICAgIHByaW50ZiAnZGViICVzIHgxMSBtYWluXG4nICIkWDExIiA+ICIkTElTVF9ESVIveDExLmxpc3QiCiAgICBmaQoKICAgIHJtIC1mICIkUFJFRklYL2V0Yy90ZXJtdXgvY2hvc2VuX21pcnJvcnMiCiAgICBsbiAtcyAiJG1pcnJvcl9maWxlIiAiJFBSRUZJWC9ldGMvdGVybXV4L2Nob3Nlbl9taXJyb3JzIiAyPi9kZXYvbnVsbCBcCiAgICAgICAgfHwgY3AgIiRtaXJyb3JfZmlsZSIgIiRQUkVGSVgvZXRjL3Rlcm11eC9jaG9zZW5fbWlycm9ycyIKICAgIGNsZWFyX2FwdF9saXN0cwp9CgplY2hvICLmraPlnKjlrp7mtYsgNyDkuKrlm73lhoXplZzlg4/mupDkuIvovb3pgJ/luqbvvIjnnJ/lrp7kuIvovb3ntKLlvJXmlofku7bvvIzkuI3mmK8gcGluZyDlu7bov5/vvIkuLi4iCmVjaG8gIiIKCnJtIC1mICIkVE1QRklMRSIKCmlmICEgY29tbWFuZCAtdiBjdXJsID4vZGV2L251bGwgMj4mMTsgdGhlbgogICAgZWNobyAi5pyq5om+5YiwIGN1cmzvvIzor7flhYjmiafooYw6IHBrZyBpbnN0YWxsIGN1cmwiCiAgICBleGl0IDEKZmkKCkFSQ0g9IiQoZHBrZyAtLXByaW50LWFyY2hpdGVjdHVyZSAyPi9kZXYvbnVsbCkiClsgLXogIiRBUkNIIiBdICYmIEFSQ0g9ImFhcmNoNjQiCgpwcmludGYgJyVzXG4nICIkTUlSUk9SUyIgfCB3aGlsZSBJRlM9J3wnIHJlYWQgLXIgTkFNRSBIT1NUIE1BSU5fREVGQVVMVDsgZG8KICAgIFsgLXogIiROQU1FIiBdICYmIGNvbnRpbnVlCiAgICBNSVJST1JfRklMRT0iJE1JUlJPUl9ESVIvJEhPU1QiCgogICAgIyDlrpjmlrnplZzlg4/mlofku7bkuI3lrZjlnKjml7bvvIjlpoLmlrDlop7nmoTljJflpKcv5rWZ5aSn5rqQ77yJ6Ieq5Yqo6KGl5YWoCiAgICBpZiBbICEgLWYgIiRNSVJST1JfRklMRSIgXTsgdGhlbgogICAgICAgIG1rZGlyIC1wICIkTUlSUk9SX0RJUiIKICAgICAgICBCQVNFPSIke01BSU5fREVGQVVMVCV0ZXJtdXgtbWFpbn0iCiAgICAgICAgewogICAgICAgICAgICBwcmludGYgJ01BSU49IiVzIlxuJyAiJE1BSU5fREVGQVVMVCIKICAgICAgICAgICAgcHJpbnRmICdST09UPSIlc3Rlcm11eC1yb290IlxuJyAiJEJBU0UiCiAgICAgICAgICAgIHByaW50ZiAnWDExPSIlc3Rlcm11eC14MTEiXG4nICIkQkFTRSIKICAgICAgICAgICAgcHJpbnRmICdXRUlHSFQ9IjEiXG4nCiAgICAgICAgfSA+ICIkTUlSUk9SX0ZJTEUiCiAgICBmaQoKICAgIE1BSU49IiIKICAgIFJPT1Q9IiIKICAgIFgxMT0iIgogICAgV0VJR0hUPSIiCiAgICAjIHNoZWxsY2hlY2sgZGlzYWJsZT1TQzEwOTAKICAgIC4gIiRNSVJST1JfRklMRSIKICAgIFsgLXogIiRNQUlOIiBdICYmIGNvbnRpbnVlCgogICAgVEVTVF9VUkw9IiR7TUFJTiUvfS9kaXN0cy9zdGFibGUvbWFpbi9iaW5hcnktJEFSQ0gvUGFja2FnZXMuZ3oiCiAgICAjIOWPquWPluWJjSA1MTJLQu+8jOmBv+WFjeavj+asoemDveaLieWujOaVtOS4que0ouW8le+8m+mAn+W6puaMieWunumZheivu+WIsOeahOWtl+iKguiuoeeulwogICAgaWYgdGFrZV9yYXRlX3Nsb3Q7IHRoZW4KICAgICAgICBJU19SRUFMPTEKICAgICAgICBPVVQ9JChjdXJsIC1MIC1zIC1vIC9kZXYvbnVsbCAtciAwLTUyNDI4NyAtLWNvbm5lY3QtdGltZW91dCA0IC0tbWF4LXRpbWUgOSBcCiAgICAgICAgICAgIC13ICcle2h0dHBfY29kZX0gJXt0aW1lX3RvdGFsfSAle3NwZWVkX2Rvd25sb2FkfSAle3NpemVfZG93bmxvYWR9JyAiJFRFU1RfVVJMIiAyPi9kZXYvbnVsbCkKICAgIGVsc2UKICAgICAgICAjIDMg5YiG6ZKf5YaF55qE5a6e5rWL5qyh5pWw5bey55So5a6M77ya5LiN5YaN6K+35rGC6ZWc5YOP56uZ77yM5aSN55So6K+l5rqQ5LiK5qyh5a6e5rWL57uT5p6cCiAgICAgICAgSVNfUkVBTD0wCiAgICAgICAgQ0FDSEVEX0xJTkU9IiIKICAgICAgICBbIC1mICIkQ0FDSEVfRklMRSIgXSAmJiBDQUNIRURfTElORT0kKGdyZXAgIl4kSE9TVHwiICIkQ0FDSEVfRklMRSIgMj4vZGV2L251bGwgfCB0YWlsIC1uIDEpCiAgICAgICAgaWYgWyAtbiAiJENBQ0hFRF9MSU5FIiBdOyB0aGVuCiAgICAgICAgICAgIENfU1BFRUQ9JChwcmludGYgJyVzJyAiJENBQ0hFRF9MSU5FIiB8IGN1dCAtZCd8JyAtZjIpCiAgICAgICAgICAgIENfVElNRT0kKHByaW50ZiAnJXMnICIkQ0FDSEVEX0xJTkUiIHwgY3V0IC1kJ3wnIC1mMykKICAgICAgICAgICAgT1VUPSIyMDAgJENfVElNRSAkQ19TUEVFRCA1MjQyODgiCiAgICAgICAgZWxzZQogICAgICAgICAgICBPVVQ9IjAwMCAwIDAgMCIKICAgICAgICBmaQogICAgZmkKICAgIHNldCAtLSAkT1VUCiAgICBDT0RFPSIkezE6LTAwMH0iCiAgICBUSU1FPSIkezI6LTB9IgogICAgU1BFRUQ9IiR7MzotMH0iCiAgICBTSVpFPSIkezQ6LTB9IgoKICAgIGNhc2UgIiRDT0RFIiBpbgogICAgICAgIDIwMHwyMDYpCiAgICAgICAgICAgIGlmIFsgIiR7U0laRTotMH0iIC1sdCAxMDAwMCBdIDI+L2Rldi9udWxsOyB0aGVuCiAgICAgICAgICAgICAgICBTQ09SRT0wCiAgICAgICAgICAgICAgICBNQlBTPSIwLjAwIgogICAgICAgICAgICAgICAgcHJpbnRmICIlLTE4cyDmlbDmja7lvILluLhcbiIgIiROQU1FIgogICAgICAgICAgICBlbHNlCiAgICAgICAgICAgICAgICBTQ09SRT0kKGF3ayAtdiBzPSIkU1BFRUQiICdCRUdJTiB7IHByaW50ZiAiJWQiLCBzICsgMCB9JykKICAgICAgICAgICAgICAgIE1CUFM9JChhd2sgLXYgcz0iJFNQRUVEIiAnQkVHSU4geyBwcmludGYgIiUuMmYiLCAocyArIDApIC8gMTA0ODU3NiB9JykKICAgICAgICAgICAgICAgIHByaW50ZiAiJS0xOHMgJTdzIE1CL3MgICU2LjJmc1xuIiAiJE5BTUUiICIkTUJQUyIgIiRUSU1FIgogICAgICAgICAgICAgICAgaWYgWyAiJElTX1JFQUwiID0gIjEiIF07IHRoZW4KICAgICAgICAgICAgICAgICAgICBzYXZlX3NwZWVkX2NhY2hlICIkSE9TVCIgIiRTUEVFRCIgIiRUSU1FIgogICAgICAgICAgICAgICAgZmkKICAgICAgICAgICAgZmkKICAgICAgICAgICAgOzsKICAgICAgICAqKQogICAgICAgICAgICBTQ09SRT0wCiAgICAgICAgICAgIFNQRUVEPTAKICAgICAgICAgICAgVElNRT0wCiAgICAgICAgICAgIE1CUFM9IjAuMDAiCiAgICAgICAgICAgIHByaW50ZiAiJS0xOHMg6L+e5o6l5aSx6LSlICglcylcbiIgIiROQU1FIiAiJENPREUiCiAgICAgICAgICAgIDs7CiAgICBlc2FjCiAgICBwcmludGYgJyVzfCVzfCVzfCVzfCVzXG4nICIkU0NPUkUiICIkU1BFRUQiICIkVElNRSIgIiRNSVJST1JfRklMRSIgIiROQU1FIiA+PiAiJFRNUEZJTEUiCmRvbmUKCmVjaG8gIiIKaWYgWyAtcyAiJFRNUEZJTEUiIF07IHRoZW4KICAgIEJFU1RfTElORT0kKHNvcnQgLXQnfCcgLWsxLDFuciAiJFRNUEZJTEUiIHwgaGVhZCAtbiAxKQogICAgQkVTVF9TQ09SRT0kKHByaW50ZiAnJXMnICIkQkVTVF9MSU5FIiB8IGN1dCAtZCd8JyAtZjEpCiAgICBCRVNUX1NQRUVEPSQocHJpbnRmICclcycgIiRCRVNUX0xJTkUiIHwgY3V0IC1kJ3wnIC1mMikKICAgIEJFU1RfVElNRT0kKHByaW50ZiAnJXMnICIkQkVTVF9MSU5FIiB8IGN1dCAtZCd8JyAtZjMpCiAgICBCRVNUX0ZJTEU9JChwcmludGYgJyVzJyAiJEJFU1RfTElORSIgfCBjdXQgLWQnfCcgLWY0KQogICAgQkVTVF9OQU1FPSQocHJpbnRmICclcycgIiRCRVNUX0xJTkUiIHwgY3V0IC1kJ3wnIC1mNSkKICAgIHJtIC1mICIkVE1QRklMRSIKCiAgICBpZiBbIC1uICIkQkVTVF9TQ09SRSIgXSAmJiBbICIkQkVTVF9TQ09SRSIgLWd0IDAgXSAmJiBbIC1mICIkQkVTVF9GSUxFIiBdOyB0aGVuCiAgICAgICAgYXBwbHlfbWlycm9yX2ZpbGUgIiRCRVNUX0ZJTEUiCiAgICAgICAgQkVTVF9NQlBTPSQoYXdrIC12IHM9IiRCRVNUX1NQRUVEIiAnQkVHSU4geyBwcmludGYgIiUuMmYiLCAocyArIDApIC8gMTA0ODU3NiB9JykKICAgICAgICBlY2hvICLinJMg5bey6YCJ55So5pyA5b+r5rqQOiAkQkVTVF9OQU1FICgke0JFU1RfTUJQU30gTUIvcywgJHtCRVNUX1RJTUV9cykiCiAgICAgICAgZWNobyAiIgogICAgICAgIGVjaG8gIuaXp+e0ouW8leW3sua4hemZpO+8jOS4i+asoeaJp+ihjCAncGtnIHVwZGF0ZScg5oiWICdwa2cgaW5zdGFsbCcg5Lya55u05o6l5LuO6K+l5rqQ5ouJ5Y+W44CCIgogICAgZWxzZQogICAgICAgIGVjaG8gIuKclyDmiYDmnInlm73lhoXmupDlnYfkuI3lj6/nlKjvvIzor7fmo4Dmn6XnvZHnu5zov57mjqXlkI7ph43or5XjgIIiCiAgICBmaQplbHNlCiAgICBlY2hvICLinJcg5pyq6IO95a6M5oiQ5rWL6YCf77yM6K+35qOA5p+l572R57uc6L+e5o6l5ZCO6YeN6K+V44CCIgpmaQpTUEVFRFRFU1QKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgNS4g5p+l55yL5b2T5YmN5rqQ6ISa5pysCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCmNhdCA+ICIkUFJFRklYL2Jpbi90ZXJtdXgtY24tc291cmNlIiA8PCdTT1VSQ0VDTUQnCiMhQFRFUk1VWF9QUkVGSVhAL2Jpbi9iYXNoClBSRUZJWD0iQFRFUk1VWF9QUkVGSVhAIgplY2hvICLlvZPliY3lkK/nlKjnmoTova/ku7bmupA6IgplY2hvICIiCmlmIFsgLWYgIiRQUkVGSVgvZXRjL2FwdC9zb3VyY2VzLmxpc3QuZC9tYWluLnNvdXJjZXMiIF07IHRoZW4KICAgIGdyZXAgLUUgJ15bWzpzcGFjZTpdXSpVUklzOicgIiRQUkVGSVgvZXRjL2FwdC9zb3VyY2VzLmxpc3QuZC9tYWluLnNvdXJjZXMiIDI+L2Rldi9udWxsIFwKICAgICAgICB8IHNlZCAtRSAncy9eW1s6c3BhY2U6XV0qVVJJczpbWzpzcGFjZTpdXSovICBtYWluOiAvJwpmaQppZiBbIC1mICIkUFJFRklYL2V0Yy9hcHQvc291cmNlcy5saXN0IiBdOyB0aGVuCiAgICBncmVwIC1oRSAnXltbOnNwYWNlOl1dKmRlYltbOnNwYWNlOl1dJyAiJFBSRUZJWC9ldGMvYXB0L3NvdXJjZXMubGlzdCIgMj4vZGV2L251bGwgXAogICAgICAgIHwgc2VkIC1FICdzL15bWzpzcGFjZTpdXSovICBtYWluOiAvJwpmaQpmb3IgcmVwbyBpbiByb290IHgxMTsgZG8KICAgIGlmIFsgLWYgIiRQUkVGSVgvZXRjL2FwdC9zb3VyY2VzLmxpc3QuZC8kcmVwby5zb3VyY2VzIiBdOyB0aGVuCiAgICAgICAgZ3JlcCAtRSAnXltbOnNwYWNlOl1dKlVSSXM6JyAiJFBSRUZJWC9ldGMvYXB0L3NvdXJjZXMubGlzdC5kLyRyZXBvLnNvdXJjZXMiIDI+L2Rldi9udWxsIFwKICAgICAgICAgICAgfCBzZWQgLUUgInMvXltbOnNwYWNlOl1dKlVSSXM6W1s6c3BhY2U6XV0qLyAgJHJlcG86IC8iCiAgICBmaQpkb25lCmVjaG8gIiIKaWYgWyAtZSAiJFBSRUZJWC9ldGMvdGVybXV4L2Nob3Nlbl9taXJyb3JzIiBdOyB0aGVuCiAgICBDSE9TRU49JChyZWFkbGluayAtZiAiJFBSRUZJWC9ldGMvdGVybXV4L2Nob3Nlbl9taXJyb3JzIiAyPi9kZXYvbnVsbCkKICAgIFsgLW4gIiRDSE9TRU4iIF0gJiYgZWNobyAicGtnIOmUgeWumumVnOWDjzogJChiYXNlbmFtZSAiJENIT1NFTiIpIgpmaQpTT1VSQ0VDTUQKCmNhdCA+ICIkUFJFRklYL2Jpbi90ZXJtdXgtY24tcmVwYWlyIiA8PCdSRVBBSVJDTUQnCiMhQFRFUk1VWF9QUkVGSVhAL2Jpbi9iYXNoCiMg5L+u5aSNIGZmbXBlZyDnrYnljIXliqjmgIHlupPnrKblj7fnvLrlpLHvvIhsaWJjKysg5LiOIGxpYmdsc2xhbmcg54mI5pys6ZSZ5L2N77yJCnNldCAtdQplY2hvICI9PT4gMS80IOino+mZpOWNoeS9j+eahCBmZm1wZWcg6YWN572u54q25oCBIgpkcGtnIC0tcmVtb3ZlIC0tZm9yY2UtZGVwZW5kcyBmZm1wZWcgPi9kZXYvbnVsbCAyPiYxIHx8IHRydWUKYXB0IC0tZml4LWJyb2tlbiBpbnN0YWxsIC15ID4vZGV2L251bGwgMj4mMSB8fCB0cnVlCgplY2hvICI9PT4gMi80IOWIt+aWsOi9r+S7tua6kOe0ouW8lSIKcGtnIHVwZGF0ZSAteSB8fCB7IGVjaG8gIuKclyBwa2cgdXBkYXRlIOWksei0pe+8jOivt+ajgOafpee9kee7nOWQjumHjeivlSI7IGV4aXQgMTsgfQoKZWNobyAiPT0+IDMvNCDljYfnuqflhajpg6jlt7Llronoo4Xova/ku7bljIXvvIjlhbPplK7vvJrlkIzmraXljYfnuqcgbGliYysrIOetieS+nei1lu+8iSIKcGtnIHVwZ3JhZGUgLXkgfHwgZWNobyAi6YOo5YiG6L2v5Lu25YyF5Y2H57qn5pyJ5o+Q56S677yM57un57ut5bCd6K+V5L+u5aSNIGZmbXBlZyIKCmVjaG8gIj09PiA0LzQg6YeN5paw5a6J6KOFIGZmbXBlZyIKcGtnIGluc3RhbGwgLXkgZmZtcGVnIHx8IHsgZWNobyAi4pyXIGZmbXBlZyDlronoo4XlpLHotKXvvIzor7fmiorkuIrpnaLmiqXplJnlhoXlrrnlj43ppojlh7rmnaUiOyBleGl0IDE7IH0KCmVjaG8gIiIKZWNobyAi4pyTIOS/ruWkjeWujOaIkO+8jOWPr+aJp+ihjCBmZm1wZWcgLXZlcnNpb24g6aqM6K+BIgpSRVBBSVJDTUQKCmNobW9kIDcwMCAiJFBSRUZJWC9iaW4vdGVybXV4LWNuLXNwZWVkdGVzdCIKY2htb2QgNzAwICIkUFJFRklYL2Jpbi90ZXJtdXgtY24tc291cmNlIgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyA2LiDmuIXnkIbml6fniYjlhpnlhaXnmoTkuK3mlofmjInplK7phY3nva7vvIzmgaLlpI3moIflh4bmjInplK7vvJvlhbPpl63lk43pk4PpnIfliqgKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KUFJPUEVSVElFU19GSUxFPSIkSE9NRV9ESVIvLnRlcm11eC90ZXJtdXgucHJvcGVydGllcyIKaWYgWyAtZiAiJFBST1BFUlRJRVNfRklMRSIgXTsgdGhlbgogICAgc2VkIC1pICcv5Lit5paH5LyY5YyW54mI6Jma5ouf5oyJ6ZSuL2Q7IC/liLbooagvZDsgL+ihjOmmli9kOyAv6KGM5bC+L2Q7IC/kuIrpobUvZDsgL+S4i+mhtS9kJyAiJFBST1BFUlRJRVNfRklMRSIKZmkKaWYgISBncmVwIC1xICdeW1s6c3BhY2U6XV0qYmVsbC1jaGFyYWN0ZXInICIkUFJPUEVSVElFU19GSUxFIiAyPi9kZXYvbnVsbDsgdGhlbgogICAgcHJpbnRmICdcbiMg5YWz6Zet57uI56uv5ZON6ZOD6ZyH5Yqo77yM6YG/5YWN6K+v6Kem5oyJ6ZSu5pe26ZyH5YqoXG5iZWxsLWNoYXJhY3RlciA9IGlnbm9yZVxuJyA+PiAiJFBST1BFUlRJRVNfRklMRSIKZmkKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgNy4g5Yid5aeL5YyW5ZCO6Ieq5Yqo6Ieq5qOA5bm25L+u5aSN6L2v5Lu25YyF77yI5Y+q5Zyo5qOA5rWL5Yiw5byC5bi45pe26Z2Z6buY5omn6KGM5LiA5qyh77yJCiMgICAgLSBkcGtnIOacieacqumFjee9ruWujOeahOWMhQojICAgIC0gZmZtcGVnIOWtmOWcqOS9huaXoOazlei/kOihjO+8iOWKqOaAgeW6k+espuWPt+e8uuWkse+8iQojICAgIC0gbGliYysrIC8gZmZtcGVnIOetieWFs+mUruS+nei1luacieWPr+WNh+e6p+eJiOacrO+8iOeJiOacrOmUmeS9jeeahOmrmOWPkeWOn+WboO+8iQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpuZWVkc19yZXBhaXI9MAppZiBkcGtnIC0tYXVkaXQgMj4vZGV2L251bGwgfCBncmVwIC1xIC47IHRoZW4KICAgIG5lZWRzX3JlcGFpcj0xCmZpCmlmIFsgLXggIiRQUkVGSVgvYmluL2ZmbXBlZyIgXSAmJiAhICIkUFJFRklYL2Jpbi9mZm1wZWciIC12ZXJzaW9uID4vZGV2L251bGwgMj4mMTsgdGhlbgogICAgbmVlZHNfcmVwYWlyPTEKZmkKaWYgYXB0IGxpc3QgLS11cGdyYWRhYmxlIDI+L2Rldi9udWxsIHwgZ3JlcCAtcUUgJ14obGliY1wrXCt8bGliY1wrXCthYml8ZmZtcGVnKS8nOyB0aGVuCiAgICBuZWVkc19yZXBhaXI9MQpmaQppZiBbICIkbmVlZHNfcmVwYWlyIiA9ICIxIiBdICYmIFsgLXggIiRQUkVGSVgvYmluL3Rlcm11eC1jbi1yZXBhaXIiIF07IHRoZW4KICAgIFJFUEFJUl9MT0c9IiRQUkVGSVgvZXRjLy5jbl9hdXRvX3JlcGFpci5sb2ciCiAgICBlY2hvICJbJChkYXRlICcrJUYgJVQnKV0g5Yid5aeL5YyW5qOA5rWL5Yiw6L2v5Lu25YyF6ZyA6KaB5L+u5aSN77yM5ZCO5Y+w6Ieq5Yqo6L+Q6KGMIHRlcm11eC1jbi1yZXBhaXIiID4gIiRSRVBBSVJfTE9HIgogICAgKCBub2h1cCAiJFBSRUZJWC9iaW4vdGVybXV4LWNuLXJlcGFpciIgPj4gIiRSRVBBSVJfTE9HIiAyPiYxICYgKQpmaQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyA4LiDmoIforrDlrozmiJAKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KZWNobyAiZG9uZSIgPiAiJE1BUktFUiIKCiMg5pen54mI5qCH6K6w5peg6ZyA5L+d55WZCnJtIC1mICIkUFJFRklYL2V0Yy8uY25fc2V0dXBfZG9uZV92NCIgIiRQUkVGSVgvZXRjLy5jbl9zZXR1cF9kb25lX3Y1IiBcCiAgICAiJFBSRUZJWC9ldGMvLmNuX3NldHVwX2RvbmVfdjYiICIkUFJFRklYL2V0Yy8uY25fc2V0dXBfZG9uZV92NyIgXAogICAgIiRQUkVGSVgvZXRjLy5jbl9zZXR1cF9kb25lX3Y4IiAyPi9kZXYvbnVsbAo=
+#!@TERMUX_PREFIX@/bin/bash
+# Termux 中文版 - 初始化脚本 (v9)
+# 由 App 内置，安装/升级后执行一次
+# 功能: 三档显示风格（优化版/经典中文版/原生）、命令计时、7 个国内源、测速脚本、清理旧按键配置
+
+PREFIX="@TERMUX_PREFIX@"
+HOME_DIR="@TERMUX_HOME@"
+MARKER="$PREFIX/etc/.cn_setup_done_v9"
+
+if [ -f "$MARKER" ]; then
+    exit 0
+fi
+
+APT_DIR="$PREFIX/etc/apt"
+LIST_DIR="$APT_DIR/sources.list.d"
+MIRROR_DIR="$PREFIX/etc/termux/mirrors/chinese_mainland"
+CN_DIR="$PREFIX/etc/termux-cn"
+TERMUX_CACHE_DIR="$(dirname "$(dirname "$PREFIX")")/cache"
+BASHRC="$HOME_DIR/.bashrc"
+
+mkdir -p "$LIST_DIR" "$PREFIX/etc/termux" "$PREFIX/bin" "$HOME_DIR/.termux" "$CN_DIR"
+
+# ---------------------------------------------------------------------------
+# 1. 三档显示风格（优化版/经典中文版/原生 Termux）+ 命令计时（shell_init.sh 由 App 同步写入）
+# ---------------------------------------------------------------------------
+# 欢迎页/提示符/计时脚本 shell_init.sh 由 App 的 CnDisplay 从 raw/cn_shell_init.sh 同步写入
+
+strip_cn_block() {
+    local file="$1"
+    [ -f "$file" ] || return 0
+    awk '
+        /^# >>> termux-cn-prompt >>>$/ { skip = 1; next }
+        /^# <<< termux-cn-prompt <<<$/ { skip = 0; next }
+        !skip { print }
+    ' "$file" > "$file.cn_tmp" 2>/dev/null && mv "$file.cn_tmp" "$file"
+    rm -f "$file.cn_tmp" 2>/dev/null
+}
+
+ensure_cn_block() {
+    local file="$1"
+    strip_cn_block "$file"
+    {
+        if [ -s "$file" ]; then
+            echo ""
+        fi
+        echo "# >>> termux-cn-prompt >>>"
+        echo '[ -r "$PREFIX/etc/termux-cn/shell_init.sh" ] && . "$PREFIX/etc/termux-cn/shell_init.sh"'
+        echo "# <<< termux-cn-prompt <<<"
+    } >> "$file"
+}
+
+# 显示模式：未记录时默认使用中文版；native 表示用户主动选择原生 Termux
+DISPLAY_MODE="classic"
+if [ -f "$CN_DIR/display_mode" ]; then
+    DISPLAY_MODE=$(tr -d '[:space:]' < "$CN_DIR/display_mode" 2>/dev/null)
+    [ -z "$DISPLAY_MODE" ] && DISPLAY_MODE="classic"
+else
+    echo "classic" > "$CN_DIR/display_mode"
+fi
+
+if [ "$DISPLAY_MODE" = "native" ]; then
+    # 原生模式：不注入提示符；motd 由 App 的 CnDisplay 恢复为经典 Termux 文案
+    strip_cn_block "$BASHRC"
+else
+    # 优化版/经典中文版：欢迎页由 shell_init.sh 输出，避免 motd 重复打印
+    : > "$PREFIX/etc/motd"
+    ensure_cn_block "$BASHRC"
+fi
+
+# ---------------------------------------------------------------------------
+# 2. 把指定镜像文件真正写入 apt 配置
+#    新版 Termux (pkg 2.x) 使用 sources.list.d/main.sources (deb822 格式)，
+#    旧版才使用 sources.list，这里统一处理。
+# ---------------------------------------------------------------------------
+clear_apt_lists() {
+    if [ -d "$PREFIX/var/lib/apt/lists" ]; then
+        for f in "$PREFIX/var/lib/apt/lists"/*; do
+            [ -e "$f" ] || continue
+            case "${f##*/}" in
+                lock|partial|auxfiles) continue ;;
+            esac
+            rm -f "$f" 2>/dev/null
+        done
+        rm -rf "$PREFIX/var/lib/apt/lists/partial"/* 2>/dev/null
+    fi
+    rm -f "$TERMUX_CACHE_DIR/apt/pkgcache.bin" 2>/dev/null
+}
+
+apply_mirror_file() {
+    local mirror_file="$1"
+    [ -f "$mirror_file" ] || return 1
+
+    local MAIN="" ROOT="" X11="" WEIGHT=""
+    # 镜像文件是 shell 片段: WEIGHT=... MAIN="..." ROOT="..." X11="..."
+    # shellcheck disable=SC1090
+    . "$mirror_file"
+    [ -z "$MAIN" ] && return 1
+
+    if [ -f "$LIST_DIR/main.sources" ]; then
+        sed -i -E "s|^[[:space:]]*URIs:.*|URIs: $MAIN|" "$LIST_DIR/main.sources"
+        # 旧的 sources.list 会和 main.sources 重复，导致同一个主源取两次
+        rm -f "$APT_DIR/sources.list"
+    else
+        printf 'deb %s stable main\n' "$MAIN" > "$APT_DIR/sources.list"
+    fi
+
+    # 如果装过 root-repo / x11-repo，它们的源也一并改成当前镜像
+    if [ -f "$LIST_DIR/root.sources" ] && [ -n "$ROOT" ]; then
+        sed -i -E "s|^[[:space:]]*URIs:.*|URIs: $ROOT|" "$LIST_DIR/root.sources"
+    fi
+    if [ -f "$LIST_DIR/x11.sources" ] && [ -n "$X11" ]; then
+        sed -i -E "s|^[[:space:]]*URIs:.*|URIs: $X11|" "$LIST_DIR/x11.sources"
+    fi
+    if [ -f "$LIST_DIR/root.list" ] && [ -n "$ROOT" ]; then
+        printf 'deb %s root stable\n' "$ROOT" > "$LIST_DIR/root.list"
+    fi
+    if [ -f "$LIST_DIR/x11.list" ] && [ -n "$X11" ]; then
+        printf 'deb %s x11 main\n' "$X11" > "$LIST_DIR/x11.list"
+    fi
+
+    # pkg 选源锁定到该镜像，避免它继续回到海外默认源
+    rm -f "$PREFIX/etc/termux/chosen_mirrors"
+    ln -s "$mirror_file" "$PREFIX/etc/termux/chosen_mirrors" 2>/dev/null \
+        || cp "$mirror_file" "$PREFIX/etc/termux/chosen_mirrors"
+
+    # 清掉旧源留下的索引和 pkg 缓存，下次 pkg 会只按新源重新拉取
+    clear_apt_lists
+}
+
+# ---------------------------------------------------------------------------
+# 3. 保留用户当前已选的国内源；没有记录时默认清华源
+# ---------------------------------------------------------------------------
+KEEP_URL=""
+if [ -f "$LIST_DIR/main.sources" ]; then
+    KEEP_URL=$(grep -m 1 -E '^[[:space:]]*URIs:' "$LIST_DIR/main.sources" 2>/dev/null \
+        | sed -E 's|^[[:space:]]*URIs:[[:space:]]*||' | awk '{print $1}')
+fi
+if [ -z "$KEEP_URL" ] && [ -f "$APT_DIR/sources.list" ]; then
+    KEEP_URL=$(grep -m 1 -E '^[[:space:]]*deb[[:space:]]' "$APT_DIR/sources.list" 2>/dev/null | awk '{print $2}')
+fi
+
+KEEP_HOST=$(printf '%s' "$KEEP_URL" | sed -E 's|https?://([^/]+).*|\1|')
+if [ -z "$KEEP_HOST" ] || [ ! -f "$MIRROR_DIR/$KEEP_HOST" ]; then
+    KEEP_HOST="mirrors.tuna.tsinghua.edu.cn"
+fi
+
+apply_mirror_file "$MIRROR_DIR/$KEEP_HOST"
+
+# ---------------------------------------------------------------------------
+# 4. 测速选源脚本 (7 个国内镜像源，按真实下载速度评分)
+# ---------------------------------------------------------------------------
+cat > "$PREFIX/bin/termux-cn-speedtest" <<'SPEEDTEST'
+#!@TERMUX_PREFIX@/bin/bash
+# 实测 7 个国内镜像源下载速度（真实下载 Packages.gz），自动启用最快的一个
+PREFIX="@TERMUX_PREFIX@"
+APT_DIR="$PREFIX/etc/apt"
+LIST_DIR="$APT_DIR/sources.list.d"
+MIRROR_DIR="$PREFIX/etc/termux/mirrors/chinese_mainland"
+TMPFILE="$APT_DIR/.cn_speedtest_results"
+TERMUX_CACHE_DIR="$(dirname "$(dirname "$PREFIX")")/cache"
+RATE_FILE="$PREFIX/etc/termux-cn/.speedtest_window"
+CACHE_FILE="$PREFIX/etc/termux-cn/.speedtest_cache"
+RATE_WINDOW=180
+RATE_MAX=20
+
+# 频率保护：3 分钟滑动窗口内最多向镜像站发出 20 次实测请求；
+# 超出后不再请求，静默复用该源上次实测结果（输出不显示“限速”字样）
+take_rate_slot() {
+    local now kept=0 ts tmp
+    now=$(date +%s)
+    mkdir -p "${RATE_FILE%/*}" 2>/dev/null
+    tmp="$RATE_FILE.tmp.$$"
+    : > "$tmp" 2>/dev/null || return 1
+    if [ -f "$RATE_FILE" ]; then
+        while IFS= read -r ts; do
+            case "$ts" in ''|*[!0-9]*) continue ;; esac
+            if [ $((now - ts)) -ge 0 ] && [ $((now - ts)) -lt "$RATE_WINDOW" ]; then
+                kept=$((kept + 1))
+                printf '%s\n' "$ts" >> "$tmp"
+            fi
+        done < "$RATE_FILE"
+    fi
+    if [ "$kept" -ge "$RATE_MAX" ]; then
+        rm -f "$tmp"
+        return 1
+    fi
+    printf '%s\n' "$now" >> "$tmp"
+    mv "$tmp" "$RATE_FILE" 2>/dev/null
+    return 0
+}
+
+save_speed_cache() {
+    local host="$1" tmp
+    tmp="$CACHE_FILE.tmp.$$"
+    {
+        [ -f "$CACHE_FILE" ] && grep -v "^$host|" "$CACHE_FILE" 2>/dev/null
+        printf '%s|%s|%s\n' "$host" "$2" "$3"
+    } > "$tmp"
+    mv "$tmp" "$CACHE_FILE" 2>/dev/null
+}
+
+MIRRORS="
+清华大学|mirrors.tuna.tsinghua.edu.cn|https://mirrors.tuna.tsinghua.edu.cn/termux/apt/termux-main
+中国科学技术大学|mirrors.ustc.edu.cn|https://mirrors.ustc.edu.cn/termux/termux-main
+北京外国语大学|mirrors.bfsu.edu.cn|https://mirrors.bfsu.edu.cn/termux/apt/termux-main
+上海交通大学|mirror.sjtu.edu.cn|https://mirror.sjtu.edu.cn/termux/termux-main
+南京大学|mirrors.nju.edu.cn|https://mirrors.nju.edu.cn/termux/apt/termux-main
+北京大学|mirrors.pku.edu.cn|https://mirrors.pku.edu.cn/termux/apt/termux-main
+浙江大学|mirrors.zju.edu.cn|https://mirrors.zju.edu.cn/termux/apt/termux-main
+"
+
+clear_apt_lists() {
+    if [ -d "$PREFIX/var/lib/apt/lists" ]; then
+        for f in "$PREFIX/var/lib/apt/lists"/*; do
+            [ -e "$f" ] || continue
+            case "${f##*/}" in
+                lock|partial|auxfiles) continue ;;
+            esac
+            rm -f "$f" 2>/dev/null
+        done
+        rm -rf "$PREFIX/var/lib/apt/lists/partial"/* 2>/dev/null
+    fi
+    rm -f "$TERMUX_CACHE_DIR/apt/pkgcache.bin" 2>/dev/null
+}
+
+apply_mirror_file() {
+    local mirror_file="$1"
+    [ -f "$mirror_file" ] || return 1
+    local MAIN="" ROOT="" X11="" WEIGHT=""
+    # shellcheck disable=SC1090
+    . "$mirror_file"
+    [ -z "$MAIN" ] && return 1
+
+    if [ -f "$LIST_DIR/main.sources" ]; then
+        sed -i -E "s|^[[:space:]]*URIs:.*|URIs: $MAIN|" "$LIST_DIR/main.sources"
+        rm -f "$APT_DIR/sources.list"
+    else
+        printf 'deb %s stable main\n' "$MAIN" > "$APT_DIR/sources.list"
+    fi
+
+    if [ -f "$LIST_DIR/root.sources" ] && [ -n "$ROOT" ]; then
+        sed -i -E "s|^[[:space:]]*URIs:.*|URIs: $ROOT|" "$LIST_DIR/root.sources"
+    fi
+    if [ -f "$LIST_DIR/x11.sources" ] && [ -n "$X11" ]; then
+        sed -i -E "s|^[[:space:]]*URIs:.*|URIs: $X11|" "$LIST_DIR/x11.sources"
+    fi
+    if [ -f "$LIST_DIR/root.list" ] && [ -n "$ROOT" ]; then
+        printf 'deb %s root stable\n' "$ROOT" > "$LIST_DIR/root.list"
+    fi
+    if [ -f "$LIST_DIR/x11.list" ] && [ -n "$X11" ]; then
+        printf 'deb %s x11 main\n' "$X11" > "$LIST_DIR/x11.list"
+    fi
+
+    rm -f "$PREFIX/etc/termux/chosen_mirrors"
+    ln -s "$mirror_file" "$PREFIX/etc/termux/chosen_mirrors" 2>/dev/null \
+        || cp "$mirror_file" "$PREFIX/etc/termux/chosen_mirrors"
+    clear_apt_lists
+}
+
+echo "正在实测 7 个国内镜像源下载速度（真实下载索引文件，不是 ping 延迟）..."
+echo ""
+
+rm -f "$TMPFILE"
+
+if ! command -v curl >/dev/null 2>&1; then
+    echo "未找到 curl，请先执行: pkg install curl"
+    exit 1
+fi
+
+ARCH="$(dpkg --print-architecture 2>/dev/null)"
+[ -z "$ARCH" ] && ARCH="aarch64"
+
+printf '%s\n' "$MIRRORS" | while IFS='|' read -r NAME HOST MAIN_DEFAULT; do
+    [ -z "$NAME" ] && continue
+    MIRROR_FILE="$MIRROR_DIR/$HOST"
+
+    # 官方镜像文件不存在时（如新增的北大/浙大源）自动补全
+    if [ ! -f "$MIRROR_FILE" ]; then
+        mkdir -p "$MIRROR_DIR"
+        BASE="${MAIN_DEFAULT%termux-main}"
+        {
+            printf 'MAIN="%s"\n' "$MAIN_DEFAULT"
+            printf 'ROOT="%stermux-root"\n' "$BASE"
+            printf 'X11="%stermux-x11"\n' "$BASE"
+            printf 'WEIGHT="1"\n'
+        } > "$MIRROR_FILE"
+    fi
+
+    MAIN=""
+    ROOT=""
+    X11=""
+    WEIGHT=""
+    # shellcheck disable=SC1090
+    . "$MIRROR_FILE"
+    [ -z "$MAIN" ] && continue
+
+    TEST_URL="${MAIN%/}/dists/stable/main/binary-$ARCH/Packages.gz"
+    # 只取前 512KB，避免每次都拉完整个索引；速度按实际读到的字节计算
+    if take_rate_slot; then
+        IS_REAL=1
+        OUT=$(curl -L -s -o /dev/null -r 0-524287 --connect-timeout 4 --max-time 9 \
+            -w '%{http_code} %{time_total} %{speed_download} %{size_download}' "$TEST_URL" 2>/dev/null)
+    else
+        # 3 分钟内的实测次数已用完：不再请求镜像站，复用该源上次实测结果
+        IS_REAL=0
+        CACHED_LINE=""
+        [ -f "$CACHE_FILE" ] && CACHED_LINE=$(grep "^$HOST|" "$CACHE_FILE" 2>/dev/null | tail -n 1)
+        if [ -n "$CACHED_LINE" ]; then
+            C_SPEED=$(printf '%s' "$CACHED_LINE" | cut -d'|' -f2)
+            C_TIME=$(printf '%s' "$CACHED_LINE" | cut -d'|' -f3)
+            OUT="200 $C_TIME $C_SPEED 524288"
+        else
+            OUT="000 0 0 0"
+        fi
+    fi
+    set -- $OUT
+    CODE="${1:-000}"
+    TIME="${2:-0}"
+    SPEED="${3:-0}"
+    SIZE="${4:-0}"
+
+    case "$CODE" in
+        200|206)
+            if [ "${SIZE:-0}" -lt 10000 ] 2>/dev/null; then
+                SCORE=0
+                MBPS="0.00"
+                printf "%-18s 数据异常\n" "$NAME"
+            else
+                SCORE=$(awk -v s="$SPEED" 'BEGIN { printf "%d", s + 0 }')
+                MBPS=$(awk -v s="$SPEED" 'BEGIN { printf "%.2f", (s + 0) / 1048576 }')
+                printf "%-18s %7s MB/s  %6.2fs\n" "$NAME" "$MBPS" "$TIME"
+                if [ "$IS_REAL" = "1" ]; then
+                    save_speed_cache "$HOST" "$SPEED" "$TIME"
+                fi
+            fi
+            ;;
+        *)
+            SCORE=0
+            SPEED=0
+            TIME=0
+            MBPS="0.00"
+            printf "%-18s 连接失败 (%s)\n" "$NAME" "$CODE"
+            ;;
+    esac
+    printf '%s|%s|%s|%s|%s\n' "$SCORE" "$SPEED" "$TIME" "$MIRROR_FILE" "$NAME" >> "$TMPFILE"
+done
+
+echo ""
+if [ -s "$TMPFILE" ]; then
+    BEST_LINE=$(sort -t'|' -k1,1nr "$TMPFILE" | head -n 1)
+    BEST_SCORE=$(printf '%s' "$BEST_LINE" | cut -d'|' -f1)
+    BEST_SPEED=$(printf '%s' "$BEST_LINE" | cut -d'|' -f2)
+    BEST_TIME=$(printf '%s' "$BEST_LINE" | cut -d'|' -f3)
+    BEST_FILE=$(printf '%s' "$BEST_LINE" | cut -d'|' -f4)
+    BEST_NAME=$(printf '%s' "$BEST_LINE" | cut -d'|' -f5)
+    rm -f "$TMPFILE"
+
+    if [ -n "$BEST_SCORE" ] && [ "$BEST_SCORE" -gt 0 ] && [ -f "$BEST_FILE" ]; then
+        apply_mirror_file "$BEST_FILE"
+        BEST_MBPS=$(awk -v s="$BEST_SPEED" 'BEGIN { printf "%.2f", (s + 0) / 1048576 }')
+        echo "✓ 已选用最快源: $BEST_NAME (${BEST_MBPS} MB/s, ${BEST_TIME}s)"
+        echo ""
+        echo "旧索引已清除，下次执行 'pkg update' 或 'pkg install' 会直接从该源拉取。"
+    else
+        echo "✗ 所有国内源均不可用，请检查网络连接后重试。"
+    fi
+else
+    echo "✗ 未能完成测速，请检查网络连接后重试。"
+fi
+SPEEDTEST
+
+# ---------------------------------------------------------------------------
+# 5. 查看当前源脚本
+# ---------------------------------------------------------------------------
+cat > "$PREFIX/bin/termux-cn-source" <<'SOURCECMD'
+#!@TERMUX_PREFIX@/bin/bash
+PREFIX="@TERMUX_PREFIX@"
+echo "当前启用的软件源:"
+echo ""
+if [ -f "$PREFIX/etc/apt/sources.list.d/main.sources" ]; then
+    grep -E '^[[:space:]]*URIs:' "$PREFIX/etc/apt/sources.list.d/main.sources" 2>/dev/null \
+        | sed -E 's/^[[:space:]]*URIs:[[:space:]]*/  main: /'
+fi
+if [ -f "$PREFIX/etc/apt/sources.list" ]; then
+    grep -hE '^[[:space:]]*deb[[:space:]]' "$PREFIX/etc/apt/sources.list" 2>/dev/null \
+        | sed -E 's/^[[:space:]]*/  main: /'
+fi
+for repo in root x11; do
+    if [ -f "$PREFIX/etc/apt/sources.list.d/$repo.sources" ]; then
+        grep -E '^[[:space:]]*URIs:' "$PREFIX/etc/apt/sources.list.d/$repo.sources" 2>/dev/null \
+            | sed -E "s/^[[:space:]]*URIs:[[:space:]]*/  $repo: /"
+    fi
+done
+echo ""
+if [ -e "$PREFIX/etc/termux/chosen_mirrors" ]; then
+    CHOSEN=$(readlink -f "$PREFIX/etc/termux/chosen_mirrors" 2>/dev/null)
+    [ -n "$CHOSEN" ] && echo "pkg 锁定镜像: $(basename "$CHOSEN")"
+fi
+SOURCECMD
+
+cat > "$PREFIX/bin/termux-cn-repair" <<'REPAIRCMD'
+#!@TERMUX_PREFIX@/bin/bash
+# 修复 ffmpeg 等包动态库符号缺失（libc++ 与 libglslang 版本错位）
+set -u
+echo "==> 1/4 解除卡住的 ffmpeg 配置状态"
+dpkg --remove --force-depends ffmpeg >/dev/null 2>&1 || true
+apt --fix-broken install -y >/dev/null 2>&1 || true
+
+echo "==> 2/4 刷新软件源索引"
+pkg update -y || { echo "✗ pkg update 失败，请检查网络后重试"; exit 1; }
+
+echo "==> 3/4 升级全部已安装软件包（关键：同步升级 libc++ 等依赖）"
+pkg upgrade -y || echo "部分软件包升级有提示，继续尝试修复 ffmpeg"
+
+echo "==> 4/4 重新安装 ffmpeg"
+pkg install -y ffmpeg || { echo "✗ ffmpeg 安装失败，请把上面报错内容反馈出来"; exit 1; }
+
+echo ""
+echo "✓ 修复完成，可执行 ffmpeg -version 验证"
+REPAIRCMD
+
+chmod 700 "$PREFIX/bin/termux-cn-speedtest"
+chmod 700 "$PREFIX/bin/termux-cn-source"
+
+# ---------------------------------------------------------------------------
+# 6. 清理旧版写入的中文按键配置，恢复标准按键；关闭响铃震动
+# ---------------------------------------------------------------------------
+PROPERTIES_FILE="$HOME_DIR/.termux/termux.properties"
+if [ -f "$PROPERTIES_FILE" ]; then
+    sed -i '/中文优化版虚拟按键/d; /制表/d; /行首/d; /行尾/d; /上页/d; /下页/d' "$PROPERTIES_FILE"
+fi
+if ! grep -q '^[[:space:]]*bell-character' "$PROPERTIES_FILE" 2>/dev/null; then
+    printf '\n# 关闭终端响铃震动，避免误触按键时震动\nbell-character = ignore\n' >> "$PROPERTIES_FILE"
+fi
+
+# ---------------------------------------------------------------------------
+# 7. 初始化后自动自检并修复软件包（只在检测到异常时静默执行一次）
+#    - dpkg 有未配置完的包
+#    - ffmpeg 存在但无法运行（动态库符号缺失）
+#    - libc++ / ffmpeg 等关键依赖有可升级版本（版本错位的高发原因）
+# ---------------------------------------------------------------------------
+needs_repair=0
+if dpkg --audit 2>/dev/null | grep -q .; then
+    needs_repair=1
+fi
+if [ -x "$PREFIX/bin/ffmpeg" ] && ! "$PREFIX/bin/ffmpeg" -version >/dev/null 2>&1; then
+    needs_repair=1
+fi
+if apt list --upgradable 2>/dev/null | grep -qE '^(libc\+\+|libc\+\+abi|ffmpeg)/'; then
+    needs_repair=1
+fi
+if [ "$needs_repair" = "1" ] && [ -x "$PREFIX/bin/termux-cn-repair" ]; then
+    REPAIR_LOG="$PREFIX/etc/.cn_auto_repair.log"
+    echo "[$(date '+%F %T')] 初始化检测到软件包需要修复，后台自动运行 termux-cn-repair" > "$REPAIR_LOG"
+    ( nohup "$PREFIX/bin/termux-cn-repair" >> "$REPAIR_LOG" 2>&1 & )
+fi
+
+# ---------------------------------------------------------------------------
+# 8. 标记完成
+# ---------------------------------------------------------------------------
+echo "done" > "$MARKER"
+
+# 旧版标记无需保留
+rm -f "$PREFIX/etc/.cn_setup_done_v4" "$PREFIX/etc/.cn_setup_done_v5" \
+    "$PREFIX/etc/.cn_setup_done_v6" "$PREFIX/etc/.cn_setup_done_v7" \
+    "$PREFIX/etc/.cn_setup_done_v8" 2>/dev/null

@@ -1,1 +1,1 @@
-QVBQX1NUTCA6PSBjKytfc3RhdGljCg==
+APP_STL := c++_static

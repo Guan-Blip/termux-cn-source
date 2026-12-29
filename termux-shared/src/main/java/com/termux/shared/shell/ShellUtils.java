@@ -1,1 +1,76 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zaGVsbDsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk5vbk51bGw7CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk51bGxhYmxlOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmZpbGUuRmlsZVV0aWxzOwppbXBvcnQgY29tLnRlcm11eC50ZXJtaW5hbC5UZXJtaW5hbEJ1ZmZlcjsKaW1wb3J0IGNvbS50ZXJtdXgudGVybWluYWwuVGVybWluYWxFbXVsYXRvcjsKaW1wb3J0IGNvbS50ZXJtdXgudGVybWluYWwuVGVybWluYWxTZXNzaW9uOwoKaW1wb3J0IGphdmEubGFuZy5yZWZsZWN0LkZpZWxkOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuQ29sbGVjdGlvbnM7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKCnB1YmxpYyBjbGFzcyBTaGVsbFV0aWxzIHsKCiAgICAvKiogR2V0IHByb2Nlc3MgaWQgb2Yge0BsaW5rIFByb2Nlc3N9LiAqLwogICAgcHVibGljIHN0YXRpYyBpbnQgZ2V0UGlkKFByb2Nlc3MgcCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEZpZWxkIGYgPSBwLmdldENsYXNzKCkuZ2V0RGVjbGFyZWRGaWVsZCgicGlkIik7CiAgICAgICAgICAgIGYuc2V0QWNjZXNzaWJsZSh0cnVlKTsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHJldHVybiBmLmdldEludChwKTsKICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGYuc2V0QWNjZXNzaWJsZShmYWxzZSk7CiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgZSkgewogICAgICAgICAgICByZXR1cm4gLTE7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBTZXR1cCBzaGVsbCBjb21tYW5kIGFyZ3VtZW50cyBmb3IgdGhlIGV4ZWN1dGUuICovCiAgICBATm9uTnVsbAogICAgcHVibGljIHN0YXRpYyBTdHJpbmdbXSBzZXR1cFNoZWxsQ29tbWFuZEFyZ3VtZW50cyhATm9uTnVsbCBTdHJpbmcgZXhlY3V0YWJsZSwgQE51bGxhYmxlIFN0cmluZ1tdIGFyZ3VtZW50cykgewogICAgICAgIExpc3Q8U3RyaW5nPiByZXN1bHQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICByZXN1bHQuYWRkKGV4ZWN1dGFibGUpOwogICAgICAgIGlmIChhcmd1bWVudHMgIT0gbnVsbCkgQ29sbGVjdGlvbnMuYWRkQWxsKHJlc3VsdCwgYXJndW1lbnRzKTsKICAgICAgICByZXR1cm4gcmVzdWx0LnRvQXJyYXkobmV3IFN0cmluZ1swXSk7CiAgICB9CgogICAgLyoqIEdldCBiYXNlbmFtZSBmb3IgZXhlY3V0YWJsZS4gKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0RXhlY3V0YWJsZUJhc2VuYW1lKEBOdWxsYWJsZSBTdHJpbmcgZXhlY3V0YWJsZSkgewogICAgICAgIHJldHVybiBGaWxlVXRpbHMuZ2V0RmlsZUJhc2VuYW1lKGV4ZWN1dGFibGUpOwogICAgfQoKCgogICAgLyoqIEdldCB0cmFuc2NyaXB0IGZvciB7QGxpbmsgVGVybWluYWxTZXNzaW9ufS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldFRlcm1pbmFsU2Vzc2lvblRyYW5zY3JpcHRUZXh0KFRlcm1pbmFsU2Vzc2lvbiB0ZXJtaW5hbFNlc3Npb24sIGJvb2xlYW4gbGluZXNKb2luZWQsIGJvb2xlYW4gdHJpbSkgewogICAgICAgIGlmICh0ZXJtaW5hbFNlc3Npb24gPT0gbnVsbCkgcmV0dXJuIG51bGw7CgogICAgICAgIFRlcm1pbmFsRW11bGF0b3IgdGVybWluYWxFbXVsYXRvciA9IHRlcm1pbmFsU2Vzc2lvbi5nZXRFbXVsYXRvcigpOwogICAgICAgIGlmICh0ZXJtaW5hbEVtdWxhdG9yID09IG51bGwpIHJldHVybiBudWxsOwoKICAgICAgICBUZXJtaW5hbEJ1ZmZlciB0ZXJtaW5hbEJ1ZmZlciA9IHRlcm1pbmFsRW11bGF0b3IuZ2V0U2NyZWVuKCk7CiAgICAgICAgaWYgKHRlcm1pbmFsQnVmZmVyID09IG51bGwpIHJldHVybiBudWxsOwoKICAgICAgICBTdHJpbmcgdHJhbnNjcmlwdFRleHQ7CgogICAgICAgIGlmIChsaW5lc0pvaW5lZCkKICAgICAgICAgICAgdHJhbnNjcmlwdFRleHQgPSB0ZXJtaW5hbEJ1ZmZlci5nZXRUcmFuc2NyaXB0VGV4dFdpdGhGdWxsTGluZXNKb2luZWQoKTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHRyYW5zY3JpcHRUZXh0ID0gdGVybWluYWxCdWZmZXIuZ2V0VHJhbnNjcmlwdFRleHRXaXRob3V0Sm9pbmVkTGluZXMoKTsKCiAgICAgICAgaWYgKHRyYW5zY3JpcHRUZXh0ID09IG51bGwpIHJldHVybiBudWxsOwoKICAgICAgICBpZiAodHJpbSkKICAgICAgICAgICAgdHJhbnNjcmlwdFRleHQgPSB0cmFuc2NyaXB0VGV4dC50cmltKCk7CgogICAgICAgIHJldHVybiB0cmFuc2NyaXB0VGV4dDsKICAgIH0KCn0K
+package com.termux.shared.shell;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.file.FileUtils;
+import com.termux.terminal.TerminalBuffer;
+import com.termux.terminal.TerminalEmulator;
+import com.termux.terminal.TerminalSession;
+
+import java.lang.reflect.Field;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+public class ShellUtils {
+
+    /** Get process id of {@link Process}. */
+    public static int getPid(Process p) {
+        try {
+            Field f = p.getClass().getDeclaredField("pid");
+            f.setAccessible(true);
+            try {
+                return f.getInt(p);
+            } finally {
+                f.setAccessible(false);
+            }
+        } catch (Throwable e) {
+            return -1;
+        }
+    }
+
+    /** Setup shell command arguments for the execute. */
+    @NonNull
+    public static String[] setupShellCommandArguments(@NonNull String executable, @Nullable String[] arguments) {
+        List<String> result = new ArrayList<>();
+        result.add(executable);
+        if (arguments != null) Collections.addAll(result, arguments);
+        return result.toArray(new String[0]);
+    }
+
+    /** Get basename for executable. */
+    @Nullable
+    public static String getExecutableBasename(@Nullable String executable) {
+        return FileUtils.getFileBasename(executable);
+    }
+
+
+
+    /** Get transcript for {@link TerminalSession}. */
+    public static String getTerminalSessionTranscriptText(TerminalSession terminalSession, boolean linesJoined, boolean trim) {
+        if (terminalSession == null) return null;
+
+        TerminalEmulator terminalEmulator = terminalSession.getEmulator();
+        if (terminalEmulator == null) return null;
+
+        TerminalBuffer terminalBuffer = terminalEmulator.getScreen();
+        if (terminalBuffer == null) return null;
+
+        String transcriptText;
+
+        if (linesJoined)
+            transcriptText = terminalBuffer.getTranscriptTextWithFullLinesJoined();
+        else
+            transcriptText = terminalBuffer.getTranscriptTextWithoutJoinedLines();
+
+        if (transcriptText == null) return null;
+
+        if (trim)
+            transcriptText = transcriptText.trim();
+
+        return transcriptText;
+    }
+
+}

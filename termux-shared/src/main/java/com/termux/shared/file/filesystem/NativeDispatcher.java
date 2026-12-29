@@ -1,1 +1,58 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5maWxlLmZpbGVzeXN0ZW07CgppbXBvcnQgYW5kcm9pZC5zeXN0ZW0uRXJybm9FeGNlcHRpb247CmltcG9ydCBhbmRyb2lkLnN5c3RlbS5PczsKCmltcG9ydCBqYXZhLmlvLkZpbGU7CmltcG9ydCBqYXZhLmlvLkZpbGVEZXNjcmlwdG9yOwppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKCnB1YmxpYyBjbGFzcyBOYXRpdmVEaXNwYXRjaGVyIHsKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc3RhdChTdHJpbmcgZmlsZVBhdGgsIEZpbGVBdHRyaWJ1dGVzIGZpbGVBdHRyaWJ1dGVzKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHZhbGlkYXRlRmlsZUV4aXN0ZW5jZShmaWxlUGF0aCk7CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGZpbGVBdHRyaWJ1dGVzLmxvYWRGcm9tU3RydWN0U3RhdChPcy5zdGF0KGZpbGVQYXRoKSk7CiAgICAgICAgfSBjYXRjaCAoRXJybm9FeGNlcHRpb24gZSkgewogICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIkZhaWxlZCB0byBydW4gT3Muc3RhdCgpIG9uIGZpbGUgYXQgcGF0aCBcIiIgKyBmaWxlUGF0aCArICJcIjogIiArIGUuZ2V0TWVzc2FnZSgpKTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxzdGF0KFN0cmluZyBmaWxlUGF0aCwgRmlsZUF0dHJpYnV0ZXMgZmlsZUF0dHJpYnV0ZXMpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgdmFsaWRhdGVGaWxlRXhpc3RlbmNlKGZpbGVQYXRoKTsKCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZmlsZUF0dHJpYnV0ZXMubG9hZEZyb21TdHJ1Y3RTdGF0KE9zLmxzdGF0KGZpbGVQYXRoKSk7CiAgICAgICAgfSBjYXRjaCAoRXJybm9FeGNlcHRpb24gZSkgewogICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIkZhaWxlZCB0byBydW4gT3MubHN0YXQoKSBvbiBmaWxlIGF0IHBhdGggXCIiICsgZmlsZVBhdGggKyAiXCI6ICIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBmc3RhdChGaWxlRGVzY3JpcHRvciBmaWxlRGVzY3JpcHRvciwgRmlsZUF0dHJpYnV0ZXMgZmlsZUF0dHJpYnV0ZXMpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgdmFsaWRhdGVGaWxlRGVzY3JpcHRvcihmaWxlRGVzY3JpcHRvcik7CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGZpbGVBdHRyaWJ1dGVzLmxvYWRGcm9tU3RydWN0U3RhdChPcy5mc3RhdChmaWxlRGVzY3JpcHRvcikpOwogICAgICAgIH0gY2F0Y2ggKEVycm5vRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJGYWlsZWQgdG8gcnVuIE9zLmZzdGF0KCkgb24gZmlsZSBkZXNjcmlwdG9yIFwiIiArIGZpbGVEZXNjcmlwdG9yLnRvU3RyaW5nKCkgKyAiXCI6ICIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCB2YWxpZGF0ZUZpbGVFeGlzdGVuY2UoU3RyaW5nIGZpbGVQYXRoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmIChmaWxlUGF0aCA9PSBudWxsIHx8IGZpbGVQYXRoLmlzRW1wdHkoKSkgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJUaGUgcGF0aCBpcyBudWxsIG9yIGVtcHR5Iik7CgogICAgICAgIEZpbGUgZmlsZSA9IG5ldyBGaWxlKGZpbGVQYXRoKTsKCiAgICAgICAgLy9pZiAoIWZpbGUuZXhpc3RzKCkpCiAgICAgICAgLy8gICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJObyBzdWNoIGZpbGUgb3IgZGlyZWN0b3J5OiBcIiIgKyBmaWxlUGF0aCArICJcIiIpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCB2YWxpZGF0ZUZpbGVEZXNjcmlwdG9yKEZpbGVEZXNjcmlwdG9yIGZpbGVEZXNjcmlwdG9yKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmIChmaWxlRGVzY3JpcHRvciA9PSBudWxsKSB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIlRoZSBmaWxlIGRlc2NyaXB0b3IgaXMgbnVsbCIpOwoKICAgICAgICBpZiAoIWZpbGVEZXNjcmlwdG9yLnZhbGlkKCkpCiAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiTm8gc3VjaCBmaWxlIGRlc2NyaXB0b3I6IFwiIiArIGZpbGVEZXNjcmlwdG9yLnRvU3RyaW5nKCkgKyAiXCIiKTsKICAgIH0KCn0K
+package com.termux.shared.file.filesystem;
+
+import android.system.ErrnoException;
+import android.system.Os;
+
+import java.io.File;
+import java.io.FileDescriptor;
+import java.io.IOException;
+
+public class NativeDispatcher {
+
+    public static void stat(String filePath, FileAttributes fileAttributes) throws IOException {
+        validateFileExistence(filePath);
+
+        try {
+            fileAttributes.loadFromStructStat(Os.stat(filePath));
+        } catch (ErrnoException e) {
+            throw new IOException("Failed to run Os.stat() on file at path \"" + filePath + "\": " + e.getMessage());
+        }
+    }
+
+    public static void lstat(String filePath, FileAttributes fileAttributes) throws IOException {
+        validateFileExistence(filePath);
+
+        try {
+            fileAttributes.loadFromStructStat(Os.lstat(filePath));
+        } catch (ErrnoException e) {
+            throw new IOException("Failed to run Os.lstat() on file at path \"" + filePath + "\": " + e.getMessage());
+        }
+    }
+
+    public static void fstat(FileDescriptor fileDescriptor, FileAttributes fileAttributes) throws IOException {
+        validateFileDescriptor(fileDescriptor);
+
+        try {
+            fileAttributes.loadFromStructStat(Os.fstat(fileDescriptor));
+        } catch (ErrnoException e) {
+            throw new IOException("Failed to run Os.fstat() on file descriptor \"" + fileDescriptor.toString() + "\": " + e.getMessage());
+        }
+    }
+
+    public static void validateFileExistence(String filePath) throws IOException {
+        if (filePath == null || filePath.isEmpty()) throw new IOException("The path is null or empty");
+
+        File file = new File(filePath);
+
+        //if (!file.exists())
+        //    throw new IOException("No such file or directory: \"" + filePath + "\"");
+    }
+
+    public static void validateFileDescriptor(FileDescriptor fileDescriptor) throws IOException {
+        if (fileDescriptor == null) throw new IOException("The file descriptor is null");
+
+        if (!fileDescriptor.valid())
+            throw new IOException("No such file descriptor: \"" + fileDescriptor.toString() + "\"");
+    }
+
+}

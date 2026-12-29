@@ -1,1 +1,102 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5uZXQudXJpOwoKaW1wb3J0IGFuZHJvaWQubmV0LlVyaTsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk5vbk51bGw7CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk51bGxhYmxlOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmRhdGEuRGF0YVV0aWxzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuZmlsZS5GaWxlVXRpbHM7CgpwdWJsaWMgY2xhc3MgVXJpVXRpbHMgewoKICAgIC8qKgogICAgICogR2V0IHRoZSBmdWxsIGZpbGUgcGF0aCBmcm9tIGEge0BsaW5rIFVyaX0gaW5jbHVkaW5nIHRoZSBmcmFnbWVudC4KICAgICAqCiAgICAgKiBJZiB0aGUge0BsaW5rIFVyaX0gd2FzIGNyZWF0ZWQgZnJvbSBmaWxlIHBhdGggd2l0aCB7QGxpbmsgVXJpI3BhcnNlKFN0cmluZyl9LCBsaWtlICJhbSIKICAgICAqIGNvbW1hbmQgIi1kIiBvcHRpb24gZG9lcywgYW5kIHRoZSBwYXRoIGNvbnRhaW5lZCBhICIjIiwgdGhlbiBhbnl0aGluZyBhZnRlciBpdCB3b3VsZCBiZWNvbWUKICAgICAqIHRoZSBmcmFnbWVudCBhbmQge0BsaW5rIFVyaSNnZXRQYXRoKCl9IHdpbGwgb25seSByZXR1cm4gdGhlIHBhdGggYmVmb3JlIGl0LCB3aGljaCB3b3VsZCBiZQogICAgICogaW52YWxpZC4gVGhlIGZyYWdtZW50IG11c3QgYmUgbWFudWFsbHkgYXBwZW5kZWQgdG8gdGhlIHBhdGggdG8gZ2V0IHRoZSBmdWxsIHBhdGguCiAgICAgKgogICAgICogSWYgdGhlIHtAbGluayBVcml9IHdhcyBjcmVhdGVkIHdpdGgge0BsaW5rIFVyaS5CdWlsZGVyfSBhbmQgcGF0aCB3YXMgc2V0CiAgICAgKiB3aXRoIHtAbGluayBVcmkuQnVpbGRlciNwYXRoKFN0cmluZyl9LCB0aGVuICIjIiB3aWxsIGF1dG9tYXRpY2FsbHkgYmUgZW5jb2RlZCB0byAiJTIzIgogICAgICogYW5kIHNlcGFyYXRlIGZyYWdtZW50IHdpbGwgbm90IGV4aXN0LgogICAgICoKICAgICAqIEBwYXJhbSB1cmkgVGhlIHtAbGluayBVcml9IHRvIGdldCBmaWxlIHBhdGggZnJvbS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUgZmlsZSBwYXRoIGlmIGZvdW5kLCBvdGhlcndpc2Uge0Bjb2RlIG51bGx9LgogICAgICovCiAgICBATnVsbGFibGUKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldFVyaUZpbGVQYXRoV2l0aEZyYWdtZW50KFVyaSB1cmkpIHsKICAgICAgICBpZiAodXJpID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgIFN0cmluZyBwYXRoID0gdXJpLmdldFBhdGgoKTsKICAgICAgICBpZiAoRGF0YVV0aWxzLmlzTnVsbE9yRW1wdHkocGF0aCkpIHJldHVybiBudWxsOwogICAgICAgIFN0cmluZyBmcmFnbWVudCA9IHVyaS5nZXRGcmFnbWVudCgpOwogICAgICAgIHJldHVybiBwYXRoICsgKERhdGFVdGlscy5pc051bGxPckVtcHR5KGZyYWdtZW50KSA/ICIiIDogIiMiICsgZnJhZ21lbnQpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IHRoZSBmaWxlIGJhc2VuYW1lIGZyb20gYSB7QGxpbmsgVXJpfS4gVGhlIGZpbGUgYmFzZW5hbWUgaXMgYW55dGhpbmcgYWZ0ZXIgbGFzdCBmb3J3YXJkCiAgICAgKiBzbGFzaCAiLyIgaW4gdGhlIHBhdGgsIG9yIHRoZSBwYXRoIGl0c2VsZiBpZiBpdHMgbm90IGZvdW5kLgogICAgICoKICAgICAqIEBwYXJhbSB1cmkgVGhlIHtAbGluayBVcml9IHRvIGdldCBiYXNlbmFtZSBmcm9tLgogICAgICogQHBhcmFtIHdpdGhGcmFnbWVudCBJZiB0aGUge0BsaW5rIFVyaX0gZnJhZ21lbnQgc2hvdWxkIGJlIGluY2x1ZGVkIGluIGJhc2VuYW1lLgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSBmaWxlIGJhc2VuYW1lIGlmIGZvdW5kLCBvdGhlcndpc2Uge0Bjb2RlIG51bGx9LgogICAgICovCiAgICBATnVsbGFibGUKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldFVyaUZpbGVCYXNlbmFtZShVcmkgdXJpLCBib29sZWFuIHdpdGhGcmFnbWVudCkgewogICAgICAgIGlmICh1cmkgPT0gbnVsbCkgcmV0dXJuIG51bGw7CgogICAgICAgIFN0cmluZyBwYXRoOwogICAgICAgIGlmICh3aXRoRnJhZ21lbnQpIHsKICAgICAgICAgICAgcGF0aCA9IGdldFVyaUZpbGVQYXRoV2l0aEZyYWdtZW50KHVyaSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcGF0aCA9IHVyaS5nZXRQYXRoKCk7CiAgICAgICAgICAgIGlmIChEYXRhVXRpbHMuaXNOdWxsT3JFbXB0eShwYXRoKSkgcmV0dXJuIG51bGw7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gRmlsZVV0aWxzLmdldEZpbGVCYXNlbmFtZShwYXRoKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgVXJpU2NoZW1lI1NDSEVNRV9GSUxFfSB7QGxpbmsgVXJpfSBmb3IgcGF0aC4KICAgICAqCiAgICAgKiBAcGFyYW0gcGF0aCBUaGUgcGF0aCBmb3IgdGhlIHtAbGluayBVcml9LgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSB7QGxpbmsgVXJpfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBVcmkgZ2V0RmlsZVVyaShATm9uTnVsbCBTdHJpbmcgcGF0aCkgewogICAgICAgIHJldHVybiBuZXcgVXJpLkJ1aWxkZXIoKS5zY2hlbWUoVXJpU2NoZW1lLlNDSEVNRV9GSUxFKS5wYXRoKHBhdGgpLmJ1aWxkKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQge0BsaW5rIFVyaVNjaGVtZSNTQ0hFTUVfRklMRX0ge0BsaW5rIFVyaX0gZm9yIHBhdGguCiAgICAgKgogICAgICogQHBhcmFtIGF1dGhvcml0eSBUaGUgYXV0aG9yaXR5IGZvciB0aGUge0BsaW5rIFVyaX0uCiAgICAgKiBAcGFyYW0gcGF0aCBUaGUgcGF0aCBmb3IgdGhlIHtAbGluayBVcml9LgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSB7QGxpbmsgVXJpfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBVcmkgZ2V0RmlsZVVyaShATm9uTnVsbCBTdHJpbmcgYXV0aG9yaXR5LCBATm9uTnVsbCBTdHJpbmcgcGF0aCkgewogICAgICAgIHJldHVybiBuZXcgVXJpLkJ1aWxkZXIoKS5zY2hlbWUoVXJpU2NoZW1lLlNDSEVNRV9GSUxFKS5hdXRob3JpdHkoYXV0aG9yaXR5KS5wYXRoKHBhdGgpLmJ1aWxkKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQge0BsaW5rIFVyaVNjaGVtZSNTQ0hFTUVfQ09OVEVOVH0ge0BsaW5rIFVyaX0gZm9yIHBhdGguCiAgICAgKgogICAgICogQHBhcmFtIHBhdGggVGhlIHBhdGggZm9yIHRoZSB7QGxpbmsgVXJpfS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFVyaX0uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgVXJpIGdldENvbnRlbnRVcmkoQE5vbk51bGwgU3RyaW5nIHBhdGgpIHsKICAgICAgICByZXR1cm4gbmV3IFVyaS5CdWlsZGVyKCkuc2NoZW1lKFVyaVNjaGVtZS5TQ0hFTUVfQ09OVEVOVCkucGF0aChwYXRoKS5idWlsZCgpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IHtAbGluayBVcmlTY2hlbWUjU0NIRU1FX0NPTlRFTlR9IHtAbGluayBVcml9IGZvciBwYXRoLgogICAgICoKICAgICAqIEBwYXJhbSBhdXRob3JpdHkgVGhlIGF1dGhvcml0eSBmb3IgdGhlIHtAbGluayBVcml9LgogICAgICogQHBhcmFtIHBhdGggVGhlIHBhdGggZm9yIHRoZSB7QGxpbmsgVXJpfS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFVyaX0uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgVXJpIGdldENvbnRlbnRVcmkoQE5vbk51bGwgU3RyaW5nIGF1dGhvcml0eSwgQE5vbk51bGwgU3RyaW5nIHBhdGgpIHsKICAgICAgICByZXR1cm4gbmV3IFVyaS5CdWlsZGVyKCkuc2NoZW1lKFVyaVNjaGVtZS5TQ0hFTUVfQ09OVEVOVCkuYXV0aG9yaXR5KGF1dGhvcml0eSkucGF0aChwYXRoKS5idWlsZCgpOwogICAgfQoKfQo=
+package com.termux.shared.net.uri;
+
+import android.net.Uri;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.data.DataUtils;
+import com.termux.shared.file.FileUtils;
+
+public class UriUtils {
+
+    /**
+     * Get the full file path from a {@link Uri} including the fragment.
+     *
+     * If the {@link Uri} was created from file path with {@link Uri#parse(String)}, like "am"
+     * command "-d" option does, and the path contained a "#", then anything after it would become
+     * the fragment and {@link Uri#getPath()} will only return the path before it, which would be
+     * invalid. The fragment must be manually appended to the path to get the full path.
+     *
+     * If the {@link Uri} was created with {@link Uri.Builder} and path was set
+     * with {@link Uri.Builder#path(String)}, then "#" will automatically be encoded to "%23"
+     * and separate fragment will not exist.
+     *
+     * @param uri The {@link Uri} to get file path from.
+     * @return Returns the file path if found, otherwise {@code null}.
+     */
+    @Nullable
+    public static String getUriFilePathWithFragment(Uri uri) {
+        if (uri == null) return null;
+        String path = uri.getPath();
+        if (DataUtils.isNullOrEmpty(path)) return null;
+        String fragment = uri.getFragment();
+        return path + (DataUtils.isNullOrEmpty(fragment) ? "" : "#" + fragment);
+    }
+
+    /**
+     * Get the file basename from a {@link Uri}. The file basename is anything after last forward
+     * slash "/" in the path, or the path itself if its not found.
+     *
+     * @param uri The {@link Uri} to get basename from.
+     * @param withFragment If the {@link Uri} fragment should be included in basename.
+     * @return Returns the file basename if found, otherwise {@code null}.
+     */
+    @Nullable
+    public static String getUriFileBasename(Uri uri, boolean withFragment) {
+        if (uri == null) return null;
+
+        String path;
+        if (withFragment) {
+            path = getUriFilePathWithFragment(uri);
+        } else {
+            path = uri.getPath();
+            if (DataUtils.isNullOrEmpty(path)) return null;
+        }
+
+        return FileUtils.getFileBasename(path);
+    }
+
+    /**
+     * Get {@link UriScheme#SCHEME_FILE} {@link Uri} for path.
+     *
+     * @param path The path for the {@link Uri}.
+     * @return Returns the {@link Uri}.
+     */
+    public static Uri getFileUri(@NonNull String path) {
+        return new Uri.Builder().scheme(UriScheme.SCHEME_FILE).path(path).build();
+    }
+
+    /**
+     * Get {@link UriScheme#SCHEME_FILE} {@link Uri} for path.
+     *
+     * @param authority The authority for the {@link Uri}.
+     * @param path The path for the {@link Uri}.
+     * @return Returns the {@link Uri}.
+     */
+    public static Uri getFileUri(@NonNull String authority, @NonNull String path) {
+        return new Uri.Builder().scheme(UriScheme.SCHEME_FILE).authority(authority).path(path).build();
+    }
+
+    /**
+     * Get {@link UriScheme#SCHEME_CONTENT} {@link Uri} for path.
+     *
+     * @param path The path for the {@link Uri}.
+     * @return Returns the {@link Uri}.
+     */
+    public static Uri getContentUri(@NonNull String path) {
+        return new Uri.Builder().scheme(UriScheme.SCHEME_CONTENT).path(path).build();
+    }
+
+    /**
+     * Get {@link UriScheme#SCHEME_CONTENT} {@link Uri} for path.
+     *
+     * @param authority The authority for the {@link Uri}.
+     * @param path The path for the {@link Uri}.
+     * @return Returns the {@link Uri}.
+     */
+    public static Uri getContentUri(@NonNull String authority, @NonNull String path) {
+        return new Uri.Builder().scheme(UriScheme.SCHEME_CONTENT).authority(authority).path(path).build();
+    }
+
+}

@@ -1,1 +1,413 @@
-cGFja2FnZSBjb20udGVybXV4LnZpZXc7CgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXA7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhczsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQ7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvcnRlckR1ZmY7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3Q7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZTsKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQ7CgppbXBvcnQgY29tLnRlcm11eC50ZXJtaW5hbC5UZXJtaW5hbEJpdG1hcDsKaW1wb3J0IGNvbS50ZXJtdXgudGVybWluYWwuVGVybWluYWxCdWZmZXI7CmltcG9ydCBjb20udGVybXV4LnRlcm1pbmFsLlRlcm1pbmFsRW11bGF0b3I7CmltcG9ydCBjb20udGVybXV4LnRlcm1pbmFsLlRlcm1pbmFsUm93OwppbXBvcnQgY29tLnRlcm11eC50ZXJtaW5hbC5UZXh0U3R5bGU7CmltcG9ydCBjb20udGVybXV4LnRlcm1pbmFsLldjV2lkdGg7CgovKioKICogUmVuZGVyZXIgb2YgYSB7QGxpbmsgVGVybWluYWxFbXVsYXRvcn0gaW50byBhIHtAbGluayBDYW52YXN9LgogKiA8cC8+CiAqIFNhdmVzIGZvbnQgbWV0cmljcywgc28gbmVlZHMgdG8gYmUgcmVjcmVhdGVkIGVhY2ggdGltZSB0aGUgdHlwZWZhY2Ugb3IgZm9udCBzaXplIGNoYW5nZXMuCiAqLwpwdWJsaWMgZmluYWwgY2xhc3MgVGVybWluYWxSZW5kZXJlciB7CgogICAgZmluYWwgaW50IG1UZXh0U2l6ZTsKICAgIGZpbmFsIFR5cGVmYWNlIG1UeXBlZmFjZTsKICAgIHByaXZhdGUgZmluYWwgUGFpbnQgbVRleHRQYWludCA9IG5ldyBQYWludCgpOwoKICAgIC8qKiBUaGUgd2lkdGggb2YgYSBzaW5nbGUgbW9ubyBzcGFjZWQgY2hhcmFjdGVyIG9idGFpbmVkIGJ5IHtAbGluayBQYWludCNtZWFzdXJlVGV4dChTdHJpbmcpfSBvbiBhIHNpbmdsZSAnWCcuICovCiAgICBmaW5hbCBmbG9hdCBtRm9udFdpZHRoOwogICAgLyoqIFRoZSB7QGxpbmsgUGFpbnQjZ2V0Rm9udFNwYWNpbmcoKX0uIFNlZSBodHRwOi8vd3d3LmZhbXBlbm5pbmdzLm5sL21hYXJ0ZW4vYW5kcm9pZC8wOG51bWdyaWQvZm9udC5wbmcgKi8KICAgIGZpbmFsIGludCBtRm9udExpbmVTcGFjaW5nOwogICAgLyoqIFRoZSB7QGxpbmsgUGFpbnQjYXNjZW50KCl9LiBTZWUgaHR0cDovL3d3dy5mYW1wZW5uaW5ncy5ubC9tYWFydGVuL2FuZHJvaWQvMDhudW1ncmlkL2ZvbnQucG5nICovCiAgICBwcml2YXRlIGZpbmFsIGludCBtRm9udEFzY2VudDsKICAgIC8qKiBUaGUge0BsaW5rICNtRm9udExpbmVTcGFjaW5nfSArIHtAbGluayAjbUZvbnRBc2NlbnR9LiAqLwogICAgZmluYWwgaW50IG1Gb250TGluZVNwYWNpbmdBbmRBc2NlbnQ7CgoKICAgIC8qCiAgICAgKiBSZXVzYWJsZSB2YXJpYWJsZXMgYXJlIGRlZmluZWQgc28gdGhhdCBuZXcgaW5zdGFuY2VzIGFyZSBub3QgY3JlYXRlZC9jYWxjdWxhdGVkIGZvcgogICAgICogZWFjaCBjZWxsL2xvb3AgYW5kIGluc3RlYWQgc2V0dGVyIG1ldGhvZHMgY2FuIGJlIGNhbGxlZCBvbiBhIHNpbmdsZSBpbnN0YW5jZSBiZWZvcmUgdXNlIHRvCiAgICAgKiBpbmNyZWFzZSBwZXJmb3JtYW5jZSBhbmQgcmVkdWNlIGdhcmJhZ2UgY29sbGVjdGlvbi4KICAgICAqLwoKICAgIC8qKgogICAgICogUmV1c2FibGUgYml0bWFwIHtAbGluayBSZWN0fSB2YXJpYWJsZXMgb24gd2hpY2gge0BsaW5rIFJlY3Qjc2V0KGludCwgaW50LCBpbnQsIGludCl9IG1ldGhvZAogICAgICogY2FuIGJlIGNhbGxlZCBmb3IgcmV1c2UuCiAgICAgKi8KICAgIHByaXZhdGUgZmluYWwgUmVjdCBtUmV1c2FibGVCaXRtYXBTcmNSZWN0ID0gbmV3IFJlY3QoKTsKICAgIHByaXZhdGUgZmluYWwgUmVjdEYgbVJldXNhYmxlQml0bWFwRGVzdFJlY3QgPSBuZXcgUmVjdEYoKTsKCiAgICAvKioKICAgICAqIFJldXNhYmxlIGJpdG1hcCB7QGxpbmsgUGFpbnR9IHZhcmlhYmxlIG9uIHdoaWNoIHtAbGluayBQYWludCNzZXRDb2xvcihpbnQpfSBtZXRob2QKICAgICAqIGNhbiBiZSBjYWxsZWQgZm9yIHJldXNlLgogICAgICovCiAgICBwcml2YXRlIGZpbmFsIFBhaW50IG1SZXVzYWJsZUJpdG1hcE92ZXJsYXlQYWludCA9IG5ldyBQYWludCgpOwogICAgcHJpdmF0ZSBmaW5hbCBmbG9hdCBtQml0bWFwQ3Vyc29yVW5kZXJsaW5lSGVpZ2h0OwogICAgcHJpdmF0ZSBmaW5hbCBmbG9hdCBtQml0bWFwQ3Vyc29yQmFyV2lkdGg7CgogICAgcHJpdmF0ZSBmaW5hbCBmbG9hdFtdIGFzY2lpTWVhc3VyZXMgPSBuZXcgZmxvYXRbMTI3XTsKCiAgICBwdWJsaWMgVGVybWluYWxSZW5kZXJlcihpbnQgdGV4dFNpemUsIFR5cGVmYWNlIHR5cGVmYWNlKSB7CiAgICAgICAgbVRleHRTaXplID0gdGV4dFNpemU7CiAgICAgICAgbVR5cGVmYWNlID0gdHlwZWZhY2U7CgogICAgICAgIG1UZXh0UGFpbnQuc2V0VHlwZWZhY2UodHlwZWZhY2UpOwogICAgICAgIG1UZXh0UGFpbnQuc2V0QW50aUFsaWFzKHRydWUpOwogICAgICAgIG1UZXh0UGFpbnQuc2V0VGV4dFNpemUodGV4dFNpemUpOwoKICAgICAgICBtRm9udExpbmVTcGFjaW5nID0gKGludCkgTWF0aC5jZWlsKG1UZXh0UGFpbnQuZ2V0Rm9udFNwYWNpbmcoKSk7CiAgICAgICAgbUZvbnRBc2NlbnQgPSAoaW50KSBNYXRoLmNlaWwobVRleHRQYWludC5hc2NlbnQoKSk7CiAgICAgICAgbUZvbnRMaW5lU3BhY2luZ0FuZEFzY2VudCA9IG1Gb250TGluZVNwYWNpbmcgKyBtRm9udEFzY2VudDsKICAgICAgICBtRm9udFdpZHRoID0gbVRleHRQYWludC5tZWFzdXJlVGV4dCgiWCIpOwoKICAgICAgICBtQml0bWFwQ3Vyc29yVW5kZXJsaW5lSGVpZ2h0ID0gTWF0aC5tYXgoMi5mLCBtRm9udExpbmVTcGFjaW5nIC8gMTIuZik7CiAgICAgICAgbUJpdG1hcEN1cnNvckJhcldpZHRoID0gTWF0aC5tYXgoMi5mLCBtRm9udFdpZHRoIC8gMTIuZik7CgogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigiICIpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgYXNjaWlNZWFzdXJlcy5sZW5ndGg7IGkrKykgewogICAgICAgICAgICBzYi5zZXRDaGFyQXQoMCwgKGNoYXIpIGkpOwogICAgICAgICAgICBhc2NpaU1lYXN1cmVzW2ldID0gbVRleHRQYWludC5tZWFzdXJlVGV4dChzYiwgMCwgMSk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBSZW5kZXIgdGhlIHRlcm1pbmFsIHRvIGEgY2FudmFzIHdpdGggYXQgYSBzcGVjaWZpZWQgcm93IHNjcm9sbCwgYW5kIGFuIG9wdGlvbmFsIHJlY3Rhbmd1bGFyIHNlbGVjdGlvbi4gKi8KICAgIHB1YmxpYyBmaW5hbCB2b2lkIHJlbmRlcihUZXJtaW5hbEVtdWxhdG9yIG1FbXVsYXRvciwgQ2FudmFzIGNhbnZhcywgaW50IHRvcFJvdywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnQgc2VsZWN0aW9uWTEsIGludCBzZWxlY3Rpb25ZMiwgaW50IHNlbGVjdGlvblgxLCBpbnQgc2VsZWN0aW9uWDIpIHsKICAgICAgICBmaW5hbCBib29sZWFuIHJldmVyc2VWaWRlbyA9IG1FbXVsYXRvci5pc1JldmVyc2VWaWRlbygpOwogICAgICAgIGZpbmFsIGludCBlbmRSb3cgPSB0b3BSb3cgKyBtRW11bGF0b3IubVJvd3M7CiAgICAgICAgZmluYWwgaW50IGNvbHVtbnMgPSBtRW11bGF0b3IubUNvbHVtbnM7CiAgICAgICAgZmluYWwgaW50IGN1cnNvckNvbCA9IG1FbXVsYXRvci5nZXRDdXJzb3JDb2woKTsKICAgICAgICBmaW5hbCBpbnQgY3Vyc29yUm93ID0gbUVtdWxhdG9yLmdldEN1cnNvclJvdygpOwogICAgICAgIGZpbmFsIGJvb2xlYW4gY3Vyc29yVmlzaWJsZSA9IG1FbXVsYXRvci5zaG91bGRDdXJzb3JCZVZpc2libGUoKTsKICAgICAgICBmaW5hbCBUZXJtaW5hbEJ1ZmZlciBzY3JlZW4gPSBtRW11bGF0b3IuZ2V0U2NyZWVuKCk7CiAgICAgICAgZmluYWwgaW50W10gcGFsZXR0ZSA9IG1FbXVsYXRvci5tQ29sb3JzLm1DdXJyZW50Q29sb3JzOwogICAgICAgIGZpbmFsIGludCBjdXJzb3JTaGFwZSA9IG1FbXVsYXRvci5nZXRDdXJzb3JTdHlsZSgpOwoKICAgICAgICBpZiAocmV2ZXJzZVZpZGVvKQogICAgICAgICAgICBjYW52YXMuZHJhd0NvbG9yKHBhbGV0dGVbVGV4dFN0eWxlLkNPTE9SX0lOREVYX0ZPUkVHUk9VTkRdLCBQb3J0ZXJEdWZmLk1vZGUuU1JDKTsKCiAgICAgICAgZmxvYXQgaGVpZ2h0T2Zmc2V0ID0gbUZvbnRMaW5lU3BhY2luZ0FuZEFzY2VudDsKICAgICAgICBmb3IgKGludCByb3cgPSB0b3BSb3c7IHJvdyA8IGVuZFJvdzsgcm93KyspIHsKICAgICAgICAgICAgaGVpZ2h0T2Zmc2V0ICs9IG1Gb250TGluZVNwYWNpbmc7CgogICAgICAgICAgICBmaW5hbCBpbnQgY3Vyc29yWCA9IChyb3cgPT0gY3Vyc29yUm93ICYmIGN1cnNvclZpc2libGUpID8gY3Vyc29yQ29sIDogLTE7CiAgICAgICAgICAgIGludCBzZWx4MSA9IC0xLCBzZWx4MiA9IC0xOwogICAgICAgICAgICBpZiAocm93ID49IHNlbGVjdGlvblkxICYmIHJvdyA8PSBzZWxlY3Rpb25ZMikgewogICAgICAgICAgICAgICAgaWYgKHJvdyA9PSBzZWxlY3Rpb25ZMSkgc2VseDEgPSBzZWxlY3Rpb25YMTsKICAgICAgICAgICAgICAgIHNlbHgyID0gKHJvdyA9PSBzZWxlY3Rpb25ZMikgPyBzZWxlY3Rpb25YMiA6IG1FbXVsYXRvci5tQ29sdW1uczsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgVGVybWluYWxSb3cgbGluZU9iamVjdCA9IHNjcmVlbi5hbGxvY2F0ZUZ1bGxMaW5lSWZOZWNlc3Nhcnkoc2NyZWVuLmV4dGVybmFsVG9JbnRlcm5hbFJvdyhyb3cpKTsKICAgICAgICAgICAgZmluYWwgY2hhcltdIGxpbmUgPSBsaW5lT2JqZWN0Lm1UZXh0OwogICAgICAgICAgICBmaW5hbCBpbnQgY2hhcnNVc2VkSW5MaW5lID0gbGluZU9iamVjdC5nZXRTcGFjZVVzZWQoKTsKCiAgICAgICAgICAgIGxvbmcgbGFzdFJ1blN0eWxlID0gMDsKICAgICAgICAgICAgYm9vbGVhbiBsYXN0UnVuSW5zaWRlQ3Vyc29yID0gZmFsc2U7CiAgICAgICAgICAgIGJvb2xlYW4gbGFzdFJ1bkluc2lkZVNlbGVjdGlvbiA9IGZhbHNlOwogICAgICAgICAgICBpbnQgbGFzdFJ1blN0YXJ0Q29sdW1uID0gLTE7CiAgICAgICAgICAgIGludCBsYXN0UnVuU3RhcnRJbmRleCA9IDA7CiAgICAgICAgICAgIGJvb2xlYW4gbGFzdFJ1bkZvbnRXaWR0aE1pc21hdGNoID0gZmFsc2U7CiAgICAgICAgICAgIGludCBjdXJyZW50Q2hhckluZGV4ID0gMDsKICAgICAgICAgICAgZmxvYXQgbWVhc3VyZWRXaWR0aEZvclJ1biA9IDAuZjsKCiAgICAgICAgICAgIGZvciAoaW50IGNvbHVtbiA9IDA7IGNvbHVtbiA8IGNvbHVtbnM7ICkgewogICAgICAgICAgICAgICAgZmluYWwgY2hhciBjaGFyQXRJbmRleCA9IGxpbmVbY3VycmVudENoYXJJbmRleF07CiAgICAgICAgICAgICAgICBmaW5hbCBib29sZWFuIGNoYXJJc0hpZ2hzdXJyb2dhdGUgPSBDaGFyYWN0ZXIuaXNIaWdoU3Vycm9nYXRlKGNoYXJBdEluZGV4KTsKICAgICAgICAgICAgICAgIGZpbmFsIGludCBjaGFyc0ZvckNvZGVQb2ludCA9IGNoYXJJc0hpZ2hzdXJyb2dhdGUgPyAyIDogMTsKICAgICAgICAgICAgICAgIGZpbmFsIGludCBjb2RlUG9pbnQgPSBjaGFySXNIaWdoc3Vycm9nYXRlID8gQ2hhcmFjdGVyLnRvQ29kZVBvaW50KGNoYXJBdEluZGV4LCBsaW5lW2N1cnJlbnRDaGFySW5kZXggKyAxXSkgOiBjaGFyQXRJbmRleDsKICAgICAgICAgICAgICAgIGZpbmFsIGxvbmcgc3R5bGUgPSBsaW5lT2JqZWN0LmdldFN0eWxlKGNvbHVtbik7CiAgICAgICAgICAgICAgICBpZiAoVGV4dFN0eWxlLmlzVGVybWluYWxCaXRtYXAoc3R5bGUpKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gSWYgdHJhbnNpdGlvbmluZyBmcm9tIHRleHQgY2VsbHMgdG8gYml0bWFwLCBmbHVzaCB0aGUgcGVuZGluZyB0ZXh0IHJ1bgogICAgICAgICAgICAgICAgICAgIC8vIGZvciB0ZXh0IG9uIHRoZSBsZWZ0IG9mIHRoZSBiaXRtYXAuCiAgICAgICAgICAgICAgICAgICAgaWYgKGNvbHVtbiA+IDAgJiYgY29sdW1uICE9IGxhc3RSdW5TdGFydENvbHVtbikgewogICAgICAgICAgICAgICAgICAgICAgICBmaW5hbCBpbnQgY29sdW1uV2lkdGhTaW5jZUxhc3RSdW4gPSBjb2x1bW4gLSBsYXN0UnVuU3RhcnRDb2x1bW47CiAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIGludCBjaGFyc1NpbmNlTGFzdFJ1biA9IGN1cnJlbnRDaGFySW5kZXggLSBsYXN0UnVuU3RhcnRJbmRleDsKICAgICAgICAgICAgICAgICAgICAgICAgaW50IGN1cnNvckNvbG9yID0gbGFzdFJ1bkluc2lkZUN1cnNvciA/IHBhbGV0dGVbVGV4dFN0eWxlLkNPTE9SX0lOREVYX0NVUlNPUl0gOiAwOwogICAgICAgICAgICAgICAgICAgICAgICBib29sZWFuIGludmVydEN1cnNvclRleHRDb2xvciA9IGxhc3RSdW5JbnNpZGVDdXJzb3IgJiYgY3Vyc29yU2hhcGUgPT0gVGVybWluYWxFbXVsYXRvci5URVJNSU5BTF9DVVJTT1JfU1RZTEVfQkxPQ0s7CiAgICAgICAgICAgICAgICAgICAgICAgIGRyYXdUZXh0UnVuKGNhbnZhcywgbGluZSwgcGFsZXR0ZSwgaGVpZ2h0T2Zmc2V0LCBsYXN0UnVuU3RhcnRDb2x1bW4sIGNvbHVtbldpZHRoU2luY2VMYXN0UnVuLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFzdFJ1blN0YXJ0SW5kZXgsIGNoYXJzU2luY2VMYXN0UnVuLCBtZWFzdXJlZFdpZHRoRm9yUnVuLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3Vyc29yQ29sb3IsIGN1cnNvclNoYXBlLCBsYXN0UnVuU3R5bGUsIHJldmVyc2VWaWRlbyB8fCBpbnZlcnRDdXJzb3JUZXh0Q29sb3IgfHwgbGFzdFJ1bkluc2lkZVNlbGVjdGlvbik7CiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAvLyBCYXRjaCBkcmF3IGNvbnRpZ3VvdXMgY2VsbHMgYmVsb25naW5nIHRvIHRoZSBzYW1lIHRlcm1pbmFsIGJpdG1hcCByb3cKICAgICAgICAgICAgICAgICAgICAvLyAoc2FtZSBiaXRtYXAgbnVtIGFuZCBZLCBhbmQgWCBpbmNyZW1lbnRlZCBieSAxKSBieSBkcmF3aW5nIG9uZSB3aWRlciBzcmMvZHN0CiAgICAgICAgICAgICAgICAgICAgLy8gcmVjdCBhbmQgbWFraW5nIGEgc2luZ2xlIGNhbGwgdG8gYGRyYXdCaXRtYXAoKWAgaW5zdGVhZCBvZiBvbmUgZHJhdyBjYWxsCiAgICAgICAgICAgICAgICAgICAgLy8gcGVyIGNlbGwuCiAgICAgICAgICAgICAgICAgICAgZmluYWwgaW50IGJpdG1hcE51bSA9IFRleHRTdHlsZS5nZXRUZXJtaW5hbEJpdG1hcE51bShzdHlsZSk7CiAgICAgICAgICAgICAgICAgICAgZmluYWwgaW50IGJpdG1hcFkgPSBUZXh0U3R5bGUuZ2V0VGVybWluYWxCaXRtYXBZKHN0eWxlKTsKICAgICAgICAgICAgICAgICAgICBpbnQgZXhwZWN0ZWRCaXRtYXBYID0gVGV4dFN0eWxlLmdldFRlcm1pbmFsQml0bWFwWChzdHlsZSk7CgogICAgICAgICAgICAgICAgICAgIGZpbmFsIGludCBiaXRtYXBSdW5TdGFydENvbHVtbiA9IGNvbHVtbjsKICAgICAgICAgICAgICAgICAgICBpbnQgYml0bWFwUnVuRW5kQ29sdW1uID0gY29sdW1uOwogICAgICAgICAgICAgICAgICAgIGludCBiaXRtYXBSdW5FbmRDaGFySW5kZXggPSBjdXJyZW50Q2hhckluZGV4OwoKICAgICAgICAgICAgICAgICAgICB3aGlsZSAoYml0bWFwUnVuRW5kQ29sdW1uIDwgY29sdW1ucykgewogICAgICAgICAgICAgICAgICAgICAgICBmaW5hbCBsb25nIGNhbmRpZGF0ZVN0eWxlID0gbGluZU9iamVjdC5nZXRTdHlsZShiaXRtYXBSdW5FbmRDb2x1bW4pOwogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIVRleHRTdHlsZS5pc1Rlcm1pbmFsQml0bWFwKGNhbmRpZGF0ZVN0eWxlKSkgYnJlYWs7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChUZXh0U3R5bGUuZ2V0VGVybWluYWxCaXRtYXBOdW0oY2FuZGlkYXRlU3R5bGUpICE9IGJpdG1hcE51bSB8fAogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dFN0eWxlLmdldFRlcm1pbmFsQml0bWFwWShjYW5kaWRhdGVTdHlsZSkgIT0gYml0bWFwWSB8fAogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dFN0eWxlLmdldFRlcm1pbmFsQml0bWFwWChjYW5kaWRhdGVTdHlsZSkgIT0gZXhwZWN0ZWRCaXRtYXBYKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgYml0bWFwUnVuRW5kQ2hhckluZGV4ID0gYWR2YW5jZVRvTmV4dENvZGVQb2ludEluZGV4KGxpbmUsIGNoYXJzVXNlZEluTGluZSwgYml0bWFwUnVuRW5kQ2hhckluZGV4KTsKICAgICAgICAgICAgICAgICAgICAgICAgYml0bWFwUnVuRW5kQ29sdW1uKys7CiAgICAgICAgICAgICAgICAgICAgICAgIGV4cGVjdGVkQml0bWFwWCsrOwogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgLy8gRHJhdyB0aGUgYmF0Y2hlZCBiaXRtYXAgc2xpY2Ugc3Bhbm5pbmcgKGJpdG1hcFJ1blN0YXJ0Q29sdW1uLCBiaXRtYXBSdW5FbmRDb2x1bW4pLgogICAgICAgICAgICAgICAgICAgIGZpbmFsIGZsb2F0IGJpdG1hcFRvcCA9IGhlaWdodE9mZnNldCAtIG1Gb250TGluZVNwYWNpbmc7CiAgICAgICAgICAgICAgICAgICAgZmluYWwgVGVybWluYWxCaXRtYXAgdGVybWluYWxCaXRtYXAgPSBzY3JlZW4uZ2V0VGVybWluYWxCaXRtYXAoc3R5bGUpOwogICAgICAgICAgICAgICAgICAgIGZpbmFsIEJpdG1hcCBiaXRtYXAgPSB0ZXJtaW5hbEJpdG1hcCAhPSBudWxsID8gdGVybWluYWxCaXRtYXAuZ2V0Qml0bWFwKCkgOiBudWxsOwogICAgICAgICAgICAgICAgICAgIGlmIChiaXRtYXAgIT0gbnVsbCAmJiAhYml0bWFwLmlzUmVjeWNsZWQoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBzY3JlZW4uc2V0U2l4ZWxSZWN0KHN0eWxlLCB0ZXJtaW5hbEJpdG1hcCwgbVJldXNhYmxlQml0bWFwU3JjUmVjdCk7CgogICAgICAgICAgICAgICAgICAgICAgICBmaW5hbCBpbnQgcnVuQ29sdW1ucyA9IGJpdG1hcFJ1bkVuZENvbHVtbiAtIGJpdG1hcFJ1blN0YXJ0Q29sdW1uOwogICAgICAgICAgICAgICAgICAgICAgICBmaW5hbCBpbnQgc3JjQ2VsbFdpZHRoID0gbVJldXNhYmxlQml0bWFwU3JjUmVjdC53aWR0aCgpOwogICAgICAgICAgICAgICAgICAgICAgICBtUmV1c2FibGVCaXRtYXBTcmNSZWN0LnJpZ2h0ICs9IChydW5Db2x1bW5zIC0gMSkgKiBzcmNDZWxsV2lkdGg7CgogICAgICAgICAgICAgICAgICAgICAgICBtUmV1c2FibGVCaXRtYXBEZXN0UmVjdC5zZXQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBiaXRtYXBSdW5TdGFydENvbHVtbiAqIG1Gb250V2lkdGgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBiaXRtYXBUb3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBiaXRtYXBSdW5FbmRDb2x1bW4gKiBtRm9udFdpZHRoLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgYml0bWFwVG9wICsgbUZvbnRMaW5lU3BhY2luZwogICAgICAgICAgICAgICAgICAgICAgICApOwogICAgICAgICAgICAgICAgICAgICAgICBjYW52YXMuZHJhd0JpdG1hcChiaXRtYXAsIG1SZXVzYWJsZUJpdG1hcFNyY1JlY3QsIG1SZXVzYWJsZUJpdG1hcERlc3RSZWN0LCBudWxsKTsKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIC8vIERyYXcgc2VsZWN0aW9uIGFuZCBjdXJzb3Igb3ZlcmxheXMgYWNyb3NzIHRoZSBiaXRtYXAgY2VsbHMgZXZlbiBpZiBiaXRtYXAgaXMgdW5hdmFpbGFibGUuCiAgICAgICAgICAgICAgICAgICAgZHJhd0JpdG1hcE92ZXJsYXlSYW5nZSgKICAgICAgICAgICAgICAgICAgICAgICAgY2FudmFzLCBwYWxldHRlLCBjdXJzb3JTaGFwZSwgY3Vyc29yWCwgc2VseDEsIHNlbHgyLAogICAgICAgICAgICAgICAgICAgICAgICBiaXRtYXBUb3AsIGJpdG1hcFJ1blN0YXJ0Q29sdW1uLCBiaXRtYXBSdW5FbmRDb2x1bW4KICAgICAgICAgICAgICAgICAgICApOwoKICAgICAgICAgICAgICAgICAgICAvLyBSZXNldCB0ZXh0IHJ1biBzdGF0ZSB0byBiZWdpbiBhZnRlciB0aGUgYml0bWFwIHJ1bi4KICAgICAgICAgICAgICAgICAgICBjb2x1bW4gPSBiaXRtYXBSdW5FbmRDb2x1bW47CiAgICAgICAgICAgICAgICAgICAgY3VycmVudENoYXJJbmRleCA9IGJpdG1hcFJ1bkVuZENoYXJJbmRleDsKCiAgICAgICAgICAgICAgICAgICAgbWVhc3VyZWRXaWR0aEZvclJ1biA9IDAuZjsKICAgICAgICAgICAgICAgICAgICBsYXN0UnVuU3R5bGUgPSAwOwogICAgICAgICAgICAgICAgICAgIGxhc3RSdW5JbnNpZGVDdXJzb3IgPSBmYWxzZTsKICAgICAgICAgICAgICAgICAgICBsYXN0UnVuSW5zaWRlU2VsZWN0aW9uID0gZmFsc2U7CiAgICAgICAgICAgICAgICAgICAgbGFzdFJ1blN0YXJ0Q29sdW1uID0gY29sdW1uOwogICAgICAgICAgICAgICAgICAgIGxhc3RSdW5TdGFydEluZGV4ID0gY3VycmVudENoYXJJbmRleDsKICAgICAgICAgICAgICAgICAgICBsYXN0UnVuRm9udFdpZHRoTWlzbWF0Y2ggPSBmYWxzZTsKICAgICAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBmaW5hbCBpbnQgY29kZVBvaW50V2NXaWR0aCA9IFdjV2lkdGgud2lkdGgoY29kZVBvaW50KTsKICAgICAgICAgICAgICAgIGZpbmFsIGJvb2xlYW4gaW5zaWRlQ3Vyc29yID0gKGN1cnNvclggPT0gY29sdW1uIHx8IChjb2RlUG9pbnRXY1dpZHRoID09IDIgJiYgY3Vyc29yWCA9PSBjb2x1bW4gKyAxKSk7CiAgICAgICAgICAgICAgICBmaW5hbCBib29sZWFuIGluc2lkZVNlbGVjdGlvbiA9IGNvbHVtbiA+PSBzZWx4MSAmJiBjb2x1bW4gPD0gc2VseDI7CgogICAgICAgICAgICAgICAgLy8gQ2hlY2sgaWYgdGhlIG1lYXN1cmVkIHRleHQgd2lkdGggZm9yIHRoaXMgY29kZSBwb2ludCBpcyBub3QgdGhlIHNhbWUgYXMgdGhhdCBleHBlY3RlZCBieSB3Y3dpZHRoKCkuCiAgICAgICAgICAgICAgICAvLyBUaGlzIGNvdWxkIGhhcHBlbiBmb3Igc29tZSBmb250cyB3aGljaCBhcmUgbm90IHRydWx5IG1vbm9zcGFjZSwgb3IgZm9yIG1vcmUgZXhvdGljIGNoYXJhY3RlcnMgc3VjaCBhcwogICAgICAgICAgICAgICAgLy8gc21pbGV5cyB3aGljaCBhbmRyb2lkIGZvbnQgcmVuZGVycyBhcyB3aWRlLgogICAgICAgICAgICAgICAgLy8gSWYgdGhpcyBpcyBkZXRlY3RlZCwgd2UgZHJhdyB0aGlzIGNvZGUgcG9pbnQgc2NhbGVkIHRvIG1hdGNoIHdoYXQgd2N3aWR0aCgpIGV4cGVjdHMuCiAgICAgICAgICAgICAgICBmaW5hbCBmbG9hdCBtZWFzdXJlZENvZGVQb2ludFdpZHRoID0gKGNvZGVQb2ludCA8IGFzY2lpTWVhc3VyZXMubGVuZ3RoKSA/IGFzY2lpTWVhc3VyZXNbY29kZVBvaW50XSA6IG1UZXh0UGFpbnQubWVhc3VyZVRleHQobGluZSwKICAgICAgICAgICAgICAgICAgICBjdXJyZW50Q2hhckluZGV4LCBjaGFyc0ZvckNvZGVQb2ludCk7CiAgICAgICAgICAgICAgICBmaW5hbCBib29sZWFuIGZvbnRXaWR0aE1pc21hdGNoID0gTWF0aC5hYnMobWVhc3VyZWRDb2RlUG9pbnRXaWR0aCAvIG1Gb250V2lkdGggLSBjb2RlUG9pbnRXY1dpZHRoKSA+IDAuMDE7CgogICAgICAgICAgICAgICAgaWYgKHN0eWxlICE9IGxhc3RSdW5TdHlsZSB8fCBpbnNpZGVDdXJzb3IgIT0gbGFzdFJ1bkluc2lkZUN1cnNvciB8fCBpbnNpZGVTZWxlY3Rpb24gIT0gbGFzdFJ1bkluc2lkZVNlbGVjdGlvbiB8fCBmb250V2lkdGhNaXNtYXRjaCB8fCBsYXN0UnVuRm9udFdpZHRoTWlzbWF0Y2gpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoY29sdW1uID09IDAgfHwgY29sdW1uID09IGxhc3RSdW5TdGFydENvbHVtbikgewogICAgICAgICAgICAgICAgICAgICAgICAvLyBTa2lwIGZpcnN0IGNvbHVtbiBhcyB0aGVyZSBpcyBub3RoaW5nIHRvIGRyYXcsIGp1c3QgcmVjb3JkIHRoZSBjdXJyZW50IHN0eWxlLgogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIGludCBjb2x1bW5XaWR0aFNpbmNlTGFzdFJ1biA9IGNvbHVtbiAtIGxhc3RSdW5TdGFydENvbHVtbjsKICAgICAgICAgICAgICAgICAgICAgICAgZmluYWwgaW50IGNoYXJzU2luY2VMYXN0UnVuID0gY3VycmVudENoYXJJbmRleCAtIGxhc3RSdW5TdGFydEluZGV4OwogICAgICAgICAgICAgICAgICAgICAgICBpbnQgY3Vyc29yQ29sb3IgPSBsYXN0UnVuSW5zaWRlQ3Vyc29yID8gcGFsZXR0ZVtUZXh0U3R5bGUuQ09MT1JfSU5ERVhfQ1VSU09SXSA6IDA7CiAgICAgICAgICAgICAgICAgICAgICAgIGJvb2xlYW4gaW52ZXJ0Q3Vyc29yVGV4dENvbG9yID0gbGFzdFJ1bkluc2lkZUN1cnNvciAmJiBjdXJzb3JTaGFwZSA9PSBUZXJtaW5hbEVtdWxhdG9yLlRFUk1JTkFMX0NVUlNPUl9TVFlMRV9CTE9DSzsKICAgICAgICAgICAgICAgICAgICAgICAgZHJhd1RleHRSdW4oY2FudmFzLCBsaW5lLCBwYWxldHRlLCBoZWlnaHRPZmZzZXQsIGxhc3RSdW5TdGFydENvbHVtbiwgY29sdW1uV2lkdGhTaW5jZUxhc3RSdW4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYXN0UnVuU3RhcnRJbmRleCwgY2hhcnNTaW5jZUxhc3RSdW4sIG1lYXN1cmVkV2lkdGhGb3JSdW4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjdXJzb3JDb2xvciwgY3Vyc29yU2hhcGUsIGxhc3RSdW5TdHlsZSwgcmV2ZXJzZVZpZGVvIHx8IGludmVydEN1cnNvclRleHRDb2xvciB8fCBsYXN0UnVuSW5zaWRlU2VsZWN0aW9uKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgbWVhc3VyZWRXaWR0aEZvclJ1biA9IDAuZjsKICAgICAgICAgICAgICAgICAgICBsYXN0UnVuU3R5bGUgPSBzdHlsZTsKICAgICAgICAgICAgICAgICAgICBsYXN0UnVuSW5zaWRlQ3Vyc29yID0gaW5zaWRlQ3Vyc29yOwogICAgICAgICAgICAgICAgICAgIGxhc3RSdW5JbnNpZGVTZWxlY3Rpb24gPSBpbnNpZGVTZWxlY3Rpb247CiAgICAgICAgICAgICAgICAgICAgbGFzdFJ1blN0YXJ0Q29sdW1uID0gY29sdW1uOwogICAgICAgICAgICAgICAgICAgIGxhc3RSdW5TdGFydEluZGV4ID0gY3VycmVudENoYXJJbmRleDsKICAgICAgICAgICAgICAgICAgICBsYXN0UnVuRm9udFdpZHRoTWlzbWF0Y2ggPSBmb250V2lkdGhNaXNtYXRjaDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIG1lYXN1cmVkV2lkdGhGb3JSdW4gKz0gbWVhc3VyZWRDb2RlUG9pbnRXaWR0aDsKICAgICAgICAgICAgICAgIGNvbHVtbiArPSBjb2RlUG9pbnRXY1dpZHRoOwogICAgICAgICAgICAgICAgY3VycmVudENoYXJJbmRleCA9IGFkdmFuY2VUb05leHRDb2RlUG9pbnRJbmRleChsaW5lLCBjaGFyc1VzZWRJbkxpbmUsIGNoYXJzRm9yQ29kZVBvaW50LCBjdXJyZW50Q2hhckluZGV4KTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLy8gU2tpcCB0cmFpbGluZyB0ZXh0IHJ1biBmbHVzaCBpZiB0aGUgcm93IGVuZGVkIG9uIGEgYml0bWFwIHJ1bi4KICAgICAgICAgICAgaWYgKGxhc3RSdW5TdGFydENvbHVtbiA+PSBjb2x1bW5zKSBjb250aW51ZTsKCiAgICAgICAgICAgIGZpbmFsIGludCBjb2x1bW5XaWR0aFNpbmNlTGFzdFJ1biA9IGNvbHVtbnMgLSBsYXN0UnVuU3RhcnRDb2x1bW47CiAgICAgICAgICAgIGZpbmFsIGludCBjaGFyc1NpbmNlTGFzdFJ1biA9IGN1cnJlbnRDaGFySW5kZXggLSBsYXN0UnVuU3RhcnRJbmRleDsKICAgICAgICAgICAgaW50IGN1cnNvckNvbG9yID0gbGFzdFJ1bkluc2lkZUN1cnNvciA/IHBhbGV0dGVbVGV4dFN0eWxlLkNPTE9SX0lOREVYX0NVUlNPUl0gOiAwOwogICAgICAgICAgICBib29sZWFuIGludmVydEN1cnNvclRleHRDb2xvciA9IGxhc3RSdW5JbnNpZGVDdXJzb3IgJiYgY3Vyc29yU2hhcGUgPT0gVGVybWluYWxFbXVsYXRvci5URVJNSU5BTF9DVVJTT1JfU1RZTEVfQkxPQ0s7CiAgICAgICAgICAgIGRyYXdUZXh0UnVuKGNhbnZhcywgbGluZSwgcGFsZXR0ZSwgaGVpZ2h0T2Zmc2V0LCBsYXN0UnVuU3RhcnRDb2x1bW4sIGNvbHVtbldpZHRoU2luY2VMYXN0UnVuLCBsYXN0UnVuU3RhcnRJbmRleCwgY2hhcnNTaW5jZUxhc3RSdW4sCiAgICAgICAgICAgICAgICBtZWFzdXJlZFdpZHRoRm9yUnVuLCBjdXJzb3JDb2xvciwgY3Vyc29yU2hhcGUsIGxhc3RSdW5TdHlsZSwgcmV2ZXJzZVZpZGVvIHx8IGludmVydEN1cnNvclRleHRDb2xvciB8fCBsYXN0UnVuSW5zaWRlU2VsZWN0aW9uKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGRyYXdUZXh0UnVuKENhbnZhcyBjYW52YXMsIGNoYXJbXSB0ZXh0LCBpbnRbXSBwYWxldHRlLCBmbG9hdCB5LCBpbnQgc3RhcnRDb2x1bW4sIGludCBydW5XaWR0aENvbHVtbnMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaW50IHN0YXJ0Q2hhckluZGV4LCBpbnQgcnVuV2lkdGhDaGFycywgZmxvYXQgbWVzLCBpbnQgY3Vyc29yLCBpbnQgY3Vyc29yU3R5bGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9uZyB0ZXh0U3R5bGUsIGJvb2xlYW4gcmV2ZXJzZVZpZGVvKSB7CiAgICAgICAgaW50IGZvcmVDb2xvciA9IFRleHRTdHlsZS5kZWNvZGVGb3JlQ29sb3IodGV4dFN0eWxlKTsKICAgICAgICBmaW5hbCBpbnQgZWZmZWN0ID0gVGV4dFN0eWxlLmRlY29kZUVmZmVjdCh0ZXh0U3R5bGUpOwogICAgICAgIGludCBiYWNrQ29sb3IgPSBUZXh0U3R5bGUuZGVjb2RlQmFja0NvbG9yKHRleHRTdHlsZSk7CiAgICAgICAgZmluYWwgYm9vbGVhbiBib2xkID0gKGVmZmVjdCAmIChUZXh0U3R5bGUuQ0hBUkFDVEVSX0FUVFJJQlVURV9CT0xEIHwgVGV4dFN0eWxlLkNIQVJBQ1RFUl9BVFRSSUJVVEVfQkxJTkspKSAhPSAwOwogICAgICAgIGZpbmFsIGJvb2xlYW4gdW5kZXJsaW5lID0gKGVmZmVjdCAmIFRleHRTdHlsZS5DSEFSQUNURVJfQVRUUklCVVRFX1VOREVSTElORSkgIT0gMDsKICAgICAgICBmaW5hbCBib29sZWFuIGl0YWxpYyA9IChlZmZlY3QgJiBUZXh0U3R5bGUuQ0hBUkFDVEVSX0FUVFJJQlVURV9JVEFMSUMpICE9IDA7CiAgICAgICAgZmluYWwgYm9vbGVhbiBzdHJpa2VUaHJvdWdoID0gKGVmZmVjdCAmIFRleHRTdHlsZS5DSEFSQUNURVJfQVRUUklCVVRFX1NUUklLRVRIUk9VR0gpICE9IDA7CiAgICAgICAgZmluYWwgYm9vbGVhbiBkaW0gPSAoZWZmZWN0ICYgVGV4dFN0eWxlLkNIQVJBQ1RFUl9BVFRSSUJVVEVfRElNKSAhPSAwOwoKICAgICAgICBpZiAoKGZvcmVDb2xvciAmIDB4ZmYwMDAwMDApICE9IDB4ZmYwMDAwMDApIHsKICAgICAgICAgICAgLy8gTGV0IGJvbGQgaGF2ZSBicmlnaHQgY29sb3JzIGlmIGFwcGxpY2FibGUgKG9uZSBvZiB0aGUgZmlyc3QgOCk6CiAgICAgICAgICAgIGlmIChib2xkICYmIGZvcmVDb2xvciA+PSAwICYmIGZvcmVDb2xvciA8IDgpIGZvcmVDb2xvciArPSA4OwogICAgICAgICAgICBmb3JlQ29sb3IgPSBwYWxldHRlW2ZvcmVDb2xvcl07CiAgICAgICAgfQoKICAgICAgICBpZiAoKGJhY2tDb2xvciAmIDB4ZmYwMDAwMDApICE9IDB4ZmYwMDAwMDApIHsKICAgICAgICAgICAgYmFja0NvbG9yID0gcGFsZXR0ZVtiYWNrQ29sb3JdOwogICAgICAgIH0KCiAgICAgICAgLy8gUmV2ZXJzZSB2aWRlbyBoZXJlIGlmIF9vbmUgYW5kIG9ubHkgb25lXyBvZiB0aGUgcmV2ZXJzZSBmbGFncyBhcmUgc2V0OgogICAgICAgIGZpbmFsIGJvb2xlYW4gcmV2ZXJzZVZpZGVvSGVyZSA9IHJldmVyc2VWaWRlbyBeIChlZmZlY3QgJiAoVGV4dFN0eWxlLkNIQVJBQ1RFUl9BVFRSSUJVVEVfSU5WRVJTRSkpICE9IDA7CiAgICAgICAgaWYgKHJldmVyc2VWaWRlb0hlcmUpIHsKICAgICAgICAgICAgaW50IHRtcCA9IGZvcmVDb2xvcjsKICAgICAgICAgICAgZm9yZUNvbG9yID0gYmFja0NvbG9yOwogICAgICAgICAgICBiYWNrQ29sb3IgPSB0bXA7CiAgICAgICAgfQoKICAgICAgICBmbG9hdCBsZWZ0ID0gc3RhcnRDb2x1bW4gKiBtRm9udFdpZHRoOwogICAgICAgIGZsb2F0IHJpZ2h0ID0gbGVmdCArIHJ1bldpZHRoQ29sdW1ucyAqIG1Gb250V2lkdGg7CgogICAgICAgIG1lcyA9IG1lcyAvIG1Gb250V2lkdGg7CiAgICAgICAgYm9vbGVhbiBzYXZlZE1hdHJpeCA9IGZhbHNlOwogICAgICAgIGlmIChNYXRoLmFicyhtZXMgLSBydW5XaWR0aENvbHVtbnMpID4gMC4wMSkgewogICAgICAgICAgICBjYW52YXMuc2F2ZSgpOwogICAgICAgICAgICBjYW52YXMuc2NhbGUocnVuV2lkdGhDb2x1bW5zIC8gbWVzLCAxLmYpOwogICAgICAgICAgICBsZWZ0ICo9IG1lcyAvIHJ1bldpZHRoQ29sdW1uczsKICAgICAgICAgICAgcmlnaHQgKj0gbWVzIC8gcnVuV2lkdGhDb2x1bW5zOwogICAgICAgICAgICBzYXZlZE1hdHJpeCA9IHRydWU7CiAgICAgICAgfQoKICAgICAgICBpZiAoYmFja0NvbG9yICE9IHBhbGV0dGVbVGV4dFN0eWxlLkNPTE9SX0lOREVYX0JBQ0tHUk9VTkRdKSB7CiAgICAgICAgICAgIC8vIE9ubHkgZHJhdyBub24tZGVmYXVsdCBiYWNrZ3JvdW5kLgogICAgICAgICAgICBtVGV4dFBhaW50LnNldENvbG9yKGJhY2tDb2xvcik7CiAgICAgICAgICAgIGNhbnZhcy5kcmF3UmVjdChsZWZ0LCB5IC0gbUZvbnRMaW5lU3BhY2luZ0FuZEFzY2VudCArIG1Gb250QXNjZW50LCByaWdodCwgeSwgbVRleHRQYWludCk7CiAgICAgICAgfQoKICAgICAgICBpZiAoY3Vyc29yICE9IDApIHsKICAgICAgICAgICAgbVRleHRQYWludC5zZXRDb2xvcihjdXJzb3IpOwogICAgICAgICAgICBmbG9hdCBjdXJzb3JIZWlnaHQgPSBtRm9udExpbmVTcGFjaW5nQW5kQXNjZW50IC0gbUZvbnRBc2NlbnQ7CiAgICAgICAgICAgIGlmIChjdXJzb3JTdHlsZSA9PSBUZXJtaW5hbEVtdWxhdG9yLlRFUk1JTkFMX0NVUlNPUl9TVFlMRV9VTkRFUkxJTkUpIGN1cnNvckhlaWdodCAvPSA0LmY7CiAgICAgICAgICAgIGVsc2UgaWYgKGN1cnNvclN0eWxlID09IFRlcm1pbmFsRW11bGF0b3IuVEVSTUlOQUxfQ1VSU09SX1NUWUxFX0JBUikgcmlnaHQgLT0gKCgocmlnaHQgLSBsZWZ0KSAqIDMpIC8gNC5mKTsKICAgICAgICAgICAgY2FudmFzLmRyYXdSZWN0KGxlZnQsIHkgLSBjdXJzb3JIZWlnaHQsIHJpZ2h0LCB5LCBtVGV4dFBhaW50KTsKICAgICAgICB9CgogICAgICAgIGlmICgoZWZmZWN0ICYgVGV4dFN0eWxlLkNIQVJBQ1RFUl9BVFRSSUJVVEVfSU5WSVNJQkxFKSA9PSAwKSB7CiAgICAgICAgICAgIGlmIChkaW0pIHsKICAgICAgICAgICAgICAgIGludCByZWQgPSAoMHhGRiAmIChmb3JlQ29sb3IgPj4gMTYpKTsKICAgICAgICAgICAgICAgIGludCBncmVlbiA9ICgweEZGICYgKGZvcmVDb2xvciA+PiA4KSk7CiAgICAgICAgICAgICAgICBpbnQgYmx1ZSA9ICgweEZGICYgZm9yZUNvbG9yKTsKICAgICAgICAgICAgICAgIC8vIERpbSBjb2xvciBoYW5kbGluZyB1c2VkIGJ5IGxpYnZ0ZSB3aGljaCBpbiB0dXJuIHRvb2sgaXQgZnJvbSB4dGVybQogICAgICAgICAgICAgICAgLy8gKGh0dHBzOi8vYnVnNzM1MjQ1LmJ1Z3ppbGxhLWF0dGFjaG1lbnRzLmdub21lLm9yZy9hdHRhY2htZW50LmNnaT9pZD0yODQyNjcpOgogICAgICAgICAgICAgICAgcmVkID0gcmVkICogMiAvIDM7CiAgICAgICAgICAgICAgICBncmVlbiA9IGdyZWVuICogMiAvIDM7CiAgICAgICAgICAgICAgICBibHVlID0gYmx1ZSAqIDIgLyAzOwogICAgICAgICAgICAgICAgZm9yZUNvbG9yID0gMHhGRjAwMDAwMCArIChyZWQgPDwgMTYpICsgKGdyZWVuIDw8IDgpICsgYmx1ZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgbVRleHRQYWludC5zZXRGYWtlQm9sZFRleHQoYm9sZCk7CiAgICAgICAgICAgIG1UZXh0UGFpbnQuc2V0VW5kZXJsaW5lVGV4dCh1bmRlcmxpbmUpOwogICAgICAgICAgICBtVGV4dFBhaW50LnNldFRleHRTa2V3WChpdGFsaWMgPyAtMC4zNWYgOiAwLmYpOwogICAgICAgICAgICBtVGV4dFBhaW50LnNldFN0cmlrZVRocnVUZXh0KHN0cmlrZVRocm91Z2gpOwogICAgICAgICAgICBtVGV4dFBhaW50LnNldENvbG9yKGZvcmVDb2xvcik7CgogICAgICAgICAgICAvLyBUaGUgdGV4dCBhbGlnbm1lbnQgaXMgdGhlIGRlZmF1bHQgUGFpbnQuQWxpZ24uTEVGVC4KICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk0pIHsKICAgICAgICAgICAgICAgIGNhbnZhcy5kcmF3VGV4dFJ1bih0ZXh0LCBzdGFydENoYXJJbmRleCwgcnVuV2lkdGhDaGFycywgc3RhcnRDaGFySW5kZXgsIHJ1bldpZHRoQ2hhcnMsIGxlZnQsIHkgLSBtRm9udExpbmVTcGFjaW5nQW5kQXNjZW50LCBmYWxzZSwgbVRleHRQYWludCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjYW52YXMuZHJhd1RleHQodGV4dCwgc3RhcnRDaGFySW5kZXgsIHJ1bldpZHRoQ2hhcnMsIGxlZnQsIHkgLSBtRm9udExpbmVTcGFjaW5nQW5kQXNjZW50LCBtVGV4dFBhaW50KTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgaWYgKHNhdmVkTWF0cml4KSBjYW52YXMucmVzdG9yZSgpOwogICAgfQoKCiAgICBwcml2YXRlIHN0YXRpYyBpbnQgYWR2YW5jZVRvTmV4dENvZGVQb2ludEluZGV4KGNoYXJbXSBsaW5lLCBpbnQgY2hhcnNVc2VkSW5MaW5lLCBpbnQgY3VycmVudENoYXJJbmRleCkgewogICAgICAgIGludCBjaGFyc0ZvckNvZGVQb2ludCA9IENoYXJhY3Rlci5pc0hpZ2hTdXJyb2dhdGUobGluZVtjdXJyZW50Q2hhckluZGV4XSkgPyAyIDogMTsKICAgICAgICByZXR1cm4gYWR2YW5jZVRvTmV4dENvZGVQb2ludEluZGV4KGxpbmUsIGNoYXJzVXNlZEluTGluZSwgY2hhcnNGb3JDb2RlUG9pbnQsIGN1cnJlbnRDaGFySW5kZXgpOwogICAgfQoKICAgIC8qKiBBZHZhbmNlIGNoYXIgaW5kZXggcGFzdCB0aGUgY3VycmVudCBjb2RlIHBvaW50IGFuZCBhbnkgdHJhaWxpbmcgemVyby13aWR0aCBjb21iaW5pbmcgY2hhcnMuICovCiAgICBwcml2YXRlIHN0YXRpYyBpbnQgYWR2YW5jZVRvTmV4dENvZGVQb2ludEluZGV4KGNoYXJbXSBsaW5lLCBpbnQgY2hhcnNVc2VkSW5MaW5lLCBpbnQgY2hhcnNGb3JDb2RlUG9pbnQsIGludCBjdXJyZW50Q2hhckluZGV4KSB7CiAgICAgICAgY3VycmVudENoYXJJbmRleCArPSBjaGFyc0ZvckNvZGVQb2ludDsKICAgICAgICB3aGlsZSAoY3VycmVudENoYXJJbmRleCA8IGNoYXJzVXNlZEluTGluZSAmJiBXY1dpZHRoLndpZHRoKGxpbmUsIGN1cnJlbnRDaGFySW5kZXgpIDw9IDApIHsKICAgICAgICAgICAgLy8vIEVhdCBjb21iaW5pbmcgY2hhcnMgc28gdGhhdCB0aGV5IGFyZSB0cmVhdGVkIGFzIHBhcnQgb2YgdGhlIGxhc3Qgbm9uLWNvbWJpbmluZyBjb2RlIHBvaW50LAogICAgICAgICAgICAvLy8gaW5zdGVhZCBvZiBlLmcuIGJlaW5nIGNvbnNpZGVyZWQgaW5zaWRlIHRoZSBjdXJzb3IgaW4gdGhlIG5leHQgcnVuLgogICAgICAgICAgICBjdXJyZW50Q2hhckluZGV4ICs9IENoYXJhY3Rlci5pc0hpZ2hTdXJyb2dhdGUobGluZVtjdXJyZW50Q2hhckluZGV4XSkgPyAyIDogMTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGN1cnJlbnRDaGFySW5kZXg7CiAgICB9CgoKICAgIC8qKiBEcmF3IHNlbWktdHJhbnNwYXJlbnQgc2VsZWN0aW9uIGFuZCBjdXJzb3Igb3ZlcmxheXMgb3ZlciBhIGNvbnRpZ3VvdXMgcmFuZ2Ugb2YgYml0bWFwIGNlbGxzLiAqLwogICAgcHJpdmF0ZSB2b2lkIGRyYXdCaXRtYXBPdmVybGF5UmFuZ2UoQ2FudmFzIGNhbnZhcywgaW50W10gcGFsZXR0ZSwgaW50IGN1cnNvclNoYXBlLCBpbnQgY3Vyc29yWCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGludCBzZWx4MSwgaW50IHNlbHgyLCBmbG9hdCB0b3AsIGludCBzdGFydENvbHVtbiwgaW50IGVuZENvbHVtbikgewogICAgICAgIGZpbmFsIGJvb2xlYW4gcnVuQ29udGFpbnNDdXJzb3IgPSBjdXJzb3JYID49IHN0YXJ0Q29sdW1uICYmIGN1cnNvclggPCBlbmRDb2x1bW47CiAgICAgICAgZmluYWwgYm9vbGVhbiBydW5Db250YWluc1NlbGVjdGlvbiA9IHNlbHgyID49IHN0YXJ0Q29sdW1uICYmIHNlbHgxIDwgZW5kQ29sdW1uOwogICAgICAgIGlmICghcnVuQ29udGFpbnNDdXJzb3IgJiYgIXJ1bkNvbnRhaW5zU2VsZWN0aW9uKSByZXR1cm47CgogICAgICAgIGZpbmFsIGZsb2F0IGJvdHRvbSA9IHRvcCArIG1Gb250TGluZVNwYWNpbmc7CgogICAgICAgIC8vIEJhdGNoIGNvbnRpZ3VvdXMgc2VsZWN0ZWQgYml0bWFwIGNvbHVtbnMgaW50byBhIHNpbmdsZSByZWN0YW5nbGUuCiAgICAgICAgaWYgKHJ1bkNvbnRhaW5zU2VsZWN0aW9uKSB7CiAgICAgICAgICAgIGZpbmFsIGludCBjbGFtcGVkU2VsU3RhcnQgPSBNYXRoLm1heChzdGFydENvbHVtbiwgc2VseDEpOwogICAgICAgICAgICBmaW5hbCBpbnQgY2xhbXBlZFNlbEVuZCA9IE1hdGgubWluKGVuZENvbHVtbiAtIDEsIHNlbHgyKTsKICAgICAgICAgICAgaWYgKGNsYW1wZWRTZWxTdGFydCA8PSBjbGFtcGVkU2VsRW5kKSB7CiAgICAgICAgICAgICAgICBtUmV1c2FibGVCaXRtYXBPdmVybGF5UGFpbnQuc2V0Q29sb3IoKHBhbGV0dGVbVGV4dFN0eWxlLkNPTE9SX0lOREVYX0ZPUkVHUk9VTkRdICYgMHgwMEZGRkZGRikgfCAweDYwMDAwMDAwKTsKICAgICAgICAgICAgICAgIGNhbnZhcy5kcmF3UmVjdCgKICAgICAgICAgICAgICAgICAgICBjbGFtcGVkU2VsU3RhcnQgKiBtRm9udFdpZHRoLAogICAgICAgICAgICAgICAgICAgIHRvcCwKICAgICAgICAgICAgICAgICAgICAoY2xhbXBlZFNlbEVuZCArIDEpICogbUZvbnRXaWR0aCwKICAgICAgICAgICAgICAgICAgICBib3R0b20sCiAgICAgICAgICAgICAgICAgICAgbVJldXNhYmxlQml0bWFwT3ZlcmxheVBhaW50CiAgICAgICAgICAgICAgICApOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLyBEcmF3IGN1cnNvciBvdmVybGF5LCB1c2UgZnVsbC1jZWxsIGJsb2NrIGlmIGN1cnNvciBvdmVybGFwcyBhbiBhY3RpdmUgc2VsZWN0aW9uLgogICAgICAgIGlmIChydW5Db250YWluc0N1cnNvcikgewogICAgICAgICAgICBmaW5hbCBib29sZWFuIGN1cnNvckluc2lkZVNlbGVjdGlvbiA9IGN1cnNvclggPj0gc2VseDEgJiYgY3Vyc29yWCA8PSBzZWx4MjsKICAgICAgICAgICAgbVJldXNhYmxlQml0bWFwT3ZlcmxheVBhaW50LnNldENvbG9yKChwYWxldHRlW1RleHRTdHlsZS5DT0xPUl9JTkRFWF9DVVJTT1JdICYgMHgwMEZGRkZGRikgfCAweDYwMDAwMDAwKTsKICAgICAgICAgICAgZmluYWwgZmxvYXQgbGVmdCA9IGN1cnNvclggKiBtRm9udFdpZHRoOwogICAgICAgICAgICBmaW5hbCBmbG9hdCByaWdodCA9IGxlZnQgKyBtRm9udFdpZHRoOwogICAgICAgICAgICBpZiAoIWN1cnNvckluc2lkZVNlbGVjdGlvbiAmJiBjdXJzb3JTaGFwZSA9PSBUZXJtaW5hbEVtdWxhdG9yLlRFUk1JTkFMX0NVUlNPUl9TVFlMRV9VTkRFUkxJTkUpIHsKICAgICAgICAgICAgICAgIGNhbnZhcy5kcmF3UmVjdChsZWZ0LCBib3R0b20gLSBtQml0bWFwQ3Vyc29yVW5kZXJsaW5lSGVpZ2h0LCByaWdodCwgYm90dG9tLCBtUmV1c2FibGVCaXRtYXBPdmVybGF5UGFpbnQpOwogICAgICAgICAgICB9IGVsc2UgaWYgKCFjdXJzb3JJbnNpZGVTZWxlY3Rpb24gJiYgY3Vyc29yU2hhcGUgPT0gVGVybWluYWxFbXVsYXRvci5URVJNSU5BTF9DVVJTT1JfU1RZTEVfQkFSKSB7CiAgICAgICAgICAgICAgICBjYW52YXMuZHJhd1JlY3QobGVmdCwgdG9wLCBsZWZ0ICsgbUJpdG1hcEN1cnNvckJhcldpZHRoLCBib3R0b20sIG1SZXVzYWJsZUJpdG1hcE92ZXJsYXlQYWludCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjYW52YXMuZHJhd1JlY3QobGVmdCwgdG9wLCByaWdodCwgYm90dG9tLCBtUmV1c2FibGVCaXRtYXBPdmVybGF5UGFpbnQpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBmbG9hdCBnZXRGb250V2lkdGgoKSB7CiAgICAgICAgcmV0dXJuIG1Gb250V2lkdGg7CiAgICB9CgogICAgcHVibGljIGludCBnZXRGb250TGluZVNwYWNpbmcoKSB7CiAgICAgICAgcmV0dXJuIG1Gb250TGluZVNwYWNpbmc7CiAgICB9Cn0K
+package com.termux.view;
+
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.Typeface;
+import android.os.Build;
+
+import com.termux.terminal.TerminalBitmap;
+import com.termux.terminal.TerminalBuffer;
+import com.termux.terminal.TerminalEmulator;
+import com.termux.terminal.TerminalRow;
+import com.termux.terminal.TextStyle;
+import com.termux.terminal.WcWidth;
+
+/**
+ * Renderer of a {@link TerminalEmulator} into a {@link Canvas}.
+ * <p/>
+ * Saves font metrics, so needs to be recreated each time the typeface or font size changes.
+ */
+public final class TerminalRenderer {
+
+    final int mTextSize;
+    final Typeface mTypeface;
+    private final Paint mTextPaint = new Paint();
+
+    /** The width of a single mono spaced character obtained by {@link Paint#measureText(String)} on a single 'X'. */
+    final float mFontWidth;
+    /** The {@link Paint#getFontSpacing()}. See http://www.fampennings.nl/maarten/android/08numgrid/font.png */
+    final int mFontLineSpacing;
+    /** The {@link Paint#ascent()}. See http://www.fampennings.nl/maarten/android/08numgrid/font.png */
+    private final int mFontAscent;
+    /** The {@link #mFontLineSpacing} + {@link #mFontAscent}. */
+    final int mFontLineSpacingAndAscent;
+
+
+    /*
+     * Reusable variables are defined so that new instances are not created/calculated for
+     * each cell/loop and instead setter methods can be called on a single instance before use to
+     * increase performance and reduce garbage collection.
+     */
+
+    /**
+     * Reusable bitmap {@link Rect} variables on which {@link Rect#set(int, int, int, int)} method
+     * can be called for reuse.
+     */
+    private final Rect mReusableBitmapSrcRect = new Rect();
+    private final RectF mReusableBitmapDestRect = new RectF();
+
+    /**
+     * Reusable bitmap {@link Paint} variable on which {@link Paint#setColor(int)} method
+     * can be called for reuse.
+     */
+    private final Paint mReusableBitmapOverlayPaint = new Paint();
+    private final float mBitmapCursorUnderlineHeight;
+    private final float mBitmapCursorBarWidth;
+
+    private final float[] asciiMeasures = new float[127];
+
+    public TerminalRenderer(int textSize, Typeface typeface) {
+        mTextSize = textSize;
+        mTypeface = typeface;
+
+        mTextPaint.setTypeface(typeface);
+        mTextPaint.setAntiAlias(true);
+        mTextPaint.setTextSize(textSize);
+
+        mFontLineSpacing = (int) Math.ceil(mTextPaint.getFontSpacing());
+        mFontAscent = (int) Math.ceil(mTextPaint.ascent());
+        mFontLineSpacingAndAscent = mFontLineSpacing + mFontAscent;
+        mFontWidth = mTextPaint.measureText("X");
+
+        mBitmapCursorUnderlineHeight = Math.max(2.f, mFontLineSpacing / 12.f);
+        mBitmapCursorBarWidth = Math.max(2.f, mFontWidth / 12.f);
+
+        StringBuilder sb = new StringBuilder(" ");
+        for (int i = 0; i < asciiMeasures.length; i++) {
+            sb.setCharAt(0, (char) i);
+            asciiMeasures[i] = mTextPaint.measureText(sb, 0, 1);
+        }
+    }
+
+    /** Render the terminal to a canvas with at a specified row scroll, and an optional rectangular selection. */
+    public final void render(TerminalEmulator mEmulator, Canvas canvas, int topRow,
+                             int selectionY1, int selectionY2, int selectionX1, int selectionX2) {
+        final boolean reverseVideo = mEmulator.isReverseVideo();
+        final int endRow = topRow + mEmulator.mRows;
+        final int columns = mEmulator.mColumns;
+        final int cursorCol = mEmulator.getCursorCol();
+        final int cursorRow = mEmulator.getCursorRow();
+        final boolean cursorVisible = mEmulator.shouldCursorBeVisible();
+        final TerminalBuffer screen = mEmulator.getScreen();
+        final int[] palette = mEmulator.mColors.mCurrentColors;
+        final int cursorShape = mEmulator.getCursorStyle();
+
+        if (reverseVideo)
+            canvas.drawColor(palette[TextStyle.COLOR_INDEX_FOREGROUND], PorterDuff.Mode.SRC);
+
+        float heightOffset = mFontLineSpacingAndAscent;
+        for (int row = topRow; row < endRow; row++) {
+            heightOffset += mFontLineSpacing;
+
+            final int cursorX = (row == cursorRow && cursorVisible) ? cursorCol : -1;
+            int selx1 = -1, selx2 = -1;
+            if (row >= selectionY1 && row <= selectionY2) {
+                if (row == selectionY1) selx1 = selectionX1;
+                selx2 = (row == selectionY2) ? selectionX2 : mEmulator.mColumns;
+            }
+
+            TerminalRow lineObject = screen.allocateFullLineIfNecessary(screen.externalToInternalRow(row));
+            final char[] line = lineObject.mText;
+            final int charsUsedInLine = lineObject.getSpaceUsed();
+
+            long lastRunStyle = 0;
+            boolean lastRunInsideCursor = false;
+            boolean lastRunInsideSelection = false;
+            int lastRunStartColumn = -1;
+            int lastRunStartIndex = 0;
+            boolean lastRunFontWidthMismatch = false;
+            int currentCharIndex = 0;
+            float measuredWidthForRun = 0.f;
+
+            for (int column = 0; column < columns; ) {
+                final char charAtIndex = line[currentCharIndex];
+                final boolean charIsHighsurrogate = Character.isHighSurrogate(charAtIndex);
+                final int charsForCodePoint = charIsHighsurrogate ? 2 : 1;
+                final int codePoint = charIsHighsurrogate ? Character.toCodePoint(charAtIndex, line[currentCharIndex + 1]) : charAtIndex;
+                final long style = lineObject.getStyle(column);
+                if (TextStyle.isTerminalBitmap(style)) {
+                    // If transitioning from text cells to bitmap, flush the pending text run
+                    // for text on the left of the bitmap.
+                    if (column > 0 && column != lastRunStartColumn) {
+                        final int columnWidthSinceLastRun = column - lastRunStartColumn;
+                        final int charsSinceLastRun = currentCharIndex - lastRunStartIndex;
+                        int cursorColor = lastRunInsideCursor ? palette[TextStyle.COLOR_INDEX_CURSOR] : 0;
+                        boolean invertCursorTextColor = lastRunInsideCursor && cursorShape == TerminalEmulator.TERMINAL_CURSOR_STYLE_BLOCK;
+                        drawTextRun(canvas, line, palette, heightOffset, lastRunStartColumn, columnWidthSinceLastRun,
+                            lastRunStartIndex, charsSinceLastRun, measuredWidthForRun,
+                            cursorColor, cursorShape, lastRunStyle, reverseVideo || invertCursorTextColor || lastRunInsideSelection);
+                    }
+
+                    // Batch draw contiguous cells belonging to the same terminal bitmap row
+                    // (same bitmap num and Y, and X incremented by 1) by drawing one wider src/dst
+                    // rect and making a single call to `drawBitmap()` instead of one draw call
+                    // per cell.
+                    final int bitmapNum = TextStyle.getTerminalBitmapNum(style);
+                    final int bitmapY = TextStyle.getTerminalBitmapY(style);
+                    int expectedBitmapX = TextStyle.getTerminalBitmapX(style);
+
+                    final int bitmapRunStartColumn = column;
+                    int bitmapRunEndColumn = column;
+                    int bitmapRunEndCharIndex = currentCharIndex;
+
+                    while (bitmapRunEndColumn < columns) {
+                        final long candidateStyle = lineObject.getStyle(bitmapRunEndColumn);
+                        if (!TextStyle.isTerminalBitmap(candidateStyle)) break;
+                        if (TextStyle.getTerminalBitmapNum(candidateStyle) != bitmapNum ||
+                            TextStyle.getTerminalBitmapY(candidateStyle) != bitmapY ||
+                            TextStyle.getTerminalBitmapX(candidateStyle) != expectedBitmapX) {
+                            break;
+                        }
+
+                        bitmapRunEndCharIndex = advanceToNextCodePointIndex(line, charsUsedInLine, bitmapRunEndCharIndex);
+                        bitmapRunEndColumn++;
+                        expectedBitmapX++;
+                    }
+
+                    // Draw the batched bitmap slice spanning (bitmapRunStartColumn, bitmapRunEndColumn).
+                    final float bitmapTop = heightOffset - mFontLineSpacing;
+                    final TerminalBitmap terminalBitmap = screen.getTerminalBitmap(style);
+                    final Bitmap bitmap = terminalBitmap != null ? terminalBitmap.getBitmap() : null;
+                    if (bitmap != null && !bitmap.isRecycled()) {
+                        screen.setSixelRect(style, terminalBitmap, mReusableBitmapSrcRect);
+
+                        final int runColumns = bitmapRunEndColumn - bitmapRunStartColumn;
+                        final int srcCellWidth = mReusableBitmapSrcRect.width();
+                        mReusableBitmapSrcRect.right += (runColumns - 1) * srcCellWidth;
+
+                        mReusableBitmapDestRect.set(
+                            bitmapRunStartColumn * mFontWidth,
+                            bitmapTop,
+                            bitmapRunEndColumn * mFontWidth,
+                            bitmapTop + mFontLineSpacing
+                        );
+                        canvas.drawBitmap(bitmap, mReusableBitmapSrcRect, mReusableBitmapDestRect, null);
+                    }
+
+                    // Draw selection and cursor overlays across the bitmap cells even if bitmap is unavailable.
+                    drawBitmapOverlayRange(
+                        canvas, palette, cursorShape, cursorX, selx1, selx2,
+                        bitmapTop, bitmapRunStartColumn, bitmapRunEndColumn
+                    );
+
+                    // Reset text run state to begin after the bitmap run.
+                    column = bitmapRunEndColumn;
+                    currentCharIndex = bitmapRunEndCharIndex;
+
+                    measuredWidthForRun = 0.f;
+                    lastRunStyle = 0;
+                    lastRunInsideCursor = false;
+                    lastRunInsideSelection = false;
+                    lastRunStartColumn = column;
+                    lastRunStartIndex = currentCharIndex;
+                    lastRunFontWidthMismatch = false;
+                    continue;
+                }
+
+                final int codePointWcWidth = WcWidth.width(codePoint);
+                final boolean insideCursor = (cursorX == column || (codePointWcWidth == 2 && cursorX == column + 1));
+                final boolean insideSelection = column >= selx1 && column <= selx2;
+
+                // Check if the measured text width for this code point is not the same as that expected by wcwidth().
+                // This could happen for some fonts which are not truly monospace, or for more exotic characters such as
+                // smileys which android font renders as wide.
+                // If this is detected, we draw this code point scaled to match what wcwidth() expects.
+                final float measuredCodePointWidth = (codePoint < asciiMeasures.length) ? asciiMeasures[codePoint] : mTextPaint.measureText(line,
+                    currentCharIndex, charsForCodePoint);
+                final boolean fontWidthMismatch = Math.abs(measuredCodePointWidth / mFontWidth - codePointWcWidth) > 0.01;
+
+                if (style != lastRunStyle || insideCursor != lastRunInsideCursor || insideSelection != lastRunInsideSelection || fontWidthMismatch || lastRunFontWidthMismatch) {
+                    if (column == 0 || column == lastRunStartColumn) {
+                        // Skip first column as there is nothing to draw, just record the current style.
+                    } else {
+                        final int columnWidthSinceLastRun = column - lastRunStartColumn;
+                        final int charsSinceLastRun = currentCharIndex - lastRunStartIndex;
+                        int cursorColor = lastRunInsideCursor ? palette[TextStyle.COLOR_INDEX_CURSOR] : 0;
+                        boolean invertCursorTextColor = lastRunInsideCursor && cursorShape == TerminalEmulator.TERMINAL_CURSOR_STYLE_BLOCK;
+                        drawTextRun(canvas, line, palette, heightOffset, lastRunStartColumn, columnWidthSinceLastRun,
+                            lastRunStartIndex, charsSinceLastRun, measuredWidthForRun,
+                            cursorColor, cursorShape, lastRunStyle, reverseVideo || invertCursorTextColor || lastRunInsideSelection);
+                    }
+                    measuredWidthForRun = 0.f;
+                    lastRunStyle = style;
+                    lastRunInsideCursor = insideCursor;
+                    lastRunInsideSelection = insideSelection;
+                    lastRunStartColumn = column;
+                    lastRunStartIndex = currentCharIndex;
+                    lastRunFontWidthMismatch = fontWidthMismatch;
+                }
+                measuredWidthForRun += measuredCodePointWidth;
+                column += codePointWcWidth;
+                currentCharIndex = advanceToNextCodePointIndex(line, charsUsedInLine, charsForCodePoint, currentCharIndex);
+            }
+
+            // Skip trailing text run flush if the row ended on a bitmap run.
+            if (lastRunStartColumn >= columns) continue;
+
+            final int columnWidthSinceLastRun = columns - lastRunStartColumn;
+            final int charsSinceLastRun = currentCharIndex - lastRunStartIndex;
+            int cursorColor = lastRunInsideCursor ? palette[TextStyle.COLOR_INDEX_CURSOR] : 0;
+            boolean invertCursorTextColor = lastRunInsideCursor && cursorShape == TerminalEmulator.TERMINAL_CURSOR_STYLE_BLOCK;
+            drawTextRun(canvas, line, palette, heightOffset, lastRunStartColumn, columnWidthSinceLastRun, lastRunStartIndex, charsSinceLastRun,
+                measuredWidthForRun, cursorColor, cursorShape, lastRunStyle, reverseVideo || invertCursorTextColor || lastRunInsideSelection);
+        }
+    }
+
+    private void drawTextRun(Canvas canvas, char[] text, int[] palette, float y, int startColumn, int runWidthColumns,
+                             int startCharIndex, int runWidthChars, float mes, int cursor, int cursorStyle,
+                             long textStyle, boolean reverseVideo) {
+        int foreColor = TextStyle.decodeForeColor(textStyle);
+        final int effect = TextStyle.decodeEffect(textStyle);
+        int backColor = TextStyle.decodeBackColor(textStyle);
+        final boolean bold = (effect & (TextStyle.CHARACTER_ATTRIBUTE_BOLD | TextStyle.CHARACTER_ATTRIBUTE_BLINK)) != 0;
+        final boolean underline = (effect & TextStyle.CHARACTER_ATTRIBUTE_UNDERLINE) != 0;
+        final boolean italic = (effect & TextStyle.CHARACTER_ATTRIBUTE_ITALIC) != 0;
+        final boolean strikeThrough = (effect & TextStyle.CHARACTER_ATTRIBUTE_STRIKETHROUGH) != 0;
+        final boolean dim = (effect & TextStyle.CHARACTER_ATTRIBUTE_DIM) != 0;
+
+        if ((foreColor & 0xff000000) != 0xff000000) {
+            // Let bold have bright colors if applicable (one of the first 8):
+            if (bold && foreColor >= 0 && foreColor < 8) foreColor += 8;
+            foreColor = palette[foreColor];
+        }
+
+        if ((backColor & 0xff000000) != 0xff000000) {
+            backColor = palette[backColor];
+        }
+
+        // Reverse video here if _one and only one_ of the reverse flags are set:
+        final boolean reverseVideoHere = reverseVideo ^ (effect & (TextStyle.CHARACTER_ATTRIBUTE_INVERSE)) != 0;
+        if (reverseVideoHere) {
+            int tmp = foreColor;
+            foreColor = backColor;
+            backColor = tmp;
+        }
+
+        float left = startColumn * mFontWidth;
+        float right = left + runWidthColumns * mFontWidth;
+
+        mes = mes / mFontWidth;
+        boolean savedMatrix = false;
+        if (Math.abs(mes - runWidthColumns) > 0.01) {
+            canvas.save();
+            canvas.scale(runWidthColumns / mes, 1.f);
+            left *= mes / runWidthColumns;
+            right *= mes / runWidthColumns;
+            savedMatrix = true;
+        }
+
+        if (backColor != palette[TextStyle.COLOR_INDEX_BACKGROUND]) {
+            // Only draw non-default background.
+            mTextPaint.setColor(backColor);
+            canvas.drawRect(left, y - mFontLineSpacingAndAscent + mFontAscent, right, y, mTextPaint);
+        }
+
+        if (cursor != 0) {
+            mTextPaint.setColor(cursor);
+            float cursorHeight = mFontLineSpacingAndAscent - mFontAscent;
+            if (cursorStyle == TerminalEmulator.TERMINAL_CURSOR_STYLE_UNDERLINE) cursorHeight /= 4.f;
+            else if (cursorStyle == TerminalEmulator.TERMINAL_CURSOR_STYLE_BAR) right -= (((right - left) * 3) / 4.f);
+            canvas.drawRect(left, y - cursorHeight, right, y, mTextPaint);
+        }
+
+        if ((effect & TextStyle.CHARACTER_ATTRIBUTE_INVISIBLE) == 0) {
+            if (dim) {
+                int red = (0xFF & (foreColor >> 16));
+                int green = (0xFF & (foreColor >> 8));
+                int blue = (0xFF & foreColor);
+                // Dim color handling used by libvte which in turn took it from xterm
+                // (https://bug735245.bugzilla-attachments.gnome.org/attachment.cgi?id=284267):
+                red = red * 2 / 3;
+                green = green * 2 / 3;
+                blue = blue * 2 / 3;
+                foreColor = 0xFF000000 + (red << 16) + (green << 8) + blue;
+            }
+
+            mTextPaint.setFakeBoldText(bold);
+            mTextPaint.setUnderlineText(underline);
+            mTextPaint.setTextSkewX(italic ? -0.35f : 0.f);
+            mTextPaint.setStrikeThruText(strikeThrough);
+            mTextPaint.setColor(foreColor);
+
+            // The text alignment is the default Paint.Align.LEFT.
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                canvas.drawTextRun(text, startCharIndex, runWidthChars, startCharIndex, runWidthChars, left, y - mFontLineSpacingAndAscent, false, mTextPaint);
+            } else {
+                canvas.drawText(text, startCharIndex, runWidthChars, left, y - mFontLineSpacingAndAscent, mTextPaint);
+            }
+        }
+
+        if (savedMatrix) canvas.restore();
+    }
+
+
+    private static int advanceToNextCodePointIndex(char[] line, int charsUsedInLine, int currentCharIndex) {
+        int charsForCodePoint = Character.isHighSurrogate(line[currentCharIndex]) ? 2 : 1;
+        return advanceToNextCodePointIndex(line, charsUsedInLine, charsForCodePoint, currentCharIndex);
+    }
+
+    /** Advance char index past the current code point and any trailing zero-width combining chars. */
+    private static int advanceToNextCodePointIndex(char[] line, int charsUsedInLine, int charsForCodePoint, int currentCharIndex) {
+        currentCharIndex += charsForCodePoint;
+        while (currentCharIndex < charsUsedInLine && WcWidth.width(line, currentCharIndex) <= 0) {
+            /// Eat combining chars so that they are treated as part of the last non-combining code point,
+            /// instead of e.g. being considered inside the cursor in the next run.
+            currentCharIndex += Character.isHighSurrogate(line[currentCharIndex]) ? 2 : 1;
+        }
+        return currentCharIndex;
+    }
+
+
+    /** Draw semi-transparent selection and cursor overlays over a contiguous range of bitmap cells. */
+    private void drawBitmapOverlayRange(Canvas canvas, int[] palette, int cursorShape, int cursorX,
+                                        int selx1, int selx2, float top, int startColumn, int endColumn) {
+        final boolean runContainsCursor = cursorX >= startColumn && cursorX < endColumn;
+        final boolean runContainsSelection = selx2 >= startColumn && selx1 < endColumn;
+        if (!runContainsCursor && !runContainsSelection) return;
+
+        final float bottom = top + mFontLineSpacing;
+
+        // Batch contiguous selected bitmap columns into a single rectangle.
+        if (runContainsSelection) {
+            final int clampedSelStart = Math.max(startColumn, selx1);
+            final int clampedSelEnd = Math.min(endColumn - 1, selx2);
+            if (clampedSelStart <= clampedSelEnd) {
+                mReusableBitmapOverlayPaint.setColor((palette[TextStyle.COLOR_INDEX_FOREGROUND] & 0x00FFFFFF) | 0x60000000);
+                canvas.drawRect(
+                    clampedSelStart * mFontWidth,
+                    top,
+                    (clampedSelEnd + 1) * mFontWidth,
+                    bottom,
+                    mReusableBitmapOverlayPaint
+                );
+            }
+        }
+
+        // Draw cursor overlay, use full-cell block if cursor overlaps an active selection.
+        if (runContainsCursor) {
+            final boolean cursorInsideSelection = cursorX >= selx1 && cursorX <= selx2;
+            mReusableBitmapOverlayPaint.setColor((palette[TextStyle.COLOR_INDEX_CURSOR] & 0x00FFFFFF) | 0x60000000);
+            final float left = cursorX * mFontWidth;
+            final float right = left + mFontWidth;
+            if (!cursorInsideSelection && cursorShape == TerminalEmulator.TERMINAL_CURSOR_STYLE_UNDERLINE) {
+                canvas.drawRect(left, bottom - mBitmapCursorUnderlineHeight, right, bottom, mReusableBitmapOverlayPaint);
+            } else if (!cursorInsideSelection && cursorShape == TerminalEmulator.TERMINAL_CURSOR_STYLE_BAR) {
+                canvas.drawRect(left, top, left + mBitmapCursorBarWidth, bottom, mReusableBitmapOverlayPaint);
+            } else {
+                canvas.drawRect(left, top, right, bottom, mReusableBitmapOverlayPaint);
+            }
+        }
+    }
+
+    public float getFontWidth() {
+        return mFontWidth;
+    }
+
+    public int getFontLineSpacing() {
+        return mFontLineSpacing;
+    }
+}

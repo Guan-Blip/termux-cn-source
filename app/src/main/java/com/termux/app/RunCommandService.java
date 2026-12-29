@@ -1,1 +1,300 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcDsKCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb247CmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25NYW5hZ2VyOwppbXBvcnQgYW5kcm9pZC5hcHAuU2VydmljZTsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQ7CmltcG9ydCBhbmRyb2lkLm5ldC5Vcmk7CmltcG9ydCBhbmRyb2lkLm9zLkJpbmRlcjsKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQ7CmltcG9ydCBhbmRyb2lkLm9zLklCaW5kZXI7CgppbXBvcnQgY29tLnRlcm11eC5SOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuZGF0YS5EYXRhVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5kYXRhLkludGVudFV0aWxzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnBsdWdpbnMuVGVybXV4UGx1Z2luVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguZmlsZS5UZXJtdXhGaWxlVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5maWxlLmZpbGVzeXN0ZW0uRmlsZVR5cGU7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5lcnJvcnMuRXJybm87CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5lcnJvcnMuRXJyb3I7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguVGVybXV4Q29uc3RhbnRzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LlRlcm11eENvbnN0YW50cy5URVJNVVhfQVBQLlJVTl9DT01NQU5EX1NFUlZJQ0U7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9BUFAuVEVSTVVYX1NFUlZJQ0U7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5maWxlLkZpbGVVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5ub3RpZmljYXRpb24uTm90aWZpY2F0aW9uVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kLkV4ZWN1dGlvbkNvbW1hbmQ7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kLkV4ZWN1dGlvbkNvbW1hbmQuUnVubmVyOwoKLyoqCiAqIEEgc2VydmljZSB0aGF0IHJlY2VpdmVzIHtAbGluayBSVU5fQ09NTUFORF9TRVJWSUNFI0FDVElPTl9SVU5fQ09NTUFORH0gaW50ZW50IGZyb20gdGhpcmQgcGFydHkgYXBwcyBhbmQKICogcGx1Z2lucyB0aGF0IGNvbnRhaW5zIGluZm8gb24gY29tbWFuZCBleGVjdXRpb24gYW5kIGZvcndhcmRzIHRoZSBleHRyYXMgdG8ge0BsaW5rIFRlcm11eFNlcnZpY2V9CiAqIGZvciB0aGUgYWN0dWFsIGV4ZWN1dGlvbi4KICoKICogQ2hlY2sgaHR0cHM6Ly9naXRodWIuY29tL3Rlcm11eC90ZXJtdXgtYXBwL3dpa2kvUlVOX0NPTU1BTkQtSW50ZW50IGZvciBtb3JlIGluZm8uCiAqLwpwdWJsaWMgY2xhc3MgUnVuQ29tbWFuZFNlcnZpY2UgZXh0ZW5kcyBTZXJ2aWNlIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgTE9HX1RBRyA9ICJSdW5Db21tYW5kU2VydmljZSI7CgogICAgY2xhc3MgTG9jYWxCaW5kZXIgZXh0ZW5kcyBCaW5kZXIgewogICAgICAgIHB1YmxpYyBmaW5hbCBSdW5Db21tYW5kU2VydmljZSBzZXJ2aWNlID0gUnVuQ29tbWFuZFNlcnZpY2UudGhpczsKICAgIH0KCiAgICBwcml2YXRlIGZpbmFsIElCaW5kZXIgbUJpbmRlciA9IG5ldyBSdW5Db21tYW5kU2VydmljZS5Mb2NhbEJpbmRlcigpOwoKICAgIEBPdmVycmlkZQogICAgcHVibGljIElCaW5kZXIgb25CaW5kKEludGVudCBpbnRlbnQpIHsKICAgICAgICByZXR1cm4gbUJpbmRlcjsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIG9uQ3JlYXRlKCkgewogICAgICAgIExvZ2dlci5sb2dWZXJib3NlKExPR19UQUcsICJvbkNyZWF0ZSIpOwogICAgICAgIHJ1blN0YXJ0Rm9yZWdyb3VuZCgpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIGludCBvblN0YXJ0Q29tbWFuZChJbnRlbnQgaW50ZW50LCBpbnQgZmxhZ3MsIGludCBzdGFydElkKSB7CiAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJvblN0YXJ0Q29tbWFuZCIpOwoKICAgICAgICBpZiAoaW50ZW50ID09IG51bGwpIHJldHVybiBTZXJ2aWNlLlNUQVJUX05PVF9TVElDS1k7CgogICAgICAgIC8vIFJ1biBhZ2FpbiBpbiBjYXNlIHNlcnZpY2UgaXMgYWxyZWFkeSBzdGFydGVkIGFuZCBvbkNyZWF0ZSgpIGlzIG5vdCBjYWxsZWQKICAgICAgICBydW5TdGFydEZvcmVncm91bmQoKTsKCiAgICAgICAgTG9nZ2VyLmxvZ1ZlcmJvc2VFeHRlbmRlZChMT0dfVEFHLCAiSW50ZW50IFJlY2VpdmVkOlxuIiArIEludGVudFV0aWxzLmdldEludGVudFN0cmluZyhpbnRlbnQpKTsKCiAgICAgICAgRXhlY3V0aW9uQ29tbWFuZCBleGVjdXRpb25Db21tYW5kID0gbmV3IEV4ZWN1dGlvbkNvbW1hbmQoKTsKICAgICAgICBleGVjdXRpb25Db21tYW5kLnBsdWdpbkFQSUhlbHAgPSB0aGlzLmdldFN0cmluZyhSLnN0cmluZy5lcnJvcl9ydW5fY29tbWFuZF9zZXJ2aWNlX2FwaV9oZWxwLCBSVU5fQ09NTUFORF9TRVJWSUNFLlJVTl9DT01NQU5EX0FQSV9IRUxQX1VSTCk7CgogICAgICAgIEVycm9yIGVycm9yOwogICAgICAgIFN0cmluZyBlcnJtc2c7CgogICAgICAgIC8vIElmIGludmFsaWQgYWN0aW9uIHBhc3NlZCwgdGhlbiBqdXN0IHJldHVybgogICAgICAgIGlmICghUlVOX0NPTU1BTkRfU0VSVklDRS5BQ1RJT05fUlVOX0NPTU1BTkQuZXF1YWxzKGludGVudC5nZXRBY3Rpb24oKSkpIHsKICAgICAgICAgICAgZXJybXNnID0gdGhpcy5nZXRTdHJpbmcoUi5zdHJpbmcuZXJyb3JfcnVuX2NvbW1hbmRfc2VydmljZV9pbnZhbGlkX2ludGVudF9hY3Rpb24sIGludGVudC5nZXRBY3Rpb24oKSk7CiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuc2V0U3RhdGVGYWlsZWQoRXJybm8uRVJSTk9fRkFJTEVELmdldENvZGUoKSwgZXJybXNnKTsKICAgICAgICAgICAgVGVybXV4UGx1Z2luVXRpbHMucHJvY2Vzc1BsdWdpbkV4ZWN1dGlvbkNvbW1hbmRFcnJvcih0aGlzLCBMT0dfVEFHLCBleGVjdXRpb25Db21tYW5kLCBmYWxzZSk7CiAgICAgICAgICAgIHJldHVybiBzdG9wU2VydmljZSgpOwogICAgICAgIH0KCiAgICAgICAgU3RyaW5nIGV4ZWN1dGFibGVFeHRyYSA9IGV4ZWN1dGlvbkNvbW1hbmQuZXhlY3V0YWJsZSA9IEludGVudFV0aWxzLmdldFN0cmluZ0V4dHJhSWZTZXQoaW50ZW50LCBSVU5fQ09NTUFORF9TRVJWSUNFLkVYVFJBX0NPTU1BTkRfUEFUSCwgbnVsbCk7CiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5hcmd1bWVudHMgPSBJbnRlbnRVdGlscy5nZXRTdHJpbmdBcnJheUV4dHJhSWZTZXQoaW50ZW50LCBSVU5fQ09NTUFORF9TRVJWSUNFLkVYVFJBX0FSR1VNRU5UUywgbnVsbCk7CgogICAgICAgIC8qCiAgICAgICAgKiBJZiBpbnRlbnQgd2FzIHNlbnQgd2l0aCBgYW1gIGNvbW1hbmQsIHRoZW4gbm9ybWFsIGNvbW1hIGNoYXJhY3RlcnMgbWF5IGhhdmUgYmVlbiByZXBsYWNlZAogICAgICAgICogd2l0aCBhbHRlcm5hdGUgY2hhcmFjdGVycyBpZiBhIG5vcm1hbCBjb21tYSBleGlzdGVkIGluIGFuIGFyZ3VtZW50IGl0c2VsZiB0byBwcmV2ZW50IGl0CiAgICAgICAgKiBzcGxpdHRpbmcgaW50byBtdWx0aXBsZSBhcmd1bWVudHMgYnkgYGFtYCBjb21tYW5kLgogICAgICAgICogSWYgYHR1ZG9gIG9yIGBzdWRvYCBhcmUgdXNlZCwgdGhlbiBzaW1wbHkgdXNpbmcgdGhlaXIgYC1yYCBhbmQgYC0tY29tbWEtYWx0ZXJuYXRpdmVgIGNvbW1hbmQKICAgICAgICAqIG9wdGlvbnMgY2FuIGJlIHVzZWQgd2l0aG91dCBwYXNzaW5nIHRoZSBiZWxvdyBleHRyYXMsIGJ1dCBuYXRpdmUgc3VwcG9ydHMgaXMgaGVscGZ1bCBpZgogICAgICAgICogdGhleSBhcmUgbm90IGJlaW5nIHVzZWQuCiAgICAgICAgKiBodHRwczovL2dpdGh1Yi5jb20vYWdub3N0aWMtYXBvbGxvL3R1ZG8jcGFzc2luZy1hcmd1bWVudHMtdXNpbmctcnVuX2NvbW1hbmQtaW50ZW50CiAgICAgICAgKiBodHRwczovL2FuZHJvaWQuZ29vZ2xlc291cmNlLmNvbS9wbGF0Zm9ybS9mcmFtZXdvcmtzL2Jhc2UvKy8yMWJkYWYxL2NtZHMvYW0vc3JjL2NvbS9hbmRyb2lkL2NvbW1hbmRzL2FtL0FtLmphdmEjNTcyCiAgICAgICAgKi8KICAgICAgICBib29sZWFuIHJlcGxhY2VDb21tYUFsdGVybmF0aXZlQ2hhcnNJbkFyZ3VtZW50cyA9IGludGVudC5nZXRCb29sZWFuRXh0cmEoUlVOX0NPTU1BTkRfU0VSVklDRS5FWFRSQV9SRVBMQUNFX0NPTU1BX0FMVEVSTkFUSVZFX0NIQVJTX0lOX0FSR1VNRU5UUywgZmFsc2UpOwogICAgICAgIGlmIChyZXBsYWNlQ29tbWFBbHRlcm5hdGl2ZUNoYXJzSW5Bcmd1bWVudHMpIHsKICAgICAgICAgICAgU3RyaW5nIGNvbW1hQWx0ZXJuYXRpdmVDaGFyc0luQXJndW1lbnRzID0gSW50ZW50VXRpbHMuZ2V0U3RyaW5nRXh0cmFJZlNldChpbnRlbnQsIFJVTl9DT01NQU5EX1NFUlZJQ0UuRVhUUkFfQ09NTUFfQUxURVJOQVRJVkVfQ0hBUlNfSU5fQVJHVU1FTlRTLCBudWxsKTsKICAgICAgICAgICAgaWYgKGNvbW1hQWx0ZXJuYXRpdmVDaGFyc0luQXJndW1lbnRzID09IG51bGwpCiAgICAgICAgICAgICAgICBjb21tYUFsdGVybmF0aXZlQ2hhcnNJbkFyZ3VtZW50cyA9IFRlcm11eENvbnN0YW50cy5DT01NQV9BTFRFUk5BVElWRTsKICAgICAgICAgICAgLy8gUmVwbGFjZSBhbnkgY29tbWFBbHRlcm5hdGl2ZUNoYXJzSW5Bcmd1bWVudHMgY2hhcmFjdGVycyB3aXRoIG5vcm1hbCBjb21tYXMKICAgICAgICAgICAgRGF0YVV0aWxzLnJlcGxhY2VTdWJTdHJpbmdzSW5TdHJpbmdBcnJheUl0ZW1zKGV4ZWN1dGlvbkNvbW1hbmQuYXJndW1lbnRzLCBjb21tYUFsdGVybmF0aXZlQ2hhcnNJbkFyZ3VtZW50cywgVGVybXV4Q29uc3RhbnRzLkNPTU1BX05PUk1BTCk7CiAgICAgICAgfQoKICAgICAgICBleGVjdXRpb25Db21tYW5kLnN0ZGluID0gSW50ZW50VXRpbHMuZ2V0U3RyaW5nRXh0cmFJZlNldChpbnRlbnQsIFJVTl9DT01NQU5EX1NFUlZJQ0UuRVhUUkFfU1RESU4sIG51bGwpOwogICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQud29ya2luZ0RpcmVjdG9yeSA9IEludGVudFV0aWxzLmdldFN0cmluZ0V4dHJhSWZTZXQoaW50ZW50LCBSVU5fQ09NTUFORF9TRVJWSUNFLkVYVFJBX1dPUktESVIsIG51bGwpOwoKICAgICAgICAvLyBJZiBFWFRSQV9SVU5ORVIgaXMgcGFzc2VkLCB1c2UgdGhhdCwgb3RoZXJ3aXNlIGNoZWNrIEVYVFJBX0JBQ0tHUk9VTkQgYW5kIGRlZmF1bHQgdG8gUnVubmVyLlRFUk1JTkFMX1NFU1NJT04KICAgICAgICBleGVjdXRpb25Db21tYW5kLnJ1bm5lciA9IEludGVudFV0aWxzLmdldFN0cmluZ0V4dHJhSWZTZXQoaW50ZW50LCBSVU5fQ09NTUFORF9TRVJWSUNFLkVYVFJBX1JVTk5FUiwKICAgICAgICAgICAgKGludGVudC5nZXRCb29sZWFuRXh0cmEoUlVOX0NPTU1BTkRfU0VSVklDRS5FWFRSQV9CQUNLR1JPVU5ELCBmYWxzZSkgPyBSdW5uZXIuQVBQX1NIRUxMLmdldE5hbWUoKSA6IFJ1bm5lci5URVJNSU5BTF9TRVNTSU9OLmdldE5hbWUoKSkpOwogICAgICAgIGlmIChSdW5uZXIucnVubmVyT2YoZXhlY3V0aW9uQ29tbWFuZC5ydW5uZXIpID09IG51bGwpIHsKICAgICAgICAgICAgZXJybXNnID0gdGhpcy5nZXRTdHJpbmcoUi5zdHJpbmcuZXJyb3JfcnVuX2NvbW1hbmRfc2VydmljZV9pbnZhbGlkX2V4ZWN1dGlvbl9jb21tYW5kX3J1bm5lciwgZXhlY3V0aW9uQ29tbWFuZC5ydW5uZXIpOwogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kLnNldFN0YXRlRmFpbGVkKEVycm5vLkVSUk5PX0ZBSUxFRC5nZXRDb2RlKCksIGVycm1zZyk7CiAgICAgICAgICAgIFRlcm11eFBsdWdpblV0aWxzLnByb2Nlc3NQbHVnaW5FeGVjdXRpb25Db21tYW5kRXJyb3IodGhpcywgTE9HX1RBRywgZXhlY3V0aW9uQ29tbWFuZCwgZmFsc2UpOwogICAgICAgICAgICByZXR1cm4gc3RvcFNlcnZpY2UoKTsKICAgICAgICB9CgogICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuYmFja2dyb3VuZEN1c3RvbUxvZ0xldmVsID0gSW50ZW50VXRpbHMuZ2V0SW50ZWdlckV4dHJhSWZTZXQoaW50ZW50LCBSVU5fQ09NTUFORF9TRVJWSUNFLkVYVFJBX0JBQ0tHUk9VTkRfQ1VTVE9NX0xPR19MRVZFTCwgbnVsbCk7CiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5zZXNzaW9uQWN0aW9uID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKFJVTl9DT01NQU5EX1NFUlZJQ0UuRVhUUkFfU0VTU0lPTl9BQ1RJT04pOwogICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuc2hlbGxOYW1lID0gSW50ZW50VXRpbHMuZ2V0U3RyaW5nRXh0cmFJZlNldChpbnRlbnQsIFJVTl9DT01NQU5EX1NFUlZJQ0UuRVhUUkFfU0hFTExfTkFNRSwgbnVsbCk7CiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5zaGVsbENyZWF0ZU1vZGUgPSBJbnRlbnRVdGlscy5nZXRTdHJpbmdFeHRyYUlmU2V0KGludGVudCwgUlVOX0NPTU1BTkRfU0VSVklDRS5FWFRSQV9TSEVMTF9DUkVBVEVfTU9ERSwgbnVsbCk7CiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5jb21tYW5kTGFiZWwgPSBJbnRlbnRVdGlscy5nZXRTdHJpbmdFeHRyYUlmU2V0KGludGVudCwgUlVOX0NPTU1BTkRfU0VSVklDRS5FWFRSQV9DT01NQU5EX0xBQkVMLCAiUlVOX0NPTU1BTkQgRXhlY3V0aW9uIEludGVudCBDb21tYW5kIik7CiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5jb21tYW5kRGVzY3JpcHRpb24gPSBJbnRlbnRVdGlscy5nZXRTdHJpbmdFeHRyYUlmU2V0KGludGVudCwgUlVOX0NPTU1BTkRfU0VSVklDRS5FWFRSQV9DT01NQU5EX0RFU0NSSVBUSU9OLCBudWxsKTsKICAgICAgICBleGVjdXRpb25Db21tYW5kLmNvbW1hbmRIZWxwID0gSW50ZW50VXRpbHMuZ2V0U3RyaW5nRXh0cmFJZlNldChpbnRlbnQsIFJVTl9DT01NQU5EX1NFUlZJQ0UuRVhUUkFfQ09NTUFORF9IRUxQLCBudWxsKTsKICAgICAgICBleGVjdXRpb25Db21tYW5kLmlzUGx1Z2luRXhlY3V0aW9uQ29tbWFuZCA9IHRydWU7CiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHRDb25maWcucmVzdWx0UGVuZGluZ0ludGVudCA9IGludGVudC5nZXRQYXJjZWxhYmxlRXh0cmEoUlVOX0NPTU1BTkRfU0VSVklDRS5FWFRSQV9QRU5ESU5HX0lOVEVOVCk7CgogICAgICAgIC8vIElmICJhbGxvdy1leHRlcm5hbC1hcHBzIiBwcm9wZXJ0eSB0byBub3Qgc2V0IHRvICJ0cnVlIiwgdGhlbiBqdXN0IHJldHVybgogICAgICAgIC8vIFdlIGVuYWJsZSBmb3JjZSBub3RpZmljYXRpb25zIGlmICJhbGxvdy1leHRlcm5hbC1hcHBzIiBwb2xpY3kgaXMgdmlvbGF0ZWQgc28gdGhhdCB0aGUKICAgICAgICAvLyB1c2VyIGtub3dzIHNvbWVvbmUgdHJpZWQgdG8gcnVuIGEgY29tbWFuZCBpbiB0ZXJtdXggY29udGV4dCwgc2luY2UgaXQgbWF5IGJlIG1hbGljaW91cwogICAgICAgIC8vIGFwcCBvciBpbXBvcnRlZCAodGFza2VyKSBwbHVnaW4gcHJvamVjdCBhbmQgbm90IHRoZSB1c2VyIGhpbXNlbGYuIElmIGEgcGVuZGluZyBpbnRlbnQgaXMKICAgICAgICAvLyBhbHNvIHNlbnQsIHRoZW4gaXRzIGNyZWF0b3IgaXMgYWxzbyBsb2dnZWQgYW5kIHNob3duLgogICAgICAgIGVycm1zZyA9IFRlcm11eFBsdWdpblV0aWxzLmNoZWNrSWZBbGxvd0V4dGVybmFsQXBwc1BvbGljeUlzVmlvbGF0ZWQodGhpcywgTE9HX1RBRyk7CiAgICAgICAgaWYgKGVycm1zZyAhPSBudWxsKSB7CiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuc2V0U3RhdGVGYWlsZWQoRXJybm8uRVJSTk9fRkFJTEVELmdldENvZGUoKSwgZXJybXNnKTsKICAgICAgICAgICAgVGVybXV4UGx1Z2luVXRpbHMucHJvY2Vzc1BsdWdpbkV4ZWN1dGlvbkNvbW1hbmRFcnJvcih0aGlzLCBMT0dfVEFHLCBleGVjdXRpb25Db21tYW5kLCB0cnVlKTsKICAgICAgICAgICAgcmV0dXJuIHN0b3BTZXJ2aWNlKCk7CiAgICAgICAgfQoKICAgICAgICAvLyBEbyBub3Qgc2VuZCByZXN1bHQgYmFjayB0byBhbnkgZmlsZSBiYXNlZCByZXN1bHQgY29uZmlnIGJlZm9yZSAiYWxsb3ctZXh0ZXJuYWwtYXBwIgogICAgICAgIC8vIHByb3BlcnR5IGhhcyBiZWVuIGVuc3VyZWQgdG8gYmUgInRydWUiLCBvdGhlcndpc2UgY2xpZW50cyBjYW4gb3ZlcndyaXRlIGZpbGVzIGluc2lkZQogICAgICAgIC8vIFRlcm11eCBob21lIG9yIHByZWZpeCwgb3IgZXh0ZXJuYWwgc3RvcmFnZSAoaWYgVGVybXV4IGhhcyBiZWVuIGdyYW50ZWQgcGVybWlzc2lvbikgdXNpbmcKICAgICAgICAvLyBgUmVzdWx0Q29uZmlnLnJlc3VsdEZpbGVFcnJvckZvcm1hdGAgYXMgYFJlc3VsdFNlbmRlci5zZW5kQ29tbWFuZFJlc3VsdERhdGFUb0RpcmVjdG9yeSgpYAogICAgICAgIC8vIHVzZXMgY2xpZW50IGNvbnRyb2xsZWQgZm9ybWF0IHBhc3NlZCB0byBgU3RyaW5nLmZvcm1hdCgpYCB0aGF0IGlzIHVzZWQgdG8gc2V0IHRoZSBlcnJvcgogICAgICAgIC8vIGZpbGUgY29udGVudCwgd2hpY2ggY2FuIGV2ZW4gYmUgdXNlZCB0byBvdmVyd3JpdGUgYHRlcm11eC5wcm9wZXJ0aWVzYCBmaWxlIHRvIHNldAogICAgICAgIC8vIGBhbGxvdy1leHRlcm5hbC1hcHA9dHJ1ZWAgaW4gaXQgb3IgYW55IG90aGVyIHNoZWxsIHJjIGZpbGUuIFRoZSBjbGllbnQgd291bGQgc3RpbGwgbmVlZAogICAgICAgIC8vIHRvIGhhdmUgdGhlIGBSVU5fQ09NTUFORGAgcGVybWlzc2lvbiBiZWZvcmUgaXQgY291bGQgZG8gdGhpcy4KICAgICAgICAvLyBOb3RlIHRoYXQgY2xpZW50cyB3YWl0aW5nIGZvciBmaWxlIGJhc2VkIHJlc3VsdCB3aWxsIGhhbmcgaWYgImFsbG93LWV4dGVybmFsLWFwcCIgcHJvcGVydHkKICAgICAgICAvLyBpcyBub3QgInRydWUiIGlmIHdlIGRvIG5vdCBzZW5kIHRoZSByZXN1bHQsIGJ1dCBhIG5vdGlmaWNhdGlvbiB3aWxsIHN0aWxsIGJlIHNob3duIGZvcgogICAgICAgIC8vIGNsaWVudHMgdG8ga25vdy4gQSByZXN1bHQgaXMgc3RpbGwgc2VudCBpZiBwZW5kaW5nIGludGVudCBpcyB1c2VkIGFzIHRoYXQgZG9lcyBub3QgaGF2ZQogICAgICAgIC8vIHRoaXMgc2VjdXJpdHkgaXNzdWUuCiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHRDb25maWcucmVzdWx0RGlyZWN0b3J5UGF0aCA9IEludGVudFV0aWxzLmdldFN0cmluZ0V4dHJhSWZTZXQoaW50ZW50LCBSVU5fQ09NTUFORF9TRVJWSUNFLkVYVFJBX1JFU1VMVF9ESVJFQ1RPUlksIG51bGwpOwogICAgICAgIGlmIChleGVjdXRpb25Db21tYW5kLnJlc3VsdENvbmZpZy5yZXN1bHREaXJlY3RvcnlQYXRoICE9IG51bGwpIHsKICAgICAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHRDb25maWcucmVzdWx0U2luZ2xlRmlsZSA9IGludGVudC5nZXRCb29sZWFuRXh0cmEoUlVOX0NPTU1BTkRfU0VSVklDRS5FWFRSQV9SRVNVTFRfU0lOR0xFX0ZJTEUsIGZhbHNlKTsKICAgICAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHRDb25maWcucmVzdWx0RmlsZUJhc2VuYW1lID0gSW50ZW50VXRpbHMuZ2V0U3RyaW5nRXh0cmFJZlNldChpbnRlbnQsIFJVTl9DT01NQU5EX1NFUlZJQ0UuRVhUUkFfUkVTVUxUX0ZJTEVfQkFTRU5BTUUsIG51bGwpOwogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kLnJlc3VsdENvbmZpZy5yZXN1bHRGaWxlT3V0cHV0Rm9ybWF0ID0gSW50ZW50VXRpbHMuZ2V0U3RyaW5nRXh0cmFJZlNldChpbnRlbnQsIFJVTl9DT01NQU5EX1NFUlZJQ0UuRVhUUkFfUkVTVUxUX0ZJTEVfT1VUUFVUX0ZPUk1BVCwgbnVsbCk7CiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQucmVzdWx0Q29uZmlnLnJlc3VsdEZpbGVFcnJvckZvcm1hdCA9IEludGVudFV0aWxzLmdldFN0cmluZ0V4dHJhSWZTZXQoaW50ZW50LCBSVU5fQ09NTUFORF9TRVJWSUNFLkVYVFJBX1JFU1VMVF9GSUxFX0VSUk9SX0ZPUk1BVCwgbnVsbCk7CiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQucmVzdWx0Q29uZmlnLnJlc3VsdEZpbGVzU3VmZml4ID0gSW50ZW50VXRpbHMuZ2V0U3RyaW5nRXh0cmFJZlNldChpbnRlbnQsIFJVTl9DT01NQU5EX1NFUlZJQ0UuRVhUUkFfUkVTVUxUX0ZJTEVTX1NVRkZJWCwgbnVsbCk7CiAgICAgICAgfQoKCgogICAgICAgIC8vIElmIGV4ZWN1dGFibGUgaXMgbnVsbCBvciBlbXB0eSwgdGhlbiBleGl0IGhlcmUgaW5zdGVhZCBvZiBnZXR0aW5nIGNhbm9uaWNhbCBwYXRoIHdoaWNoIHdvdWxkIGV4cGFuZCB0byAiLyIKICAgICAgICBpZiAoZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlID09IG51bGwgfHwgZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlLmlzRW1wdHkoKSkgewogICAgICAgICAgICBlcnJtc2cgID0gdGhpcy5nZXRTdHJpbmcoUi5zdHJpbmcuZXJyb3JfcnVuX2NvbW1hbmRfc2VydmljZV9tYW5kYXRvcnlfZXh0cmFfbWlzc2luZywgUlVOX0NPTU1BTkRfU0VSVklDRS5FWFRSQV9DT01NQU5EX1BBVEgpOwogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kLnNldFN0YXRlRmFpbGVkKEVycm5vLkVSUk5PX0ZBSUxFRC5nZXRDb2RlKCksIGVycm1zZyk7CiAgICAgICAgICAgIFRlcm11eFBsdWdpblV0aWxzLnByb2Nlc3NQbHVnaW5FeGVjdXRpb25Db21tYW5kRXJyb3IodGhpcywgTE9HX1RBRywgZXhlY3V0aW9uQ29tbWFuZCwgZmFsc2UpOwogICAgICAgICAgICByZXR1cm4gc3RvcFNlcnZpY2UoKTsKICAgICAgICB9CgogICAgICAgIC8vIEdldCBjYW5vbmljYWwgcGF0aCBvZiBleGVjdXRhYmxlCiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlID0gVGVybXV4RmlsZVV0aWxzLmdldENhbm9uaWNhbFBhdGgoZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlLCBudWxsLCB0cnVlKTsKCiAgICAgICAgLy8gSWYgZXhlY3V0YWJsZSBpcyBub3QgYSByZWd1bGFyIGZpbGUsIG9yIGlzIG5vdCByZWFkYWJsZSBvciBleGVjdXRhYmxlLCB0aGVuIGp1c3QgcmV0dXJuCiAgICAgICAgLy8gU2V0dGluZyBvZiBtaXNzaW5nIHJlYWQgYW5kIGV4ZWN1dGUgcGVybWlzc2lvbnMgaXMgbm90IGRvbmUKICAgICAgICBlcnJvciA9IEZpbGVVdGlscy52YWxpZGF0ZVJlZ3VsYXJGaWxlRXhpc3RlbmNlQW5kUGVybWlzc2lvbnMoImV4ZWN1dGFibGUiLCBleGVjdXRpb25Db21tYW5kLmV4ZWN1dGFibGUsIG51bGwsCiAgICAgICAgICAgIEZpbGVVdGlscy5BUFBfRVhFQ1VUQUJMRV9GSUxFX1BFUk1JU1NJT05TLCB0cnVlLCB0cnVlLAogICAgICAgICAgICBmYWxzZSk7CiAgICAgICAgaWYgKGVycm9yICE9IG51bGwpIHsKICAgICAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5zZXRTdGF0ZUZhaWxlZChlcnJvcik7CiAgICAgICAgICAgIFRlcm11eFBsdWdpblV0aWxzLnByb2Nlc3NQbHVnaW5FeGVjdXRpb25Db21tYW5kRXJyb3IodGhpcywgTE9HX1RBRywgZXhlY3V0aW9uQ29tbWFuZCwgZmFsc2UpOwogICAgICAgICAgICByZXR1cm4gc3RvcFNlcnZpY2UoKTsKICAgICAgICB9CgoKCiAgICAgICAgLy8gSWYgd29ya2luZ0RpcmVjdG9yeSBpcyBub3QgbnVsbCBvciBlbXB0eQogICAgICAgIGlmIChleGVjdXRpb25Db21tYW5kLndvcmtpbmdEaXJlY3RvcnkgIT0gbnVsbCAmJiAhZXhlY3V0aW9uQ29tbWFuZC53b3JraW5nRGlyZWN0b3J5LmlzRW1wdHkoKSkgewogICAgICAgICAgICAvLyBHZXQgY2Fub25pY2FsIHBhdGggb2Ygd29ya2luZ0RpcmVjdG9yeQogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kLndvcmtpbmdEaXJlY3RvcnkgPSBUZXJtdXhGaWxlVXRpbHMuZ2V0Q2Fub25pY2FsUGF0aChleGVjdXRpb25Db21tYW5kLndvcmtpbmdEaXJlY3RvcnksIG51bGwsIHRydWUpOwoKICAgICAgICAgICAgLy8gSWYgd29ya2luZ0RpcmVjdG9yeSBpcyBub3QgYSBkaXJlY3RvcnksIG9yIGlzIG5vdCByZWFkYWJsZSBvciB3cml0YWJsZSwgdGhlbiBqdXN0IHJldHVybgogICAgICAgICAgICAvLyBDcmVhdGlvbiBvZiBtaXNzaW5nIGRpcmVjdG9yeSBhbmQgc2V0dGluZyBvZiByZWFkLCB3cml0ZSBhbmQgZXhlY3V0ZSBwZXJtaXNzaW9ucyBhcmUgb25seSBkb25lIGlmIHdvcmtpbmdEaXJlY3RvcnkgaXMKICAgICAgICAgICAgLy8gdW5kZXIgYWxsb3dlZCB0ZXJtdXggd29ya2luZyBkaXJlY3RvcnkgcGF0aHMuCiAgICAgICAgICAgIC8vIFdlIHRyeSB0byBzZXQgZXhlY3V0ZSBwZXJtaXNzaW9ucywgYnV0IGlnbm9yZSBpZiB0aGV5IGFyZSBtaXNzaW5nLCBzaW5jZSBvbmx5IHJlYWQgYW5kIHdyaXRlIHBlcm1pc3Npb25zIGFyZSByZXF1aXJlZAogICAgICAgICAgICAvLyBmb3Igd29ya2luZyBkaXJlY3Rvcmllcy4KICAgICAgICAgICAgZXJyb3IgPSBUZXJtdXhGaWxlVXRpbHMudmFsaWRhdGVEaXJlY3RvcnlGaWxlRXhpc3RlbmNlQW5kUGVybWlzc2lvbnMoIndvcmtpbmciLCBleGVjdXRpb25Db21tYW5kLndvcmtpbmdEaXJlY3RvcnksCiAgICAgICAgICAgICAgICB0cnVlLCB0cnVlLCB0cnVlLAogICAgICAgICAgICAgICAgZmFsc2UsIHRydWUpOwogICAgICAgICAgICBpZiAoZXJyb3IgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5zZXRTdGF0ZUZhaWxlZChlcnJvcik7CiAgICAgICAgICAgICAgICBUZXJtdXhQbHVnaW5VdGlscy5wcm9jZXNzUGx1Z2luRXhlY3V0aW9uQ29tbWFuZEVycm9yKHRoaXMsIExPR19UQUcsIGV4ZWN1dGlvbkNvbW1hbmQsIGZhbHNlKTsKICAgICAgICAgICAgICAgIHJldHVybiBzdG9wU2VydmljZSgpOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLyBJZiB0aGUgZXhlY3V0YWJsZSBwYXNzZWQgYXMgdGhlIGV4dHJhIHdhcyBhbiBhcHBsZXQgZm9yIGNvcmV1dGlscy9idXN5Ym94LCB0aGVuIHdlIG11c3QKICAgICAgICAvLyB1c2UgaXQgaW5zdGVhZCBvZiB0aGUgY2Fub25pY2FsIHBhdGggYWJvdmUgc2luY2Ugb3RoZXJ3aXNlIGFyZ3VtZW50cyB3b3VsZCBiZSBwYXNzZWQgdG8KICAgICAgICAvLyBjb3JldXRpbHMvYnVzeWJveCBpbnN0ZWFkIGFuZCBjb21tYW5kIHdvdWxkIGZhaWwuIEJyb2tlbiBzeW1saW5rcyB3b3VsZCBhbHJlYWR5IGhhdmUgYmVlbgogICAgICAgIC8vIHZhbGlkYXRlZCBzbyBpdCBzaG91bGQgYmUgZmluZSB0byB1c2UgaXQuCiAgICAgICAgZXhlY3V0YWJsZUV4dHJhID0gVGVybXV4RmlsZVV0aWxzLmdldEV4cGFuZGVkVGVybXV4UGF0aChleGVjdXRhYmxlRXh0cmEpOwogICAgICAgIGlmIChGaWxlVXRpbHMuZ2V0RmlsZVR5cGUoZXhlY3V0YWJsZUV4dHJhLCBmYWxzZSkgPT0gRmlsZVR5cGUuU1lNTElOSykgewogICAgICAgICAgICBMb2dnZXIubG9nVmVyYm9zZShMT0dfVEFHLCAiVGhlIGV4ZWN1dGFibGVFeHRyYSBwYXRoIFwiIiArIGV4ZWN1dGFibGVFeHRyYSArICJcIiBpcyBhIHN5bWxpbmsgc28gdXNpbmcgaXQgaW5zdGVhZCBvZiB0aGUgY2Fub25pY2FsIHBhdGggXCIiICsgZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlICsgIlwiIik7CiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuZXhlY3V0YWJsZSA9IGV4ZWN1dGFibGVFeHRyYTsKICAgICAgICB9CgogICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuZXhlY3V0YWJsZVVyaSA9IG5ldyBVcmkuQnVpbGRlcigpLnNjaGVtZShURVJNVVhfU0VSVklDRS5VUklfU0NIRU1FX1NFUlZJQ0VfRVhFQ1VURSkucGF0aChleGVjdXRpb25Db21tYW5kLmV4ZWN1dGFibGUpLmJ1aWxkKCk7CgogICAgICAgIExvZ2dlci5sb2dWZXJib3NlRXh0ZW5kZWQoTE9HX1RBRywgZXhlY3V0aW9uQ29tbWFuZC50b1N0cmluZygpKTsKCiAgICAgICAgLy8gQ3JlYXRlIGV4ZWN1dGlvbiBpbnRlbnQgd2l0aCB0aGUgYWN0aW9uIFRFUk1VWF9TRVJWSUNFI0FDVElPTl9TRVJWSUNFX0VYRUNVVEUgdG8gYmUgc2VudCB0byB0aGUgVEVSTVVYX1NFUlZJQ0UKICAgICAgICBJbnRlbnQgZXhlY0ludGVudCA9IG5ldyBJbnRlbnQoVEVSTVVYX1NFUlZJQ0UuQUNUSU9OX1NFUlZJQ0VfRVhFQ1VURSwgZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlVXJpKTsKICAgICAgICBleGVjSW50ZW50LnNldENsYXNzKHRoaXMsIFRlcm11eFNlcnZpY2UuY2xhc3MpOwogICAgICAgIGV4ZWNJbnRlbnQucHV0RXh0cmEoVEVSTVVYX1NFUlZJQ0UuRVhUUkFfQVJHVU1FTlRTLCBleGVjdXRpb25Db21tYW5kLmFyZ3VtZW50cyk7CiAgICAgICAgZXhlY0ludGVudC5wdXRFeHRyYShURVJNVVhfU0VSVklDRS5FWFRSQV9TVERJTiwgZXhlY3V0aW9uQ29tbWFuZC5zdGRpbik7CiAgICAgICAgaWYgKGV4ZWN1dGlvbkNvbW1hbmQud29ya2luZ0RpcmVjdG9yeSAhPSBudWxsICYmICFleGVjdXRpb25Db21tYW5kLndvcmtpbmdEaXJlY3RvcnkuaXNFbXB0eSgpKSBleGVjSW50ZW50LnB1dEV4dHJhKFRFUk1VWF9TRVJWSUNFLkVYVFJBX1dPUktESVIsIGV4ZWN1dGlvbkNvbW1hbmQud29ya2luZ0RpcmVjdG9yeSk7CiAgICAgICAgZXhlY0ludGVudC5wdXRFeHRyYShURVJNVVhfU0VSVklDRS5FWFRSQV9SVU5ORVIsIGV4ZWN1dGlvbkNvbW1hbmQucnVubmVyKTsKICAgICAgICBleGVjSW50ZW50LnB1dEV4dHJhKFRFUk1VWF9TRVJWSUNFLkVYVFJBX0JBQ0tHUk9VTkRfQ1VTVE9NX0xPR19MRVZFTCwgRGF0YVV0aWxzLmdldFN0cmluZ0Zyb21JbnRlZ2VyKGV4ZWN1dGlvbkNvbW1hbmQuYmFja2dyb3VuZEN1c3RvbUxvZ0xldmVsLCBudWxsKSk7CiAgICAgICAgZXhlY0ludGVudC5wdXRFeHRyYShURVJNVVhfU0VSVklDRS5FWFRSQV9TRVNTSU9OX0FDVElPTiwgZXhlY3V0aW9uQ29tbWFuZC5zZXNzaW9uQWN0aW9uKTsKICAgICAgICBleGVjSW50ZW50LnB1dEV4dHJhKFRFUk1VWF9TRVJWSUNFLkVYVFJBX1NIRUxMX05BTUUsIGV4ZWN1dGlvbkNvbW1hbmQuc2hlbGxOYW1lKTsKICAgICAgICBleGVjSW50ZW50LnB1dEV4dHJhKFRFUk1VWF9TRVJWSUNFLkVYVFJBX1NIRUxMX0NSRUFURV9NT0RFLCBleGVjdXRpb25Db21tYW5kLnNoZWxsQ3JlYXRlTW9kZSk7CiAgICAgICAgZXhlY0ludGVudC5wdXRFeHRyYShURVJNVVhfU0VSVklDRS5FWFRSQV9DT01NQU5EX0xBQkVMLCBleGVjdXRpb25Db21tYW5kLmNvbW1hbmRMYWJlbCk7CiAgICAgICAgZXhlY0ludGVudC5wdXRFeHRyYShURVJNVVhfU0VSVklDRS5FWFRSQV9DT01NQU5EX0RFU0NSSVBUSU9OLCBleGVjdXRpb25Db21tYW5kLmNvbW1hbmREZXNjcmlwdGlvbik7CiAgICAgICAgZXhlY0ludGVudC5wdXRFeHRyYShURVJNVVhfU0VSVklDRS5FWFRSQV9DT01NQU5EX0hFTFAsIGV4ZWN1dGlvbkNvbW1hbmQuY29tbWFuZEhlbHApOwogICAgICAgIGV4ZWNJbnRlbnQucHV0RXh0cmEoVEVSTVVYX1NFUlZJQ0UuRVhUUkFfUExVR0lOX0FQSV9IRUxQLCBleGVjdXRpb25Db21tYW5kLnBsdWdpbkFQSUhlbHApOwogICAgICAgIGV4ZWNJbnRlbnQucHV0RXh0cmEoVEVSTVVYX1NFUlZJQ0UuRVhUUkFfUEVORElOR19JTlRFTlQsIGV4ZWN1dGlvbkNvbW1hbmQucmVzdWx0Q29uZmlnLnJlc3VsdFBlbmRpbmdJbnRlbnQpOwogICAgICAgIGV4ZWNJbnRlbnQucHV0RXh0cmEoVEVSTVVYX1NFUlZJQ0UuRVhUUkFfUkVTVUxUX0RJUkVDVE9SWSwgZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHRDb25maWcucmVzdWx0RGlyZWN0b3J5UGF0aCk7CiAgICAgICAgaWYgKGV4ZWN1dGlvbkNvbW1hbmQucmVzdWx0Q29uZmlnLnJlc3VsdERpcmVjdG9yeVBhdGggIT0gbnVsbCkgewogICAgICAgICAgICBleGVjSW50ZW50LnB1dEV4dHJhKFRFUk1VWF9TRVJWSUNFLkVYVFJBX1JFU1VMVF9TSU5HTEVfRklMRSwgZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHRDb25maWcucmVzdWx0U2luZ2xlRmlsZSk7CiAgICAgICAgICAgIGV4ZWNJbnRlbnQucHV0RXh0cmEoVEVSTVVYX1NFUlZJQ0UuRVhUUkFfUkVTVUxUX0ZJTEVfQkFTRU5BTUUsIGV4ZWN1dGlvbkNvbW1hbmQucmVzdWx0Q29uZmlnLnJlc3VsdEZpbGVCYXNlbmFtZSk7CiAgICAgICAgICAgIGV4ZWNJbnRlbnQucHV0RXh0cmEoVEVSTVVYX1NFUlZJQ0UuRVhUUkFfUkVTVUxUX0ZJTEVfT1VUUFVUX0ZPUk1BVCwgZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHRDb25maWcucmVzdWx0RmlsZU91dHB1dEZvcm1hdCk7CiAgICAgICAgICAgIGV4ZWNJbnRlbnQucHV0RXh0cmEoVEVSTVVYX1NFUlZJQ0UuRVhUUkFfUkVTVUxUX0ZJTEVfRVJST1JfRk9STUFULCBleGVjdXRpb25Db21tYW5kLnJlc3VsdENvbmZpZy5yZXN1bHRGaWxlRXJyb3JGb3JtYXQpOwogICAgICAgICAgICBleGVjSW50ZW50LnB1dEV4dHJhKFRFUk1VWF9TRVJWSUNFLkVYVFJBX1JFU1VMVF9GSUxFU19TVUZGSVgsIGV4ZWN1dGlvbkNvbW1hbmQucmVzdWx0Q29uZmlnLnJlc3VsdEZpbGVzU3VmZml4KTsKICAgICAgICB9CgogICAgICAgIC8vIFN0YXJ0IFRFUk1VWF9TRVJWSUNFIGFuZCBwYXNzIGl0IGV4ZWN1dGlvbiBpbnRlbnQKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTykgewogICAgICAgICAgICB0aGlzLnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2UoZXhlY0ludGVudCk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdGhpcy5zdGFydFNlcnZpY2UoZXhlY0ludGVudCk7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gc3RvcFNlcnZpY2UoKTsKICAgIH0KCiAgICBwcml2YXRlIGludCBzdG9wU2VydmljZSgpIHsKICAgICAgICBydW5TdG9wRm9yZWdyb3VuZCgpOwogICAgICAgIHJldHVybiBTZXJ2aWNlLlNUQVJUX05PVF9TVElDS1k7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHJ1blN0YXJ0Rm9yZWdyb3VuZCgpIHsKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTykgewogICAgICAgICAgICBzZXR1cE5vdGlmaWNhdGlvbkNoYW5uZWwoKTsKICAgICAgICAgICAgc3RhcnRGb3JlZ3JvdW5kKFRlcm11eENvbnN0YW50cy5URVJNVVhfUlVOX0NPTU1BTkRfTk9USUZJQ0FUSU9OX0lELCBidWlsZE5vdGlmaWNhdGlvbigpKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHJ1blN0b3BGb3JlZ3JvdW5kKCkgewogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKSB7CiAgICAgICAgICAgIHN0b3BGb3JlZ3JvdW5kKHRydWUpOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIE5vdGlmaWNhdGlvbiBidWlsZE5vdGlmaWNhdGlvbigpIHsKICAgICAgICAvLyBCdWlsZCB0aGUgbm90aWZpY2F0aW9uCiAgICAgICAgTm90aWZpY2F0aW9uLkJ1aWxkZXIgYnVpbGRlciA9ICBOb3RpZmljYXRpb25VdGlscy5nZU5vdGlmaWNhdGlvbkJ1aWxkZXIodGhpcywKICAgICAgICAgICAgVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9SVU5fQ09NTUFORF9OT1RJRklDQVRJT05fQ0hBTk5FTF9JRCwgTm90aWZpY2F0aW9uLlBSSU9SSVRZX0xPVywKICAgICAgICAgICAgVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9SVU5fQ09NTUFORF9OT1RJRklDQVRJT05fQ0hBTk5FTF9OQU1FLCBudWxsLCBudWxsLAogICAgICAgICAgICBudWxsLCBudWxsLCBOb3RpZmljYXRpb25VdGlscy5OT1RJRklDQVRJT05fTU9ERV9TSUxFTlQpOwogICAgICAgIGlmIChidWlsZGVyID09IG51bGwpICByZXR1cm4gbnVsbDsKCiAgICAgICAgLy8gTm8gbmVlZCB0byBzaG93IGEgdGltZXN0YW1wOgogICAgICAgIGJ1aWxkZXIuc2V0U2hvd1doZW4oZmFsc2UpOwoKICAgICAgICAvLyBTZXQgbm90aWZpY2F0aW9uIGljb24KICAgICAgICBidWlsZGVyLnNldFNtYWxsSWNvbihSLmRyYXdhYmxlLmljX3NlcnZpY2Vfbm90aWZpY2F0aW9uKTsKCiAgICAgICAgLy8gU2V0IGJhY2tncm91bmQgY29sb3IgZm9yIHNtYWxsIG5vdGlmaWNhdGlvbiBpY29uCiAgICAgICAgYnVpbGRlci5zZXRDb2xvcigweEZGNjA3RDhCKTsKCiAgICAgICAgcmV0dXJuIGJ1aWxkZXIuYnVpbGQoKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgc2V0dXBOb3RpZmljYXRpb25DaGFubmVsKCkgewogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPCBCdWlsZC5WRVJTSU9OX0NPREVTLk8pIHJldHVybjsKCiAgICAgICAgTm90aWZpY2F0aW9uVXRpbHMuc2V0dXBOb3RpZmljYXRpb25DaGFubmVsKHRoaXMsIFRlcm11eENvbnN0YW50cy5URVJNVVhfUlVOX0NPTU1BTkRfTk9USUZJQ0FUSU9OX0NIQU5ORUxfSUQsCiAgICAgICAgICAgIFRlcm11eENvbnN0YW50cy5URVJNVVhfUlVOX0NPTU1BTkRfTk9USUZJQ0FUSU9OX0NIQU5ORUxfTkFNRSwgTm90aWZpY2F0aW9uTWFuYWdlci5JTVBPUlRBTkNFX0xPVyk7CiAgICB9Cgp9Cg==
+package com.termux.app;
+
+import android.app.Notification;
+import android.app.NotificationManager;
+import android.app.Service;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Binder;
+import android.os.Build;
+import android.os.IBinder;
+
+import com.termux.R;
+import com.termux.shared.data.DataUtils;
+import com.termux.shared.data.IntentUtils;
+import com.termux.shared.termux.plugins.TermuxPluginUtils;
+import com.termux.shared.termux.file.TermuxFileUtils;
+import com.termux.shared.file.filesystem.FileType;
+import com.termux.shared.errors.Errno;
+import com.termux.shared.errors.Error;
+import com.termux.shared.termux.TermuxConstants;
+import com.termux.shared.termux.TermuxConstants.TERMUX_APP.RUN_COMMAND_SERVICE;
+import com.termux.shared.termux.TermuxConstants.TERMUX_APP.TERMUX_SERVICE;
+import com.termux.shared.file.FileUtils;
+import com.termux.shared.logger.Logger;
+import com.termux.shared.notification.NotificationUtils;
+import com.termux.shared.shell.command.ExecutionCommand;
+import com.termux.shared.shell.command.ExecutionCommand.Runner;
+
+/**
+ * A service that receives {@link RUN_COMMAND_SERVICE#ACTION_RUN_COMMAND} intent from third party apps and
+ * plugins that contains info on command execution and forwards the extras to {@link TermuxService}
+ * for the actual execution.
+ *
+ * Check https://github.com/termux/termux-app/wiki/RUN_COMMAND-Intent for more info.
+ */
+public class RunCommandService extends Service {
+
+    private static final String LOG_TAG = "RunCommandService";
+
+    class LocalBinder extends Binder {
+        public final RunCommandService service = RunCommandService.this;
+    }
+
+    private final IBinder mBinder = new RunCommandService.LocalBinder();
+
+    @Override
+    public IBinder onBind(Intent intent) {
+        return mBinder;
+    }
+
+    @Override
+    public void onCreate() {
+        Logger.logVerbose(LOG_TAG, "onCreate");
+        runStartForeground();
+    }
+
+    @Override
+    public int onStartCommand(Intent intent, int flags, int startId) {
+        Logger.logDebug(LOG_TAG, "onStartCommand");
+
+        if (intent == null) return Service.START_NOT_STICKY;
+
+        // Run again in case service is already started and onCreate() is not called
+        runStartForeground();
+
+        Logger.logVerboseExtended(LOG_TAG, "Intent Received:\n" + IntentUtils.getIntentString(intent));
+
+        ExecutionCommand executionCommand = new ExecutionCommand();
+        executionCommand.pluginAPIHelp = this.getString(R.string.error_run_command_service_api_help, RUN_COMMAND_SERVICE.RUN_COMMAND_API_HELP_URL);
+
+        Error error;
+        String errmsg;
+
+        // If invalid action passed, then just return
+        if (!RUN_COMMAND_SERVICE.ACTION_RUN_COMMAND.equals(intent.getAction())) {
+            errmsg = this.getString(R.string.error_run_command_service_invalid_intent_action, intent.getAction());
+            executionCommand.setStateFailed(Errno.ERRNO_FAILED.getCode(), errmsg);
+            TermuxPluginUtils.processPluginExecutionCommandError(this, LOG_TAG, executionCommand, false);
+            return stopService();
+        }
+
+        String executableExtra = executionCommand.executable = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_COMMAND_PATH, null);
+        executionCommand.arguments = IntentUtils.getStringArrayExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_ARGUMENTS, null);
+
+        /*
+        * If intent was sent with `am` command, then normal comma characters may have been replaced
+        * with alternate characters if a normal comma existed in an argument itself to prevent it
+        * splitting into multiple arguments by `am` command.
+        * If `tudo` or `sudo` are used, then simply using their `-r` and `--comma-alternative` command
+        * options can be used without passing the below extras, but native supports is helpful if
+        * they are not being used.
+        * https://github.com/agnostic-apollo/tudo#passing-arguments-using-run_command-intent
+        * https://android.googlesource.com/platform/frameworks/base/+/21bdaf1/cmds/am/src/com/android/commands/am/Am.java#572
+        */
+        boolean replaceCommaAlternativeCharsInArguments = intent.getBooleanExtra(RUN_COMMAND_SERVICE.EXTRA_REPLACE_COMMA_ALTERNATIVE_CHARS_IN_ARGUMENTS, false);
+        if (replaceCommaAlternativeCharsInArguments) {
+            String commaAlternativeCharsInArguments = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_COMMA_ALTERNATIVE_CHARS_IN_ARGUMENTS, null);
+            if (commaAlternativeCharsInArguments == null)
+                commaAlternativeCharsInArguments = TermuxConstants.COMMA_ALTERNATIVE;
+            // Replace any commaAlternativeCharsInArguments characters with normal commas
+            DataUtils.replaceSubStringsInStringArrayItems(executionCommand.arguments, commaAlternativeCharsInArguments, TermuxConstants.COMMA_NORMAL);
+        }
+
+        executionCommand.stdin = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_STDIN, null);
+        executionCommand.workingDirectory = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_WORKDIR, null);
+
+        // If EXTRA_RUNNER is passed, use that, otherwise check EXTRA_BACKGROUND and default to Runner.TERMINAL_SESSION
+        executionCommand.runner = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_RUNNER,
+            (intent.getBooleanExtra(RUN_COMMAND_SERVICE.EXTRA_BACKGROUND, false) ? Runner.APP_SHELL.getName() : Runner.TERMINAL_SESSION.getName()));
+        if (Runner.runnerOf(executionCommand.runner) == null) {
+            errmsg = this.getString(R.string.error_run_command_service_invalid_execution_command_runner, executionCommand.runner);
+            executionCommand.setStateFailed(Errno.ERRNO_FAILED.getCode(), errmsg);
+            TermuxPluginUtils.processPluginExecutionCommandError(this, LOG_TAG, executionCommand, false);
+            return stopService();
+        }
+
+        executionCommand.backgroundCustomLogLevel = IntentUtils.getIntegerExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_BACKGROUND_CUSTOM_LOG_LEVEL, null);
+        executionCommand.sessionAction = intent.getStringExtra(RUN_COMMAND_SERVICE.EXTRA_SESSION_ACTION);
+        executionCommand.shellName = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_SHELL_NAME, null);
+        executionCommand.shellCreateMode = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_SHELL_CREATE_MODE, null);
+        executionCommand.commandLabel = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_COMMAND_LABEL, "RUN_COMMAND Execution Intent Command");
+        executionCommand.commandDescription = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_COMMAND_DESCRIPTION, null);
+        executionCommand.commandHelp = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_COMMAND_HELP, null);
+        executionCommand.isPluginExecutionCommand = true;
+        executionCommand.resultConfig.resultPendingIntent = intent.getParcelableExtra(RUN_COMMAND_SERVICE.EXTRA_PENDING_INTENT);
+
+        // If "allow-external-apps" property to not set to "true", then just return
+        // We enable force notifications if "allow-external-apps" policy is violated so that the
+        // user knows someone tried to run a command in termux context, since it may be malicious
+        // app or imported (tasker) plugin project and not the user himself. If a pending intent is
+        // also sent, then its creator is also logged and shown.
+        errmsg = TermuxPluginUtils.checkIfAllowExternalAppsPolicyIsViolated(this, LOG_TAG);
+        if (errmsg != null) {
+            executionCommand.setStateFailed(Errno.ERRNO_FAILED.getCode(), errmsg);
+            TermuxPluginUtils.processPluginExecutionCommandError(this, LOG_TAG, executionCommand, true);
+            return stopService();
+        }
+
+        // Do not send result back to any file based result config before "allow-external-app"
+        // property has been ensured to be "true", otherwise clients can overwrite files inside
+        // Termux home or prefix, or external storage (if Termux has been granted permission) using
+        // `ResultConfig.resultFileErrorFormat` as `ResultSender.sendCommandResultDataToDirectory()`
+        // uses client controlled format passed to `String.format()` that is used to set the error
+        // file content, which can even be used to overwrite `termux.properties` file to set
+        // `allow-external-app=true` in it or any other shell rc file. The client would still need
+        // to have the `RUN_COMMAND` permission before it could do this.
+        // Note that clients waiting for file based result will hang if "allow-external-app" property
+        // is not "true" if we do not send the result, but a notification will still be shown for
+        // clients to know. A result is still sent if pending intent is used as that does not have
+        // this security issue.
+        executionCommand.resultConfig.resultDirectoryPath = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_RESULT_DIRECTORY, null);
+        if (executionCommand.resultConfig.resultDirectoryPath != null) {
+            executionCommand.resultConfig.resultSingleFile = intent.getBooleanExtra(RUN_COMMAND_SERVICE.EXTRA_RESULT_SINGLE_FILE, false);
+            executionCommand.resultConfig.resultFileBasename = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_RESULT_FILE_BASENAME, null);
+            executionCommand.resultConfig.resultFileOutputFormat = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_RESULT_FILE_OUTPUT_FORMAT, null);
+            executionCommand.resultConfig.resultFileErrorFormat = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_RESULT_FILE_ERROR_FORMAT, null);
+            executionCommand.resultConfig.resultFilesSuffix = IntentUtils.getStringExtraIfSet(intent, RUN_COMMAND_SERVICE.EXTRA_RESULT_FILES_SUFFIX, null);
+        }
+
+
+
+        // If executable is null or empty, then exit here instead of getting canonical path which would expand to "/"
+        if (executionCommand.executable == null || executionCommand.executable.isEmpty()) {
+            errmsg  = this.getString(R.string.error_run_command_service_mandatory_extra_missing, RUN_COMMAND_SERVICE.EXTRA_COMMAND_PATH);
+            executionCommand.setStateFailed(Errno.ERRNO_FAILED.getCode(), errmsg);
+            TermuxPluginUtils.processPluginExecutionCommandError(this, LOG_TAG, executionCommand, false);
+            return stopService();
+        }
+
+        // Get canonical path of executable
+        executionCommand.executable = TermuxFileUtils.getCanonicalPath(executionCommand.executable, null, true);
+
+        // If executable is not a regular file, or is not readable or executable, then just return
+        // Setting of missing read and execute permissions is not done
+        error = FileUtils.validateRegularFileExistenceAndPermissions("executable", executionCommand.executable, null,
+            FileUtils.APP_EXECUTABLE_FILE_PERMISSIONS, true, true,
+            false);
+        if (error != null) {
+            executionCommand.setStateFailed(error);
+            TermuxPluginUtils.processPluginExecutionCommandError(this, LOG_TAG, executionCommand, false);
+            return stopService();
+        }
+
+
+
+        // If workingDirectory is not null or empty
+        if (executionCommand.workingDirectory != null && !executionCommand.workingDirectory.isEmpty()) {
+            // Get canonical path of workingDirectory
+            executionCommand.workingDirectory = TermuxFileUtils.getCanonicalPath(executionCommand.workingDirectory, null, true);
+
+            // If workingDirectory is not a directory, or is not readable or writable, then just return
+            // Creation of missing directory and setting of read, write and execute permissions are only done if workingDirectory is
+            // under allowed termux working directory paths.
+            // We try to set execute permissions, but ignore if they are missing, since only read and write permissions are required
+            // for working directories.
+            error = TermuxFileUtils.validateDirectoryFileExistenceAndPermissions("working", executionCommand.workingDirectory,
+                true, true, true,
+                false, true);
+            if (error != null) {
+                executionCommand.setStateFailed(error);
+                TermuxPluginUtils.processPluginExecutionCommandError(this, LOG_TAG, executionCommand, false);
+                return stopService();
+            }
+        }
+
+        // If the executable passed as the extra was an applet for coreutils/busybox, then we must
+        // use it instead of the canonical path above since otherwise arguments would be passed to
+        // coreutils/busybox instead and command would fail. Broken symlinks would already have been
+        // validated so it should be fine to use it.
+        executableExtra = TermuxFileUtils.getExpandedTermuxPath(executableExtra);
+        if (FileUtils.getFileType(executableExtra, false) == FileType.SYMLINK) {
+            Logger.logVerbose(LOG_TAG, "The executableExtra path \"" + executableExtra + "\" is a symlink so using it instead of the canonical path \"" + executionCommand.executable + "\"");
+            executionCommand.executable = executableExtra;
+        }
+
+        executionCommand.executableUri = new Uri.Builder().scheme(TERMUX_SERVICE.URI_SCHEME_SERVICE_EXECUTE).path(executionCommand.executable).build();
+
+        Logger.logVerboseExtended(LOG_TAG, executionCommand.toString());
+
+        // Create execution intent with the action TERMUX_SERVICE#ACTION_SERVICE_EXECUTE to be sent to the TERMUX_SERVICE
+        Intent execIntent = new Intent(TERMUX_SERVICE.ACTION_SERVICE_EXECUTE, executionCommand.executableUri);
+        execIntent.setClass(this, TermuxService.class);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_ARGUMENTS, executionCommand.arguments);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_STDIN, executionCommand.stdin);
+        if (executionCommand.workingDirectory != null && !executionCommand.workingDirectory.isEmpty()) execIntent.putExtra(TERMUX_SERVICE.EXTRA_WORKDIR, executionCommand.workingDirectory);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_RUNNER, executionCommand.runner);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_BACKGROUND_CUSTOM_LOG_LEVEL, DataUtils.getStringFromInteger(executionCommand.backgroundCustomLogLevel, null));
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_SESSION_ACTION, executionCommand.sessionAction);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_SHELL_NAME, executionCommand.shellName);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_SHELL_CREATE_MODE, executionCommand.shellCreateMode);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_COMMAND_LABEL, executionCommand.commandLabel);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_COMMAND_DESCRIPTION, executionCommand.commandDescription);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_COMMAND_HELP, executionCommand.commandHelp);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_PLUGIN_API_HELP, executionCommand.pluginAPIHelp);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_PENDING_INTENT, executionCommand.resultConfig.resultPendingIntent);
+        execIntent.putExtra(TERMUX_SERVICE.EXTRA_RESULT_DIRECTORY, executionCommand.resultConfig.resultDirectoryPath);
+        if (executionCommand.resultConfig.resultDirectoryPath != null) {
+            execIntent.putExtra(TERMUX_SERVICE.EXTRA_RESULT_SINGLE_FILE, executionCommand.resultConfig.resultSingleFile);
+            execIntent.putExtra(TERMUX_SERVICE.EXTRA_RESULT_FILE_BASENAME, executionCommand.resultConfig.resultFileBasename);
+            execIntent.putExtra(TERMUX_SERVICE.EXTRA_RESULT_FILE_OUTPUT_FORMAT, executionCommand.resultConfig.resultFileOutputFormat);
+            execIntent.putExtra(TERMUX_SERVICE.EXTRA_RESULT_FILE_ERROR_FORMAT, executionCommand.resultConfig.resultFileErrorFormat);
+            execIntent.putExtra(TERMUX_SERVICE.EXTRA_RESULT_FILES_SUFFIX, executionCommand.resultConfig.resultFilesSuffix);
+        }
+
+        // Start TERMUX_SERVICE and pass it execution intent
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            this.startForegroundService(execIntent);
+        } else {
+            this.startService(execIntent);
+        }
+
+        return stopService();
+    }
+
+    private int stopService() {
+        runStopForeground();
+        return Service.START_NOT_STICKY;
+    }
+
+    private void runStartForeground() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            setupNotificationChannel();
+            startForeground(TermuxConstants.TERMUX_RUN_COMMAND_NOTIFICATION_ID, buildNotification());
+        }
+    }
+
+    private void runStopForeground() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            stopForeground(true);
+        }
+    }
+
+    private Notification buildNotification() {
+        // Build the notification
+        Notification.Builder builder =  NotificationUtils.geNotificationBuilder(this,
+            TermuxConstants.TERMUX_RUN_COMMAND_NOTIFICATION_CHANNEL_ID, Notification.PRIORITY_LOW,
+            TermuxConstants.TERMUX_RUN_COMMAND_NOTIFICATION_CHANNEL_NAME, null, null,
+            null, null, NotificationUtils.NOTIFICATION_MODE_SILENT);
+        if (builder == null)  return null;
+
+        // No need to show a timestamp:
+        builder.setShowWhen(false);
+
+        // Set notification icon
+        builder.setSmallIcon(R.drawable.ic_service_notification);
+
+        // Set background color for small notification icon
+        builder.setColor(0xFF607D8B);
+
+        return builder.build();
+    }
+
+    private void setupNotificationChannel() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return;
+
+        NotificationUtils.setupNotificationChannel(this, TermuxConstants.TERMUX_RUN_COMMAND_NOTIFICATION_CHANNEL_ID,
+            TermuxConstants.TERMUX_RUN_COMMAND_NOTIFICATION_CHANNEL_NAME, NotificationManager.IMPORTANCE_LOW);
+    }
+
+}

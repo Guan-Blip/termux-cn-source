@@ -1,1 +1,28 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kLmVudmlyb25tZW50OwoKcHVibGljIGNsYXNzIFNoZWxsRW52aXJvbm1lbnRWYXJpYWJsZSBpbXBsZW1lbnRzIENvbXBhcmFibGU8U2hlbGxFbnZpcm9ubWVudFZhcmlhYmxlPiB7CgogICAgLyoqIFRoZSBuYW1lIGZvciBlbnZpcm9ubWVudCB2YXJpYWJsZSAqLwogICAgcHVibGljIFN0cmluZyBuYW1lOwoKICAgIC8qKiBUaGUgdmFsdWUgZm9yIGVudmlyb25tZW50IHZhcmlhYmxlICovCiAgICBwdWJsaWMgU3RyaW5nIHZhbHVlOwoKICAgIC8qKiBJZiBlbnZpcm9ubWVudCB2YXJpYWJsZSB7QGxpbmsgI3ZhbHVlfSBpcyBhbHJlYWR5IGVzY2FwZWQuICovCiAgICBwdWJsaWMgYm9vbGVhbiBlc2NhcGVkOwoKICAgIHB1YmxpYyBTaGVsbEVudmlyb25tZW50VmFyaWFibGUoU3RyaW5nIG5hbWUsIFN0cmluZyB2YWx1ZSkgewogICAgICAgIHRoaXMobmFtZSwgdmFsdWUsIGZhbHNlKTsKICAgIH0KCiAgICBwdWJsaWMgU2hlbGxFbnZpcm9ubWVudFZhcmlhYmxlKFN0cmluZyBuYW1lLCBTdHJpbmcgdmFsdWUsIGJvb2xlYW4gZXNjYXBlZCkgewogICAgICAgIHRoaXMubmFtZSA9IG5hbWU7CiAgICAgICAgdGhpcy52YWx1ZSA9IHZhbHVlOwogICAgICAgIHRoaXMuZXNjYXBlZCA9IGVzY2FwZWQ7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgaW50IGNvbXBhcmVUbyhTaGVsbEVudmlyb25tZW50VmFyaWFibGUgb3RoZXIpIHsKICAgICAgICByZXR1cm4gdGhpcy5uYW1lLmNvbXBhcmVUbyhvdGhlci5uYW1lKTsKICAgIH0KfQo=
+package com.termux.shared.shell.command.environment;
+
+public class ShellEnvironmentVariable implements Comparable<ShellEnvironmentVariable> {
+
+    /** The name for environment variable */
+    public String name;
+
+    /** The value for environment variable */
+    public String value;
+
+    /** If environment variable {@link #value} is already escaped. */
+    public boolean escaped;
+
+    public ShellEnvironmentVariable(String name, String value) {
+        this(name, value, false);
+    }
+
+    public ShellEnvironmentVariable(String name, String value, boolean escaped) {
+        this.name = name;
+        this.value = value;
+        this.escaped = escaped;
+    }
+
+    @Override
+    public int compareTo(ShellEnvironmentVariable other) {
+        return this.name.compareTo(other.name);
+    }
+}

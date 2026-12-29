@@ -1,1 +1,25 @@
-IyBBZGQgcHJvamVjdCBzcGVjaWZpYyBQcm9HdWFyZCBydWxlcyBoZXJlLgojIEJ5IGRlZmF1bHQsIHRoZSBmbGFncyBpbiB0aGlzIGZpbGUgYXJlIGFwcGVuZGVkIHRvIGZsYWdzIHNwZWNpZmllZAojIGluIC9Vc2Vycy9mb3Jud2FsbC9saWIvYW5kcm9pZC1zZGsvdG9vbHMvcHJvZ3VhcmQvcHJvZ3VhcmQtYW5kcm9pZC50eHQKIyBZb3UgY2FuIGVkaXQgdGhlIGluY2x1ZGUgcGF0aCBhbmQgb3JkZXIgYnkgY2hhbmdpbmcgdGhlIHByb2d1YXJkRmlsZXMKIyBkaXJlY3RpdmUgaW4gYnVpbGQuZ3JhZGxlLgojCiMgRm9yIG1vcmUgZGV0YWlscywgc2VlCiMgICBodHRwOi8vZGV2ZWxvcGVyLmFuZHJvaWQuY29tL2d1aWRlL2RldmVsb3BpbmcvdG9vbHMvcHJvZ3VhcmQuaHRtbAoKIyBBZGQgYW55IHByb2plY3Qgc3BlY2lmaWMga2VlcCBvcHRpb25zIGhlcmU6CgojIElmIHlvdXIgcHJvamVjdCB1c2VzIFdlYlZpZXcgd2l0aCBKUywgdW5jb21tZW50IHRoZSBmb2xsb3dpbmcKIyBhbmQgc3BlY2lmeSB0aGUgZnVsbHkgcXVhbGlmaWVkIGNsYXNzIG5hbWUgdG8gdGhlIEphdmFTY3JpcHQgaW50ZXJmYWNlCiMgY2xhc3M6CiMta2VlcGNsYXNzbWVtYmVycyBjbGFzcyBmcWNuLm9mLmphdmFzY3JpcHQuaW50ZXJmYWNlLmZvci53ZWJ2aWV3IHsKIyAgIHB1YmxpYyAqOwojfQoKIyBVbmNvbW1lbnQgdGhpcyB0byBwcmVzZXJ2ZSB0aGUgbGluZSBudW1iZXIgaW5mb3JtYXRpb24gZm9yCiMgZGVidWdnaW5nIHN0YWNrIHRyYWNlcy4KIy1rZWVwYXR0cmlidXRlcyBTb3VyY2VGaWxlLExpbmVOdW1iZXJUYWJsZQoKIyBJZiB5b3Uga2VlcCB0aGUgbGluZSBudW1iZXIgaW5mb3JtYXRpb24sIHVuY29tbWVudCB0aGlzIHRvCiMgaGlkZSB0aGUgb3JpZ2luYWwgc291cmNlIGZpbGUgbmFtZS4KIy1yZW5hbWVzb3VyY2VmaWxlYXR0cmlidXRlIFNvdXJjZUZpbGUK
+# Add project specific ProGuard rules here.
+# By default, the flags in this file are appended to flags specified
+# in /Users/fornwall/lib/android-sdk/tools/proguard/proguard-android.txt
+# You can edit the include path and order by changing the proguardFiles
+# directive in build.gradle.
+#
+# For more details, see
+#   http://developer.android.com/guide/developing/tools/proguard.html
+
+# Add any project specific keep options here:
+
+# If your project uses WebView with JS, uncomment the following
+# and specify the fully qualified class name to the JavaScript interface
+# class:
+#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
+#   public *;
+#}
+
+# Uncomment this to preserve the line number information for
+# debugging stack traces.
+#-keepattributes SourceFile,LineNumberTable
+
+# If you keep the line number information, uncomment this to
+# hide the original source file name.
+#-renamesourcefileattribute SourceFile

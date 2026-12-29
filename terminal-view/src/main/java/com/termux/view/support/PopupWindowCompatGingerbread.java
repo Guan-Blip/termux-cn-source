@@ -1,1 +1,75 @@
-LyoKICogQ29weXJpZ2h0IChDKSAyMDE1IFRoZSBBbmRyb2lkIE9wZW4gU291cmNlIFByb2plY3QKICoKICogTGljZW5zZWQgdW5kZXIgdGhlIEFwYWNoZSBMaWNlbnNlLCBWZXJzaW9uIDIuMCAodGhlICJMaWNlbnNlIik7CiAqIHlvdSBtYXkgbm90IHVzZSB0aGlzIGZpbGUgZXhjZXB0IGluIGNvbXBsaWFuY2Ugd2l0aCB0aGUgTGljZW5zZS4KICogWW91IG1heSBvYnRhaW4gYSBjb3B5IG9mIHRoZSBMaWNlbnNlIGF0CiAqCiAqICAgICAgaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wCiAqCiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZywgc29mdHdhcmUKICogZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW4gIkFTIElTIiBCQVNJUywKICogV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuCiAqIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQKICogbGltaXRhdGlvbnMgdW5kZXIgdGhlIExpY2Vuc2UKICovCnBhY2thZ2UgY29tLnRlcm11eC52aWV3LnN1cHBvcnQ7CgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZzsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlBvcHVwV2luZG93OwoKaW1wb3J0IGphdmEubGFuZy5yZWZsZWN0Lk1ldGhvZDsKCi8qKgogKiBJbXBsZW1lbnRhdGlvbiBvZiBQb3B1cFdpbmRvdyBjb21wYXRpYmlsaXR5IHRoYXQgY2FuIGNhbGwgR2luZ2VyYnJlYWQgQVBJcy4KICogaHR0cHM6Ly9jaHJvbWl1bS5nb29nbGVzb3VyY2UuY29tL2FuZHJvaWRfdG9vbHMvKy9IRUFEL3Nkay9leHRyYXMvYW5kcm9pZC9zdXBwb3J0L3Y0L3NyYy9naW5nZXJicmVhZC9hbmRyb2lkL3N1cHBvcnQvdjQvd2lkZ2V0L1BvcHVwV2luZG93Q29tcGF0R2luZ2VyYnJlYWQuamF2YQogKi8KcHVibGljIGNsYXNzIFBvcHVwV2luZG93Q29tcGF0R2luZ2VyYnJlYWQgewoKICAgIHByaXZhdGUgc3RhdGljIE1ldGhvZCBzU2V0V2luZG93TGF5b3V0VHlwZU1ldGhvZDsKICAgIHByaXZhdGUgc3RhdGljIGJvb2xlYW4gc1NldFdpbmRvd0xheW91dFR5cGVNZXRob2RBdHRlbXB0ZWQ7CiAgICBwcml2YXRlIHN0YXRpYyBNZXRob2Qgc0dldFdpbmRvd0xheW91dFR5cGVNZXRob2Q7CiAgICBwcml2YXRlIHN0YXRpYyBib29sZWFuIHNHZXRXaW5kb3dMYXlvdXRUeXBlTWV0aG9kQXR0ZW1wdGVkOwoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBzZXRXaW5kb3dMYXlvdXRUeXBlKFBvcHVwV2luZG93IHBvcHVwV2luZG93LCBpbnQgbGF5b3V0VHlwZSkgewogICAgICAgIGlmICghc1NldFdpbmRvd0xheW91dFR5cGVNZXRob2RBdHRlbXB0ZWQpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHNTZXRXaW5kb3dMYXlvdXRUeXBlTWV0aG9kID0gUG9wdXBXaW5kb3cuY2xhc3MuZ2V0RGVjbGFyZWRNZXRob2QoCiAgICAgICAgICAgICAgICAgICAgInNldFdpbmRvd0xheW91dFR5cGUiLCBpbnQuY2xhc3MpOwogICAgICAgICAgICAgICAgc1NldFdpbmRvd0xheW91dFR5cGVNZXRob2Quc2V0QWNjZXNzaWJsZSh0cnVlKTsKICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgICAgIC8vIFJlZmxlY3Rpb24gbWV0aG9kIGZldGNoIGZhaWxlZC4gT2ggd2VsbC4KICAgICAgICAgICAgfQogICAgICAgICAgICBzU2V0V2luZG93TGF5b3V0VHlwZU1ldGhvZEF0dGVtcHRlZCA9IHRydWU7CiAgICAgICAgfQogICAgICAgIGlmIChzU2V0V2luZG93TGF5b3V0VHlwZU1ldGhvZCAhPSBudWxsKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBzU2V0V2luZG93TGF5b3V0VHlwZU1ldGhvZC5pbnZva2UocG9wdXBXaW5kb3csIGxheW91dFR5cGUpOwogICAgICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gZSkgewogICAgICAgICAgICAgICAgLy8gUmVmbGVjdGlvbiBjYWxsIGZhaWxlZC4gT2ggd2VsbC4KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIGludCBnZXRXaW5kb3dMYXlvdXRUeXBlKFBvcHVwV2luZG93IHBvcHVwV2luZG93KSB7CiAgICAgICAgaWYgKCFzR2V0V2luZG93TGF5b3V0VHlwZU1ldGhvZEF0dGVtcHRlZCkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgc0dldFdpbmRvd0xheW91dFR5cGVNZXRob2QgPSBQb3B1cFdpbmRvdy5jbGFzcy5nZXREZWNsYXJlZE1ldGhvZCgKICAgICAgICAgICAgICAgICAgICAiZ2V0V2luZG93TGF5b3V0VHlwZSIpOwogICAgICAgICAgICAgICAgc0dldFdpbmRvd0xheW91dFR5cGVNZXRob2Quc2V0QWNjZXNzaWJsZSh0cnVlKTsKICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgICAgIC8vIFJlZmxlY3Rpb24gbWV0aG9kIGZldGNoIGZhaWxlZC4gT2ggd2VsbC4KICAgICAgICAgICAgfQogICAgICAgICAgICBzR2V0V2luZG93TGF5b3V0VHlwZU1ldGhvZEF0dGVtcHRlZCA9IHRydWU7CiAgICAgICAgfQogICAgICAgIGlmIChzR2V0V2luZG93TGF5b3V0VHlwZU1ldGhvZCAhPSBudWxsKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICByZXR1cm4gKEludGVnZXIpIHNHZXRXaW5kb3dMYXlvdXRUeXBlTWV0aG9kLmludm9rZShwb3B1cFdpbmRvdyk7CiAgICAgICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgICAgICAvLyBSZWZsZWN0aW9uIGNhbGwgZmFpbGVkLiBPaCB3ZWxsLgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiAwOwogICAgfQoKfQo=
+/*
+ * Copyright (C) 2015 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License
+ */
+package com.termux.view.support;
+
+import android.util.Log;
+import android.widget.PopupWindow;
+
+import java.lang.reflect.Method;
+
+/**
+ * Implementation of PopupWindow compatibility that can call Gingerbread APIs.
+ * https://chromium.googlesource.com/android_tools/+/HEAD/sdk/extras/android/support/v4/src/gingerbread/android/support/v4/widget/PopupWindowCompatGingerbread.java
+ */
+public class PopupWindowCompatGingerbread {
+
+    private static Method sSetWindowLayoutTypeMethod;
+    private static boolean sSetWindowLayoutTypeMethodAttempted;
+    private static Method sGetWindowLayoutTypeMethod;
+    private static boolean sGetWindowLayoutTypeMethodAttempted;
+
+    public static void setWindowLayoutType(PopupWindow popupWindow, int layoutType) {
+        if (!sSetWindowLayoutTypeMethodAttempted) {
+            try {
+                sSetWindowLayoutTypeMethod = PopupWindow.class.getDeclaredMethod(
+                    "setWindowLayoutType", int.class);
+                sSetWindowLayoutTypeMethod.setAccessible(true);
+            } catch (Exception e) {
+                // Reflection method fetch failed. Oh well.
+            }
+            sSetWindowLayoutTypeMethodAttempted = true;
+        }
+        if (sSetWindowLayoutTypeMethod != null) {
+            try {
+                sSetWindowLayoutTypeMethod.invoke(popupWindow, layoutType);
+            } catch (Exception e) {
+                // Reflection call failed. Oh well.
+            }
+        }
+    }
+
+    public static int getWindowLayoutType(PopupWindow popupWindow) {
+        if (!sGetWindowLayoutTypeMethodAttempted) {
+            try {
+                sGetWindowLayoutTypeMethod = PopupWindow.class.getDeclaredMethod(
+                    "getWindowLayoutType");
+                sGetWindowLayoutTypeMethod.setAccessible(true);
+            } catch (Exception e) {
+                // Reflection method fetch failed. Oh well.
+            }
+            sGetWindowLayoutTypeMethodAttempted = true;
+        }
+        if (sGetWindowLayoutTypeMethod != null) {
+            try {
+                return (Integer) sGetWindowLayoutTypeMethod.invoke(popupWindow);
+            } catch (Exception e) {
+                // Reflection call failed. Oh well.
+            }
+        }
+        return 0;
+    }
+
+}

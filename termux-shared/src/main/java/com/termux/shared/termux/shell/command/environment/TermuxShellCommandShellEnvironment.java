@@ -1,1 +1,48 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2hlbGwuY29tbWFuZC5lbnZpcm9ubWVudDsKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk5vbk51bGw7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2hlbGwuY29tbWFuZC5FeGVjdXRpb25Db21tYW5kOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2hlbGwuY29tbWFuZC5lbnZpcm9ubWVudC5TaGVsbENvbW1hbmRTaGVsbEVudmlyb25tZW50OwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2hlbGwuY29tbWFuZC5lbnZpcm9ubWVudC5TaGVsbEVudmlyb25tZW50VXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJlZmVyZW5jZXMuVGVybXV4QXBwU2hhcmVkUHJlZmVyZW5jZXM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2hlbGwuVGVybXV4U2hlbGxNYW5hZ2VyOwoKaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOwoKLyoqCiAqIEVudmlyb25tZW50IGZvciBUZXJtdXgge0BsaW5rIEV4ZWN1dGlvbkNvbW1hbmR9LgogKi8KcHVibGljIGNsYXNzIFRlcm11eFNoZWxsQ29tbWFuZFNoZWxsRW52aXJvbm1lbnQgZXh0ZW5kcyBTaGVsbENvbW1hbmRTaGVsbEVudmlyb25tZW50IHsKCiAgICAvKiogR2V0IHNoZWxsIGVudmlyb25tZW50IGNvbnRhaW5pbmcgaW5mbyBmb3IgVGVybXV4IHtAbGluayBFeGVjdXRpb25Db21tYW5kfS4gKi8KICAgIEBOb25OdWxsCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBIYXNoTWFwPFN0cmluZywgU3RyaW5nPiBnZXRFbnZpcm9ubWVudChATm9uTnVsbCBDb250ZXh0IGN1cnJlbnRQYWNrYWdlQ29udGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATm9uTnVsbCBFeGVjdXRpb25Db21tYW5kIGV4ZWN1dGlvbkNvbW1hbmQpIHsKICAgICAgICBIYXNoTWFwPFN0cmluZywgU3RyaW5nPiBlbnZpcm9ubWVudCA9IHN1cGVyLmdldEVudmlyb25tZW50KGN1cnJlbnRQYWNrYWdlQ29udGV4dCwgZXhlY3V0aW9uQ29tbWFuZCk7CgogICAgICAgIFRlcm11eEFwcFNoYXJlZFByZWZlcmVuY2VzIHByZWZlcmVuY2VzID0gVGVybXV4QXBwU2hhcmVkUHJlZmVyZW5jZXMuYnVpbGQoY3VycmVudFBhY2thZ2VDb250ZXh0KTsKICAgICAgICBpZiAocHJlZmVyZW5jZXMgPT0gbnVsbCkgcmV0dXJuIGVudmlyb25tZW50OwoKICAgICAgICBpZiAoRXhlY3V0aW9uQ29tbWFuZC5SdW5uZXIuQVBQX1NIRUxMLmVxdWFsc1J1bm5lcihleGVjdXRpb25Db21tYW5kLnJ1bm5lcikpIHsKICAgICAgICAgICAgU2hlbGxFbnZpcm9ubWVudFV0aWxzLnB1dFRvRW52SWZTZXQoZW52aXJvbm1lbnQsIEVOVl9TSEVMTF9DTURfX0FQUF9TSEVMTF9OVU1CRVJfU0lOQ0VfQk9PVCwKICAgICAgICAgICAgICAgIFN0cmluZy52YWx1ZU9mKHByZWZlcmVuY2VzLmdldEFuZEluY3JlbWVudEFwcFNoZWxsTnVtYmVyU2luY2VCb290KCkpKTsKICAgICAgICAgICAgU2hlbGxFbnZpcm9ubWVudFV0aWxzLnB1dFRvRW52SWZTZXQoZW52aXJvbm1lbnQsIEVOVl9TSEVMTF9DTURfX0FQUF9TSEVMTF9OVU1CRVJfU0lOQ0VfQVBQX1NUQVJULAogICAgICAgICAgICAgICAgU3RyaW5nLnZhbHVlT2YoVGVybXV4U2hlbGxNYW5hZ2VyLmdldEFuZEluY3JlbWVudEFwcFNoZWxsTnVtYmVyU2luY2VBcHBTdGFydCgpKSk7CgogICAgICAgIH0gZWxzZSBpZiAoRXhlY3V0aW9uQ29tbWFuZC5SdW5uZXIuVEVSTUlOQUxfU0VTU0lPTi5lcXVhbHNSdW5uZXIoZXhlY3V0aW9uQ29tbWFuZC5ydW5uZXIpKSB7CiAgICAgICAgICAgIFNoZWxsRW52aXJvbm1lbnRVdGlscy5wdXRUb0VudklmU2V0KGVudmlyb25tZW50LCBFTlZfU0hFTExfQ01EX19URVJNSU5BTF9TRVNTSU9OX05VTUJFUl9TSU5DRV9CT09ULAogICAgICAgICAgICAgICAgU3RyaW5nLnZhbHVlT2YocHJlZmVyZW5jZXMuZ2V0QW5kSW5jcmVtZW50VGVybWluYWxTZXNzaW9uTnVtYmVyU2luY2VCb290KCkpKTsKICAgICAgICAgICAgU2hlbGxFbnZpcm9ubWVudFV0aWxzLnB1dFRvRW52SWZTZXQoZW52aXJvbm1lbnQsIEVOVl9TSEVMTF9DTURfX1RFUk1JTkFMX1NFU1NJT05fTlVNQkVSX1NJTkNFX0FQUF9TVEFSVCwKICAgICAgICAgICAgICAgIFN0cmluZy52YWx1ZU9mKFRlcm11eFNoZWxsTWFuYWdlci5nZXRBbmRJbmNyZW1lbnRUZXJtaW5hbFNlc3Npb25OdW1iZXJTaW5jZUFwcFN0YXJ0KCkpKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXR1cm4gZW52aXJvbm1lbnQ7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gZW52aXJvbm1lbnQ7CiAgICB9Cgp9Cg==
+package com.termux.shared.termux.shell.command.environment;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.shell.command.ExecutionCommand;
+import com.termux.shared.shell.command.environment.ShellCommandShellEnvironment;
+import com.termux.shared.shell.command.environment.ShellEnvironmentUtils;
+import com.termux.shared.termux.settings.preferences.TermuxAppSharedPreferences;
+import com.termux.shared.termux.shell.TermuxShellManager;
+
+import java.util.HashMap;
+
+/**
+ * Environment for Termux {@link ExecutionCommand}.
+ */
+public class TermuxShellCommandShellEnvironment extends ShellCommandShellEnvironment {
+
+    /** Get shell environment containing info for Termux {@link ExecutionCommand}. */
+    @NonNull
+    @Override
+    public HashMap<String, String> getEnvironment(@NonNull Context currentPackageContext,
+                                                  @NonNull ExecutionCommand executionCommand) {
+        HashMap<String, String> environment = super.getEnvironment(currentPackageContext, executionCommand);
+
+        TermuxAppSharedPreferences preferences = TermuxAppSharedPreferences.build(currentPackageContext);
+        if (preferences == null) return environment;
+
+        if (ExecutionCommand.Runner.APP_SHELL.equalsRunner(executionCommand.runner)) {
+            ShellEnvironmentUtils.putToEnvIfSet(environment, ENV_SHELL_CMD__APP_SHELL_NUMBER_SINCE_BOOT,
+                String.valueOf(preferences.getAndIncrementAppShellNumberSinceBoot()));
+            ShellEnvironmentUtils.putToEnvIfSet(environment, ENV_SHELL_CMD__APP_SHELL_NUMBER_SINCE_APP_START,
+                String.valueOf(TermuxShellManager.getAndIncrementAppShellNumberSinceAppStart()));
+
+        } else if (ExecutionCommand.Runner.TERMINAL_SESSION.equalsRunner(executionCommand.runner)) {
+            ShellEnvironmentUtils.putToEnvIfSet(environment, ENV_SHELL_CMD__TERMINAL_SESSION_NUMBER_SINCE_BOOT,
+                String.valueOf(preferences.getAndIncrementTerminalSessionNumberSinceBoot()));
+            ShellEnvironmentUtils.putToEnvIfSet(environment, ENV_SHELL_CMD__TERMINAL_SESSION_NUMBER_SINCE_APP_START,
+                String.valueOf(TermuxShellManager.getAndIncrementTerminalSessionNumberSinceAppStart()));
+        } else {
+            return environment;
+        }
+
+        return environment;
+    }
+
+}

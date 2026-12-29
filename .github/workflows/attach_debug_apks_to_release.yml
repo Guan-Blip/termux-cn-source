@@ -1,1 +1,84 @@
-bmFtZTogQXR0YWNoIERlYnVnIEFQS3MgVG8gUmVsZWFzZQoKb246CiAgcmVsZWFzZToKICAgIHR5cGVzOgogICAgICAtIHB1Ymxpc2hlZAoKam9iczoKICBhdHRhY2gtYXBrczoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0cmF0ZWd5OgogICAgICBmYWlsLWZhc3Q6IGZhbHNlCiAgICAgIG1hdHJpeDoKICAgICAgICBwYWNrYWdlX3ZhcmlhbnQ6IFsgYXB0LWFuZHJvaWQtNywgYXB0LWFuZHJvaWQtNSBdCiAgICBlbnY6CiAgICAgIEdJVEhVQl9UT0tFTjogJHt7IHNlY3JldHMuR0lUSFVCX1RPS0VOIH19CgogICAgc3RlcHM6CiAgICAgIC0gbmFtZTogQ2xvbmUgcmVwb3NpdG9yeQogICAgICAgIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjYKICAgICAgICB3aXRoOgogICAgICAgICAgcmVmOiAke3sgZW52LkdJVEhVQl9SRUYgfX0KCiAgICAgIC0gbmFtZTogQnVpbGQgYW5kIGF0dGFjaCBBUEtzIHRvIHJlbGVhc2UKICAgICAgICBzaGVsbDogYmFzaCB7MH0KICAgICAgICBlbnY6CiAgICAgICAgICBQQUNLQUdFX1ZBUklBTlQ6ICR7eyBtYXRyaXgucGFja2FnZV92YXJpYW50IH19CiAgICAgICAgcnVuOiB8CiAgICAgICAgICBleGl0X29uX2Vycm9yKCkgewogICAgICAgICAgICAgIGVjaG8gIiQxIgogICAgICAgICAgICAgIGVjaG8gIkRlbGV0aW5nICckUkVMRUFTRV9WRVJTSU9OX05BTUUnIHJlbGVhc2UgYW5kICckR0lUSFVCX1JFRicgdGFnIgogICAgICAgICAgICAgIGh1YiByZWxlYXNlIGRlbGV0ZSAiJFJFTEVBU0VfVkVSU0lPTl9OQU1FIgogICAgICAgICAgICAgIGdpdCBwdXNoIC0tZGVsZXRlIG9yaWdpbiAiJEdJVEhVQl9SRUYiCiAgICAgICAgICAgICAgZXhpdCAxCiAgICAgICAgICB9CgogICAgICAgICAgZWNobyAiU2V0dGluZyB2YXJzIgogICAgICAgICAgUkVMRUFTRV9WRVJTSU9OX05BTUU9IiR7R0lUSFVCX1JFRi9yZWZzXC90YWdzXC8vfSIKICAgICAgICAgIGlmICEgcHJpbnRmICIlcyIgIiR7UkVMRUFTRV9WRVJTSU9OX05BTUUvdi99IiB8IGdyZXAgLXFQICdeKDB8WzEtOV1cZCopXC4oMHxbMS05XVxkKilcLigwfFsxLTldXGQqKSg/Oi0oKD86MHxbMS05XVxkKnxcZCpbYS16QS1aLV1bMC05YS16QS1aLV0qKSg/OlwuKD86MHxbMS05XVxkKnxcZCpbYS16QS1aLV1bMC05YS16QS1aLV0qKSkqKSk/KD86XCsoWzAtOWEtekEtWi1dKyg/OlwuWzAtOWEtekEtWi1dKykqKSk/JCc7IHRoZW4KICAgICAgICAgICBleGl0X29uX2Vycm9yICJUaGUgdmVyc2lvbk5hbWUgJyR7UkVMRUFTRV9WRVJTSU9OX05BTUUvdi99JyBpcyBub3QgYSB2YWxpZCB2ZXJzaW9uIGFzIHBlciBzZW1hbnRpYyB2ZXJzaW9uICcyLjAuMCcgc3BlYyBpbiB0aGUgZm9ybWF0ICdtYWpvci5taW5vci5wYXRjaCgtcHJlcmVsZWFzZSkoK2J1aWxkbWV0YWRhdGEpJy4gaHR0cHM6Ly9zZW12ZXIub3JnL3NwZWMvdjIuMC4wLmh0bWwuIgogICAgICAgICAgZmkKCiAgICAgICAgICBBUEtfRElSX1BBVEg9Ii4vYXBwL2J1aWxkL291dHB1dHMvYXBrL2RlYnVnIgogICAgICAgICAgQVBLX1ZFUlNJT05fVEFHPSIkUkVMRUFTRV9WRVJTSU9OX05BTUUrJHt7IGVudi5QQUNLQUdFX1ZBUklBTlQgfX0tZ2l0aHViLWRlYnVnIgogICAgICAgICAgQVBLX0JBU0VOQU1FX1BSRUZJWD0idGVybXV4LWFwcF8kQVBLX1ZFUlNJT05fVEFHIgoKICAgICAgICAgIGVjaG8gIkJ1aWxkaW5nIEFQS3MgZm9yICdBUEtfVkVSU0lPTl9UQUcnIHJlbGVhc2UiCiAgICAgICAgICBleHBvcnQgVEVSTVVYX0FQS19WRVJTSU9OX1RBRz0iJEFQS19WRVJTSU9OX1RBRyIgIyBVc2VkIGJ5IGFwcC9idWlsZC5ncmFkbGUKICAgICAgICAgIGV4cG9ydCBURVJNVVhfUEFDS0FHRV9WQVJJQU5UPSIke3sgZW52LlBBQ0tBR0VfVkFSSUFOVCB9fSIgIyBVc2VkIGJ5IGFwcC9idWlsZC5ncmFkbGUKICAgICAgICAgIGlmICEgLi9ncmFkbGV3IGFzc2VtYmxlRGVidWc7IHRoZW4KICAgICAgICAgICAgZXhpdF9vbl9lcnJvciAiQnVpbGQgZmFpbGVkIGZvciAnJEFQS19WRVJTSU9OX1RBRycgcmVsZWFzZS4iCiAgICAgICAgICBmaQoKICAgICAgICAgIGVjaG8gIlZhbGlkYXRpbmcgQVBLcyIKICAgICAgICAgIGZvciBhYmkgaW4gdW5pdmVyc2FsIGFybTY0LXY4YSBhcm1lYWJpLXY3YSB4ODZfNjQgeDg2OyBkbwogICAgICAgICAgICBpZiAhIHRlc3QgLWYgIiRBUEtfRElSX1BBVEgvJHtBUEtfQkFTRU5BTUVfUFJFRklYfV8kYWJpLmFwayI7IHRoZW4KICAgICAgICAgICAgICBmaWxlc19mb3VuZD0iJChscyAiJEFQS19ESVJfUEFUSCIpIgogICAgICAgICAgICAgIGV4aXRfb25fZXJyb3IgIkZhaWxlZCB0byBmaW5kIGJ1aWx0IEFQSyBhdCAnJEFQS19ESVJfUEFUSC8ke0FQS19CQVNFTkFNRV9QUkVGSVh9XyRhYmkuYXBrJy4gRmlsZXMgZm91bmQ6ICIkJ1xuJyIkZmlsZXNfZm91bmQiCiAgICAgICAgICAgIGZpCiAgICAgICAgICBkb25lCgogICAgICAgICAgZWNobyAiR2VuZXJhdGluZyBzaGEyNXN1bXMgZmlsZSIKICAgICAgICAgIGlmICEgKGNkICIkQVBLX0RJUl9QQVRIIjsgc2hhMjU2c3VtIFwKICAgICAgICAgICAgIiR7QVBLX0JBU0VOQU1FX1BSRUZJWH1fdW5pdmVyc2FsLmFwayIgXAogICAgICAgICAgICAiJHtBUEtfQkFTRU5BTUVfUFJFRklYfV9hcm02NC12OGEuYXBrIiBcCiAgICAgICAgICAgICIke0FQS19CQVNFTkFNRV9QUkVGSVh9X2FybWVhYmktdjdhLmFwayIgXAogICAgICAgICAgICAiJHtBUEtfQkFTRU5BTUVfUFJFRklYfV94ODZfNjQuYXBrIiBcCiAgICAgICAgICAgICIke0FQS19CQVNFTkFNRV9QUkVGSVh9X3g4Ni5hcGsiIFwKICAgICAgICAgICAgPiAiJHtBUEtfQkFTRU5BTUVfUFJFRklYfV9zaGEyNTZzdW1zIik7IHRoZW4KICAgICAgICAgICAgZXhpdF9vbl9lcnJvciAiR2VuZXJhdGUgc2hhMjVzdW1zIGZhaWxlZCBmb3IgJyRBUEtfVkVSU0lPTl9UQUcnIHJlbGVhc2UuIgogICAgICAgICAgZmkKCiAgICAgICAgICBlY2hvICJBdHRhY2hpbmcgQVBLcyB0byBnaXRodWIgcmVsZWFzZSIKICAgICAgICAgIGlmICEgaHViIHJlbGVhc2UgZWRpdCBcCiAgICAgICAgICAtbSAiIiBcCiAgICAgICAgICAtYSAiJEFQS19ESVJfUEFUSC8ke0FQS19CQVNFTkFNRV9QUkVGSVh9X3VuaXZlcnNhbC5hcGsiIFwKICAgICAgICAgIC1hICIkQVBLX0RJUl9QQVRILyR7QVBLX0JBU0VOQU1FX1BSRUZJWH1fYXJtNjQtdjhhLmFwayIgXAogICAgICAgICAgLWEgIiRBUEtfRElSX1BBVEgvJHtBUEtfQkFTRU5BTUVfUFJFRklYfV9hcm1lYWJpLXY3YS5hcGsiIFwKICAgICAgICAgIC1hICIkQVBLX0RJUl9QQVRILyR7QVBLX0JBU0VOQU1FX1BSRUZJWH1feDg2XzY0LmFwayIgXAogICAgICAgICAgLWEgIiRBUEtfRElSX1BBVEgvJHtBUEtfQkFTRU5BTUVfUFJFRklYfV94ODYuYXBrIiBcCiAgICAgICAgICAtYSAiJEFQS19ESVJfUEFUSC8ke0FQS19CQVNFTkFNRV9QUkVGSVh9X3NoYTI1NnN1bXMiIFwKICAgICAgICAgICIkUkVMRUFTRV9WRVJTSU9OX05BTUUiOyB0aGVuCiAgICAgICAgICAgIGV4aXRfb25fZXJyb3IgIkF0dGFjaCBBUEtzIHRvIHJlbGVhc2UgZmFpbGVkIGZvciAnJEFQS19WRVJTSU9OX1RBRycgcmVsZWFzZS4iCiAgICAgICAgICBmaQo=
+name: Attach Debug APKs To Release
+
+on:
+  release:
+    types:
+      - published
+
+jobs:
+  attach-apks:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package_variant: [ apt-android-7, apt-android-5 ]
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ env.GITHUB_REF }}
+
+      - name: Build and attach APKs to release
+        shell: bash {0}
+        env:
+          PACKAGE_VARIANT: ${{ matrix.package_variant }}
+        run: |
+          exit_on_error() {
+              echo "$1"
+              echo "Deleting '$RELEASE_VERSION_NAME' release and '$GITHUB_REF' tag"
+              hub release delete "$RELEASE_VERSION_NAME"
+              git push --delete origin "$GITHUB_REF"
+              exit 1
+          }
+
+          echo "Setting vars"
+          RELEASE_VERSION_NAME="${GITHUB_REF/refs\/tags\//}"
+          if ! printf "%s" "${RELEASE_VERSION_NAME/v/}" | grep -qP '^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+([0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*))?$'; then
+           exit_on_error "The versionName '${RELEASE_VERSION_NAME/v/}' is not a valid version as per semantic version '2.0.0' spec in the format 'major.minor.patch(-prerelease)(+buildmetadata)'. https://semver.org/spec/v2.0.0.html."
+          fi
+
+          APK_DIR_PATH="./app/build/outputs/apk/debug"
+          APK_VERSION_TAG="$RELEASE_VERSION_NAME+${{ env.PACKAGE_VARIANT }}-github-debug"
+          APK_BASENAME_PREFIX="termux-app_$APK_VERSION_TAG"
+
+          echo "Building APKs for 'APK_VERSION_TAG' release"
+          export TERMUX_APK_VERSION_TAG="$APK_VERSION_TAG" # Used by app/build.gradle
+          export TERMUX_PACKAGE_VARIANT="${{ env.PACKAGE_VARIANT }}" # Used by app/build.gradle
+          if ! ./gradlew assembleDebug; then
+            exit_on_error "Build failed for '$APK_VERSION_TAG' release."
+          fi
+
+          echo "Validating APKs"
+          for abi in universal arm64-v8a armeabi-v7a x86_64 x86; do
+            if ! test -f "$APK_DIR_PATH/${APK_BASENAME_PREFIX}_$abi.apk"; then
+              files_found="$(ls "$APK_DIR_PATH")"
+              exit_on_error "Failed to find built APK at '$APK_DIR_PATH/${APK_BASENAME_PREFIX}_$abi.apk'. Files found: "$'\n'"$files_found"
+            fi
+          done
+
+          echo "Generating sha25sums file"
+          if ! (cd "$APK_DIR_PATH"; sha256sum \
+            "${APK_BASENAME_PREFIX}_universal.apk" \
+            "${APK_BASENAME_PREFIX}_arm64-v8a.apk" \
+            "${APK_BASENAME_PREFIX}_armeabi-v7a.apk" \
+            "${APK_BASENAME_PREFIX}_x86_64.apk" \
+            "${APK_BASENAME_PREFIX}_x86.apk" \
+            > "${APK_BASENAME_PREFIX}_sha256sums"); then
+            exit_on_error "Generate sha25sums failed for '$APK_VERSION_TAG' release."
+          fi
+
+          echo "Attaching APKs to github release"
+          if ! hub release edit \
+          -m "" \
+          -a "$APK_DIR_PATH/${APK_BASENAME_PREFIX}_universal.apk" \
+          -a "$APK_DIR_PATH/${APK_BASENAME_PREFIX}_arm64-v8a.apk" \
+          -a "$APK_DIR_PATH/${APK_BASENAME_PREFIX}_armeabi-v7a.apk" \
+          -a "$APK_DIR_PATH/${APK_BASENAME_PREFIX}_x86_64.apk" \
+          -a "$APK_DIR_PATH/${APK_BASENAME_PREFIX}_x86.apk" \
+          -a "$APK_DIR_PATH/${APK_BASENAME_PREFIX}_sha256sums" \
+          "$RELEASE_VERSION_NAME"; then
+            exit_on_error "Attach APKs to release failed for '$APK_VERSION_TAG' release."
+          fi

@@ -1,1 +1,102 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2c7CgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uUHJpbnRXcml0ZXI7CmltcG9ydCBqYXZhLmlvLlN0cmluZ1dyaXRlcjsKCnB1YmxpYyBjbGFzcyBMb2dnZXIgewoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dFcnJvcihUZXJtaW5hbFNlc3Npb25DbGllbnQgY2xpZW50LCBTdHJpbmcgbG9nVGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGlmIChjbGllbnQgIT0gbnVsbCkKICAgICAgICAgICAgY2xpZW50LmxvZ0Vycm9yKGxvZ1RhZywgbWVzc2FnZSk7CiAgICAgICAgZWxzZQogICAgICAgICAgICBMb2cuZShsb2dUYWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dXYXJuKFRlcm1pbmFsU2Vzc2lvbkNsaWVudCBjbGllbnQsIFN0cmluZyBsb2dUYWcsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgaWYgKGNsaWVudCAhPSBudWxsKQogICAgICAgICAgICBjbGllbnQubG9nV2Fybihsb2dUYWcsIG1lc3NhZ2UpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgTG9nLncobG9nVGFnLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nSW5mbyhUZXJtaW5hbFNlc3Npb25DbGllbnQgY2xpZW50LCBTdHJpbmcgbG9nVGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGlmIChjbGllbnQgIT0gbnVsbCkKICAgICAgICAgICAgY2xpZW50LmxvZ0luZm8obG9nVGFnLCBtZXNzYWdlKTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIExvZy5pKGxvZ1RhZywgbWVzc2FnZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ0RlYnVnKFRlcm1pbmFsU2Vzc2lvbkNsaWVudCBjbGllbnQsIFN0cmluZyBsb2dUYWcsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgaWYgKGNsaWVudCAhPSBudWxsKQogICAgICAgICAgICBjbGllbnQubG9nRGVidWcobG9nVGFnLCBtZXNzYWdlKTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIExvZy5kKGxvZ1RhZywgbWVzc2FnZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ1ZlcmJvc2UoVGVybWluYWxTZXNzaW9uQ2xpZW50IGNsaWVudCwgU3RyaW5nIGxvZ1RhZywgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBpZiAoY2xpZW50ICE9IG51bGwpCiAgICAgICAgICAgIGNsaWVudC5sb2dWZXJib3NlKGxvZ1RhZywgbWVzc2FnZSk7CiAgICAgICAgZWxzZQogICAgICAgICAgICBMb2cudihsb2dUYWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dTdGFja1RyYWNlV2l0aE1lc3NhZ2UoVGVybWluYWxTZXNzaW9uQ2xpZW50IGNsaWVudCwgU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UsIFRocm93YWJsZSB0aHJvd2FibGUpIHsKICAgICAgICBsb2dFcnJvcihjbGllbnQsIHRhZywgZ2V0TWVzc2FnZUFuZFN0YWNrVHJhY2VTdHJpbmcobWVzc2FnZSwgdGhyb3dhYmxlKSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0TWVzc2FnZUFuZFN0YWNrVHJhY2VTdHJpbmcoU3RyaW5nIG1lc3NhZ2UsIFRocm93YWJsZSB0aHJvd2FibGUpIHsKICAgICAgICBpZiAobWVzc2FnZSA9PSBudWxsICYmIHRocm93YWJsZSA9PSBudWxsKQogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICBlbHNlIGlmIChtZXNzYWdlICE9IG51bGwgJiYgdGhyb3dhYmxlICE9IG51bGwpCiAgICAgICAgICAgIHJldHVybiBtZXNzYWdlICsgIjpcbiIgKyBnZXRTdGFja1RyYWNlU3RyaW5nKHRocm93YWJsZSk7CiAgICAgICAgZWxzZSBpZiAodGhyb3dhYmxlID09IG51bGwpCiAgICAgICAgICAgIHJldHVybiBtZXNzYWdlOwogICAgICAgIGVsc2UKICAgICAgICAgICAgcmV0dXJuIGdldFN0YWNrVHJhY2VTdHJpbmcodGhyb3dhYmxlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRTdGFja1RyYWNlU3RyaW5nKFRocm93YWJsZSB0aHJvd2FibGUpIHsKICAgICAgICBpZiAodGhyb3dhYmxlID09IG51bGwpIHJldHVybiBudWxsOwoKICAgICAgICBTdHJpbmcgc3RhY2tUcmFjZVN0cmluZyA9IG51bGw7CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIFN0cmluZ1dyaXRlciBlcnJvcnMgPSBuZXcgU3RyaW5nV3JpdGVyKCk7CiAgICAgICAgICAgIFByaW50V3JpdGVyIHB3ID0gbmV3IFByaW50V3JpdGVyKGVycm9ycyk7CiAgICAgICAgICAgIHRocm93YWJsZS5wcmludFN0YWNrVHJhY2UocHcpOwogICAgICAgICAgICBwdy5jbG9zZSgpOwogICAgICAgICAgICBzdGFja1RyYWNlU3RyaW5nID0gZXJyb3JzLnRvU3RyaW5nKCk7CiAgICAgICAgICAgIGVycm9ycy5jbG9zZSgpOwogICAgICAgIH0gY2F0Y2ggKElPRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKTsKICAgICAgICB9CgogICAgICAgIHJldHVybiBzdGFja1RyYWNlU3RyaW5nOwogICAgfQoKCgoKCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRUaHJvd2FibGVTdHJpbmdGb3JMb2dMZXZlbERlYnVnKFRlcm1pbmFsU2Vzc2lvbkNsaWVudCBjbGllbnQsIFRocm93YWJsZSB0aHJvd2FibGUpIHsKICAgICAgICBpZiAodGhyb3dhYmxlID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgIGlmIChjbGllbnQgIT0gbnVsbCAmJiBjbGllbnQuaGFzTG9nTGV2ZWxEZWJ1ZygpKSB7CiAgICAgICAgICAgIHJldHVybiBnZXRTdGFja1RyYWNlU3RyaW5nKHRocm93YWJsZSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIHRocm93YWJsZS5nZXRNZXNzYWdlKCk7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldFRocm93YWJsZVN0cmluZ0ZvckxvZ0xldmVsVmVyYm9zZShUZXJtaW5hbFNlc3Npb25DbGllbnQgY2xpZW50LCBUaHJvd2FibGUgdGhyb3dhYmxlKSB7CiAgICAgICAgaWYgKHRocm93YWJsZSA9PSBudWxsKSByZXR1cm4gbnVsbDsKICAgICAgICBpZiAoY2xpZW50ICE9IG51bGwgJiYgY2xpZW50Lmhhc0xvZ0xldmVsVmVyYm9zZSgpKSB7CiAgICAgICAgICAgIHJldHVybiBnZXRTdGFja1RyYWNlU3RyaW5nKHRocm93YWJsZSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIHRocm93YWJsZS5nZXRNZXNzYWdlKCk7CiAgICAgICAgfQogICAgfQoKfQo=
+package com.termux.terminal;
+
+import android.util.Log;
+
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.io.StringWriter;
+
+public class Logger {
+
+    public static void logError(TerminalSessionClient client, String logTag, String message) {
+        if (client != null)
+            client.logError(logTag, message);
+        else
+            Log.e(logTag, message);
+    }
+
+    public static void logWarn(TerminalSessionClient client, String logTag, String message) {
+        if (client != null)
+            client.logWarn(logTag, message);
+        else
+            Log.w(logTag, message);
+    }
+
+    public static void logInfo(TerminalSessionClient client, String logTag, String message) {
+        if (client != null)
+            client.logInfo(logTag, message);
+        else
+            Log.i(logTag, message);
+    }
+
+    public static void logDebug(TerminalSessionClient client, String logTag, String message) {
+        if (client != null)
+            client.logDebug(logTag, message);
+        else
+            Log.d(logTag, message);
+    }
+
+    public static void logVerbose(TerminalSessionClient client, String logTag, String message) {
+        if (client != null)
+            client.logVerbose(logTag, message);
+        else
+            Log.v(logTag, message);
+    }
+
+    public static void logStackTraceWithMessage(TerminalSessionClient client, String tag, String message, Throwable throwable) {
+        logError(client, tag, getMessageAndStackTraceString(message, throwable));
+    }
+
+    public static String getMessageAndStackTraceString(String message, Throwable throwable) {
+        if (message == null && throwable == null)
+            return null;
+        else if (message != null && throwable != null)
+            return message + ":\n" + getStackTraceString(throwable);
+        else if (throwable == null)
+            return message;
+        else
+            return getStackTraceString(throwable);
+    }
+
+    public static String getStackTraceString(Throwable throwable) {
+        if (throwable == null) return null;
+
+        String stackTraceString = null;
+
+        try {
+            StringWriter errors = new StringWriter();
+            PrintWriter pw = new PrintWriter(errors);
+            throwable.printStackTrace(pw);
+            pw.close();
+            stackTraceString = errors.toString();
+            errors.close();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+
+        return stackTraceString;
+    }
+
+
+
+
+
+    public static String getThrowableStringForLogLevelDebug(TerminalSessionClient client, Throwable throwable) {
+        if (throwable == null) return null;
+        if (client != null && client.hasLogLevelDebug()) {
+            return getStackTraceString(throwable);
+        } else {
+            return throwable.getMessage();
+        }
+    }
+
+    public static String getThrowableStringForLogLevelVerbose(TerminalSessionClient client, Throwable throwable) {
+        if (throwable == null) return null;
+        if (client != null && client.hasLogLevelVerbose()) {
+            return getStackTraceString(throwable);
+        } else {
+            return throwable.getMessage();
+        }
+    }
+
+}

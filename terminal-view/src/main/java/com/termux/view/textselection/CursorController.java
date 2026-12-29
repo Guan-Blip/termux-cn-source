@@ -1,1 +1,55 @@
-cGFja2FnZSBjb20udGVybXV4LnZpZXcudGV4dHNlbGVjdGlvbjsKCmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQ7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld1RyZWVPYnNlcnZlcjsKCmltcG9ydCBjb20udGVybXV4LnZpZXcuVGVybWluYWxWaWV3OwoKLyoqCiAqIEEgQ3Vyc29yQ29udHJvbGxlciBpbnN0YW5jZSBjYW4gYmUgdXNlZCB0byBjb250cm9sIGN1cnNvcnMgaW4gdGhlIHRleHQuCiAqIEl0IGlzIG5vdCB1c2VkIG91dHNpZGUgb2Yge0BsaW5rIFRlcm1pbmFsVmlld30uCiAqLwpwdWJsaWMgaW50ZXJmYWNlIEN1cnNvckNvbnRyb2xsZXIgZXh0ZW5kcyBWaWV3VHJlZU9ic2VydmVyLk9uVG91Y2hNb2RlQ2hhbmdlTGlzdGVuZXIgewogICAgLyoqCiAgICAgKiBTaG93IHRoZSBjdXJzb3JzIG9uIHNjcmVlbi4gV2lsbCBiZSBkcmF3biBieSB7QGxpbmsgI3JlbmRlcigpfSBieSBhIGNhbGwgZHVyaW5nIG9uRHJhdy4KICAgICAqIFNlZSBhbHNvIHtAbGluayAjaGlkZSgpfS4KICAgICAqLwogICAgdm9pZCBzaG93KE1vdGlvbkV2ZW50IGV2ZW50KTsKCiAgICAvKioKICAgICAqIEhpZGUgdGhlIGN1cnNvcnMgZnJvbSBzY3JlZW4uCiAgICAgKiBTZWUgYWxzbyB7QGxpbmsgI3Nob3coTW90aW9uRXZlbnQgZXZlbnQpfS4KICAgICAqLwogICAgYm9vbGVhbiBoaWRlKCk7CgogICAgLyoqCiAgICAgKiBSZW5kZXIgdGhlIGN1cnNvcnMuCiAgICAgKi8KICAgIHZvaWQgcmVuZGVyKCk7CgogICAgLyoqCiAgICAgKiBVcGRhdGUgdGhlIGN1cnNvciBwb3NpdGlvbnMuCiAgICAgKi8KICAgIHZvaWQgdXBkYXRlUG9zaXRpb24oVGV4dFNlbGVjdGlvbkhhbmRsZVZpZXcgaGFuZGxlLCBpbnQgeCwgaW50IHkpOwoKICAgIC8qKgogICAgICogVGhpcyBtZXRob2QgaXMgY2FsbGVkIGJ5IHtAbGluayAjb25Ub3VjaEV2ZW50KE1vdGlvbkV2ZW50KX0gYW5kIGdpdmVzIHRoZSBjdXJzb3JzCiAgICAgKiBhIGNoYW5jZSB0byBiZWNvbWUgYWN0aXZlIGFuZC9vciB2aXNpYmxlLgogICAgICoKICAgICAqIEBwYXJhbSBldmVudCBUaGUgdG91Y2ggZXZlbnQKICAgICAqLwogICAgYm9vbGVhbiBvblRvdWNoRXZlbnQoTW90aW9uRXZlbnQgZXZlbnQpOwoKICAgIC8qKgogICAgICogQ2FsbGVkIHdoZW4gdGhlIHZpZXcgaXMgZGV0YWNoZWQgZnJvbSB3aW5kb3cuIFBlcmZvcm0gaG91c2Uga2VlcGluZyB0YXNrLCBzdWNoIGFzCiAgICAgKiBzdG9wcGluZyBSdW5uYWJsZSB0aHJlYWQgdGhhdCB3b3VsZCBvdGhlcndpc2Uga2VlcCBhIHJlZmVyZW5jZSBvbiB0aGUgY29udGV4dCwgdGh1cwogICAgICogcHJldmVudGluZyB0aGUgYWN0aXZpdHkgdG8gYmUgcmVjeWNsZWQuCiAgICAgKi8KICAgIHZvaWQgb25EZXRhY2hlZCgpOwoKICAgIC8qKgogICAgICogQHJldHVybiB0cnVlIGlmIHRoZSBjdXJzb3JzIGFyZSBjdXJyZW50bHkgYWN0aXZlLgogICAgICovCiAgICBib29sZWFuIGlzQWN0aXZlKCk7Cgp9Cg==
+package com.termux.view.textselection;
+
+import android.view.MotionEvent;
+import android.view.ViewTreeObserver;
+
+import com.termux.view.TerminalView;
+
+/**
+ * A CursorController instance can be used to control cursors in the text.
+ * It is not used outside of {@link TerminalView}.
+ */
+public interface CursorController extends ViewTreeObserver.OnTouchModeChangeListener {
+    /**
+     * Show the cursors on screen. Will be drawn by {@link #render()} by a call during onDraw.
+     * See also {@link #hide()}.
+     */
+    void show(MotionEvent event);
+
+    /**
+     * Hide the cursors from screen.
+     * See also {@link #show(MotionEvent event)}.
+     */
+    boolean hide();
+
+    /**
+     * Render the cursors.
+     */
+    void render();
+
+    /**
+     * Update the cursor positions.
+     */
+    void updatePosition(TextSelectionHandleView handle, int x, int y);
+
+    /**
+     * This method is called by {@link #onTouchEvent(MotionEvent)} and gives the cursors
+     * a chance to become active and/or visible.
+     *
+     * @param event The touch event
+     */
+    boolean onTouchEvent(MotionEvent event);
+
+    /**
+     * Called when the view is detached from window. Perform house keeping task, such as
+     * stopping Runnable thread that would otherwise keep a reference on the context, thus
+     * preventing the activity to be recycled.
+     */
+    void onDetached();
+
+    /**
+     * @return true if the cursors are currently active.
+     */
+    boolean isActive();
+
+}

@@ -1,1 +1,161 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcDsKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuR3JhZGllbnREcmF3YWJsZTsKCi8qKgogKiDkuK3mlofkvJjljJbniYjvvJrphY3oibLmlrnmoYjnrqHnkIbjgIIKICog5o+Q5L6bIDgg5aWX57qv6Imy5Li76aKYICsgOCDlpZfmt7fmkK3muJDlj5jkuLvpopjvvIzliIfmjaLlkI7nu4jnq6/og4zmma/jgIHmgqzmta7nkIPjgIHlvLnlsYLnq4vljbPnlJ/mlYjjgIIKICovCnB1YmxpYyBjbGFzcyBDblRoZW1lIHsKCiAgICBwdWJsaWMgc3RhdGljIGNsYXNzIFRoZW1lIHsKICAgICAgICBwdWJsaWMgZmluYWwgU3RyaW5nIG5hbWU7CiAgICAgICAgcHVibGljIGZpbmFsIFN0cmluZyBkZXNjOwogICAgICAgIHB1YmxpYyBmaW5hbCBpbnQgdG9wQmFyOwogICAgICAgIHB1YmxpYyBmaW5hbCBpbnQgc2hlZXRUb3A7CiAgICAgICAgcHVibGljIGZpbmFsIGludCBzaGVldE1pZDsKICAgICAgICBwdWJsaWMgZmluYWwgaW50IHNoZWV0Qm90OwogICAgICAgIHB1YmxpYyBmaW5hbCBpbnQgY2FyZDsKICAgICAgICBwdWJsaWMgZmluYWwgaW50IGFjY2VudDsKICAgICAgICBwdWJsaWMgZmluYWwgaW50IGRvdDsKICAgICAgICAvKiog5re35pCt5riQ5Y+Y55qE5Lik5Liq6aKc6Imy77yb6YO95Li6IDAg6KGo56S657qv6Imy5Li76aKY44CCICovCiAgICAgICAgcHVibGljIGZpbmFsIGludCBncmFkU3RhcnQ7CiAgICAgICAgcHVibGljIGZpbmFsIGludCBncmFkRW5kOwoKICAgICAgICBwdWJsaWMgVGhlbWUoU3RyaW5nIG5hbWUsIFN0cmluZyBkZXNjLCBpbnQgdG9wQmFyLCBpbnQgc2hlZXRUb3AsIGludCBzaGVldE1pZCwKICAgICAgICAgICAgICAgICAgICAgaW50IHNoZWV0Qm90LCBpbnQgY2FyZCwgaW50IGFjY2VudCwgaW50IGRvdCkgewogICAgICAgICAgICB0aGlzKG5hbWUsIGRlc2MsIHRvcEJhciwgc2hlZXRUb3AsIHNoZWV0TWlkLCBzaGVldEJvdCwgY2FyZCwgYWNjZW50LCBkb3QsIDAsIDApOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIFRoZW1lKFN0cmluZyBuYW1lLCBTdHJpbmcgZGVzYywgaW50IHRvcEJhciwgaW50IHNoZWV0VG9wLCBpbnQgc2hlZXRNaWQsCiAgICAgICAgICAgICAgICAgICAgIGludCBzaGVldEJvdCwgaW50IGNhcmQsIGludCBhY2NlbnQsIGludCBkb3QsIGludCBncmFkU3RhcnQsIGludCBncmFkRW5kKSB7CiAgICAgICAgICAgIHRoaXMubmFtZSA9IG5hbWU7CiAgICAgICAgICAgIHRoaXMuZGVzYyA9IGRlc2M7CiAgICAgICAgICAgIHRoaXMudG9wQmFyID0gdG9wQmFyOwogICAgICAgICAgICB0aGlzLnNoZWV0VG9wID0gc2hlZXRUb3A7CiAgICAgICAgICAgIHRoaXMuc2hlZXRNaWQgPSBzaGVldE1pZDsKICAgICAgICAgICAgdGhpcy5zaGVldEJvdCA9IHNoZWV0Qm90OwogICAgICAgICAgICB0aGlzLmNhcmQgPSBjYXJkOwogICAgICAgICAgICB0aGlzLmFjY2VudCA9IGFjY2VudDsKICAgICAgICAgICAgdGhpcy5kb3QgPSBkb3Q7CiAgICAgICAgICAgIHRoaXMuZ3JhZFN0YXJ0ID0gZ3JhZFN0YXJ0OwogICAgICAgICAgICB0aGlzLmdyYWRFbmQgPSBncmFkRW5kOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIGJvb2xlYW4gaGFzR3JhZGllbnQoKSB7CiAgICAgICAgICAgIHJldHVybiBncmFkU3RhcnQgIT0gMCB8fCBncmFkRW5kICE9IDA7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFRoZW1lW10gVEhFTUVTID0gbmV3IFRoZW1lW117CiAgICAgICAgLy8gLS0tLS0tLS0tLS0tLS0tLSDnuq/oibLkuLvpopggLS0tLS0tLS0tLS0tLS0tLQogICAgICAgIG5ldyBUaGVtZSgi5pmo5piPIiwgIue6r+iJsiDCtyDloqjok53lupUiLAogICAgICAgICAgICAweEZGMEQxNTI0LCAweEZGMUMyNzQwLCAweEZGMTUxRTMwLCAweEZGMTExODI2LCAweEZGMUUyQTQyLCAweEZGMkU2QkU2LCAweEZGRThDNzlBKSwKICAgICAgICBuZXcgVGhlbWUoIue6r+m7kSIsICLnuq/oibIgwrcgT0xFRCDnnIHnlLUiLAogICAgICAgICAgICAweEZGMDAwMDAwLCAweEZGMTYxNjE2LCAweEZGMEUwRTBFLCAweEZGMDgwODA4LCAweEZGMUExQTFBLCAweEZGNUI4REVGLCAweEZGOUFBNEI1KSwKICAgICAgICBuZXcgVGhlbWUoIue6r+mdkiIsICLnuq/oibIgwrcg5rex6Z2S5bqVIiwKICAgICAgICAgICAgMHhGRjA2MjAxRiwgMHhGRjBEMkMyQiwgMHhGRjBBMjMyMiwgMHhGRjA3MUExOSwgMHhGRjExMzUzMiwgMHhGRjFGQkZBRSwgMHhGRjJCRDRDMSksCiAgICAgICAgbmV3IFRoZW1lKCLnuq/nu78iLCAi57qv6ImyIMK3IOWiqOe7v+W6lSIsCiAgICAgICAgICAgIDB4RkYwQTIyMTQsIDB4RkYxMTMwMUQsIDB4RkYwQzI2MTYsIDB4RkYwODFCMTAsIDB4RkYxNjNBMjQsIDB4RkYyRkEzNUYsIDB4RkYzRkNCNzYpLAogICAgICAgIG5ldyBUaGVtZSgi57qv57SrIiwgIue6r+iJsiDCtyDmt7HntKvlupUiLAogICAgICAgICAgICAweEZGMTcwRjJBLCAweEZGMjQxQTQyLCAweEZGMUIxMzMzLCAweEZGMTQwRTI1LCAweEZGMkExRjRDLCAweEZGN0M1Q0UwLCAweEZGOUM3REYwKSwKICAgICAgICBuZXcgVGhlbWUoIue6r+eQpeePgCIsICLnuq/oibIgwrcg5pqW6buR5bqVIiwKICAgICAgICAgICAgMHhGRjI0MUEwQSwgMHhGRjMzMjYxMSwgMHhGRjI4MUQwRCwgMHhGRjFDMTQwOCwgMHhGRjNBMkMxNSwgMHhGRkNGOEExRSwgMHhGRkUwQTYzOCksCiAgICAgICAgbmV3IFRoZW1lKCLnuq/ok50iLCAi57qv6ImyIMK3IOa3seiTneW6lSIsCiAgICAgICAgICAgIDB4RkYwQjE3MzAsIDB4RkYxMjIyNEEsIDB4RkYwRTFCM0EsIDB4RkYwQTE0MkIsIDB4RkYxNzJBNTUsIDB4RkYzQjgyRjYsIDB4RkY1RTlCRkYpLAogICAgICAgIG5ldyBUaGVtZSgi57qv546r55GwIiwgIue6r+iJsiDCtyDmmpfnuqLlupUiLAogICAgICAgICAgICAweEZGMkEwRjFBLCAweEZGM0ExNjI2LCAweEZGMkQxMTIwLCAweEZGMjIwQzE3LCAweEZGNDUyMDJGLCAweEZGRDI1MDdBLCAweEZGRTg2QjkzKSwKCiAgICAgICAgLy8gLS0tLS0tLS0tLS0tLS0tLSDmt7fmkK3muJDlj5jkuLvpopggLS0tLS0tLS0tLS0tLS0tLQogICAgICAgIG5ldyBUaGVtZSgi57Sr572X5YWwIiwgIua3t+aQrSDCtyDntKvnvZflhbDmuJDlj5giLAogICAgICAgICAgICAweEZGMjQxQTNELCAweEZGM0IyQTYzLCAweEZGNUEzQjc0LCAweEZGN0E0RTc4LCAweDREMDAwMDAwLCAweEZGQjU4Q0ZGLCAweEZGQzc5QUZGLAogICAgICAgICAgICAweEZGM0IyQTYzLCAweEZGN0E0RTc4KSwKICAgICAgICBuZXcgVGhlbWUoIumOj+mHkSIsICLmt7fmkK0gwrcg5pqW6YeR5riQ5Y+YIiwKICAgICAgICAgICAgMHhGRjJBMUUwQywgMHhGRjNFMkQxMiwgMHhGRjYzNDgxQywgMHhGRjhDNjUyNCwgMHg0QTAwMDAwMCwgMHhGRkUzQjI0QiwgMHhGRkYwQzc2QiwKICAgICAgICAgICAgMHhGRjNFMkQxMiwgMHhGRjhDNjUyNCksCiAgICAgICAgbmV3IFRoZW1lKCLntKvlpJzph5EiLCAi5re35pCtIMK3IOe0q+mHkeaSnuiJsiIsCiAgICAgICAgICAgIDB4RkYxQzE1MzAsIDB4RkYyQTFFNTUsIDB4RkY0QTM0NDAsIDB4RkY2QjRBMjAsIDB4NEEwMDAwMDAsIDB4RkZCNzlDRkYsIDB4RkZEOUI0NkEsCiAgICAgICAgICAgIDB4RkYyQTFFNTUsIDB4RkY2QjRBMjApLAogICAgICAgIG5ldyBUaGVtZSgi5aSc6K+7IiwgIua3t+aQrSDCtyDmt7Hok53ntKsiLAogICAgICAgICAgICAweEZGMEQxNDI0LCAweEZGMTYyMzNELCAweEZGMjkyNjNGLCAweEZGM0IyQTUyLCAweDRBMDAwMDAwLCAweEZGN0Q5QkZGLCAweEZGOUJCNEZGLAogICAgICAgICAgICAweEZGMTYyMzNELCAweEZGM0IyQTUyKSwKICAgICAgICBuZXcgVGhlbWUoIuiLlOe7vyIsICLmt7fmkK0gwrcg5qOu57O757u/IiwKICAgICAgICAgICAgMHhGRjBDMjAxNiwgMHhGRjE3M0IyOCwgMHhGRjMxNTMyQywgMHhGRjRDNkIyRiwgMHg0QTAwMDAwMCwgMHhGRjdCQzk2RiwgMHhGRjlCRTA4RiwKICAgICAgICAgICAgMHhGRjE3M0IyOCwgMHhGRjRDNkIyRiksCiAgICAgICAgbmV3IFRoZW1lKCLmmq7oibIiLCAi5re35pCtIMK3IOaaruWFieeOq+e6oiIsCiAgICAgICAgICAgIDB4RkYyMDEwMUYsIDB4RkYzQTFDM0UsIDB4RkY1QTJDNDQsIDB4RkY3QTNCNEEsIDB4NEEwMDAwMDAsIDB4RkZFMDdBOUEsIDB4RkZGMDhDQTgsCiAgICAgICAgICAgIDB4RkYzQTFDM0UsIDB4RkY3QTNCNEEpLAogICAgICAgIG5ldyBUaGVtZSgi5p2+5aKoIiwgIua3t+aQrSDCtyDpnZLloqjmuJDlj5giLAogICAgICAgICAgICAweEZGMEIxRDIyLCAweEZGMTIzMDNBLCAweEZGMjEzRDQxLCAweEZGMkY0QTQ4LCAweDRBMDAwMDAwLCAweEZGNUNDOEI4LCAweEZGN0ZFMEQyLAogICAgICAgICAgICAweEZGMTIzMDNBLCAweEZGMkY0QTQ4KSwKICAgICAgICBuZXcgVGhlbWUoIua1t+ebkCIsICLmt7fmkK0gwrcg5rW36JOd5riQ5Y+YIiwKICAgICAgICAgICAgMHhGRjBBMUIyNSwgMHhGRjBGMzI0MiwgMHhGRjFENDc1OCwgMHhGRjJBNUM2RSwgMHg0QTAwMDAwMCwgMHhGRjRGQzNEOSwgMHhGRjdBRDhFQSwKICAgICAgICAgICAgMHhGRjBGMzI0MiwgMHhGRjJBNUM2RSkKICAgIH07CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIFBSRUZTID0gImNuX3RoZW1lIjsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfSU5ERVggPSAiaW5kZXgiOwoKICAgIHB1YmxpYyBzdGF0aWMgaW50IGNvdW50KCkgewogICAgICAgIHJldHVybiBUSEVNRVMubGVuZ3RoOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgVGhlbWUgYXQoaW50IGluZGV4KSB7CiAgICAgICAgaWYgKGluZGV4IDwgMCB8fCBpbmRleCA+PSBUSEVNRVMubGVuZ3RoKSBpbmRleCA9IDA7CiAgICAgICAgcmV0dXJuIFRIRU1FU1tpbmRleF07CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBpbnQgZ2V0SW5kZXgoQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgaW50IGkgPSBjb250ZXh0LmdldFNoYXJlZFByZWZlcmVuY2VzKFBSRUZTLCBDb250ZXh0Lk1PREVfUFJJVkFURSkuZ2V0SW50KEtFWV9JTkRFWCwgMCk7CiAgICAgICAgcmV0dXJuIChpIDwgMCB8fCBpID49IFRIRU1FUy5sZW5ndGgpID8gMCA6IGk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBUaGVtZSBnZXQoQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgcmV0dXJuIGF0KGdldEluZGV4KGNvbnRleHQpKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2V0SW5kZXgoQ29udGV4dCBjb250ZXh0LCBpbnQgaW5kZXgpIHsKICAgICAgICBpZiAoaW5kZXggPCAwIHx8IGluZGV4ID49IFRIRU1FUy5sZW5ndGgpIGluZGV4ID0gMDsKICAgICAgICBjb250ZXh0LmdldFNoYXJlZFByZWZlcmVuY2VzKFBSRUZTLCBDb250ZXh0Lk1PREVfUFJJVkFURSkuZWRpdCgpLnB1dEludChLRVlfSU5ERVgsIGluZGV4KS5hcHBseSgpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGludCBkcChDb250ZXh0IGNvbnRleHQsIGludCB2YWx1ZSkgewogICAgICAgIHJldHVybiBNYXRoLnJvdW5kKHZhbHVlICogY29udGV4dC5nZXRSZXNvdXJjZXMoKS5nZXREaXNwbGF5TWV0cmljcygpLmRlbnNpdHkpOwogICAgfQoKICAgIC8qKiDpnaLmnb8v5Y2h54mH6IOM5pmv77ya57qv6Imy5Li76aKY55So5bqV6Imy77yM5re35pCt5Li76aKY55So5a+56KeS5riQ5Y+Y44CCICovCiAgICBwdWJsaWMgc3RhdGljIEdyYWRpZW50RHJhd2FibGUgcGFuZWxCYWNrZ3JvdW5kKENvbnRleHQgY29udGV4dCwgaW50IHJhZGl1c0RwLCBpbnQgc3Ryb2tlQ29sb3IpIHsKICAgICAgICBUaGVtZSB0ID0gZ2V0KGNvbnRleHQpOwogICAgICAgIEdyYWRpZW50RHJhd2FibGUgZzsKICAgICAgICBpZiAodC5oYXNHcmFkaWVudCgpKSB7CiAgICAgICAgICAgIGludCBhID0gKHQuZ3JhZFN0YXJ0ICYgMHgwMEZGRkZGRikgfCAweEYyMDAwMDAwOwogICAgICAgICAgICBpbnQgYiA9ICh0LmdyYWRFbmQgJiAweDAwRkZGRkZGKSB8IDB4RjIwMDAwMDA7CiAgICAgICAgICAgIGcgPSBuZXcgR3JhZGllbnREcmF3YWJsZShHcmFkaWVudERyYXdhYmxlLk9yaWVudGF0aW9uLlRMX0JSLCBuZXcgaW50W117YSwgYn0pOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGcgPSBuZXcgR3JhZGllbnREcmF3YWJsZSgpOwogICAgICAgICAgICBnLnNldENvbG9yKCh0LnNoZWV0VG9wICYgMHgwMEZGRkZGRikgfCAweEY1MDAwMDAwKTsKICAgICAgICB9CiAgICAgICAgZy5zZXRDb3JuZXJSYWRpdXMoZHAoY29udGV4dCwgcmFkaXVzRHApKTsKICAgICAgICBpZiAoc3Ryb2tlQ29sb3IgIT0gMCkgZy5zZXRTdHJva2UoZHAoY29udGV4dCwgMSksIHN0cm9rZUNvbG9yKTsKICAgICAgICByZXR1cm4gZzsKICAgIH0KCiAgICAvKiog5bqV6YOo5by55bGC55qE5ZyG6KeS6aG26YOo5riQ5Y+Y6IOM5pmv44CCICovCiAgICBwdWJsaWMgc3RhdGljIEdyYWRpZW50RHJhd2FibGUgc2hlZXRCYWNrZ3JvdW5kKENvbnRleHQgY29udGV4dCkgewogICAgICAgIFRoZW1lIHQgPSBnZXQoY29udGV4dCk7CiAgICAgICAgZmxvYXQgciA9IGRwKGNvbnRleHQsIDI0KTsKICAgICAgICBHcmFkaWVudERyYXdhYmxlIGc7CiAgICAgICAgaWYgKHQuaGFzR3JhZGllbnQoKSkgewogICAgICAgICAgICBnID0gbmV3IEdyYWRpZW50RHJhd2FibGUoR3JhZGllbnREcmF3YWJsZS5PcmllbnRhdGlvbi5CT1RUT01fVE9QLAogICAgICAgICAgICAgICAgbmV3IGludFtde3QuZ3JhZEVuZCwgdC5zaGVldE1pZCwgdC5ncmFkU3RhcnR9KTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBnID0gbmV3IEdyYWRpZW50RHJhd2FibGUoR3JhZGllbnREcmF3YWJsZS5PcmllbnRhdGlvbi5CT1RUT01fVE9QLAogICAgICAgICAgICAgICAgbmV3IGludFtde3Quc2hlZXRCb3QsIHQuc2hlZXRNaWQsIHQuc2hlZXRUb3B9KTsKICAgICAgICB9CiAgICAgICAgZy5zZXRDb3JuZXJSYWRpaShuZXcgZmxvYXRbXXtyLCByLCByLCByLCAwLCAwLCAwLCAwfSk7CiAgICAgICAgZy5zZXRTdHJva2UoZHAoY29udGV4dCwgMSksIHQuY2FyZCk7CiAgICAgICAgcmV0dXJuIGc7CiAgICB9Cgp9Cg==
+package com.termux.app;
+
+import android.content.Context;
+import android.graphics.drawable.GradientDrawable;
+
+/**
+ * 中文优化版：配色方案管理。
+ * 提供 8 套纯色主题 + 8 套混搭渐变主题，切换后终端背景、悬浮球、弹层立即生效。
+ */
+public class CnTheme {
+
+    public static class Theme {
+        public final String name;
+        public final String desc;
+        public final int topBar;
+        public final int sheetTop;
+        public final int sheetMid;
+        public final int sheetBot;
+        public final int card;
+        public final int accent;
+        public final int dot;
+        /** 混搭渐变的两个颜色；都为 0 表示纯色主题。 */
+        public final int gradStart;
+        public final int gradEnd;
+
+        public Theme(String name, String desc, int topBar, int sheetTop, int sheetMid,
+                     int sheetBot, int card, int accent, int dot) {
+            this(name, desc, topBar, sheetTop, sheetMid, sheetBot, card, accent, dot, 0, 0);
+        }
+
+        public Theme(String name, String desc, int topBar, int sheetTop, int sheetMid,
+                     int sheetBot, int card, int accent, int dot, int gradStart, int gradEnd) {
+            this.name = name;
+            this.desc = desc;
+            this.topBar = topBar;
+            this.sheetTop = sheetTop;
+            this.sheetMid = sheetMid;
+            this.sheetBot = sheetBot;
+            this.card = card;
+            this.accent = accent;
+            this.dot = dot;
+            this.gradStart = gradStart;
+            this.gradEnd = gradEnd;
+        }
+
+        public boolean hasGradient() {
+            return gradStart != 0 || gradEnd != 0;
+        }
+    }
+
+    private static final Theme[] THEMES = new Theme[]{
+        // ---------------- 纯色主题 ----------------
+        new Theme("晨昏", "纯色 · 墨蓝底",
+            0xFF0D1524, 0xFF1C2740, 0xFF151E30, 0xFF111826, 0xFF1E2A42, 0xFF2E6BE6, 0xFFE8C79A),
+        new Theme("纯黑", "纯色 · OLED 省电",
+            0xFF000000, 0xFF161616, 0xFF0E0E0E, 0xFF080808, 0xFF1A1A1A, 0xFF5B8DEF, 0xFF9AA4B5),
+        new Theme("纯青", "纯色 · 深青底",
+            0xFF06201F, 0xFF0D2C2B, 0xFF0A2322, 0xFF071A19, 0xFF113532, 0xFF1FBFAE, 0xFF2BD4C1),
+        new Theme("纯绿", "纯色 · 墨绿底",
+            0xFF0A2214, 0xFF11301D, 0xFF0C2616, 0xFF081B10, 0xFF163A24, 0xFF2FA35F, 0xFF3FCB76),
+        new Theme("纯紫", "纯色 · 深紫底",
+            0xFF170F2A, 0xFF241A42, 0xFF1B1333, 0xFF140E25, 0xFF2A1F4C, 0xFF7C5CE0, 0xFF9C7DF0),
+        new Theme("纯琥珀", "纯色 · 暖黑底",
+            0xFF241A0A, 0xFF332611, 0xFF281D0D, 0xFF1C1408, 0xFF3A2C15, 0xFFCF8A1E, 0xFFE0A638),
+        new Theme("纯蓝", "纯色 · 深蓝底",
+            0xFF0B1730, 0xFF12224A, 0xFF0E1B3A, 0xFF0A142B, 0xFF172A55, 0xFF3B82F6, 0xFF5E9BFF),
+        new Theme("纯玫瑰", "纯色 · 暗红底",
+            0xFF2A0F1A, 0xFF3A1626, 0xFF2D1120, 0xFF220C17, 0xFF45202F, 0xFFD2507A, 0xFFE86B93),
+
+        // ---------------- 混搭渐变主题 ----------------
+        new Theme("紫罗兰", "混搭 · 紫罗兰渐变",
+            0xFF241A3D, 0xFF3B2A63, 0xFF5A3B74, 0xFF7A4E78, 0x4D000000, 0xFFB58CFF, 0xFFC79AFF,
+            0xFF3B2A63, 0xFF7A4E78),
+        new Theme("鎏金", "混搭 · 暖金渐变",
+            0xFF2A1E0C, 0xFF3E2D12, 0xFF63481C, 0xFF8C6524, 0x4A000000, 0xFFE3B24B, 0xFFF0C76B,
+            0xFF3E2D12, 0xFF8C6524),
+        new Theme("紫夜金", "混搭 · 紫金撞色",
+            0xFF1C1530, 0xFF2A1E55, 0xFF4A3440, 0xFF6B4A20, 0x4A000000, 0xFFB79CFF, 0xFFD9B46A,
+            0xFF2A1E55, 0xFF6B4A20),
+        new Theme("夜读", "混搭 · 深蓝紫",
+            0xFF0D1424, 0xFF16233D, 0xFF29263F, 0xFF3B2A52, 0x4A000000, 0xFF7D9BFF, 0xFF9BB4FF,
+            0xFF16233D, 0xFF3B2A52),
+        new Theme("苔绿", "混搭 · 森系绿",
+            0xFF0C2016, 0xFF173B28, 0xFF31532C, 0xFF4C6B2F, 0x4A000000, 0xFF7BC96F, 0xFF9BE08F,
+            0xFF173B28, 0xFF4C6B2F),
+        new Theme("暮色", "混搭 · 暮光玫红",
+            0xFF20101F, 0xFF3A1C3E, 0xFF5A2C44, 0xFF7A3B4A, 0x4A000000, 0xFFE07A9A, 0xFFF08CA8,
+            0xFF3A1C3E, 0xFF7A3B4A),
+        new Theme("松墨", "混搭 · 青墨渐变",
+            0xFF0B1D22, 0xFF12303A, 0xFF213D41, 0xFF2F4A48, 0x4A000000, 0xFF5CC8B8, 0xFF7FE0D2,
+            0xFF12303A, 0xFF2F4A48),
+        new Theme("海盐", "混搭 · 海蓝渐变",
+            0xFF0A1B25, 0xFF0F3242, 0xFF1D4758, 0xFF2A5C6E, 0x4A000000, 0xFF4FC3D9, 0xFF7AD8EA,
+            0xFF0F3242, 0xFF2A5C6E)
+    };
+
+    private static final String PREFS = "cn_theme";
+    private static final String KEY_INDEX = "index";
+
+    public static int count() {
+        return THEMES.length;
+    }
+
+    public static Theme at(int index) {
+        if (index < 0 || index >= THEMES.length) index = 0;
+        return THEMES[index];
+    }
+
+    public static int getIndex(Context context) {
+        int i = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getInt(KEY_INDEX, 0);
+        return (i < 0 || i >= THEMES.length) ? 0 : i;
+    }
+
+    public static Theme get(Context context) {
+        return at(getIndex(context));
+    }
+
+    public static void setIndex(Context context, int index) {
+        if (index < 0 || index >= THEMES.length) index = 0;
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putInt(KEY_INDEX, index).apply();
+    }
+
+    private static int dp(Context context, int value) {
+        return Math.round(value * context.getResources().getDisplayMetrics().density);
+    }
+
+    /** 面板/卡片背景：纯色主题用底色，混搭主题用对角渐变。 */
+    public static GradientDrawable panelBackground(Context context, int radiusDp, int strokeColor) {
+        Theme t = get(context);
+        GradientDrawable g;
+        if (t.hasGradient()) {
+            int a = (t.gradStart & 0x00FFFFFF) | 0xF2000000;
+            int b = (t.gradEnd & 0x00FFFFFF) | 0xF2000000;
+            g = new GradientDrawable(GradientDrawable.Orientation.TL_BR, new int[]{a, b});
+        } else {
+            g = new GradientDrawable();
+            g.setColor((t.sheetTop & 0x00FFFFFF) | 0xF5000000);
+        }
+        g.setCornerRadius(dp(context, radiusDp));
+        if (strokeColor != 0) g.setStroke(dp(context, 1), strokeColor);
+        return g;
+    }
+
+    /** 底部弹层的圆角顶部渐变背景。 */
+    public static GradientDrawable sheetBackground(Context context) {
+        Theme t = get(context);
+        float r = dp(context, 24);
+        GradientDrawable g;
+        if (t.hasGradient()) {
+            g = new GradientDrawable(GradientDrawable.Orientation.BOTTOM_TOP,
+                new int[]{t.gradEnd, t.sheetMid, t.gradStart});
+        } else {
+            g = new GradientDrawable(GradientDrawable.Orientation.BOTTOM_TOP,
+                new int[]{t.sheetBot, t.sheetMid, t.sheetTop});
+        }
+        g.setCornerRadii(new float[]{r, r, r, r, 0, 0, 0, 0});
+        g.setStroke(dp(context, 1), t.card);
+        return g;
+    }
+
+}

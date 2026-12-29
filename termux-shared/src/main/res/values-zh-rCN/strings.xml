@@ -1,1 +1,110 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KCjwhRE9DVFlQRSByZXNvdXJjZXMgWwogICAgPCFFTlRJVFkgVEVSTVVYX1BBQ0tBR0VfTkFNRSAiY29tLnZpb2xldCI+CiAgICA8IUVOVElUWSBURVJNVVhfQVBQX05BTUUgIlRlcm11eCI+CiAgICA8IUVOVElUWSBURVJNVVhfQVBJX0FQUF9OQU1FICJUZXJtdXg6QVBJIj4KICAgIDwhRU5USVRZIFRFUk1VWF9CT09UX0FQUF9OQU1FICJUZXJtdXg6Qm9vdCI+CiAgICA8IUVOVElUWSBURVJNVVhfRkxPQVRfQVBQX05BTUUgIlRlcm11eDpGbG9hdCI+CiAgICA8IUVOVElUWSBURVJNVVhfU1RZTElOR19BUFBfTkFNRSAiVGVybXV4OlN0eWxpbmciPgogICAgPCFFTlRJVFkgVEVSTVVYX1RBU0tFUl9BUFBfTkFNRSAiVGVybXV4OlRhc2tlciI+CiAgICA8IUVOVElUWSBURVJNVVhfV0lER0VUX0FQUF9OQU1FICJUZXJtdXg6V2lkZ2V0Ij4KICAgIDwhRU5USVRZIFRFUk1VWF9QUkVGSVhfRElSX1BBVEggIi9kYXRhL2RhdGEvY29tLnZpb2xldC9maWxlcy91c3IiPgogICAgXT4KCjxyZXNvdXJjZXM+CgogICAgPHN0cmluZyBuYW1lPSJtc2dfZGlyZWN0b3J5X2Fic29sdXRlX3BhdGgiPiUxJHMg55uu5b2V57ud5a+56Lev5b6EOiBcIiUyJHNcIjwvc3RyaW5nPgoKICAgIDwhLS0gUGFja2FnZVV0aWxzIC0tPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9hcHBfbm90X2luc3RhbGxlZF9vcl9kaXNhYmxlZF93YXJuaW5nIj4lMSRzICglMiRzKSDlupTnlKjmnKrlronoo4XmiJblt7LnpoHnlKjjgII8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZ2V0X3BhY2thZ2VfY29udGV4dF9mYWlsZWRfdGl0bGUiPuiOt+WPlui9r+S7tuWMheS4iuS4i+aWh+Wksei0pTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9nZXRfcGFja2FnZV9jb250ZXh0X2ZhaWxlZF9tZXNzYWdlIj7ml6Dms5Xojrflj5YgXCIlMSRzXCIg6L2v5Lu25YyF55qE5LiK5LiL5paH44CCCiAgICAgICAg6L+Z5Y+v6IO95piv5Zug5Li66K+l5bqU55So6L2v5Lu25YyF5pyq5a6J6KOF77yM5oiW5YW2IEFQSyDnrb7lkI3kuI7lvZPliY3lupTnlKjkuI3lkIzjgII8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZ2V0X3BhY2thZ2VfY29udGV4dF9mYWlsZWRfaGVscF91cmxfbWVzc2FnZSI+5p+l55yLICUxJHMg5LqG6Kej5pu05aSa6K+m5oOF44CCPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVycm9yX2dldF9jb21wb25lbnRfc3RhdGVfZmFpbGVkIj7ojrflj5YgJTEkcy8lMiRzIOe7hOS7tueKtuaAgeWksei0pTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9lbmFibGVfY29tcG9uZW50X2ZhaWxlZCI+5ZCv55SoICUxJHMvJTIkcyDnu4Tku7blpLHotKU8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZGlzYWJsZV9jb21wb25lbnRfZmFpbGVkIj7npoHnlKggJTEkcy8lMiRzIOe7hOS7tuWksei0pTwvc3RyaW5nPgoKICAgIDwhLS0gUGVybWlzc2lvblV0aWxzIC0tPgogICAgPHN0cmluZyBuYW1lPSJtZXNzYWdlX3N1ZG9fcGxlYXNlX2dyYW50X3Blcm1pc3Npb25zIj7or7fmjojkuojmiYDor7fmsYLnmoTmnYPpmZA8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZmFpbGVkX3RvX3JlcXVlc3RfcGVybWlzc2lvbnMiPuivt+axguadg+mZkOWksei0pSAocmVxdWVzdCBjb2RlICUxJGQpOiAlMiRzPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVycm9yX2F0dGVtcHRlZF90b19jaGVja19mb3JfcGVybWlzc2lvbnNfbm90X3JlcXVlc3RlZCI+5bCd6K+V5qOA5p+l5pyq5Zyo5bqU55So5riF5Y2V5Lit5aOw5piO55qE5p2D6ZmQOiAlMSRzPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVycm9yX2F0dGVtcHRlZF90b19hc2tfZm9yX3Blcm1pc3Npb25zX25vdF9yZXF1ZXN0ZWQiPuWwneivleivt+axguacquWcqOW6lOeUqOa4heWNleS4reWjsOaYjueahOadg+mZkDogJTEkczwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9oYXNfbm90X3JlcXVlc3RlZF9sZWdhY3lfZXh0ZXJuYWxfc3RvcmFnZSI+XCIlMSRzXCIg6L2v5Lu25YyF55qEIHRhcmdldFNka1ZlcnNpb24g5Li6ICUyJGTvvIzov5DooYzlnKggYW5kcm9pZCBzZGsgJTMkZCDkuIrvvIzkvYbmnKrlnKjlupTnlKjmuIXljZXkuK3lsIYgcmVxdWVzdExlZ2FjeUV4dGVybmFsU3RvcmFnZSDorr7kuLogdHJ1ZTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfcmVxdWlyZXNfZHVtcF9hbmRfcGFja2FnZV91c2FnZV9zdGF0c19wZXJtaXNzaW9ucyI+6ZyA6KaBIGBEVU1QYCDlkowgYFBBQ0tBR0VfVVNBR0VfU1RBVFNgIOadg+mZkDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9kaXNwbGF5X292ZXJfb3RoZXJfYXBwc19wZXJtaXNzaW9uX25vdF9ncmFudGVkIj4lMSRzIOmcgOimgQogICAgICAgIOKAnOaYvuekuuWcqOWFtuS7luW6lOeUqOS4iuWxguKAnSDmnYPpmZDmiY3og73lnKggQW5kcm9pZCA+PSAxMCDkuIrku47lkI7lj7DlkK/liqggYWN0aXZpdHkg5ZKMIHNlcnZpY2XjgIIKICAgICAgICDor7flnKggQW5kcm9pZCDorr7nva4gLT4g5bqU55SoIC0+ICUxJHMgLT4g6auY57qnIC0+IOaYvuekuuWcqOWFtuS7luW6lOeUqOS4iuWxgiDkuK3mjojkuojjgIIKICAgICAgICDkuI3lkIzorr7lpIfkuIrmnYPpmZDlkI3np7Dlj6/og73kuI3lkIzvvIzkvovlpoLlsI/nsbPkuIrnp7DkuLoKICAgICAgICDigJzlkI7lj7DlvLnlh7rnlYzpnaLigJ3vvIzor7fmn6XnnIsgaHR0cHM6Ly9kb250a2lsbG15YXBwLmNvbSDkuobop6PlkITorr7lpIfnmoTnibnmnInpl67popjjgII8L3N0cmluZz4KCiAgICA8IS0tIFRlcm11eFBsdWdpblV0aWxzIC0tPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9hbGxvd19leHRlcm5hbF9hcHBzX3VuZ3JhbnRlZCI+JTEkcyDpnIDopoHlnKggYCUyJHNgIOaWh+S7tuS4reWwhiBgYWxsb3ctZXh0ZXJuYWwtYXBwc2AKICAgICAgICDlsZ7mgKforr7nva7kuLogYHRydWVg44CCPC9zdHJpbmc+CgogICAgPCEtLSBSZXBvcnRBY3Rpdml0eSAtLT4KICAgIDxzdHJpbmcgbmFtZT0idGl0bGVfcmVwb3J0X3RleHQiPuaKpeWRiuaWh+acrDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfcmVwb3J0X3RydW5jYXRlZCI+KirmiqXlkYrlt7LmiKrmlq0qKlxuXG7miqXlkYrov4flpKfvvIzml6Dms5XlnKjmraTmn6XnnIvjgIIKICAgICAgICDor7fkvb/nlKjpgInpobnoj5zljZXvvIjlj7PkuIrop5LkuInkuKrngrnvvInkuK3nmoTigJzkv53lrZjliLDmlofku7bigJ3pgInpobnvvIzlubblnKjlpJbpg6jmlofmnKznvJbovpHlmajlupTnlKjkuK3mn6XnnIvjgIJcblxuIyNcblxuPC9zdHJpbmc+CgogICAgPCEtLSBTaGFyZVV0aWxzIC0tPgogICAgPHN0cmluZyBuYW1lPSJ0aXRsZV9zaGFyZV93aXRoIj7liIbkuqvoh7M8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0idGl0bGVfb3Blbl91cmxfd2l0aCI+5omT5byA572R5Z2A5pa55byPPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Im1zZ19zdG9yYWdlX3Blcm1pc3Npb25fbm90X2dyYW50ZWQiPuWtmOWCqOadg+mZkOacquaOiOS6iOOAgjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfZmlsZV9zYXZlZF9zdWNjZXNzZnVsbHkiPiUxJHMg5paH5Lu25bey5oiQ5Yqf5L+d5a2Y5YiwIFwiJTIkc1wiPC9zdHJpbmc+CgogICAgPCEtLSBTaGVsbCAtLT4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3Jfc2VuZGluZ19zaWdraWxsX3RvX3Byb2Nlc3MiPuagueaNrueUqOaIt+ivt+axguaIluWboOS4uiBhbmRyb2lkIOato+WcqOe7iOatouaJp+ihjOacjeWKoe+8jOWQkei/m+eoi+WPkemAgSBTSUdLSUxMPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVycm9yX2V4ZWN1dGFibGVfdW5zZXQiPnNoZWxsIOWRveS7pOeahOWPr+aJp+ihjOaWh+S7tuacquiuvue9riBcIiUxJHNcIjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9leGVjdXRpb25fY2FuY2VsbGVkIj7nlLHkuo7miafooYzmnI3liqHmraPlnKjooqvnu4jmraLvvIzmiafooYzlt7Llj5bmtog8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZmFpbGVkX3RvX2V4ZWN1dGVfdGVybXV4X3Nlc3Npb25fY29tbWFuZCI+5omn6KGMIFwiJTEkc1wiIHRlcm11eCDkvJror53lkb3ku6TlpLHotKU8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZmFpbGVkX3RvX2V4ZWN1dGVfYXBwX3NoZWxsX2NvbW1hbmQiPuaJp+ihjCBcIiUxJHNcIiBhcHAgc2hlbGwg5ZG95Luk5aSx6LSlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVycm9yX2V4Y2VwdGlvbl9yZWNlaXZlZF93aGlsZV9leGVjdXRpbmdfdGVybXV4X3Nlc3Npb25fY29tbWFuZCI+5omn6KGMIFwiJTEkc1wiIHRlcm11eCDkvJror53lkb3ku6Tml7bmlLbliLDlvILluLjjgIJcbuW8guW4uDogJTIkczwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9leGNlcHRpb25fcmVjZWl2ZWRfd2hpbGVfZXhlY3V0aW5nX2FwcF9zaGVsbF9jb21tYW5kIj7miafooYwgXCIlMSRzXCIgYXBwIHNoZWxsIOWRveS7pOaXtuaUtuWIsOW8guW4uOOAglxu5byC5bi4OiAlMiRzPC9zdHJpbmc+CgogICAgPCEtLSBUZXJtdXhVdGlscyAtLT4KICAgIDxzdHJpbmcgbmFtZT0ibXNnX3JlcG9ydF9pc3N1ZSI+CiAgICAgICAg5aaC5p6c5L2g5oOz5oql5ZGK5q2k6Zeu6aKY77yM6K+35LuO6YCJ6aG56I+c5Y2V77yI5Y+z5LiK6KeS5LiJ5Liq54K577yJ5aSN5Yi25YW25paH5pys77yM5bm25Zyo5Lul5LiL5Lu75LiA6ZO+5o6l5LiK5Y+R5biDIGlzc3Vl44CCCiAgICAgICAgXG5cbuWmguaenOS9oOimgeWPkeW4gyBUZXJtdXgg5bqU55So5bSp5rqD5oql5ZGK77yM6K+35bC95Y+v6IO95o+Q5L6b5L2g5b2T5pe25q2j5Zyo5YGa5LuA5LmI44CB5a+86Ie05bSp5rqD5Lul5Y+K5aaC5L2V5aSN546w55qE6K+m57uG5L+h5oGv44CCCiAgICAgICAgXG5cbuWmguaenOS9oOWcqCBHaXRIdWIg5LiK5Y+R5biDIGlzc3Vl77yM6K+35bCG5YW25Y+R5biD5Yiw6K+l5oql5ZGK5omA5bGe55qE5LuT5bqT5Lit44CCCiAgICAgICAg5LuF55SoKirvvIjpg6jliIbvvInmiKrlm74qKuiAjOmdnuWkjeWItueahOaWh+acrOaIluatpOaKpeWRiueahOaWh+S7tuadpeaPkOS6pCBpc3N1ZSDmiJblj5HpgIHpgq7ku7bvvIwqKuW+iOWPr+iDveiiq+iHquWKqOWFs+mXrS/liKDpmaQqKuOAguS9oOWPr+S7pemAieaLqeaAp+WcsOenu+mZpOS7u+S9leS9oOiupOS4uuengeWvhuOAgeS4jeaDs+WIhuS6q+aIluS4jumXrumimOaXoOWFs+eahOiuvuWkh+eJueWumuS/oeaBr+OAggogICAgICAgIFxuXG7miJHku6zkuI3kuLrku7vkvZXkuI7pu5HlrqLnm7jlhbPnmoTlt6Xlhbcv6ISa5pys5o+Q5L6b5pSv5oyB44CC6YCa6L+H6YKu5Lu244CBR2l0SHViIOaIluWFtuS7luWumOaWuSB0ZXJtdXgg56S+5Yy66K665Z2b5o+Q5Ye655qE5Lu75L2V55u45YWz6Zeu6aKYKirlvojlj6/og73ooqvoh6rliqjlhbPpl60v5Yig6ZmkKirvvIznlJroh7Plj6/og73lr7zoh7QqKuS4tOaXtuaIluawuOS5hSoq5bCB56aB44CC6K+m5oOF6K+35p+l55yLICUxJHMvd2lraS9IYWNraW5n44CCPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJtc2dfdGVybXV4X2FwcF9yZXF1aXJlZF9ieV9hcHAiPiUxJHMg5bqU55So6L+Q6KGMIHRlcm11eCDlkb3ku6TpnIDopoEgJlRFUk1VWF9BUFBfTkFNRTvjgII8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfdGVybXV4X2FwcF9wYWNrYWdlX2NvbnRleHRfbm90X2FjY2Vzc2libGUiPiZURVJNVVhfQVBQX05BTUU7IOW6lOeUqO+8iOi9r+S7tuWMheS4iuS4i+aWh++8ieS4jeWPr+iuv+mXruOAgjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl90ZXJtdXhfcHJlZml4X2Rpcl9wYXRoX25vdF9hY2Nlc3NpYmxlIj4lMSRzIOW6lOeUqOaXoOazleiuv+mXriAmVEVSTVVYX0FQUF9OQU1FOyDlupTnlKjnmoQgJFBSRUZJWCDnm67lvZXjgIIKICAgICAgICDov5nlj6/og73mmK/lm6DkuLrkvaDmsqHmnInlronoo4XmiJborr7nva4gJlRFUk1VWF9BUFBfTkFNRTsg5bqU55So77yM5oiW6ICFCiAgICAgICAgJlRFUk1VWF9BUFBfTkFNRTsg5bqU55So5ZKMICUxJHMg5bqU55So55qEIEFQSyDnrb7lkI3kuI3lkIzvvIjkvovlpoLkvaDku47kuI3lkIzmnaXmupDlronoo4Xkuobov5nkuKTkuKrlupTnlKjvvInjgIIKICAgICAgICDkuZ/lj6/og73mmK/lm6DkuLogJlRFUk1VWF9BUFBfTkFNRTsg55qEICRQUkVGSVgg55uu5b2VIFwiJlRFUk1VWF9QUkVGSVhfRElSX1BBVEg7XCIg5LiN5a2Y5Zyo77yM5oiW5rKh5pyJ6K+744CB5YaZ44CB5omn6KGM5p2D6ZmQ44CCPC9zdHJpbmc+CgogICAgPCEtLSDmnYLpobkgLS0+CiAgICA8c3RyaW5nIG5hbWU9ImFjdGlvbl95ZXMiPuaYrzwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJhY3Rpb25fbm8iPuWQpjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJhY3Rpb25fY29weSI+5aSN5Yi2PC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImFjdGlvbl9zaGFyZSI+5YiG5LqrPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImFjdGlvbl9jYW5jZWwiPuWPlua2iDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJhY3Rpb25fc2F2ZV90b19maWxlIj7kv53lrZjliLDmlofku7Y8L3N0cmluZz4KCiAgICA8c3RyaW5nIG5hbWU9Im1zZ19zdG9yYWdlX3Blcm1pc3Npb25fZ3JhbnRlZF9vbl9yZXF1ZXN0Ij7nlKjmiLfmoLnmja7or7fmsYLmjojkuojkuoblrZjlgqjmnYPpmZA8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibXNnX3N0b3JhZ2VfcGVybWlzc2lvbl9ub3RfZ3JhbnRlZF9vbl9yZXF1ZXN0Ij7nlKjmiLfmnKrmoLnmja7or7fmsYLmjojkuojlrZjlgqjmnYPpmZA8L3N0cmluZz4KCiAgICA8IS0tIOWQr+WKqOWZqOWbvuaghyAtLT4KICAgIDxzdHJpbmcgbmFtZT0iYWN0aW9uX2VuYWJsZV9sYXVuY2hlcl9pY29uIj7lkK/nlKjlkK/liqjlmajlm77moIc8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iYWN0aW9uX2Rpc2FibGVfbGF1bmNoZXJfaWNvbiI+56aB55So5ZCv5Yqo5Zmo5Zu+5qCHPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Im1zZ19lbmFibGluZ19sYXVuY2hlcl9pY29uIj7mraPlnKjlkK/nlKggJTEkcyDlupTnlKjlkK/liqjlmajlm77moIc8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibXNnX2Rpc2FibGluZ19sYXVuY2hlcl9pY29uIj7mraPlnKjnpoHnlKggJTEkcyDlupTnlKjlkK/liqjlmajlm77moIc8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ19sYXVuY2hlcl9pY29uX3RpdGxlIj7lkK/liqjlmajlm77moIflt7LlkK/nlKg8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ19sYXVuY2hlcl9pY29uX2VuYWJsZWRfb2ZmIj7lkK/liqjlmajlm77moIflsIbooqvnpoHnlKjjgII8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ19sYXVuY2hlcl9pY29uX2VuYWJsZWRfb24iPuWQr+WKqOWZqOWbvuagh+Wwhuiiq+WQr+eUqOOAgijpu5jorqQpPC9zdHJpbmc+CgogICAgPCEtLSDml6Xlv5fnuqfliKsgLS0+CiAgICA8c3RyaW5nIG5hbWU9ImxvZ19sZXZlbF90aXRsZSI+5pel5b+X57qn5YirPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImxvZ19sZXZlbF9vZmYiPuWFs+mXrTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJsb2dfbGV2ZWxfbm9ybWFsIj7mma7pgJo8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibG9nX2xldmVsX2RlYnVnIj7osIPor5U8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibG9nX2xldmVsX3ZlcmJvc2UiPuivpue7hjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJsb2dfbGV2ZWxfdW5rbm93biI+KuacquefpSo8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibG9nX2xldmVsX3ZhbHVlIj5sb2djYXQg5pel5b+X57qn5Yir5bey6K6+572u5Li6IFwiJTEkc1wiPC9zdHJpbmc+Cgo8L3Jlc291cmNlcz4K
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.violet">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_API_APP_NAME "Termux:API">
+    <!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot">
+    <!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float">
+    <!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling">
+    <!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker">
+    <!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">
+    <!ENTITY TERMUX_PREFIX_DIR_PATH "/data/data/com.violet/files/usr">
+    ]>
+
+<resources>
+
+    <string name="msg_directory_absolute_path">%1$s 目录绝对路径: \"%2$s\"</string>
+
+    <!-- PackageUtils -->
+    <string name="error_app_not_installed_or_disabled_warning">%1$s (%2$s) 应用未安装或已禁用。</string>
+    <string name="error_get_package_context_failed_title">获取软件包上下文失败</string>
+    <string name="error_get_package_context_failed_message">无法获取 \"%1$s\" 软件包的上下文。
+        这可能是因为该应用软件包未安装，或其 APK 签名与当前应用不同。</string>
+    <string name="error_get_package_context_failed_help_url_message">查看 %1$s 了解更多详情。</string>
+    <string name="error_get_component_state_failed">获取 %1$s/%2$s 组件状态失败</string>
+    <string name="error_enable_component_failed">启用 %1$s/%2$s 组件失败</string>
+    <string name="error_disable_component_failed">禁用 %1$s/%2$s 组件失败</string>
+
+    <!-- PermissionUtils -->
+    <string name="message_sudo_please_grant_permissions">请授予所请求的权限</string>
+    <string name="error_failed_to_request_permissions">请求权限失败 (request code %1$d): %2$s</string>
+    <string name="error_attempted_to_check_for_permissions_not_requested">尝试检查未在应用清单中声明的权限: %1$s</string>
+    <string name="error_attempted_to_ask_for_permissions_not_requested">尝试请求未在应用清单中声明的权限: %1$s</string>
+    <string name="error_has_not_requested_legacy_external_storage">\"%1$s\" 软件包的 targetSdkVersion 为 %2$d，运行在 android sdk %3$d 上，但未在应用清单中将 requestLegacyExternalStorage 设为 true</string>
+    <string name="msg_requires_dump_and_package_usage_stats_permissions">需要 `DUMP` 和 `PACKAGE_USAGE_STATS` 权限</string>
+    <string name="error_display_over_other_apps_permission_not_granted">%1$s 需要
+        “显示在其他应用上层” 权限才能在 Android >= 10 上从后台启动 activity 和 service。
+        请在 Android 设置 -> 应用 -> %1$s -> 高级 -> 显示在其他应用上层 中授予。
+        不同设备上权限名称可能不同，例如小米上称为
+        “后台弹出界面”，请查看 https://dontkillmyapp.com 了解各设备的特有问题。</string>
+
+    <!-- TermuxPluginUtils -->
+    <string name="error_allow_external_apps_ungranted">%1$s 需要在 `%2$s` 文件中将 `allow-external-apps`
+        属性设置为 `true`。</string>
+
+    <!-- ReportActivity -->
+    <string name="title_report_text">报告文本</string>
+    <string name="msg_report_truncated">**报告已截断**\n\n报告过大，无法在此查看。
+        请使用选项菜单（右上角三个点）中的“保存到文件”选项，并在外部文本编辑器应用中查看。\n\n##\n\n</string>
+
+    <!-- ShareUtils -->
+    <string name="title_share_with">分享至</string>
+    <string name="title_open_url_with">打开网址方式</string>
+    <string name="msg_storage_permission_not_granted">存储权限未授予。</string>
+    <string name="msg_file_saved_successfully">%1$s 文件已成功保存到 \"%2$s\"</string>
+
+    <!-- Shell -->
+    <string name="error_sending_sigkill_to_process">根据用户请求或因为 android 正在终止执行服务，向进程发送 SIGKILL</string>
+    <string name="error_executable_unset">shell 命令的可执行文件未设置 \"%1$s\"</string>
+    <string name="error_execution_cancelled">由于执行服务正在被终止，执行已取消</string>
+    <string name="error_failed_to_execute_termux_session_command">执行 \"%1$s\" termux 会话命令失败</string>
+    <string name="error_failed_to_execute_app_shell_command">执行 \"%1$s\" app shell 命令失败</string>
+    <string name="error_exception_received_while_executing_termux_session_command">执行 \"%1$s\" termux 会话命令时收到异常。\n异常: %2$s</string>
+    <string name="error_exception_received_while_executing_app_shell_command">执行 \"%1$s\" app shell 命令时收到异常。\n异常: %2$s</string>
+
+    <!-- TermuxUtils -->
+    <string name="msg_report_issue">
+        如果你想报告此问题，请从选项菜单（右上角三个点）复制其文本，并在以下任一链接上发布 issue。
+        \n\n如果你要发布 Termux 应用崩溃报告，请尽可能提供你当时正在做什么、导致崩溃以及如何复现的详细信息。
+        \n\n如果你在 GitHub 上发布 issue，请将其发布到该报告所属的仓库中。
+        仅用**（部分）截图**而非复制的文本或此报告的文件来提交 issue 或发送邮件，**很可能被自动关闭/删除**。你可以选择性地移除任何你认为私密、不想分享或与问题无关的设备特定信息。
+        \n\n我们不为任何与黑客相关的工具/脚本提供支持。通过邮件、GitHub 或其他官方 termux 社区论坛提出的任何相关问题**很可能被自动关闭/删除**，甚至可能导致**临时或永久**封禁。详情请查看 %1$s/wiki/Hacking。</string>
+
+    <string name="msg_termux_app_required_by_app">%1$s 应用运行 termux 命令需要 &TERMUX_APP_NAME;。</string>
+    <string name="error_termux_app_package_context_not_accessible">&TERMUX_APP_NAME; 应用（软件包上下文）不可访问。</string>
+    <string name="error_termux_prefix_dir_path_not_accessible">%1$s 应用无法访问 &TERMUX_APP_NAME; 应用的 $PREFIX 目录。
+        这可能是因为你没有安装或设置 &TERMUX_APP_NAME; 应用，或者
+        &TERMUX_APP_NAME; 应用和 %1$s 应用的 APK 签名不同（例如你从不同来源安装了这两个应用）。
+        也可能是因为 &TERMUX_APP_NAME; 的 $PREFIX 目录 \"&TERMUX_PREFIX_DIR_PATH;\" 不存在，或没有读、写、执行权限。</string>
+
+    <!-- 杂项 -->
+    <string name="action_yes">是</string>
+    <string name="action_no">否</string>
+    <string name="action_copy">复制</string>
+    <string name="action_share">分享</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save_to_file">保存到文件</string>
+
+    <string name="msg_storage_permission_granted_on_request">用户根据请求授予了存储权限</string>
+    <string name="msg_storage_permission_not_granted_on_request">用户未根据请求授予存储权限</string>
+
+    <!-- 启动器图标 -->
+    <string name="action_enable_launcher_icon">启用启动器图标</string>
+    <string name="action_disable_launcher_icon">禁用启动器图标</string>
+    <string name="msg_enabling_launcher_icon">正在启用 %1$s 应用启动器图标</string>
+    <string name="msg_disabling_launcher_icon">正在禁用 %1$s 应用启动器图标</string>
+    <string name="setting_launcher_icon_title">启动器图标已启用</string>
+    <string name="setting_launcher_icon_enabled_off">启动器图标将被禁用。</string>
+    <string name="setting_launcher_icon_enabled_on">启动器图标将被启用。(默认)</string>
+
+    <!-- 日志级别 -->
+    <string name="log_level_title">日志级别</string>
+    <string name="log_level_off">关闭</string>
+    <string name="log_level_normal">普通</string>
+    <string name="log_level_debug">调试</string>
+    <string name="log_level_verbose">详细</string>
+    <string name="log_level_unknown">*未知*</string>
+    <string name="log_level_value">logcat 日志级别已设置为 \"%1$s\"</string>
+
+</resources>

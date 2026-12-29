@@ -1,1 +1,21 @@
-bmFtZTogVHJpZ2dlciBUZXJtdXggTGlicmFyeSBCdWlsZHMgb24gSml0cGFjawoKb246CiAgcmVsZWFzZToKICAgIHR5cGVzOgogICAgICAtIHB1Ymxpc2hlZAoKam9iczoKICB0cmlnZ2VyLXRlcm11eC1saWJyYXJ5LWJ1aWxkczoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IFNldCB2YXJzCiAgICAgICAgcnVuOiBlY2hvICJURVJNVVhfTElCX1ZFUlNJT049JHtHSVRIVUJfUkVGL3JlZnNcL3RhZ3NcL3YvfSIgPj4gJEdJVEhVQl9FTlYgIyBEbyBub3QgaW5jbHVkZSAidiIgcHJlZml4CiAgICAgIC0gbmFtZTogRWNobyByZWxlYXNlCiAgICAgICAgcnVuOiBlY2hvICJUcmlnZ2VyaW5nIHRlcm11eCBsaWJyYXJ5IGJ1aWxkcyBvbiBqaXRwYWNrIGZvciAnJFRFUk1VWF9MSUJfVkVSU0lPTicgcmVsZWFzZSBhZnRlciB3YWl0aW5nIGZvciAzIG1pbnMiCiAgICAgIC0gbmFtZTogVHJpZ2dlciB0ZXJtdXggbGlicmFyeSBidWlsZHMgb24gaml0cGFjawogICAgICAgIHJ1bjogfAogICAgICAgICAgc2xlZXAgMTgwICMgSXQgd2lsbCB0YWtlIHNvbWUgdGltZSBmb3IgdGhlIG5ldyB0YWcgdG8gYmUgZGV0ZWN0ZWQgYnkgSml0cGFjawogICAgICAgICAgY3VybCAtLW1heC10aW1lIDYwMCAtLW5vLXByb2dyZXNzLW1ldGVyICJodHRwczovL2ppdHBhY2suaW8vY29tL3Rlcm11eC90ZXJtdXgtYXBwL3Rlcm1pbmFsLWVtdWxhdG9yLyRURVJNVVhfTElCX1ZFUlNJT04vdGVybWluYWwtZW11bGF0b3ItJFRFUk1VWF9MSUJfVkVSU0lPTi5wb20iCiAgICAgICAgICBjdXJsIC0tbWF4LXRpbWUgNjAwIC0tbm8tcHJvZ3Jlc3MtbWV0ZXIgImh0dHBzOi8vaml0cGFjay5pby9jb20vdGVybXV4L3Rlcm11eC1hcHAvdGVybWluYWwtdmlldy8kVEVSTVVYX0xJQl9WRVJTSU9OL3Rlcm1pbmFsLXZpZXctJFRFUk1VWF9MSUJfVkVSU0lPTi5wb20iCiAgICAgICAgICBjdXJsIC0tbWF4LXRpbWUgNjAwIC0tbm8tcHJvZ3Jlc3MtbWV0ZXIgImh0dHBzOi8vaml0cGFjay5pby9jb20vdGVybXV4L3Rlcm11eC1hcHAvdGVybXV4LXNoYXJlZC8kVEVSTVVYX0xJQl9WRVJTSU9OL3Rlcm11eC1zaGFyZWQtJFRFUk1VWF9MSUJfVkVSU0lPTi5wb20iCg==
+name: Trigger Termux Library Builds on Jitpack
+
+on:
+  release:
+    types:
+      - published
+
+jobs:
+  trigger-termux-library-builds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set vars
+        run: echo "TERMUX_LIB_VERSION=${GITHUB_REF/refs\/tags\/v/}" >> $GITHUB_ENV # Do not include "v" prefix
+      - name: Echo release
+        run: echo "Triggering termux library builds on jitpack for '$TERMUX_LIB_VERSION' release after waiting for 3 mins"
+      - name: Trigger termux library builds on jitpack
+        run: |
+          sleep 180 # It will take some time for the new tag to be detected by Jitpack
+          curl --max-time 600 --no-progress-meter "https://jitpack.io/com/termux/termux-app/terminal-emulator/$TERMUX_LIB_VERSION/terminal-emulator-$TERMUX_LIB_VERSION.pom"
+          curl --max-time 600 --no-progress-meter "https://jitpack.io/com/termux/termux-app/terminal-view/$TERMUX_LIB_VERSION/terminal-view-$TERMUX_LIB_VERSION.pom"
+          curl --max-time 600 --no-progress-meter "https://jitpack.io/com/termux/termux-app/termux-shared/$TERMUX_LIB_VERSION/termux-shared-$TERMUX_LIB_VERSION.pom"

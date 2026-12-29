@@ -1,1 +1,21 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKcHVibGljIGNsYXNzIEFwY1Rlc3QgZXh0ZW5kcyBUZXJtaW5hbFRlc3RDYXNlIHsKCiAgICBwdWJsaWMgdm9pZCB0ZXN0QXBjQ29uc3VtZWQoKSB7CiAgICAgICAgLy8gQXQgdGltZSBvZiB3cml0aW5nIHRoaXMgaXMgcGFydCBvZiB3aGF0IHlhemkgc2VuZHMgZm9yIHByb2JpbmcgZm9yIGtpdHR5IGdyYXBoaWNzIHByb3RvY29sIHN1cHBvcnQ6CiAgICAgICAgLy8gaHR0cHM6Ly9naXRodWIuY29tL3N4eWF6aS95YXppL2Jsb2IvMGNkYWZmOThkMGIzNzIzY2FmZjYzZWViZjE5NzRlNzkwN2E0M2EyYy95YXppLWFkYXB0ZXIvc3JjL2VtdWxhdG9yLnJzI0wxMjkKICAgICAgICAvLyBUaGlzIHNob3VsZCBub3QgcmVzdWx0IGluIGFueXRoaW5nIGJlaW5nIHdyaXR0ZW4gdG8gdGhlIHNjcmVlbjogSWYga2l0dHkgZ3JhcGhpY3MgcHJvdG9jb2wgc3VwcG9ydAogICAgICAgIC8vIGlzIGltcGxlbWVudGVkIGl0IHNob3VsZCBpbnN0ZWFkIHJlc3VsdCBpbiBhbiBlcnJvciBjb2RlIG9uIHN0ZGluLCBhbmQgaWYgbm90IGl0IHNob3VsZCBiZSBjb25zdW1lZAogICAgICAgIC8vIHNpbGVudGx5IGp1c3QgYXMgeHRlcm0gZG9lcy4gU2VlIGh0dHBzOi8vc3cua292aWRnb3lhbC5uZXQva2l0dHkvZ3JhcGhpY3MtcHJvdG9jb2wvLgogICAgICAgIHdpdGhUZXJtaW5hbFNpemVkKDIsIDIpCiAgICAgICAgICAgIC5lbnRlclN0cmluZygiXDAzM19HaT0zMSxzPTEsdj0xLGE9cSx0PWQsZj0yNDtBQUFBXDAzM1xcIikKICAgICAgICAgICAgLmFzc2VydExpbmVzQXJlKCIgICIsICIgICIpOwoKICAgICAgICAvLyBJdCBpcyBvayBmb3IgdGhlIEFQQyBjb250ZW50IHRvIGJlIG5vbiBwcmludGFibGUgY2hhcmFjdGVyczoKICAgICAgICB3aXRoVGVybWluYWxTaXplZCgxMiwgMikKICAgICAgICAgICAgLmVudGVyU3RyaW5nKCJoZWxsbyBcMDMzX3NvbWVcMDIzXDAzM19cXGFwYyNlbmRcMDMzXFwgd29ybGQiKQogICAgICAgICAgICAuYXNzZXJ0TGluZXNBcmUoImhlbGxvICB3b3JsZCIsICIgICAgICAgICAgICAiKTsKICAgIH0KCn0K
+package com.termux.terminal;
+
+public class ApcTest extends TerminalTestCase {
+
+    public void testApcConsumed() {
+        // At time of writing this is part of what yazi sends for probing for kitty graphics protocol support:
+        // https://github.com/sxyazi/yazi/blob/0cdaff98d0b3723caff63eebf1974e7907a43a2c/yazi-adapter/src/emulator.rs#L129
+        // This should not result in anything being written to the screen: If kitty graphics protocol support
+        // is implemented it should instead result in an error code on stdin, and if not it should be consumed
+        // silently just as xterm does. See https://sw.kovidgoyal.net/kitty/graphics-protocol/.
+        withTerminalSized(2, 2)
+            .enterString("\033_Gi=31,s=1,v=1,a=q,t=d,f=24;AAAA\033\\")
+            .assertLinesAre("  ", "  ");
+
+        // It is ok for the APC content to be non printable characters:
+        withTerminalSized(12, 2)
+            .enterString("hello \033_some\023\033_\\apc#end\033\\ world")
+            .assertLinesAre("hello  world", "            ");
+    }
+
+}

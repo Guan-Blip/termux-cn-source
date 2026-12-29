@@ -1,1 +1,7 @@
-IyDorrjlj6/or4Hlo7DmmI4gLyBMaWNlbnNlCgrmnKznm67lvZXvvIhgdGVybWluYWwtZW11bGF0b3JgIOaooeWdl++8ieaYryBbVGVybXV4XShodHRwczovL2dpdGh1Yi5jb20vdGVybXV4L3Rlcm11eC1hcHApIOeahOe7hOaIkOmDqOWIhu+8jOmaj+S7k+W6k+aVtOS9k+mBteW+qiBbR1BMdjMgb25seV0oLi4vTElDRU5TRS5tZCkg5Y2P6K6u5byA5rqQ44CCCgrlhbbkuK3mupDoh6ogW0FuZHJvaWQtVGVybWluYWwtRW11bGF0b3JdKGh0dHBzOi8vZ2l0aHViLmNvbS9qYWNrcGFsL0FuZHJvaWQtVGVybWluYWwtRW11bGF0b3IpIOeahOS7o+egge+8iOe7iOerr+aooeaLn+WunueOsOeahOWfuuehgO+8iemHh+eUqCBbQXBhY2hlIExpY2Vuc2UgMi4wXShodHRwczovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wKSDljY/orq7jgIIKCuWujOaVtOivtOaYjuS4juWQhOaooeWdl+iuuOWPr+ivgeingeS7k+W6k+agueebruW9lSBbTElDRU5TRS5tZF0oLi4vTElDRU5TRS5tZCnvvJvlupTnlKjlhoXjgIzorr7nva4g4oaSIOWFs+S6juOAjeS6puWPr+afpeeciyBHUEx2M+OAgXRlcm11eC1zaGFyZWQg5LiOIEFwYWNoZSAyLjAg5YWo5paH44CCCg==
+# 许可证声明 / License
+
+本目录（`terminal-emulator` 模块）是 [Termux](https://github.com/termux/termux-app) 的组成部分，随仓库整体遵循 [GPLv3 only](../LICENSE.md) 协议开源。
+
+其中源自 [Android-Terminal-Emulator](https://github.com/jackpal/Android-Terminal-Emulator) 的代码（终端模拟实现的基础）采用 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) 协议。
+
+完整说明与各模块许可证见仓库根目录 [LICENSE.md](../LICENSE.md)；应用内「设置 → 关于」亦可查看 GPLv3、termux-shared 与 Apache 2.0 全文。

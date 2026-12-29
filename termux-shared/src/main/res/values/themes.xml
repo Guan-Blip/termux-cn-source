@@ -1,1 +1,102 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcyB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiPgogICAgPCEtLQogICAgIFRoZSBsaWdodCB0aGVtZXMgYXJlIG9ubHkgZm9yIGRheSBtb2RlIGFuZCBtdXN0IG5vdCBiZSBkZWZpbmVkIGluIG5pZ2h0L3RoZW1lLnhtbC4KICAgICBodHRwczovL21hdGVyaWFsLmlvL2RldmVsb3AvYW5kcm9pZC90aGVtaW5nL2RhcmsKICAgIC0tPgoKICAgIDwhLS0KICAgICAgQmFzZUFjdGl2aXR5IExpZ2h0IERhcmtBY3Rpb25CYXIgdGhlbWUuCiAgICAgIGh0dHBzOi8vZ2l0aHViLmNvbS9tYXRlcmlhbC1jb21wb25lbnRzL21hdGVyaWFsLWNvbXBvbmVudHMtYW5kcm9pZC9ibG9iLzEuNC4wL2xpYi9qYXZhL2NvbS9nb29nbGUvYW5kcm9pZC9tYXRlcmlhbC90aGVtZS9yZXMvdmFsdWVzL3RoZW1lcy54bWwjTDMzCiAgICAgLS0+CiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuQmFzZUFjdGl2aXR5LkxpZ2h0LkRhcmtBY3Rpb25CYXIiIHBhcmVudD0iVGhlbWUuTWF0ZXJpYWxDb21wb25lbnRzLkxpZ2h0LkRhcmtBY3Rpb25CYXIiPgogICAgICAgIDwhLS0gUHJpbWFyeSBicmFuZCBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JQcmltYXJ5Ij5AY29sb3IvcmVkXzQwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclByaW1hcnlWYXJpYW50Ij5AY29sb3IvcmVkXzgwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvck9uUHJpbWFyeSI+QGNvbG9yL3doaXRlPC9pdGVtPgoKICAgICAgICA8IS0tIFNlY29uZGFyeSBicmFuZCBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JTZWNvbmRhcnkiPkBjb2xvci9ncmV5XzkwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclNlY29uZGFyeVZhcmlhbnQiPkBjb2xvci9ibGFjazwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvck9uU2Vjb25kYXJ5Ij5AY29sb3Ivd2hpdGU8L2l0ZW0+CgogICAgICAgIDwhLS0gU3RhdHVzIGJhciBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpzdGF0dXNCYXJDb2xvciIgdG9vbHM6dGFyZ2V0QXBpPSJsIj4/YXR0ci9jb2xvclByaW1hcnlWYXJpYW50PC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yUHJpbWFyeURhcmsiIHRvb2xzOnRhcmdldEFwaT0ibCI+P2F0dHIvY29sb3JQcmltYXJ5PC9pdGVtPgoKICAgICAgICA8IS0tIFRleHQgY29sb3IuIC0tPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6dGV4dENvbG9yUHJpbWFyeSI+QGNvbG9yL2JsYWNrPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6dGV4dENvbG9yTGluayI+QGNvbG9yL2JsdWVfbGlua19saWdodDwvaXRlbT4KCiAgICAgICAgPCEtLQogICAgICAgICBEaWFsb2cgVGhlbWVzLgogICAgICAgICBUaGVzZSBNVVNUIGJlIGRlZmluZWQgZm9yIHRoZSBhcHBsaWNhdGlvbiBgYW5kcm9pZDp0aGVtZWAgc28gdGhhdCBpZiBkaWFsb2dzCiAgICAgICAgIGFyZSBzaG93biBmcm9tIG5vbi1hY3Rpdml0eSBjb250ZXh0IHdpdGggVFlQRV9TWVNURU1fQUxFUlQsIHRoZSBjb3JyZWN0IGRpYWxvZyB0aGVtZSBpcwogICAgICAgICBhcHBsaWVkLCBvdGhlcndpc2UgZXhjZXB0aW9ucyBsaWtlIGBVbnN1cHBvcnRlZE9wZXJhdGlvbkV4Y2VwdGlvbjogRmFpbGVkIHRvIHJlc29sdmUgYXR0cmlidXRlCiAgICAgICAgIGF0IGluZGV4Li4uIFR5cGVkVmFsdWVgIHdpbGwgYmUgdGhyb3duLCBzaW5jZSBUaGVtZU92ZXJsYXkgd291bGQgaGF2ZSBhbGwgdGhlIGFjdGl2aXR5CiAgICAgICAgIHRoZW1lIGF0dHJpYnV0ZXMgZGVmaW5lZC4KICAgICAgICAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJhbGVydERpYWxvZ1RoZW1lIj5Ac3R5bGUvVGhlbWVPdmVybGF5LkJhc2VEaWFsb2cuRGF5TmlnaHQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0ibWF0ZXJpYWxBbGVydERpYWxvZ1RoZW1lIj5Ac3R5bGUvVGhlbWVPdmVybGF5LkJhc2VEaWFsb2cuRGF5TmlnaHQ8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDwhLS0gQmFzZUFjdGl2aXR5IExpZ2h0IE5vQWN0aW9uQmFyIHRoZW1lLiAtLT4KICAgIDxzdHlsZSBuYW1lPSJUaGVtZS5CYXNlQWN0aXZpdHkuTGlnaHQuTm9BY3Rpb25CYXIiIHBhcmVudD0iVGhlbWUuQmFzZUFjdGl2aXR5LkxpZ2h0LkRhcmtBY3Rpb25CYXIiPgogICAgICAgIDxpdGVtIG5hbWU9IndpbmRvd0FjdGlvbkJhciI+ZmFsc2U8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0id2luZG93Tm9UaXRsZSI+dHJ1ZTwvaXRlbT4KICAgIDwvc3R5bGU+CgoKCiAgICA8IS0tIEJhc2VBY3Rpdml0eSBEYXlOaWdodCBEYXJrQWN0aW9uQmFyIHRoZW1lLiAtLT4KICAgIDxzdHlsZSBuYW1lPSJUaGVtZS5CYXNlQWN0aXZpdHkuRGF5TmlnaHQuRGFya0FjdGlvbkJhciIgcGFyZW50PSJUaGVtZS5CYXNlQWN0aXZpdHkuTGlnaHQuRGFya0FjdGlvbkJhciIvPgogICAgPCEtLSBCYXNlQWN0aXZpdHkgRGF5TmlnaHQgTm9BY3Rpb25CYXIgdGhlbWUuIC0tPgogICAgPHN0eWxlIG5hbWU9IlRoZW1lLkJhc2VBY3Rpdml0eS5EYXlOaWdodC5Ob0FjdGlvbkJhciIgcGFyZW50PSJUaGVtZS5CYXNlQWN0aXZpdHkuTGlnaHQuTm9BY3Rpb25CYXIiLz4KCgoKICAgIDwhLS0gQmFzZUFjdGl2aXR5IGV4dGVuZGVkIGNsYXNzZXMgRGF5IE5vQWN0aW9uQmFyIHRoZW1lcy4gLS0+CiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuTWVkaWFWaWV3QWN0aXZpdHkuTGlnaHQiIHBhcmVudD0iVGhlbWUuQmFzZUFjdGl2aXR5LkxpZ2h0Lk5vQWN0aW9uQmFyIi8+CiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuTWFya2Rvd25WaWV3QWN0aXZpdHkuTGlnaHQiIHBhcmVudD0iVGhlbWUuTWVkaWFWaWV3QWN0aXZpdHkuTGlnaHQiLz4KCiAgICA8IS0tIEJhc2VBY3Rpdml0eSBleHRlbmRlZCBjbGFzc2VzIERheU5pZ2h0IE5vQWN0aW9uQmFyIHRoZW1lcy4gLS0+CiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuTWVkaWFWaWV3QWN0aXZpdHkuRGF5TmlnaHQiIHBhcmVudD0iVGhlbWUuQmFzZUFjdGl2aXR5LkRheU5pZ2h0Lk5vQWN0aW9uQmFyIi8+CiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuTWFya2Rvd25WaWV3QWN0aXZpdHkuRGF5TmlnaHQiIHBhcmVudD0iVGhlbWUuTWVkaWFWaWV3QWN0aXZpdHkuRGF5TmlnaHQiLz4KCgoKCgogICAgPCEtLQogICAgICBCYXNlRGlhbG9nIExpZ2h0IHRoZW1lLgogICAgICBodHRwczovL2dpdGh1Yi5jb20vbWF0ZXJpYWwtY29tcG9uZW50cy9tYXRlcmlhbC1jb21wb25lbnRzLWFuZHJvaWQvYmxvYi8xLjQuMC9saWIvamF2YS9jb20vZ29vZ2xlL2FuZHJvaWQvbWF0ZXJpYWwvZGlhbG9nL3Jlcy92YWx1ZXMvdGhlbWVzLnhtbCNMNzAKICAgICAtLT4KICAgIDxzdHlsZSBuYW1lPSJUaGVtZU92ZXJsYXkuQmFzZURpYWxvZy5MaWdodCIgcGFyZW50PSJUaGVtZU92ZXJsYXkuTWF0ZXJpYWxDb21wb25lbnRzLk1hdGVyaWFsQWxlcnREaWFsb2ciPgogICAgICAgIDwhLS0gUHJpbWFyeSBicmFuZCBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JQcmltYXJ5Ij5AY29sb3IvcmVkXzQwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclByaW1hcnlWYXJpYW50Ij5AY29sb3IvcmVkXzgwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvck9uUHJpbWFyeSI+QGNvbG9yL3doaXRlPC9pdGVtPgoKICAgICAgICA8IS0tIFNlY29uZGFyeSBicmFuZCBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JTZWNvbmRhcnkiPkBjb2xvci9ncmV5XzkwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclNlY29uZGFyeVZhcmlhbnQiPkBjb2xvci9ibGFjazwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvck9uU2Vjb25kYXJ5Ij5AY29sb3Ivd2hpdGU8L2l0ZW0+CgogICAgICAgIDwhLS0gU3VyZmFjZSBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JTdXJmYWNlIj5AY29sb3IvZGVzaWduX2RlZmF1bHRfY29sb3Jfc3VyZmFjZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvck9uU3VyZmFjZSI+QGNvbG9yL2Rlc2lnbl9kZWZhdWx0X2NvbG9yX29uX3N1cmZhY2U8L2l0ZW0+CgogICAgICAgIDwhLS0gRGlhbG9nIHRpdGxlIHBhbmVsIHN0eWxlLiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJtYXRlcmlhbEFsZXJ0RGlhbG9nVGl0bGVQYW5lbFN0eWxlIj5Ac3R5bGUvQmFzZURpYWxvZy5UaXRsZS5QYW5lbDwvaXRlbT4KCiAgICAgICAgPCEtLSBEaWFsb2cgbWVzc2FnZSB0ZXh0IHN0eWxlLiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJtYXRlcmlhbEFsZXJ0RGlhbG9nQm9keVRleHRTdHlsZSI+QHN0eWxlL0Jhc2VEaWFsb2cuTWVzc2FnZS5UZXh0LkxpZ2h0PC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8IS0tIEJhc2VEaWFsb2cgRGF5TmlnaHQgdGhlbWUuIC0tPgogICAgPHN0eWxlIG5hbWU9IlRoZW1lT3ZlcmxheS5CYXNlRGlhbG9nLkRheU5pZ2h0IiBwYXJlbnQ9IlRoZW1lT3ZlcmxheS5CYXNlRGlhbG9nLkxpZ2h0Ii8+CgogICAgPCEtLSBCYXNlRGlhbG9nIGV4dGVuZGVkIGNsYXNzZXMgRGF5TmlnaHQgdGhlbWVzLiAtLT4KICAgIDxzdHlsZSBuYW1lPSJUaGVtZU92ZXJsYXkuTWVzc2FnZURpYWxvZy5EYXlOaWdodCIgcGFyZW50PSJUaGVtZU92ZXJsYXkuQmFzZURpYWxvZy5EYXlOaWdodCIvPgoKPC9yZXNvdXJjZXM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+     The light themes are only for day mode and must not be defined in night/theme.xml.
+     https://material.io/develop/android/theming/dark
+    -->
+
+    <!--
+      BaseActivity Light DarkActionBar theme.
+      https://github.com/material-components/material-components-android/blob/1.4.0/lib/java/com/google/android/material/theme/res/values/themes.xml#L33
+     -->
+    <style name="Theme.BaseActivity.Light.DarkActionBar" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/red_400</item>
+        <item name="colorPrimaryVariant">@color/red_800</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/grey_900</item>
+        <item name="colorSecondaryVariant">@color/black</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <item name="colorPrimaryDark" tools:targetApi="l">?attr/colorPrimary</item>
+
+        <!-- Text color. -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorLink">@color/blue_link_light</item>
+
+        <!--
+         Dialog Themes.
+         These MUST be defined for the application `android:theme` so that if dialogs
+         are shown from non-activity context with TYPE_SYSTEM_ALERT, the correct dialog theme is
+         applied, otherwise exceptions like `UnsupportedOperationException: Failed to resolve attribute
+         at index... TypedValue` will be thrown, since ThemeOverlay would have all the activity
+         theme attributes defined.
+        -->
+        <item name="alertDialogTheme">@style/ThemeOverlay.BaseDialog.DayNight</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.BaseDialog.DayNight</item>
+    </style>
+
+    <!-- BaseActivity Light NoActionBar theme. -->
+    <style name="Theme.BaseActivity.Light.NoActionBar" parent="Theme.BaseActivity.Light.DarkActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+
+
+    <!-- BaseActivity DayNight DarkActionBar theme. -->
+    <style name="Theme.BaseActivity.DayNight.DarkActionBar" parent="Theme.BaseActivity.Light.DarkActionBar"/>
+    <!-- BaseActivity DayNight NoActionBar theme. -->
+    <style name="Theme.BaseActivity.DayNight.NoActionBar" parent="Theme.BaseActivity.Light.NoActionBar"/>
+
+
+
+    <!-- BaseActivity extended classes Day NoActionBar themes. -->
+    <style name="Theme.MediaViewActivity.Light" parent="Theme.BaseActivity.Light.NoActionBar"/>
+    <style name="Theme.MarkdownViewActivity.Light" parent="Theme.MediaViewActivity.Light"/>
+
+    <!-- BaseActivity extended classes DayNight NoActionBar themes. -->
+    <style name="Theme.MediaViewActivity.DayNight" parent="Theme.BaseActivity.DayNight.NoActionBar"/>
+    <style name="Theme.MarkdownViewActivity.DayNight" parent="Theme.MediaViewActivity.DayNight"/>
+
+
+
+
+
+    <!--
+      BaseDialog Light theme.
+      https://github.com/material-components/material-components-android/blob/1.4.0/lib/java/com/google/android/material/dialog/res/values/themes.xml#L70
+     -->
+    <style name="ThemeOverlay.BaseDialog.Light" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/red_400</item>
+        <item name="colorPrimaryVariant">@color/red_800</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/grey_900</item>
+        <item name="colorSecondaryVariant">@color/black</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Surface color. -->
+        <item name="colorSurface">@color/design_default_color_surface</item>
+        <item name="colorOnSurface">@color/design_default_color_on_surface</item>
+
+        <!-- Dialog title panel style. -->
+        <item name="materialAlertDialogTitlePanelStyle">@style/BaseDialog.Title.Panel</item>
+
+        <!-- Dialog message text style. -->
+        <item name="materialAlertDialogBodyTextStyle">@style/BaseDialog.Message.Text.Light</item>
+    </style>
+
+    <!-- BaseDialog DayNight theme. -->
+    <style name="ThemeOverlay.BaseDialog.DayNight" parent="ThemeOverlay.BaseDialog.Light"/>
+
+    <!-- BaseDialog extended classes DayNight themes. -->
+    <style name="ThemeOverlay.MessageDialog.DayNight" parent="ThemeOverlay.BaseDialog.DayNight"/>
+
+</resources>

@@ -1,1 +1,119 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5tb2RlbHM7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLm1hcmtkb3duLk1hcmtkb3duVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5hbmRyb2lkLkFuZHJvaWRVdGlsczsKCmltcG9ydCBqYXZhLmlvLlNlcmlhbGl6YWJsZTsKCi8qKgogKiBBbiBvYmplY3QgdGhhdCBzdG9yZWQgaW5mbyBmb3Ige0BsaW5rIGNvbS50ZXJtdXguc2hhcmVkLmFjdGl2aXRpZXMuUmVwb3J0QWN0aXZpdHl9LgogKi8KcHVibGljIGNsYXNzIFJlcG9ydEluZm8gaW1wbGVtZW50cyBTZXJpYWxpemFibGUgewoKICAgIC8qKgogICAgICogRXhwbGljaXRseSBkZWZpbmUgYHNlcmlhbFZlcnNpb25VSURgIHRvIHByZXZlbnQgZXhjZXB0aW9ucyBvbiBkZXNlcmlhbGl6YXRpb24uCiAgICAgKgogICAgICogTGlrZSB3aGVuIGNhbGxpbmcgYEJ1bmRsZS5nZXRTZXJpYWxpemFibGUoKWAgb24gQW5kcm9pZC4KICAgICAqIGBhbmRyb2lkLm9zLkJhZFBhcmNlbGFibGVFeGNlcHRpb246IFBhcmNlbGFibGUgZW5jb3VudGVyZWQgSU9FeGNlcHRpb24gcmVhZGluZyBhIFNlcmlhbGl6YWJsZSBvYmplY3RgIChuYW1lID0gPGNsYXNzX25hbWU+KQogICAgICogYGphdmEuaW8uSW52YWxpZENsYXNzRXhjZXB0aW9uOiA8Y2xhc3NfbmFtZT47IGxvY2FsIGNsYXNzIGluY29tcGF0aWJsZWAKICAgICAqCiAgICAgKiBUaGUgYEBLZWVwYCBhbm5vdGF0aW9uIGlzIG5lY2Vzc2FyeSB0byBwcmV2ZW50IHRoZSBmaWVsZCBmcm9tIGJlaW5nIHJlbW92ZWQgYnkgcHJvZ3VhcmQgd2hlbgogICAgICogYXBwIGlzIGNvbXBpbGVkLCBldmVuIGlmIGl0cyBrZXB0IGR1cmluZyBsaWJyYXJ5IGNvbXBpbGF0aW9uLgogICAgICoKICAgICAqICoqU2VlIEFsc286KioKICAgICAqIC0gaHR0cHM6Ly9kb2NzLm9yYWNsZS5jb20vamF2YXNlLzgvZG9jcy9wbGF0Zm9ybS9zZXJpYWxpemF0aW9uL3NwZWMvdmVyc2lvbi5odG1sI2E2Njc4CiAgICAgKiAtIGh0dHBzOi8vZG9jcy5vcmFjbGUuY29tL2phdmFzZS84L2RvY3MvcGxhdGZvcm0vc2VyaWFsaXphdGlvbi9zcGVjL2NsYXNzLmh0bWwjYTQxMDAKICAgICAqLwogICAgQEtlZXAKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGxvbmcgc2VyaWFsVmVyc2lvblVJRCA9IDFMOwoKCgogICAgLyoqIFRoZSB1c2VyIGFjdGlvbiB0aGF0IHdhcyBiZWluZyBwcm9jZXNzZWQgZm9yIHdoaWNoIHRoZSByZXBvcnQgd2FzIGdlbmVyYXRlZC4gKi8KICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgdXNlckFjdGlvbjsKICAgIC8qKiBUaGUgaW50ZXJuYWwgYXBwIGNvbXBvbmVudCB0aGF0IHNlbnQgdGhlIHJlcG9ydC4gKi8KICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgc2VuZGVyOwogICAgLyoqIFRoZSByZXBvcnQgdGl0bGUuICovCiAgICBwdWJsaWMgZmluYWwgU3RyaW5nIHJlcG9ydFRpdGxlOwogICAgLyoqIFRoZSB0aW1lc3RhbXAgZm9yIHRoZSByZXBvcnQuICovCiAgICBwdWJsaWMgZmluYWwgU3RyaW5nIHJlcG9ydFRpbWVzdGFtcDsKCiAgICAvKiogVGhlIG1hcmtkb3duIHJlcG9ydCB0ZXh0IHByZWZpeC4gV2lsbCBub3QgYmUgcGFydCBvZiBjb3B5IGFuZCBzaGFyZSBvcGVyYXRpb25zLCBldGMuICovCiAgICBwdWJsaWMgU3RyaW5nIHJlcG9ydFN0cmluZ1ByZWZpeDsKICAgIC8qKiBUaGUgbWFya2Rvd24gcmVwb3J0IHRleHQuICovCiAgICBwdWJsaWMgU3RyaW5nIHJlcG9ydFN0cmluZzsKICAgIC8qKiBUaGUgbWFya2Rvd24gcmVwb3J0IHRleHQgc3VmZml4LiBXaWxsIG5vdCBiZSBwYXJ0IG9mIGNvcHkgYW5kIHNoYXJlIG9wZXJhdGlvbnMsIGV0Yy4gKi8KICAgIHB1YmxpYyBTdHJpbmcgcmVwb3J0U3RyaW5nU3VmZml4OwoKICAgIC8qKiBJZiBzZXQgdG8ge0Bjb2RlIHRydWV9LCB0aGVuIHJlcG9ydCBoZWFkZXIgaW5mbyB3aWxsIGJlIGFkZGVkIHRvIHRoZSByZXBvcnQgd2hlbiBtYXJrZG93biBpcwogICAgICogZ2VuZXJhdGVkLiAqLwogICAgcHVibGljIGJvb2xlYW4gYWRkUmVwb3J0SW5mb0hlYWRlclRvTWFya2Rvd24gPSBmYWxzZTsKCiAgICAvKiogVGhlIGxhYmVsIGZvciB0aGUgcmVwb3J0IGZpbGUgdG8gc2F2ZSBpZiB1c2VyIHNlbGVjdHMgbWVudV9pdGVtX3NhdmVfcmVwb3J0X3RvX2ZpbGUuICovCiAgICBwdWJsaWMgU3RyaW5nIHJlcG9ydFNhdmVGaWxlTGFiZWw7CiAgICAvKiogVGhlIHBhdGggZm9yIHRoZSByZXBvcnQgZmlsZSB0byBzYXZlIGlmIHVzZXIgc2VsZWN0cyBtZW51X2l0ZW1fc2F2ZV9yZXBvcnRfdG9fZmlsZS4gKi8KICAgIHB1YmxpYyBTdHJpbmcgcmVwb3J0U2F2ZUZpbGVQYXRoOwoKICAgIHB1YmxpYyBSZXBvcnRJbmZvKFN0cmluZyB1c2VyQWN0aW9uLCBTdHJpbmcgc2VuZGVyLCBTdHJpbmcgcmVwb3J0VGl0bGUpIHsKICAgICAgICB0aGlzLnVzZXJBY3Rpb24gPSB1c2VyQWN0aW9uOwogICAgICAgIHRoaXMuc2VuZGVyID0gc2VuZGVyOwogICAgICAgIHRoaXMucmVwb3J0VGl0bGUgPSByZXBvcnRUaXRsZTsKICAgICAgICB0aGlzLnJlcG9ydFRpbWVzdGFtcCA9IEFuZHJvaWRVdGlscy5nZXRDdXJyZW50TWlsbGlTZWNvbmRVVENUaW1lU3RhbXAoKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRSZXBvcnRTdHJpbmdQcmVmaXgoU3RyaW5nIHJlcG9ydFN0cmluZ1ByZWZpeCkgewogICAgICAgIHRoaXMucmVwb3J0U3RyaW5nUHJlZml4ID0gcmVwb3J0U3RyaW5nUHJlZml4OwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFJlcG9ydFN0cmluZyhTdHJpbmcgcmVwb3J0U3RyaW5nKSB7CiAgICAgICAgdGhpcy5yZXBvcnRTdHJpbmcgPSByZXBvcnRTdHJpbmc7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0UmVwb3J0U3RyaW5nU3VmZml4KFN0cmluZyByZXBvcnRTdHJpbmdTdWZmaXgpIHsKICAgICAgICB0aGlzLnJlcG9ydFN0cmluZ1N1ZmZpeCA9IHJlcG9ydFN0cmluZ1N1ZmZpeDsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRBZGRSZXBvcnRJbmZvSGVhZGVyVG9NYXJrZG93bihib29sZWFuIGFkZFJlcG9ydEluZm9IZWFkZXJUb01hcmtkb3duKSB7CiAgICAgICAgdGhpcy5hZGRSZXBvcnRJbmZvSGVhZGVyVG9NYXJrZG93biA9IGFkZFJlcG9ydEluZm9IZWFkZXJUb01hcmtkb3duOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFJlcG9ydFNhdmVGaWxlTGFiZWxBbmRQYXRoKFN0cmluZyByZXBvcnRTYXZlRmlsZUxhYmVsLCBTdHJpbmcgcmVwb3J0U2F2ZUZpbGVQYXRoKSB7CiAgICAgICAgc2V0UmVwb3J0U2F2ZUZpbGVMYWJlbChyZXBvcnRTYXZlRmlsZUxhYmVsKTsKICAgICAgICBzZXRSZXBvcnRTYXZlRmlsZVBhdGgocmVwb3J0U2F2ZUZpbGVQYXRoKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRSZXBvcnRTYXZlRmlsZUxhYmVsKFN0cmluZyByZXBvcnRTYXZlRmlsZUxhYmVsKSB7CiAgICAgICAgdGhpcy5yZXBvcnRTYXZlRmlsZUxhYmVsID0gcmVwb3J0U2F2ZUZpbGVMYWJlbDsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRSZXBvcnRTYXZlRmlsZVBhdGgoU3RyaW5nIHJlcG9ydFNhdmVGaWxlUGF0aCkgewogICAgICAgIHRoaXMucmVwb3J0U2F2ZUZpbGVQYXRoID0gcmVwb3J0U2F2ZUZpbGVQYXRoOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IGEgbWFya2Rvd24ge0BsaW5rIFN0cmluZ30gZm9yIHtAbGluayBSZXBvcnRJbmZvfS4KICAgICAqCiAgICAgKiBAcGFyYW0gcmVwb3J0SW5mbyBUaGUge0BsaW5rIFJlcG9ydEluZm99IHRvIGNvbnZlcnQuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIG1hcmtkb3duIHtAbGluayBTdHJpbmd9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRSZXBvcnRJbmZvTWFya2Rvd25TdHJpbmcoZmluYWwgUmVwb3J0SW5mbyByZXBvcnRJbmZvKSB7CiAgICAgICAgaWYgKHJlcG9ydEluZm8gPT0gbnVsbCkgcmV0dXJuICJudWxsIjsKCiAgICAgICAgU3RyaW5nQnVpbGRlciBtYXJrZG93blN0cmluZyA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CgogICAgICAgIGlmIChyZXBvcnRJbmZvLmFkZFJlcG9ydEluZm9IZWFkZXJUb01hcmtkb3duKSB7CiAgICAgICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZCgiIyMgUmVwb3J0IEluZm9cblxuIik7CiAgICAgICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTWFya2Rvd25VdGlscy5nZXRTaW5nbGVMaW5lTWFya2Rvd25TdHJpbmdFbnRyeSgiVXNlciBBY3Rpb24iLCByZXBvcnRJbmZvLnVzZXJBY3Rpb24sICItIikpOwogICAgICAgICAgICBtYXJrZG93blN0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKE1hcmtkb3duVXRpbHMuZ2V0U2luZ2xlTGluZU1hcmtkb3duU3RyaW5nRW50cnkoIlNlbmRlciIsIHJlcG9ydEluZm8uc2VuZGVyLCAiLSIpKTsKICAgICAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChNYXJrZG93blV0aWxzLmdldFNpbmdsZUxpbmVNYXJrZG93blN0cmluZ0VudHJ5KCJSZXBvcnQgVGltZXN0YW1wIiwgcmVwb3J0SW5mby5yZXBvcnRUaW1lc3RhbXAsICItIikpOwogICAgICAgICAgICBtYXJrZG93blN0cmluZy5hcHBlbmQoIlxuIyNcblxuIik7CiAgICAgICAgfQoKICAgICAgICBtYXJrZG93blN0cmluZy5hcHBlbmQocmVwb3J0SW5mby5yZXBvcnRTdHJpbmcpOwoKICAgICAgICByZXR1cm4gbWFya2Rvd25TdHJpbmcudG9TdHJpbmcoKTsKICAgIH0KCn0K
+package com.termux.shared.models;
+
+import androidx.annotation.Keep;
+
+import com.termux.shared.markdown.MarkdownUtils;
+import com.termux.shared.android.AndroidUtils;
+
+import java.io.Serializable;
+
+/**
+ * An object that stored info for {@link com.termux.shared.activities.ReportActivity}.
+ */
+public class ReportInfo implements Serializable {
+
+    /**
+     * Explicitly define `serialVersionUID` to prevent exceptions on deserialization.
+     *
+     * Like when calling `Bundle.getSerializable()` on Android.
+     * `android.os.BadParcelableException: Parcelable encountered IOException reading a Serializable object` (name = <class_name>)
+     * `java.io.InvalidClassException: <class_name>; local class incompatible`
+     *
+     * The `@Keep` annotation is necessary to prevent the field from being removed by proguard when
+     * app is compiled, even if its kept during library compilation.
+     *
+     * **See Also:**
+     * - https://docs.oracle.com/javase/8/docs/platform/serialization/spec/version.html#a6678
+     * - https://docs.oracle.com/javase/8/docs/platform/serialization/spec/class.html#a4100
+     */
+    @Keep
+    private static final long serialVersionUID = 1L;
+
+
+
+    /** The user action that was being processed for which the report was generated. */
+    public final String userAction;
+    /** The internal app component that sent the report. */
+    public final String sender;
+    /** The report title. */
+    public final String reportTitle;
+    /** The timestamp for the report. */
+    public final String reportTimestamp;
+
+    /** The markdown report text prefix. Will not be part of copy and share operations, etc. */
+    public String reportStringPrefix;
+    /** The markdown report text. */
+    public String reportString;
+    /** The markdown report text suffix. Will not be part of copy and share operations, etc. */
+    public String reportStringSuffix;
+
+    /** If set to {@code true}, then report header info will be added to the report when markdown is
+     * generated. */
+    public boolean addReportInfoHeaderToMarkdown = false;
+
+    /** The label for the report file to save if user selects menu_item_save_report_to_file. */
+    public String reportSaveFileLabel;
+    /** The path for the report file to save if user selects menu_item_save_report_to_file. */
+    public String reportSaveFilePath;
+
+    public ReportInfo(String userAction, String sender, String reportTitle) {
+        this.userAction = userAction;
+        this.sender = sender;
+        this.reportTitle = reportTitle;
+        this.reportTimestamp = AndroidUtils.getCurrentMilliSecondUTCTimeStamp();
+    }
+
+    public void setReportStringPrefix(String reportStringPrefix) {
+        this.reportStringPrefix = reportStringPrefix;
+    }
+
+    public void setReportString(String reportString) {
+        this.reportString = reportString;
+    }
+
+    public void setReportStringSuffix(String reportStringSuffix) {
+        this.reportStringSuffix = reportStringSuffix;
+    }
+
+    public void setAddReportInfoHeaderToMarkdown(boolean addReportInfoHeaderToMarkdown) {
+        this.addReportInfoHeaderToMarkdown = addReportInfoHeaderToMarkdown;
+    }
+
+    public void setReportSaveFileLabelAndPath(String reportSaveFileLabel, String reportSaveFilePath) {
+        setReportSaveFileLabel(reportSaveFileLabel);
+        setReportSaveFilePath(reportSaveFilePath);
+    }
+
+    public void setReportSaveFileLabel(String reportSaveFileLabel) {
+        this.reportSaveFileLabel = reportSaveFileLabel;
+    }
+
+    public void setReportSaveFilePath(String reportSaveFilePath) {
+        this.reportSaveFilePath = reportSaveFilePath;
+    }
+
+    /**
+     * Get a markdown {@link String} for {@link ReportInfo}.
+     *
+     * @param reportInfo The {@link ReportInfo} to convert.
+     * @return Returns the markdown {@link String}.
+     */
+    public static String getReportInfoMarkdownString(final ReportInfo reportInfo) {
+        if (reportInfo == null) return "null";
+
+        StringBuilder markdownString = new StringBuilder();
+
+        if (reportInfo.addReportInfoHeaderToMarkdown) {
+            markdownString.append("## Report Info\n\n");
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("User Action", reportInfo.userAction, "-"));
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("Sender", reportInfo.sender, "-"));
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("Report Timestamp", reportInfo.reportTimestamp, "-"));
+            markdownString.append("\n##\n\n");
+        }
+
+        markdownString.append(reportInfo.reportString);
+
+        return markdownString.toString();
+    }
+
+}

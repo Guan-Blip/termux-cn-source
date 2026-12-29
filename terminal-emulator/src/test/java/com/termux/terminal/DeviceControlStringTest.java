@@ -1,1 +1,53 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKLyoqCiAqICJcMDMzUCIgaXMgYSBkZXZpY2UgY29udHJvbCBzdHJpbmcuCiAqLwpwdWJsaWMgY2xhc3MgRGV2aWNlQ29udHJvbFN0cmluZ1Rlc3QgZXh0ZW5kcyBUZXJtaW5hbFRlc3RDYXNlIHsKCglwcml2YXRlIHN0YXRpYyBTdHJpbmcgaGV4RW5jb2RlKFN0cmluZyBzKSB7CgkJU3RyaW5nQnVpbGRlciByZXN1bHQgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwoJCWZvciAoaW50IGkgPSAwOyBpIDwgcy5sZW5ndGgoKTsgaSsrKQoJCQlyZXN1bHQuYXBwZW5kKFN0cmluZy5mb3JtYXQoIiUwMlgiLCAoaW50KSBzLmNoYXJBdChpKSkpOwoJCXJldHVybiByZXN1bHQudG9TdHJpbmcoKTsKCX0KCglwcml2YXRlIHZvaWQgYXNzZXJ0Q2FwYWJpbGl0eVJlc3BvbnNlKFN0cmluZyBjYXAsIFN0cmluZyBleHBlY3RlZFJlc3BvbnNlKSB7CgkJU3RyaW5nIGlucHV0ID0gIlwwMzNQK3EiICsgaGV4RW5jb2RlKGNhcCkgKyAiXDAzM1xcIjsKCQlhc3NlcnRFbnRlcmluZ1N0cmluZ0dpdmVzUmVzcG9uc2UoaW5wdXQsICJcMDMzUDErciIgKyBoZXhFbmNvZGUoY2FwKSArICI9IiArIGhleEVuY29kZShleHBlY3RlZFJlc3BvbnNlKSArICJcMDMzXFwiKTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0UmVwb3J0Q29sb3JzQW5kTmFtZSgpIHsKCQkvLyBSZXF1ZXN0IFRlcm1jYXAvVGVybWluZm8gU3RyaW5nLiBUaGUgc3RyaW5nIGZvbGxvd2luZyB0aGUgInEiIGlzIGEgbGlzdCBvZiBuYW1lcyBlbmNvZGVkIGluCgkJLy8gaGV4YWRlY2ltYWwgKDIgZGlnaXRzIHBlciBjaGFyYWN0ZXIpIHNlcGFyYXRlZCBieSA7IHdoaWNoIGNvcnJlc3BvbmQgdG8gdGVybWNhcCBvciB0ZXJtaW5mbyBrZXkKCQkvLyBuYW1lcy4KCQkvLyBUd28gc3BlY2lhbCBmZWF0dXJlcyBhcmUgYWxzbyByZWNvZ25pemVkLCB3aGljaCBhcmUgbm90IGtleSBuYW1lczogQ28gZm9yIHRlcm1jYXAgY29sb3JzIChvciBjb2xvcnMKCQkvLyBmb3IgdGVybWluZm8gY29sb3JzKSwgYW5kIFROIGZvciB0ZXJtY2FwIG5hbWUgKG9yIG5hbWUgZm9yIHRlcm1pbmZvIG5hbWUpLgoJCS8vIHh0ZXJtIHJlc3BvbmRzIHdpdGggRENTIDEgKyByIFAgdCBTVCBmb3IgdmFsaWQgcmVxdWVzdHMsIGFkZGluZyB0byBQIHQgYW4gPSAsIGFuZCB0aGUgdmFsdWUgb2YgdGhlCgkJLy8gY29ycmVzcG9uZGluZyBzdHJpbmcgdGhhdCB4dGVybSB3b3VsZCBzZW5kLCBvciBEQ1MgMCArIHIgUCB0IFNUIGZvciBpbnZhbGlkIHJlcXVlc3RzLiBUaGUgc3RyaW5ncyBhcmUKCQkvLyBlbmNvZGVkIGluIGhleGFkZWNpbWFsICgyIGRpZ2l0cyBwZXIgY2hhcmFjdGVyKS4KCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiQSIpOwoJCWFzc2VydENhcGFiaWxpdHlSZXNwb25zZSgiQ28iLCAiMjU2Iik7CgkJYXNzZXJ0Q2FwYWJpbGl0eVJlc3BvbnNlKCJjb2xvcnMiLCAiMjU2Iik7CgkJYXNzZXJ0Q2FwYWJpbGl0eVJlc3BvbnNlKCJUTiIsICJ4dGVybSIpOwoJCWFzc2VydENhcGFiaWxpdHlSZXNwb25zZSgibmFtZSIsICJ4dGVybSIpOwoJCWVudGVyU3RyaW5nKCJCIikuYXNzZXJ0TGluZXNBcmUoIkFCICIsICIgICAiLCAiICAgIik7Cgl9CgoJcHVibGljIHZvaWQgdGVzdFJlcG9ydEtleXMoKSB7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMyk7CgkJYXNzZXJ0Q2FwYWJpbGl0eVJlc3BvbnNlKCJrQiIsICJcMDMzW1oiKTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0UmVhbGx5TG9uZ0RldmljZUNvbnRyb2xTdHJpbmcoKSB7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIlwwMzNQIik7CgkJZm9yIChpbnQgaSA9IDA7IGkgPCAxMDAwMDsgaSsrKSB7CgkJCWVudGVyU3RyaW5nKCJhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIpOwoJCX0KCQkvLyBUaGUgdGVybWluYWwgc2hvdWxkIGlnbm9yZSB0aGUgb3ZlcmxvbmcgRENTIHNlcXVlbmNlIGFuZCBjb250aW51ZSBwcmludGluZyAiYWFhLiIgYW5kIGZpbGwgYXQgbGVhc3QgdGhlIGZpcnN0IHR3byBsaW5lcyB3aXRoCgkJLy8gdGhlbToKCQlhc3NlcnRMaW5lSXMoMCwgImFhYSIpOwoJCWFzc2VydExpbmVJcygxLCAiYWFhIik7Cgl9Cgp9Cg==
+package com.termux.terminal;
+
+/**
+ * "\033P" is a device control string.
+ */
+public class DeviceControlStringTest extends TerminalTestCase {
+
+	private static String hexEncode(String s) {
+		StringBuilder result = new StringBuilder();
+		for (int i = 0; i < s.length(); i++)
+			result.append(String.format("%02X", (int) s.charAt(i)));
+		return result.toString();
+	}
+
+	private void assertCapabilityResponse(String cap, String expectedResponse) {
+		String input = "\033P+q" + hexEncode(cap) + "\033\\";
+		assertEnteringStringGivesResponse(input, "\033P1+r" + hexEncode(cap) + "=" + hexEncode(expectedResponse) + "\033\\");
+	}
+
+	public void testReportColorsAndName() {
+		// Request Termcap/Terminfo String. The string following the "q" is a list of names encoded in
+		// hexadecimal (2 digits per character) separated by ; which correspond to termcap or terminfo key
+		// names.
+		// Two special features are also recognized, which are not key names: Co for termcap colors (or colors
+		// for terminfo colors), and TN for termcap name (or name for terminfo name).
+		// xterm responds with DCS 1 + r P t ST for valid requests, adding to P t an = , and the value of the
+		// corresponding string that xterm would send, or DCS 0 + r P t ST for invalid requests. The strings are
+		// encoded in hexadecimal (2 digits per character).
+		withTerminalSized(3, 3).enterString("A");
+		assertCapabilityResponse("Co", "256");
+		assertCapabilityResponse("colors", "256");
+		assertCapabilityResponse("TN", "xterm");
+		assertCapabilityResponse("name", "xterm");
+		enterString("B").assertLinesAre("AB ", "   ", "   ");
+	}
+
+	public void testReportKeys() {
+		withTerminalSized(3, 3);
+		assertCapabilityResponse("kB", "\033[Z");
+	}
+
+	public void testReallyLongDeviceControlString() {
+		withTerminalSized(3, 3).enterString("\033P");
+		for (int i = 0; i < 10000; i++) {
+			enterString("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa");
+		}
+		// The terminal should ignore the overlong DCS sequence and continue printing "aaa." and fill at least the first two lines with
+		// them:
+		assertLineIs(0, "aaa");
+		assertLineIs(1, "aaa");
+	}
+
+}

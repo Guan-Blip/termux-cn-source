@@ -1,1 +1,232 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2hlbGwuYW07CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5lcnJvcnMuRXJyb3I7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubmV0LnNvY2tldC5sb2NhbC5Mb2NhbENsaWVudFNvY2tldDsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLm5ldC5zb2NrZXQubG9jYWwuTG9jYWxTZXJ2ZXJTb2NrZXQ7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5uZXQuc29ja2V0LmxvY2FsLkxvY2FsU29ja2V0TWFuYWdlcjsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLm5ldC5zb2NrZXQubG9jYWwuTG9jYWxTb2NrZXRNYW5hZ2VyQ2xpZW50QmFzZTsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLm5ldC5zb2NrZXQubG9jYWwuTG9jYWxTb2NrZXRSdW5Db25maWc7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5hbS5BbVNvY2tldFNlcnZlclJ1bkNvbmZpZzsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNoZWxsLmFtLkFtU29ja2V0U2VydmVyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LlRlcm11eENvbnN0YW50czsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5jcmFzaC5UZXJtdXhDcmFzaFV0aWxzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnBsdWdpbnMuVGVybXV4UGx1Z2luVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJvcGVydGllcy5UZXJtdXhBcHBTaGFyZWRQcm9wZXJ0aWVzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnNldHRpbmdzLnByb3BlcnRpZXMuVGVybXV4UHJvcGVydHlDb25zdGFudHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2hlbGwuY29tbWFuZC5lbnZpcm9ubWVudC5UZXJtdXhBcHBTaGVsbEVudmlyb25tZW50OwoKLyoqCiAqIEEgd3JhcHBlciBmb3Ige0BsaW5rIEFtU29ja2V0U2VydmVyfSBmb3IgdGVybXV4LWFwcCB1c2FnZS4KICoKICogVGhlIHN0YXRpYyB7QGxpbmsgI3Rlcm11eEFtU29ja2V0U2VydmVyfSB2YXJpYWJsZSBzdG9yZXMgdGhlIHtAbGluayBMb2NhbFNvY2tldE1hbmFnZXJ9IGZvciB0aGUKICoge0BsaW5rIEFtU29ja2V0U2VydmVyfS4KICoKICogVGhlIHtAbGluayBUZXJtdXhBbVNvY2tldFNlcnZlckNsaWVudH0gZXh0ZW5kcyB0aGUge0BsaW5rIEFtU29ja2V0U2VydmVyLkFtU29ja2V0U2VydmVyQ2xpZW50fQogKiBjbGFzcyB0byBhbHNvIHNob3cgcGx1Z2luIGVycm9yIG5vdGlmaWNhdGlvbnMgZm9yIGVycm9ycyBhbmQgZGlzYWxsb3dlZCBjbGllbnQgY29ubmVjdGlvbnMgaW4KICogYWRkaXRpb24gdG8gbG9nZ2luZyB0aGUgbWVzc2FnZXMgdG8gbG9nY2F0LCB3aGljaCBhcmUgb25seSBsb2dnZWQgYnkge0BsaW5rIExvY2FsU29ja2V0TWFuYWdlckNsaWVudEJhc2V9CiAqIGlmIGxvZyBsZXZlbCBpcyBkZWJ1ZyBvciBoaWdoZXIgZm9yIHByaXZhY3kgaXNzdWVzLgogKgogKiBJdCB1c2VzIGEgZmlsZXN5c3RlbSBzb2NrZXQgc2VydmVyIHdpdGggdGhlIHNvY2tldCBmaWxlIGF0CiAqIHtAbGluayBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0FQUCNURVJNVVhfQU1fU09DS0VUX0ZJTEVfUEFUSH0uIEl0IHdvdWxkIG5vcm1hbGx5IG9ubHkgYWxsb3cKICogcHJvY2Vzc2VzIGJlbG9uZ2luZyB0byB0aGUgdGVybXV4IHVzZXIgYW5kIHJvb3QgdXNlciB0byBjb25uZWN0IHRvIGl0LiBJZiBjb21tYW5kcyBhcmUgc2VudCBieSB0aGUKICogcm9vdCB1c2VyLCB0aGVuIHRoZSBhbSBjb21tYW5kcyBleGVjdXRlZCB3aWxsIGJlIHJ1biBhcyB0aGUgdGVybXV4IHVzZXIgYW5kIGl0cyBwZXJtaXNzaW9ucywKICogY2FwYWJpbGl0aWVzIGFuZCBzZWxpbnV4IGNvbnRleHQgaW5zdGVhZCBvZiByb290LgogKgogKiBUaGUgYCRQUkVGSVgvYmluL3Rlcm11eC1hbWAgY2xpZW50IGNvbm5lY3RzIHRvIHRoZSBzZXJ2ZXIgdmlhIGAkUFJFRklYL2Jpbi90ZXJtdXgtYW0tc29ja2V0YCB0bwogKiBydW4gdGhlIGFtIGNvbW1hbmRzLiBJdCBwcm92aWRlcyBzaW1pbGFyIGZ1bmN0aW9uYWxpdHkgdG8gIiRQUkVGSVgvYmluL2FtIgogKiAoYW5kICIvc3lzdGVtL2Jpbi9hbSIpLCBidXQgc2hvdWxkIGJlIGZhc3RlciBzaW5jZSBpdCBkb2VzIG5vdCByZXF1aXJlIHN0YXJ0aW5nIGEgZGFsdmlrIHZtIGZvcgogKiBldmVyeSBjb21tYW5kIGFzIGRvbmUgYnkgImFtIiB2aWEgdGVybXV4L1Rlcm11eEFtLgogKgogKiBUaGUgc2VydmVyIGlzIHN0YXJ0ZWQgYnkgdGVybXV4LWFwcCBBcHBsaWNhdGlvbiBjbGFzcyBidXQgaXMgbm90IHN0YXJ0ZWQgaWYKICoge0BsaW5rIFRlcm11eFByb3BlcnR5Q29uc3RhbnRzI0tFWV9SVU5fVEVSTVVYX0FNX1NPQ0tFVF9TRVJWRVJ9IGlzIGBmYWxzZWAgd2hpY2ggY2FuIGJlIGRvbmUgYnkKICogYWRkaW5nIHRoZSBwcm9wIHdpdGggdmFsdWUgImZhbHNlIiB0byB0aGUgIn4vLnRlcm11eC90ZXJtdXgucHJvcGVydGllcyIgZmlsZS4gQ2hhbmdlcwogKiByZXF1aXJlIHRlcm11eC1hcHAgdG8gYmUgZm9yY2Ugc3RvcHBlZCBhbmQgcmVzdGFydGVkLgogKgogKiBUaGUgY3VycmVudCBzdGF0ZSBvZiB0aGUgc2VydmVyIGNhbiBiZSBjaGVja2VkIHdpdGggdGhlCiAqIHtAbGluayBUZXJtdXhBcHBTaGVsbEVudmlyb25tZW50I0VOVl9URVJNVVhfQVBQX19BTV9TT0NLRVRfU0VSVkVSX0VOQUJMRUR9IGVudiB2YXJpYWJsZSwgd2hpY2ggaXMgZXhwb3J0ZWQKICogZm9yIGFsbCBzaGVsbCBzZXNzaW9ucyBhbmQgdGFza3MuCiAqCiAqIGh0dHBzOi8vZ2l0aHViLmNvbS90ZXJtdXgvdGVybXV4LWFtLXNvY2tldAogKiBodHRwczovL2dpdGh1Yi5jb20vdGVybXV4L1Rlcm11eEFtCiAqLwpwdWJsaWMgY2xhc3MgVGVybXV4QW1Tb2NrZXRTZXJ2ZXIgewoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIExPR19UQUcgPSAiVGVybXV4QW1Tb2NrZXRTZXJ2ZXIiOwoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFRJVExFID0gIlRlcm11eEFtIjsKCiAgICAvKiogVGhlIHN0YXRpYyBpbnN0YW5jZSBmb3IgdGhlIHtAbGluayBUZXJtdXhBbVNvY2tldFNlcnZlcn0ge0BsaW5rIExvY2FsU29ja2V0TWFuYWdlcn0uICovCiAgICBwcml2YXRlIHN0YXRpYyBMb2NhbFNvY2tldE1hbmFnZXIgdGVybXV4QW1Tb2NrZXRTZXJ2ZXI7CgogICAgLyoqIFdoZXRoZXIge0BsaW5rIFRlcm11eEFtU29ja2V0U2VydmVyfSBpcyBlbmFibGVkIGFuZCBydW5uaW5nIG9yIG5vdC4gKi8KICAgIEBLZWVwCiAgICBwcm90ZWN0ZWQgc3RhdGljIEJvb2xlYW4gVEVSTVVYX0FQUF9BTV9TT0NLRVRfU0VSVkVSX0VOQUJMRUQ7CgogICAgLyoqCiAgICAgKiBTZXR1cCB0aGUge0BsaW5rIEFtU29ja2V0U2VydmVyfSB7QGxpbmsgTG9jYWxTZXJ2ZXJTb2NrZXR9IGFuZCBzdGFydCBsaXN0ZW5pbmcgZm9yCiAgICAgKiBuZXcge0BsaW5rIExvY2FsQ2xpZW50U29ja2V0fSBpZiBlbmFibGVkLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gZm9yIHtAbGluayBMb2NhbFNvY2tldE1hbmFnZXJ9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2V0dXBUZXJtdXhBbVNvY2tldFNlcnZlcihATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICAvLyBTdGFydCB0ZXJtdXgtYW0tc29ja2V0IHNlcnZlciBpZiBlbmFibGVkIGJ5IHVzZXIKICAgICAgICBib29sZWFuIGVuYWJsZWQgPSBmYWxzZTsKICAgICAgICBpZiAoVGVybXV4QXBwU2hhcmVkUHJvcGVydGllcy5nZXRQcm9wZXJ0aWVzKCkuc2hvdWxkUnVuVGVybXV4QW1Tb2NrZXRTZXJ2ZXIoKSkgewogICAgICAgICAgICBMb2dnZXIubG9nRGVidWcoTE9HX1RBRywgIlN0YXJ0aW5nICIgKyBUSVRMRSArICIgc29ja2V0IHNlcnZlciBzaW5jZSBpdHMgZW5hYmxlZCIpOwogICAgICAgICAgICBzdGFydChjb250ZXh0KTsKICAgICAgICAgICAgaWYgKHRlcm11eEFtU29ja2V0U2VydmVyICE9IG51bGwgJiYgdGVybXV4QW1Tb2NrZXRTZXJ2ZXIuaXNSdW5uaW5nKCkpIHsKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSB0cnVlOwogICAgICAgICAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsIFRJVExFICsgIiBzb2NrZXQgc2VydmVyIHN1Y2Nlc3NmdWxseSBzdGFydGVkIik7CiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBMb2dnZXIubG9nRGVidWcoTE9HX1RBRywgIk5vdCBzdGFydGluZyAiICsgVElUTEUgKyAiIHNvY2tldCBzZXJ2ZXIgc2luY2UgaXRzIG5vdCBlbmFibGVkIik7CiAgICAgICAgfQoKICAgICAgICAvLyBPbmNlIHRlcm11eC1hcHAgaGFzIHN0YXJ0ZWQsIHRoZSBzZXJ2ZXIgc3RhdGUgbXVzdCBub3QgYmUgY2hhbmdlZCBzaW5jZSB0aGUgdmFyaWFibGUgaXMKICAgICAgICAvLyBleHBvcnRlZCBpbiBzaGVsbCBzZXNzaW9ucyBhbmQgdGFza3MgYW5kIGlmIHN0YXRlIGlzIGNoYW5nZWQsIHRoZW4gZW52IG9mIG9sZGVyIHNoZWxscyB3aWxsCiAgICAgICAgLy8gcmV0YWluIGludmFsaWQgdmFsdWUuIFVzZXIgc2hvdWxkIGZvcmNlIHN0b3AgdGhlIGFwcCB0byB1cGRhdGUgc3RhdGUgYWZ0ZXIgY2hhbmdpbmcgcHJvcC4KICAgICAgICBURVJNVVhfQVBQX0FNX1NPQ0tFVF9TRVJWRVJfRU5BQkxFRCA9IGVuYWJsZWQ7CiAgICAgICAgVGVybXV4QXBwU2hlbGxFbnZpcm9ubWVudC51cGRhdGVUZXJtdXhBcHBBTVNvY2tldFNlcnZlckVuYWJsZWQoY29udGV4dCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGUgdGhlIHtAbGluayBBbVNvY2tldFNlcnZlcn0ge0BsaW5rIExvY2FsU2VydmVyU29ja2V0fSBhbmQgc3RhcnQgbGlzdGVuaW5nIGZvciBuZXcge0BsaW5rIExvY2FsQ2xpZW50U29ja2V0fS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBzeW5jaHJvbml6ZWQgdm9pZCBzdGFydChATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBzdG9wKCk7CgogICAgICAgIEFtU29ja2V0U2VydmVyUnVuQ29uZmlnIGFtU29ja2V0U2VydmVyUnVuQ29uZmlnID0gbmV3IEFtU29ja2V0U2VydmVyUnVuQ29uZmlnKFRJVExFLAogICAgICAgICAgICBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0FQUC5URVJNVVhfQU1fU09DS0VUX0ZJTEVfUEFUSCwgbmV3IFRlcm11eEFtU29ja2V0U2VydmVyQ2xpZW50KCkpOwoKICAgICAgICB0ZXJtdXhBbVNvY2tldFNlcnZlciA9IEFtU29ja2V0U2VydmVyLnN0YXJ0KGNvbnRleHQsIGFtU29ja2V0U2VydmVyUnVuQ29uZmlnKTsKICAgIH0KCiAgICAvKioKICAgICAqIFN0b3AgdGhlIHtAbGluayBBbVNvY2tldFNlcnZlcn0ge0BsaW5rIExvY2FsU2VydmVyU29ja2V0fSBhbmQgc3RvcCBsaXN0ZW5pbmcgZm9yIG5ldyB7QGxpbmsgTG9jYWxDbGllbnRTb2NrZXR9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIHN5bmNocm9uaXplZCB2b2lkIHN0b3AoKSB7CiAgICAgICAgaWYgKHRlcm11eEFtU29ja2V0U2VydmVyICE9IG51bGwpIHsKICAgICAgICAgICAgRXJyb3IgZXJyb3IgPSB0ZXJtdXhBbVNvY2tldFNlcnZlci5zdG9wKCk7CiAgICAgICAgICAgIGlmIChlcnJvciAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICB0ZXJtdXhBbVNvY2tldFNlcnZlci5vbkVycm9yKGVycm9yKTsKICAgICAgICAgICAgfQogICAgICAgICAgICB0ZXJtdXhBbVNvY2tldFNlcnZlciA9IG51bGw7CiAgICAgICAgfQogICAgfQogICAgCiAgICAvKioKICAgICAqIFVwZGF0ZSB0aGUgc3RhdGUgb2YgdGhlIHtAbGluayBBbVNvY2tldFNlcnZlcn0ge0BsaW5rIExvY2FsU2VydmVyU29ja2V0fSBkZXBlbmRpbmcgb24gY3VycmVudAogICAgICogdmFsdWUgb2Yge0BsaW5rIFRlcm11eFByb3BlcnR5Q29uc3RhbnRzI0tFWV9SVU5fVEVSTVVYX0FNX1NPQ0tFVF9TRVJWRVJ9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIHN5bmNocm9uaXplZCB2b2lkIHVwZGF0ZVN0YXRlKEBOb25OdWxsIENvbnRleHQgY29udGV4dCkgewogICAgICAgIFRlcm11eEFwcFNoYXJlZFByb3BlcnRpZXMgcHJvcGVydGllcyA9IFRlcm11eEFwcFNoYXJlZFByb3BlcnRpZXMuZ2V0UHJvcGVydGllcygpOwogICAgICAgIGlmIChwcm9wZXJ0aWVzLnNob3VsZFJ1blRlcm11eEFtU29ja2V0U2VydmVyKCkpIHsKICAgICAgICAgICAgaWYgKHRlcm11eEFtU29ja2V0U2VydmVyID09IG51bGwpIHsKICAgICAgICAgICAgICAgIExvZ2dlci5sb2dEZWJ1ZyhMT0dfVEFHLCAidXBkYXRlU3RhdGU6IFN0YXJ0aW5nICIgKyBUSVRMRSArICIgc29ja2V0IHNlcnZlciIpOwogICAgICAgICAgICAgICAgc3RhcnQoY29udGV4dCk7CiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpZiAodGVybXV4QW1Tb2NrZXRTZXJ2ZXIgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJ1cGRhdGVTdGF0ZTogRGlzYWJsaW5nICIgKyBUSVRMRSArICIgc29ja2V0IHNlcnZlciIpOwogICAgICAgICAgICAgICAgc3RvcCgpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgI3Rlcm11eEFtU29ja2V0U2VydmVyfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBzeW5jaHJvbml6ZWQgTG9jYWxTb2NrZXRNYW5hZ2VyIGdldFRlcm11eEFtU29ja2V0U2VydmVyKCkgewogICAgICAgIHJldHVybiB0ZXJtdXhBbVNvY2tldFNlcnZlcjsKICAgIH0KCiAgICAvKioKICAgICAqIFNob3cgYW4gZXJyb3Igbm90aWZpY2F0aW9uIG9uIHRoZSB7QGxpbmsgVGVybXV4Q29uc3RhbnRzI1RFUk1VWF9QTFVHSU5fQ09NTUFORF9FUlJPUlNfTk9USUZJQ0FUSU9OX0NIQU5ORUxfSUR9CiAgICAgKiB7QGxpbmsgVGVybXV4Q29uc3RhbnRzI1RFUk1VWF9QTFVHSU5fQ09NTUFORF9FUlJPUlNfTk9USUZJQ0FUSU9OX0NIQU5ORUxfTkFNRX0gd2l0aCBhIGNhbGwKICAgICAqIHRvIHtAbGluayBUZXJtdXhQbHVnaW5VdGlscyNzZW5kUGx1Z2luQ29tbWFuZEVycm9yTm90aWZpY2F0aW9uKENvbnRleHQsIFN0cmluZywgQ2hhclNlcXVlbmNlLCBTdHJpbmcsIFN0cmluZyl9LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gdG8gc2VuZCB0aGUgbm90aWZpY2F0aW9uIHdpdGguCiAgICAgKiBAcGFyYW0gZXJyb3IgVGhlIHtAbGluayBFcnJvcn0gZ2VuZXJhdGVkLgogICAgICogQHBhcmFtIGxvY2FsU29ja2V0UnVuQ29uZmlnIFRoZSB7QGxpbmsgTG9jYWxTb2NrZXRSdW5Db25maWd9IGZvciB7QGxpbmsgTG9jYWxTb2NrZXRNYW5hZ2VyfS4KICAgICAqIEBwYXJhbSBjbGllbnRTb2NrZXQgVGhlIG9wdGlvbmFsIHtAbGluayBMb2NhbENsaWVudFNvY2tldH0gZm9yIHdoaWNoIHRoZSBlcnJvciB3YXMgZ2VuZXJhdGVkLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIHN5bmNocm9uaXplZCB2b2lkIHNob3dFcnJvck5vdGlmaWNhdGlvbihATm9uTnVsbCBDb250ZXh0IGNvbnRleHQsIEBOb25OdWxsIEVycm9yIGVycm9yLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQE5vbk51bGwgTG9jYWxTb2NrZXRSdW5Db25maWcgbG9jYWxTb2NrZXRSdW5Db25maWcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATnVsbGFibGUgTG9jYWxDbGllbnRTb2NrZXQgY2xpZW50U29ja2V0KSB7CiAgICAgICAgVGVybXV4UGx1Z2luVXRpbHMuc2VuZFBsdWdpbkNvbW1hbmRFcnJvck5vdGlmaWNhdGlvbihjb250ZXh0LCBMT0dfVEFHLAogICAgICAgICAgICBsb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRUaXRsZSgpICsgIiBTb2NrZXQgU2VydmVyIEVycm9yIiwgZXJyb3IuZ2V0TWluaW1hbEVycm9yU3RyaW5nKCksCiAgICAgICAgICAgIExvY2FsU29ja2V0TWFuYWdlci5nZXRFcnJvck1hcmtkb3duU3RyaW5nKGVycm9yLCBsb2NhbFNvY2tldFJ1bkNvbmZpZywgY2xpZW50U29ja2V0KSk7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIEJvb2xlYW4gZ2V0VGVybXV4QXBwQU1Tb2NrZXRTZXJ2ZXJFbmFibGVkKEBOb25OdWxsIENvbnRleHQgY3VycmVudFBhY2thZ2VDb250ZXh0KSB7CiAgICAgICAgYm9vbGVhbiBpc1Rlcm11eEFwcCA9IFRlcm11eENvbnN0YW50cy5URVJNVVhfUEFDS0FHRV9OQU1FLmVxdWFscyhjdXJyZW50UGFja2FnZUNvbnRleHQuZ2V0UGFja2FnZU5hbWUoKSk7CiAgICAgICAgaWYgKGlzVGVybXV4QXBwKSB7CiAgICAgICAgICAgIHJldHVybiBURVJNVVhfQVBQX0FNX1NPQ0tFVF9TRVJWRVJfRU5BQkxFRDsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAvLyBDdXJyZW50bHksIHVuc3VwcG9ydGVkIHNpbmNlIHBsdWdpbiBhcHAgcHJvY2Vzc2VzIGRvbid0IGtub3cgdGhhdCB2YWx1ZSBpcyBzZXQgaW4gdGVybXV4CiAgICAgICAgICAgIC8vIGFwcCBwcm9jZXNzIFRlcm11eEFtU29ja2V0U2VydmVyIGNsYXNzLiBBIGJpbmRlciBBUEkgb3IgYSB3YXkgdG8gY2hlY2sgaWYgc2VydmVyIGlzIGFjdHVhbGx5CiAgICAgICAgICAgIC8vIHJ1bm5pbmcgbmVlZHMgdG8gYmUgdXNlZC4gTG9uZyBjaGVja3Mgd291bGQgYWxzbyBub3QgYmUgcG9zc2libGUgb24gbWFpbiBhcHBsaWNhdGlvbiB0aHJlYWQKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQoKICAgIH0KCgoKCgogICAgLyoqIEVuaGFuY2VkIGltcGxlbWVudGF0aW9uIGZvciB7QGxpbmsgQW1Tb2NrZXRTZXJ2ZXIuQW1Tb2NrZXRTZXJ2ZXJDbGllbnR9IGZvciB7QGxpbmsgVGVybXV4QW1Tb2NrZXRTZXJ2ZXJ9LiAqLwogICAgcHVibGljIHN0YXRpYyBjbGFzcyBUZXJtdXhBbVNvY2tldFNlcnZlckNsaWVudCBleHRlbmRzIEFtU29ja2V0U2VydmVyLkFtU29ja2V0U2VydmVyQ2xpZW50IHsKCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgTE9HX1RBRyA9ICJUZXJtdXhBbVNvY2tldFNlcnZlckNsaWVudCI7CgogICAgICAgIEBOdWxsYWJsZQogICAgICAgIEBPdmVycmlkZQogICAgICAgIHB1YmxpYyBUaHJlYWQuVW5jYXVnaHRFeGNlcHRpb25IYW5kbGVyIGdldExvY2FsU29ja2V0TWFuYWdlckNsaWVudFRocmVhZFVFSCgKICAgICAgICAgICAgQE5vbk51bGwgTG9jYWxTb2NrZXRNYW5hZ2VyIGxvY2FsU29ja2V0TWFuYWdlcikgewogICAgICAgICAgICAvLyBVc2UgdGVybXV4IGNyYXNoIGhhbmRsZXIgZm9yIHNvY2tldCBsaXN0ZW5lciB0aHJlYWQganVzdCBsaWtlIHVzZWQgZm9yIG1haW4gYXBwIHByb2Nlc3MgdGhyZWFkLgogICAgICAgICAgICByZXR1cm4gVGVybXV4Q3Jhc2hVdGlscy5nZXRDcmFzaEhhbmRsZXIobG9jYWxTb2NrZXRNYW5hZ2VyLmdldENvbnRleHQoKSk7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgdm9pZCBvbkVycm9yKEBOb25OdWxsIExvY2FsU29ja2V0TWFuYWdlciBsb2NhbFNvY2tldE1hbmFnZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBATnVsbGFibGUgTG9jYWxDbGllbnRTb2NrZXQgY2xpZW50U29ja2V0LCBATm9uTnVsbCBFcnJvciBlcnJvcikgewogICAgICAgICAgICAvLyBEb24ndCBzaG93IG5vdGlmaWNhdGlvbiBpZiBzZXJ2ZXIgaXMgbm90IHJ1bm5pbmcgc2luY2UgZXJyb3JzIG1heSBiZSB0cmlnZ2VyZWQKICAgICAgICAgICAgLy8gd2hlbiBzZXJ2ZXIgaXMgc3RvcHBlZCBhbmQgc2VydmVyIGFuZCBjbGllbnQgc29ja2V0cyBhcmUgY2xvc2VkLgogICAgICAgICAgICBpZiAobG9jYWxTb2NrZXRNYW5hZ2VyLmlzUnVubmluZygpKSB7CiAgICAgICAgICAgICAgICBUZXJtdXhBbVNvY2tldFNlcnZlci5zaG93RXJyb3JOb3RpZmljYXRpb24obG9jYWxTb2NrZXRNYW5hZ2VyLmdldENvbnRleHQoKSwgZXJyb3IsCiAgICAgICAgICAgICAgICAgICAgbG9jYWxTb2NrZXRNYW5hZ2VyLmdldExvY2FsU29ja2V0UnVuQ29uZmlnKCksIGNsaWVudFNvY2tldCk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8vIEJ1dCBsb2cgdGhlIGV4Y2VwdGlvbgogICAgICAgICAgICBzdXBlci5vbkVycm9yKGxvY2FsU29ja2V0TWFuYWdlciwgY2xpZW50U29ja2V0LCBlcnJvcik7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgdm9pZCBvbkRpc2FsbG93ZWRDbGllbnRDb25uZWN0ZWQoQE5vbk51bGwgTG9jYWxTb2NrZXRNYW5hZ2VyIGxvY2FsU29ja2V0TWFuYWdlciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQE5vbk51bGwgTG9jYWxDbGllbnRTb2NrZXQgY2xpZW50U29ja2V0LCBATm9uTnVsbCBFcnJvciBlcnJvcikgewogICAgICAgICAgICAvLyBBbHdheXMgc2hvdyBub3RpZmljYXRpb24gYW5kIGxvZyBlcnJvciByZWdhcmRsZXNzIG9mIGlmIHNlcnZlciBpcyBydW5uaW5nIG9yIG5vdAogICAgICAgICAgICBUZXJtdXhBbVNvY2tldFNlcnZlci5zaG93RXJyb3JOb3RpZmljYXRpb24obG9jYWxTb2NrZXRNYW5hZ2VyLmdldENvbnRleHQoKSwgZXJyb3IsCiAgICAgICAgICAgICAgICBsb2NhbFNvY2tldE1hbmFnZXIuZ2V0TG9jYWxTb2NrZXRSdW5Db25maWcoKSwgY2xpZW50U29ja2V0KTsKICAgICAgICAgICAgc3VwZXIub25EaXNhbGxvd2VkQ2xpZW50Q29ubmVjdGVkKGxvY2FsU29ja2V0TWFuYWdlciwgY2xpZW50U29ja2V0LCBlcnJvcik7CiAgICAgICAgfQoKCgogICAgICAgIEBPdmVycmlkZQogICAgICAgIHByb3RlY3RlZCBTdHJpbmcgZ2V0TG9nVGFnKCkgewogICAgICAgICAgICByZXR1cm4gTE9HX1RBRzsKICAgICAgICB9CgogICAgfQoKfQo=
+package com.termux.shared.termux.shell.am;
+
+import android.content.Context;
+
+import androidx.annotation.Keep;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.errors.Error;
+import com.termux.shared.logger.Logger;
+import com.termux.shared.net.socket.local.LocalClientSocket;
+import com.termux.shared.net.socket.local.LocalServerSocket;
+import com.termux.shared.net.socket.local.LocalSocketManager;
+import com.termux.shared.net.socket.local.LocalSocketManagerClientBase;
+import com.termux.shared.net.socket.local.LocalSocketRunConfig;
+import com.termux.shared.shell.am.AmSocketServerRunConfig;
+import com.termux.shared.shell.am.AmSocketServer;
+import com.termux.shared.termux.TermuxConstants;
+import com.termux.shared.termux.crash.TermuxCrashUtils;
+import com.termux.shared.termux.plugins.TermuxPluginUtils;
+import com.termux.shared.termux.settings.properties.TermuxAppSharedProperties;
+import com.termux.shared.termux.settings.properties.TermuxPropertyConstants;
+import com.termux.shared.termux.shell.command.environment.TermuxAppShellEnvironment;
+
+/**
+ * A wrapper for {@link AmSocketServer} for termux-app usage.
+ *
+ * The static {@link #termuxAmSocketServer} variable stores the {@link LocalSocketManager} for the
+ * {@link AmSocketServer}.
+ *
+ * The {@link TermuxAmSocketServerClient} extends the {@link AmSocketServer.AmSocketServerClient}
+ * class to also show plugin error notifications for errors and disallowed client connections in
+ * addition to logging the messages to logcat, which are only logged by {@link LocalSocketManagerClientBase}
+ * if log level is debug or higher for privacy issues.
+ *
+ * It uses a filesystem socket server with the socket file at
+ * {@link TermuxConstants.TERMUX_APP#TERMUX_AM_SOCKET_FILE_PATH}. It would normally only allow
+ * processes belonging to the termux user and root user to connect to it. If commands are sent by the
+ * root user, then the am commands executed will be run as the termux user and its permissions,
+ * capabilities and selinux context instead of root.
+ *
+ * The `$PREFIX/bin/termux-am` client connects to the server via `$PREFIX/bin/termux-am-socket` to
+ * run the am commands. It provides similar functionality to "$PREFIX/bin/am"
+ * (and "/system/bin/am"), but should be faster since it does not require starting a dalvik vm for
+ * every command as done by "am" via termux/TermuxAm.
+ *
+ * The server is started by termux-app Application class but is not started if
+ * {@link TermuxPropertyConstants#KEY_RUN_TERMUX_AM_SOCKET_SERVER} is `false` which can be done by
+ * adding the prop with value "false" to the "~/.termux/termux.properties" file. Changes
+ * require termux-app to be force stopped and restarted.
+ *
+ * The current state of the server can be checked with the
+ * {@link TermuxAppShellEnvironment#ENV_TERMUX_APP__AM_SOCKET_SERVER_ENABLED} env variable, which is exported
+ * for all shell sessions and tasks.
+ *
+ * https://github.com/termux/termux-am-socket
+ * https://github.com/termux/TermuxAm
+ */
+public class TermuxAmSocketServer {
+
+    public static final String LOG_TAG = "TermuxAmSocketServer";
+
+    public static final String TITLE = "TermuxAm";
+
+    /** The static instance for the {@link TermuxAmSocketServer} {@link LocalSocketManager}. */
+    private static LocalSocketManager termuxAmSocketServer;
+
+    /** Whether {@link TermuxAmSocketServer} is enabled and running or not. */
+    @Keep
+    protected static Boolean TERMUX_APP_AM_SOCKET_SERVER_ENABLED;
+
+    /**
+     * Setup the {@link AmSocketServer} {@link LocalServerSocket} and start listening for
+     * new {@link LocalClientSocket} if enabled.
+     *
+     * @param context The {@link Context} for {@link LocalSocketManager}.
+     */
+    public static void setupTermuxAmSocketServer(@NonNull Context context) {
+        // Start termux-am-socket server if enabled by user
+        boolean enabled = false;
+        if (TermuxAppSharedProperties.getProperties().shouldRunTermuxAmSocketServer()) {
+            Logger.logDebug(LOG_TAG, "Starting " + TITLE + " socket server since its enabled");
+            start(context);
+            if (termuxAmSocketServer != null && termuxAmSocketServer.isRunning()) {
+                enabled = true;
+                Logger.logDebug(LOG_TAG, TITLE + " socket server successfully started");
+            }
+        } else {
+            Logger.logDebug(LOG_TAG, "Not starting " + TITLE + " socket server since its not enabled");
+        }
+
+        // Once termux-app has started, the server state must not be changed since the variable is
+        // exported in shell sessions and tasks and if state is changed, then env of older shells will
+        // retain invalid value. User should force stop the app to update state after changing prop.
+        TERMUX_APP_AM_SOCKET_SERVER_ENABLED = enabled;
+        TermuxAppShellEnvironment.updateTermuxAppAMSocketServerEnabled(context);
+    }
+
+    /**
+     * Create the {@link AmSocketServer} {@link LocalServerSocket} and start listening for new {@link LocalClientSocket}.
+     */
+    public static synchronized void start(@NonNull Context context) {
+        stop();
+
+        AmSocketServerRunConfig amSocketServerRunConfig = new AmSocketServerRunConfig(TITLE,
+            TermuxConstants.TERMUX_APP.TERMUX_AM_SOCKET_FILE_PATH, new TermuxAmSocketServerClient());
+
+        termuxAmSocketServer = AmSocketServer.start(context, amSocketServerRunConfig);
+    }
+
+    /**
+     * Stop the {@link AmSocketServer} {@link LocalServerSocket} and stop listening for new {@link LocalClientSocket}.
+     */
+    public static synchronized void stop() {
+        if (termuxAmSocketServer != null) {
+            Error error = termuxAmSocketServer.stop();
+            if (error != null) {
+                termuxAmSocketServer.onError(error);
+            }
+            termuxAmSocketServer = null;
+        }
+    }
+    
+    /**
+     * Update the state of the {@link AmSocketServer} {@link LocalServerSocket} depending on current
+     * value of {@link TermuxPropertyConstants#KEY_RUN_TERMUX_AM_SOCKET_SERVER}.
+     */
+    public static synchronized void updateState(@NonNull Context context) {
+        TermuxAppSharedProperties properties = TermuxAppSharedProperties.getProperties();
+        if (properties.shouldRunTermuxAmSocketServer()) {
+            if (termuxAmSocketServer == null) {
+                Logger.logDebug(LOG_TAG, "updateState: Starting " + TITLE + " socket server");
+                start(context);
+            }
+        } else {
+            if (termuxAmSocketServer != null) {
+                Logger.logDebug(LOG_TAG, "updateState: Disabling " + TITLE + " socket server");
+                stop();
+            }
+        }
+    }
+    
+    /**
+     * Get {@link #termuxAmSocketServer}.
+     */
+    public static synchronized LocalSocketManager getTermuxAmSocketServer() {
+        return termuxAmSocketServer;
+    }
+
+    /**
+     * Show an error notification on the {@link TermuxConstants#TERMUX_PLUGIN_COMMAND_ERRORS_NOTIFICATION_CHANNEL_ID}
+     * {@link TermuxConstants#TERMUX_PLUGIN_COMMAND_ERRORS_NOTIFICATION_CHANNEL_NAME} with a call
+     * to {@link TermuxPluginUtils#sendPluginCommandErrorNotification(Context, String, CharSequence, String, String)}.
+     *
+     * @param context The {@link Context} to send the notification with.
+     * @param error The {@link Error} generated.
+     * @param localSocketRunConfig The {@link LocalSocketRunConfig} for {@link LocalSocketManager}.
+     * @param clientSocket The optional {@link LocalClientSocket} for which the error was generated.
+     */
+    public static synchronized void showErrorNotification(@NonNull Context context, @NonNull Error error,
+                                                          @NonNull LocalSocketRunConfig localSocketRunConfig,
+                                                          @Nullable LocalClientSocket clientSocket) {
+        TermuxPluginUtils.sendPluginCommandErrorNotification(context, LOG_TAG,
+            localSocketRunConfig.getTitle() + " Socket Server Error", error.getMinimalErrorString(),
+            LocalSocketManager.getErrorMarkdownString(error, localSocketRunConfig, clientSocket));
+    }
+
+
+
+    public static Boolean getTermuxAppAMSocketServerEnabled(@NonNull Context currentPackageContext) {
+        boolean isTermuxApp = TermuxConstants.TERMUX_PACKAGE_NAME.equals(currentPackageContext.getPackageName());
+        if (isTermuxApp) {
+            return TERMUX_APP_AM_SOCKET_SERVER_ENABLED;
+        } else {
+            // Currently, unsupported since plugin app processes don't know that value is set in termux
+            // app process TermuxAmSocketServer class. A binder API or a way to check if server is actually
+            // running needs to be used. Long checks would also not be possible on main application thread
+            return null;
+        }
+
+    }
+
+
+
+
+
+    /** Enhanced implementation for {@link AmSocketServer.AmSocketServerClient} for {@link TermuxAmSocketServer}. */
+    public static class TermuxAmSocketServerClient extends AmSocketServer.AmSocketServerClient {
+
+        public static final String LOG_TAG = "TermuxAmSocketServerClient";
+
+        @Nullable
+        @Override
+        public Thread.UncaughtExceptionHandler getLocalSocketManagerClientThreadUEH(
+            @NonNull LocalSocketManager localSocketManager) {
+            // Use termux crash handler for socket listener thread just like used for main app process thread.
+            return TermuxCrashUtils.getCrashHandler(localSocketManager.getContext());
+        }
+
+        @Override
+        public void onError(@NonNull LocalSocketManager localSocketManager,
+                            @Nullable LocalClientSocket clientSocket, @NonNull Error error) {
+            // Don't show notification if server is not running since errors may be triggered
+            // when server is stopped and server and client sockets are closed.
+            if (localSocketManager.isRunning()) {
+                TermuxAmSocketServer.showErrorNotification(localSocketManager.getContext(), error,
+                    localSocketManager.getLocalSocketRunConfig(), clientSocket);
+            }
+
+            // But log the exception
+            super.onError(localSocketManager, clientSocket, error);
+        }
+
+        @Override
+        public void onDisallowedClientConnected(@NonNull LocalSocketManager localSocketManager,
+                                                @NonNull LocalClientSocket clientSocket, @NonNull Error error) {
+            // Always show notification and log error regardless of if server is running or not
+            TermuxAmSocketServer.showErrorNotification(localSocketManager.getContext(), error,
+                localSocketManager.getLocalSocketRunConfig(), clientSocket);
+            super.onDisallowedClientConnected(localSocketManager, clientSocket, error);
+        }
+
+
+
+        @Override
+        protected String getLogTag() {
+            return LOG_TAG;
+        }
+
+    }
+
+}

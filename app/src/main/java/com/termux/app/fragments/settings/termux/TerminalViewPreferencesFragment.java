@@ -1,1 +1,77 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC5mcmFnbWVudHMuc2V0dGluZ3MudGVybXV4OwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGU7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwOwppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlRGF0YVN0b3JlOwppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlRnJhZ21lbnRDb21wYXQ7CmltcG9ydCBhbmRyb2lkeC5wcmVmZXJlbmNlLlByZWZlcmVuY2VNYW5hZ2VyOwoKaW1wb3J0IGNvbS50ZXJtdXguUjsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5zZXR0aW5ncy5wcmVmZXJlbmNlcy5UZXJtdXhBcHBTaGFyZWRQcmVmZXJlbmNlczsKCkBLZWVwCnB1YmxpYyBjbGFzcyBUZXJtaW5hbFZpZXdQcmVmZXJlbmNlc0ZyYWdtZW50IGV4dGVuZHMgUHJlZmVyZW5jZUZyYWdtZW50Q29tcGF0IHsKCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIG9uQ3JlYXRlUHJlZmVyZW5jZXMoQnVuZGxlIHNhdmVkSW5zdGFuY2VTdGF0ZSwgU3RyaW5nIHJvb3RLZXkpIHsKICAgICAgICBDb250ZXh0IGNvbnRleHQgPSBnZXRDb250ZXh0KCk7CiAgICAgICAgaWYgKGNvbnRleHQgPT0gbnVsbCkgcmV0dXJuOwoKICAgICAgICBQcmVmZXJlbmNlTWFuYWdlciBwcmVmZXJlbmNlTWFuYWdlciA9IGdldFByZWZlcmVuY2VNYW5hZ2VyKCk7CiAgICAgICAgcHJlZmVyZW5jZU1hbmFnZXIuc2V0UHJlZmVyZW5jZURhdGFTdG9yZShUZXJtaW5hbFZpZXdQcmVmZXJlbmNlc0RhdGFTdG9yZS5nZXRJbnN0YW5jZShjb250ZXh0KSk7CgogICAgICAgIHNldFByZWZlcmVuY2VzRnJvbVJlc291cmNlKFIueG1sLnRlcm11eF90ZXJtaW5hbF92aWV3X3ByZWZlcmVuY2VzLCByb290S2V5KTsKICAgIH0KCn0KCmNsYXNzIFRlcm1pbmFsVmlld1ByZWZlcmVuY2VzRGF0YVN0b3JlIGV4dGVuZHMgUHJlZmVyZW5jZURhdGFTdG9yZSB7CgogICAgcHJpdmF0ZSBmaW5hbCBDb250ZXh0IG1Db250ZXh0OwogICAgcHJpdmF0ZSBmaW5hbCBUZXJtdXhBcHBTaGFyZWRQcmVmZXJlbmNlcyBtUHJlZmVyZW5jZXM7CgogICAgcHJpdmF0ZSBzdGF0aWMgVGVybWluYWxWaWV3UHJlZmVyZW5jZXNEYXRhU3RvcmUgbUluc3RhbmNlOwoKICAgIHByaXZhdGUgVGVybWluYWxWaWV3UHJlZmVyZW5jZXNEYXRhU3RvcmUoQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgbUNvbnRleHQgPSBjb250ZXh0OwogICAgICAgIG1QcmVmZXJlbmNlcyA9IFRlcm11eEFwcFNoYXJlZFByZWZlcmVuY2VzLmJ1aWxkKGNvbnRleHQsIHRydWUpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgc3luY2hyb25pemVkIFRlcm1pbmFsVmlld1ByZWZlcmVuY2VzRGF0YVN0b3JlIGdldEluc3RhbmNlKENvbnRleHQgY29udGV4dCkgewogICAgICAgIGlmIChtSW5zdGFuY2UgPT0gbnVsbCkgewogICAgICAgICAgICBtSW5zdGFuY2UgPSBuZXcgVGVybWluYWxWaWV3UHJlZmVyZW5jZXNEYXRhU3RvcmUoY29udGV4dCk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBtSW5zdGFuY2U7CiAgICB9CgoKCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIHB1dEJvb2xlYW4oU3RyaW5nIGtleSwgYm9vbGVhbiB2YWx1ZSkgewogICAgICAgIGlmIChtUHJlZmVyZW5jZXMgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgIGlmIChrZXkgPT0gbnVsbCkgcmV0dXJuOwoKICAgICAgICBzd2l0Y2ggKGtleSkgewogICAgICAgICAgICBjYXNlICJ0ZXJtaW5hbF9tYXJnaW5fYWRqdXN0bWVudCI6CiAgICAgICAgICAgICAgICAgICAgbVByZWZlcmVuY2VzLnNldFRlcm1pbmFsTWFyZ2luQWRqdXN0bWVudCh2YWx1ZSk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBib29sZWFuIGdldEJvb2xlYW4oU3RyaW5nIGtleSwgYm9vbGVhbiBkZWZWYWx1ZSkgewogICAgICAgIGlmIChtUHJlZmVyZW5jZXMgPT0gbnVsbCkgcmV0dXJuIGZhbHNlOwoKICAgICAgICBzd2l0Y2ggKGtleSkgewogICAgICAgICAgICBjYXNlICJ0ZXJtaW5hbF9tYXJnaW5fYWRqdXN0bWVudCI6CiAgICAgICAgICAgICAgICByZXR1cm4gbVByZWZlcmVuY2VzLmlzVGVybWluYWxNYXJnaW5BZGp1c3RtZW50RW5hYmxlZCgpOwogICAgICAgICAgICBkZWZhdWx0OgogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgIH0KICAgIH0KCn0K
+package com.termux.app.fragments.settings.termux;
+
+import android.content.Context;
+import android.os.Bundle;
+
+import androidx.annotation.Keep;
+import androidx.preference.PreferenceDataStore;
+import androidx.preference.PreferenceFragmentCompat;
+import androidx.preference.PreferenceManager;
+
+import com.termux.R;
+import com.termux.shared.termux.settings.preferences.TermuxAppSharedPreferences;
+
+@Keep
+public class TerminalViewPreferencesFragment extends PreferenceFragmentCompat {
+
+    @Override
+    public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
+        Context context = getContext();
+        if (context == null) return;
+
+        PreferenceManager preferenceManager = getPreferenceManager();
+        preferenceManager.setPreferenceDataStore(TerminalViewPreferencesDataStore.getInstance(context));
+
+        setPreferencesFromResource(R.xml.termux_terminal_view_preferences, rootKey);
+    }
+
+}
+
+class TerminalViewPreferencesDataStore extends PreferenceDataStore {
+
+    private final Context mContext;
+    private final TermuxAppSharedPreferences mPreferences;
+
+    private static TerminalViewPreferencesDataStore mInstance;
+
+    private TerminalViewPreferencesDataStore(Context context) {
+        mContext = context;
+        mPreferences = TermuxAppSharedPreferences.build(context, true);
+    }
+
+    public static synchronized TerminalViewPreferencesDataStore getInstance(Context context) {
+        if (mInstance == null) {
+            mInstance = new TerminalViewPreferencesDataStore(context);
+        }
+        return mInstance;
+    }
+
+
+
+    @Override
+    public void putBoolean(String key, boolean value) {
+        if (mPreferences == null) return;
+        if (key == null) return;
+
+        switch (key) {
+            case "terminal_margin_adjustment":
+                    mPreferences.setTerminalMarginAdjustment(value);
+                break;
+            default:
+                break;
+        }
+    }
+
+    @Override
+    public boolean getBoolean(String key, boolean defValue) {
+        if (mPreferences == null) return false;
+
+        switch (key) {
+            case "terminal_margin_adjustment":
+                return mPreferences.isTerminalMarginAdjustmentEnabled();
+            default:
+                return false;
+        }
+    }
+
+}

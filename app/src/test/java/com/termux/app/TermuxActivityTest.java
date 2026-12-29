@@ -1,1 +1,32 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcDsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguZGF0YS5UZXJtdXhVcmxVdGlsczsKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0OwppbXBvcnQgb3JnLmp1bml0LlRlc3Q7CgppbXBvcnQgamF2YS51dGlsLkNvbGxlY3Rpb25zOwppbXBvcnQgamF2YS51dGlsLkxpbmtlZEhhc2hTZXQ7CgpwdWJsaWMgY2xhc3MgVGVybXV4QWN0aXZpdHlUZXN0IHsKCiAgICBwcml2YXRlIHZvaWQgYXNzZXJ0VXJsc0FyZShTdHJpbmcgdGV4dCwgU3RyaW5nLi4uIHVybHMpIHsKICAgICAgICBMaW5rZWRIYXNoU2V0PFN0cmluZz4gZXhwZWN0ZWQgPSBuZXcgTGlua2VkSGFzaFNldDw+KCk7CiAgICAgICAgQ29sbGVjdGlvbnMuYWRkQWxsKGV4cGVjdGVkLCB1cmxzKTsKICAgICAgICBBc3NlcnQuYXNzZXJ0RXF1YWxzKGV4cGVjdGVkLCBUZXJtdXhVcmxVdGlscy5leHRyYWN0VXJscyh0ZXh0KSk7CiAgICB9CgogICAgQFRlc3QKICAgIHB1YmxpYyB2b2lkIHRlc3RFeHRyYWN0VXJscygpIHsKICAgICAgICBhc3NlcnRVcmxzQXJlKCJoZWxsbyBodHRwOi8vZXhhbXBsZS5jb20gd29ybGQiLCAiaHR0cDovL2V4YW1wbGUuY29tIik7CgogICAgICAgIGFzc2VydFVybHNBcmUoImh0dHA6Ly9leGFtcGxlLmNvbVxuaHR0cDovL2Fub3RoZXIuY29tIiwgImh0dHA6Ly9leGFtcGxlLmNvbSIsICJodHRwOi8vYW5vdGhlci5jb20iKTsKCiAgICAgICAgYXNzZXJ0VXJsc0FyZSgiaGVsbG8gaHR0cDovL2V4YW1wbGUuY29tIHdvcmxkIGFuZCBodHRwOi8vbW9yZS5leGFtcGxlLmNvbSB3aXRoIHNlY3VyZSBodHRwczovL21vcmUuZXhhbXBsZS5jb20iLAogICAgICAgICAgICAiaHR0cDovL2V4YW1wbGUuY29tIiwgImh0dHA6Ly9tb3JlLmV4YW1wbGUuY29tIiwgImh0dHBzOi8vbW9yZS5leGFtcGxlLmNvbSIpOwoKICAgICAgICBhc3NlcnRVcmxzQXJlKCJoZWxsbyBodHRwczovL2V4YW1wbGUuY29tLyNiYXIgaHR0cHM6Ly9leGFtcGxlLmNvbS9mb28jYmFyIiwKICAgICAgICAgICAgImh0dHBzOi8vZXhhbXBsZS5jb20vI2JhciIsICJodHRwczovL2V4YW1wbGUuY29tL2ZvbyNiYXIiKTsKICAgIH0KCn0K
+package com.termux.app;
+
+import com.termux.shared.termux.data.TermuxUrlUtils;
+
+import org.junit.Assert;
+import org.junit.Test;
+
+import java.util.Collections;
+import java.util.LinkedHashSet;
+
+public class TermuxActivityTest {
+
+    private void assertUrlsAre(String text, String... urls) {
+        LinkedHashSet<String> expected = new LinkedHashSet<>();
+        Collections.addAll(expected, urls);
+        Assert.assertEquals(expected, TermuxUrlUtils.extractUrls(text));
+    }
+
+    @Test
+    public void testExtractUrls() {
+        assertUrlsAre("hello http://example.com world", "http://example.com");
+
+        assertUrlsAre("http://example.com\nhttp://another.com", "http://example.com", "http://another.com");
+
+        assertUrlsAre("hello http://example.com world and http://more.example.com with secure https://more.example.com",
+            "http://example.com", "http://more.example.com", "https://more.example.com");
+
+        assertUrlsAre("hello https://example.com/#bar https://example.com/foo#bar",
+            "https://example.com/#bar", "https://example.com/foo#bar");
+    }
+
+}

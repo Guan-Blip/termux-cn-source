@@ -1,1 +1,118 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5lcnJvcnM7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CgppbXBvcnQgamF2YS51dGlsLkFycmF5czsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uczsKaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CgovKiogVGhlIHtAbGluayBDbGFzc30gdGhhdCBkZWZpbmVzIGVycm9yIG1lc3NhZ2VzIGFuZCBjb2Rlcy4gKi8KcHVibGljIGNsYXNzIEVycm5vIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBIYXNoTWFwPFN0cmluZywgRXJybm8+IG1hcCA9IG5ldyBIYXNoTWFwPD4oKTsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBUWVBFID0gIkVycm9yIjsKCgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19TVUNDRVNTID0gbmV3IEVycm5vKFRZUEUsIEFjdGl2aXR5LlJFU1VMVF9PSywgIlN1Y2Nlc3MiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fQ0FOQ0VMTEVEID0gbmV3IEVycm5vKFRZUEUsIEFjdGl2aXR5LlJFU1VMVF9DQU5DRUxFRCwgIkNhbmNlbGxlZCIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19NSU5PUl9GQUlMVVJFUyA9IG5ldyBFcnJubyhUWVBFLCBBY3Rpdml0eS5SRVNVTFRfRklSU1RfVVNFUiwgIk1pbm9yIGZhaWx1cmUiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fRkFJTEVEID0gbmV3IEVycm5vKFRZUEUsIEFjdGl2aXR5LlJFU1VMVF9GSVJTVF9VU0VSICsgMSwgIkZhaWxlZCIpOwoKICAgIC8qKiBUaGUgZXJybm8gdHlwZS4gKi8KICAgIHByb3RlY3RlZCBmaW5hbCBTdHJpbmcgdHlwZTsKICAgIC8qKiBUaGUgZXJybm8gY29kZS4gKi8KICAgIHByb3RlY3RlZCBmaW5hbCBpbnQgY29kZTsKICAgIC8qKiBUaGUgZXJybm8gbWVzc2FnZS4gKi8KICAgIHByb3RlY3RlZCBmaW5hbCBTdHJpbmcgbWVzc2FnZTsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgTE9HX1RBRyA9ICJFcnJubyI7CgoKICAgIHB1YmxpYyBFcnJubyhATm9uTnVsbCBmaW5hbCBTdHJpbmcgdHlwZSwgZmluYWwgaW50IGNvZGUsIEBOb25OdWxsIGZpbmFsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgdGhpcy50eXBlID0gdHlwZTsKICAgICAgICB0aGlzLmNvZGUgPSBjb2RlOwogICAgICAgIHRoaXMubWVzc2FnZSA9IG1lc3NhZ2U7CiAgICAgICAgbWFwLnB1dCh0eXBlICsgIjoiICsgY29kZSwgdGhpcyk7CiAgICB9CgogICAgQE5vbk51bGwKICAgIEBPdmVycmlkZQogICAgcHVibGljIFN0cmluZyB0b1N0cmluZygpIHsKICAgICAgICByZXR1cm4gInR5cGU9IiArIHR5cGUgKyAiLCBjb2RlPSIgKyBjb2RlICsgIiwgbWVzc2FnZT1cIiIgKyBtZXNzYWdlICsgIlwiIjsKICAgIH0KCiAgICBATm9uTnVsbAogICAgcHVibGljIFN0cmluZyBnZXRUeXBlKCkgewogICAgICAgIHJldHVybiB0eXBlOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0Q29kZSgpIHsKICAgICAgICByZXR1cm4gY29kZTsKICAgIH0KCiAgICBATm9uTnVsbAogICAgcHVibGljIFN0cmluZyBnZXRNZXNzYWdlKCkgewogICAgICAgIHJldHVybiBtZXNzYWdlOwogICAgfQoKCgogICAgLyoqCiAgICAgKiBHZXQgdGhlIHtAbGluayBFcnJub30gb2YgYSBzcGVjaWZpYyB0eXBlIGFuZCBjb2RlLgogICAgICoKICAgICAqIEBwYXJhbSB0eXBlIFRoZSB1bmlxdWUgdHlwZSBvZiB0aGUge0BsaW5rIEVycm5vfS4KICAgICAqIEBwYXJhbSBjb2RlIFRoZSB1bmlxdWUgY29kZSBvZiB0aGUge0BsaW5rIEVycm5vfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBFcnJubyB2YWx1ZU9mKFN0cmluZyB0eXBlLCBJbnRlZ2VyIGNvZGUpIHsKICAgICAgICBpZiAodHlwZSA9PSBudWxsIHx8IHR5cGUuaXNFbXB0eSgpIHx8IGNvZGUgPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgcmV0dXJuIG1hcC5nZXQodHlwZSArICI6IiArIGNvZGUpOwogICAgfQoKCgogICAgcHVibGljIEVycm9yIGdldEVycm9yKCkgewogICAgICAgIHJldHVybiBuZXcgRXJyb3IoZ2V0VHlwZSgpLCBnZXRDb2RlKCksIGdldE1lc3NhZ2UoKSk7CiAgICB9CgogICAgcHVibGljIEVycm9yIGdldEVycm9yKE9iamVjdC4uLiBhcmdzKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmV0dXJuIG5ldyBFcnJvcihnZXRUeXBlKCksIGdldENvZGUoKSwgU3RyaW5nLmZvcm1hdChnZXRNZXNzYWdlKCksIGFyZ3MpKTsKICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gZSkgewogICAgICAgICAgICBMb2dnZXIubG9nV2FybihMT0dfVEFHLCAiRXhjZXB0aW9uIHJhaXNlZCB3aGlsZSBjYWxsaW5nIFN0cmluZy5mb3JtYXQoKSBmb3IgZXJyb3IgbWVzc2FnZSBvZiBlcnJubyAiICsgdGhpcyArICIgd2l0aCBhcmdzIiArIEFycmF5cy50b1N0cmluZyhhcmdzKSArICJcbiIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgICAgIC8vIFJldHVybiB1bmZvcm1hdHRlZCBtZXNzYWdlIGFzIGEgYmFja3VwCiAgICAgICAgICAgIHJldHVybiBuZXcgRXJyb3IoZ2V0VHlwZSgpLCBnZXRDb2RlKCksIGdldE1lc3NhZ2UoKSArICI6ICIgKyBBcnJheXMudG9TdHJpbmcoYXJncykpOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgRXJyb3IgZ2V0RXJyb3IoVGhyb3dhYmxlIHRocm93YWJsZSwgT2JqZWN0Li4uIGFyZ3MpIHsKICAgICAgICBpZiAodGhyb3dhYmxlID09IG51bGwpCiAgICAgICAgICAgIHJldHVybiBnZXRFcnJvcihhcmdzKTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHJldHVybiBnZXRFcnJvcihDb2xsZWN0aW9ucy5zaW5nbGV0b25MaXN0KHRocm93YWJsZSksIGFyZ3MpOwogICAgfQoKICAgIHB1YmxpYyBFcnJvciBnZXRFcnJvcihMaXN0PFRocm93YWJsZT4gdGhyb3dhYmxlc0xpc3QsIE9iamVjdC4uLiBhcmdzKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaWYgKHRocm93YWJsZXNMaXN0ID09IG51bGwpCiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IEVycm9yKGdldFR5cGUoKSwgZ2V0Q29kZSgpLCBTdHJpbmcuZm9ybWF0KGdldE1lc3NhZ2UoKSwgYXJncykpOwogICAgICAgICAgICBlbHNlCiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IEVycm9yKGdldFR5cGUoKSwgZ2V0Q29kZSgpLCBTdHJpbmcuZm9ybWF0KGdldE1lc3NhZ2UoKSwgYXJncyksIHRocm93YWJsZXNMaXN0KTsKICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gZSkgewogICAgICAgICAgICBMb2dnZXIubG9nV2FybihMT0dfVEFHLCAiRXhjZXB0aW9uIHJhaXNlZCB3aGlsZSBjYWxsaW5nIFN0cmluZy5mb3JtYXQoKSBmb3IgZXJyb3IgbWVzc2FnZSBvZiBlcnJubyAiICsgdGhpcyArICIgd2l0aCBhcmdzIiArIEFycmF5cy50b1N0cmluZyhhcmdzKSArICJcbiIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgICAgIC8vIFJldHVybiB1bmZvcm1hdHRlZCBtZXNzYWdlIGFzIGEgYmFja3VwCiAgICAgICAgICAgIHJldHVybiBuZXcgRXJyb3IoZ2V0VHlwZSgpLCBnZXRDb2RlKCksIGdldE1lc3NhZ2UoKSArICI6ICIgKyBBcnJheXMudG9TdHJpbmcoYXJncyksIHRocm93YWJsZXNMaXN0KTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gZXF1YWxzRXJyb3JUeXBlQW5kQ29kZShFcnJvciBlcnJvcikgewogICAgICAgIGlmIChlcnJvciA9PSBudWxsKSByZXR1cm4gZmFsc2U7CiAgICAgICAgcmV0dXJuIHR5cGUuZXF1YWxzKGVycm9yLmdldFR5cGUoKSkgJiYgY29kZSA9PSBlcnJvci5nZXRDb2RlKCk7CiAgICB9Cgp9Cg==
+package com.termux.shared.errors;
+
+import android.app.Activity;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.logger.Logger;
+
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.List;
+
+/** The {@link Class} that defines error messages and codes. */
+public class Errno {
+
+    private static final HashMap<String, Errno> map = new HashMap<>();
+
+    public static final String TYPE = "Error";
+
+
+    public static final Errno ERRNO_SUCCESS = new Errno(TYPE, Activity.RESULT_OK, "Success");
+    public static final Errno ERRNO_CANCELLED = new Errno(TYPE, Activity.RESULT_CANCELED, "Cancelled");
+    public static final Errno ERRNO_MINOR_FAILURES = new Errno(TYPE, Activity.RESULT_FIRST_USER, "Minor failure");
+    public static final Errno ERRNO_FAILED = new Errno(TYPE, Activity.RESULT_FIRST_USER + 1, "Failed");
+
+    /** The errno type. */
+    protected final String type;
+    /** The errno code. */
+    protected final int code;
+    /** The errno message. */
+    protected final String message;
+
+    private static final String LOG_TAG = "Errno";
+
+
+    public Errno(@NonNull final String type, final int code, @NonNull final String message) {
+        this.type = type;
+        this.code = code;
+        this.message = message;
+        map.put(type + ":" + code, this);
+    }
+
+    @NonNull
+    @Override
+    public String toString() {
+        return "type=" + type + ", code=" + code + ", message=\"" + message + "\"";
+    }
+
+    @NonNull
+    public String getType() {
+        return type;
+    }
+
+    public int getCode() {
+        return code;
+    }
+
+    @NonNull
+    public String getMessage() {
+        return message;
+    }
+
+
+
+    /**
+     * Get the {@link Errno} of a specific type and code.
+     *
+     * @param type The unique type of the {@link Errno}.
+     * @param code The unique code of the {@link Errno}.
+     */
+    public static Errno valueOf(String type, Integer code) {
+        if (type == null || type.isEmpty() || code == null) return null;
+        return map.get(type + ":" + code);
+    }
+
+
+
+    public Error getError() {
+        return new Error(getType(), getCode(), getMessage());
+    }
+
+    public Error getError(Object... args) {
+        try {
+            return new Error(getType(), getCode(), String.format(getMessage(), args));
+        } catch (Exception e) {
+            Logger.logWarn(LOG_TAG, "Exception raised while calling String.format() for error message of errno " + this + " with args" + Arrays.toString(args) + "\n" + e.getMessage());
+            // Return unformatted message as a backup
+            return new Error(getType(), getCode(), getMessage() + ": " + Arrays.toString(args));
+        }
+    }
+
+    public Error getError(Throwable throwable, Object... args) {
+        if (throwable == null)
+            return getError(args);
+        else
+            return getError(Collections.singletonList(throwable), args);
+    }
+
+    public Error getError(List<Throwable> throwablesList, Object... args) {
+        try {
+            if (throwablesList == null)
+                return new Error(getType(), getCode(), String.format(getMessage(), args));
+            else
+                return new Error(getType(), getCode(), String.format(getMessage(), args), throwablesList);
+        } catch (Exception e) {
+            Logger.logWarn(LOG_TAG, "Exception raised while calling String.format() for error message of errno " + this + " with args" + Arrays.toString(args) + "\n" + e.getMessage());
+            // Return unformatted message as a backup
+            return new Error(getType(), getCode(), getMessage() + ": " + Arrays.toString(args), throwablesList);
+        }
+    }
+
+    public boolean equalsErrorTypeAndCode(Error error) {
+        if (error == null) return false;
+        return type.equals(error.getType()) && code == error.getCode();
+    }
+
+}

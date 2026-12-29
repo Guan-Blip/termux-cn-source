@@ -1,1 +1,324 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcDsKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKCmltcG9ydCBjb20udGVybXV4LlI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LlRlcm11eENvbnN0YW50czsKCmltcG9ydCBqYXZhLmlvLkJ1ZmZlcmVkUmVhZGVyOwppbXBvcnQgamF2YS5pby5CdWZmZXJlZFdyaXRlcjsKaW1wb3J0IGphdmEuaW8uRmlsZTsKaW1wb3J0IGphdmEuaW8uRmlsZUlucHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW1SZWFkZXI7CmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbVdyaXRlcjsKaW1wb3J0IGphdmEubmlvLmNoYXJzZXQuU3RhbmRhcmRDaGFyc2V0czsKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKCi8qKgogKiDkuK3mlofkvJjljJbniYjvvJrnu4jnq6/igJzmmL7npLrpo47moLzigJ3kuI7igJzlkb3ku6TorqHml7bigJ3orr7nva7jgIIKICoKICog5pi+56S66aOO5qC877yaCiAqIC0g5Lit5paH54mI77yI6buY6K6k77yJ77ya5ZCv5Yqo5qyi6L+OICsg5Y2V6KGM5o+Q56S656ym77yM5bim5ZG95Luk55So5pe25LiOIEdpdCDliIbmlK/vvJsKICogLSDkvJjljJbniYjvvJrlkK/liqjmrKLov44gKyDlj4zooYzmj5DnpLrnrKbvvIzluKblkb3ku6TnlKjml7bkuI7pgIDlh7rnoIHmoIforrDvvJsKICogLSDljp/nlJ8gVGVybXV477ya5oGi5aSN57uP5YW46Iux5paH5qyi6L+O6K+t5LiOIFRlcm11eCDpu5jorqTmj5DnpLrnrKbjgIIKICoKICog5ZCv5Yqo5qyi6L+O77ya5Lit5paH54mI5LiO5LyY5YyW54mI5ZCE5pyJ54us56uL5o6S54mI77yM5Y+v5Zyo6K6+572u5Lit5byA5ZCv5oiW5YWz6Zet77yMCiAqIOWIh+aNouWQjuWNs+aXtumihOiniO+8jOe7k+aenOaMgeS5heWMluWIsCB3ZWxjb21lX3N0eWxlIOaWh+S7tuOAggogKgogKiDlkb3ku6TorqHml7bvvJrlnKjmj5DnpLrnrKbph4zmmL7npLrkuIrkuIDmnaHlkb3ku6TnmoTov5DooYzml7bplb/vvIzlj6/pgInmi6nmr4/mnaEgLyDku4XmhaLlkb3ku6QgLyDlhbPpl63jgIIKICovCnB1YmxpYyBmaW5hbCBjbGFzcyBDbkRpc3BsYXkgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIkNuRGlzcGxheSI7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTU9ERV9PUFRJTUlaRUQgPSAwOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTU9ERV9DTEFTU0lDID0gMTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE1PREVfTkFUSVZFID0gMjsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBUSU1FUl9BTEwgPSAwOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgVElNRVJfU0xPVyA9IDE7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBUSU1FUl9PRkYgPSAyOwoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IFdFTENPTUVfT04gPSAwOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgV0VMQ09NRV9PRkYgPSAxOwoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBQUkVGU19DTiA9ICJjbl9kaXNwbGF5X3ByZWZzIjsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfVVNFUl9DSE9TRU4gPSAidXNlcl9jaG9zZW5fbW9kZSI7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIEJMT0NLX1NUQVJUID0gIiMgPj4+IHRlcm11eC1jbi1wcm9tcHQgPj4+IjsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBCTE9DS19FTkQgPSAiIyA8PDwgdGVybXV4LWNuLXByb21wdCA8PDwiOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIFNPVVJDRV9MSU5FID0KICAgICAgICAiWyAtciBcIiRQUkVGSVgvZXRjL3Rlcm11eC1jbi9zaGVsbF9pbml0LnNoXCIgXSAmJiAuIFwiJFBSRUZJWC9ldGMvdGVybXV4LWNuL3NoZWxsX2luaXQuc2hcIiI7CgogICAgcHJpdmF0ZSBDbkRpc3BsYXkoKSB7fQoKICAgIHByaXZhdGUgc3RhdGljIEZpbGUgY25EaXIoKSB7CiAgICAgICAgcmV0dXJuIG5ldyBGaWxlKFRlcm11eENvbnN0YW50cy5URVJNVVhfUFJFRklYX0RJUl9QQVRILCAiZXRjL3Rlcm11eC1jbiIpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIEZpbGUgbW9kZUZpbGUoKSB7CiAgICAgICAgcmV0dXJuIG5ldyBGaWxlKGNuRGlyKCksICJkaXNwbGF5X21vZGUiKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBGaWxlIHRpbWVyRmlsZSgpIHsKICAgICAgICByZXR1cm4gbmV3IEZpbGUoY25EaXIoKSwgImNtZF90aW1lciIpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIEZpbGUgd2VsY29tZUZpbGUoKSB7CiAgICAgICAgcmV0dXJuIG5ldyBGaWxlKGNuRGlyKCksICJ3ZWxjb21lX3N0eWxlIik7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgRmlsZSBzaGVsbEluaXRGaWxlKCkgewogICAgICAgIHJldHVybiBuZXcgRmlsZShjbkRpcigpLCAic2hlbGxfaW5pdC5zaCIpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIEZpbGUgbW90ZEZpbGUoKSB7CiAgICAgICAgcmV0dXJuIG5ldyBGaWxlKFRlcm11eENvbnN0YW50cy5URVJNVVhfUFJFRklYX0RJUl9QQVRILCAiZXRjL21vdGQiKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBGaWxlIGJhc2hyY0ZpbGUoKSB7CiAgICAgICAgcmV0dXJuIG5ldyBGaWxlKFRlcm11eENvbnN0YW50cy5URVJNVVhfSE9NRV9ESVJfUEFUSCwgIi5iYXNocmMiKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIGludCBnZXRNb2RlKENvbnRleHQgY29udGV4dCkgewogICAgICAgIEZpbGUgZiA9IG1vZGVGaWxlKCk7CiAgICAgICAgaWYgKGYuaXNGaWxlKCkpIHsKICAgICAgICAgICAgU3RyaW5nIG1vZGUgPSByZWFkVGV4dChmKS50cmltKCk7CiAgICAgICAgICAgIGlmICgibmF0aXZlIi5lcXVhbHMobW9kZSkpIHJldHVybiBNT0RFX05BVElWRTsKICAgICAgICAgICAgaWYgKCJvcHRpbWl6ZWQiLmVxdWFscyhtb2RlKSkgcmV0dXJuIE1PREVfT1BUSU1JWkVEOwogICAgICAgICAgICBpZiAoImNsYXNzaWMiLmVxdWFscyhtb2RlKSkgcmV0dXJuIE1PREVfQ0xBU1NJQzsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIE1PREVfQ0xBU1NJQzsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2V0TW9kZShDb250ZXh0IGNvbnRleHQsIGludCBtb2RlKSB7CiAgICAgICAgY29udGV4dC5nZXRTaGFyZWRQcmVmZXJlbmNlcyhQUkVGU19DTiwgQ29udGV4dC5NT0RFX1BSSVZBVEUpCiAgICAgICAgICAgIC5lZGl0KCkucHV0Qm9vbGVhbihLRVlfVVNFUl9DSE9TRU4sIHRydWUpLmFwcGx5KCk7CiAgICAgICAgYXBwbHlGaWxlcyhjb250ZXh0LCBtb2RlKTsKICAgIH0KCiAgICAvKioKICAgICAqIOagueaNruW3suS/neWtmOeahOaooeW8j+WQjOatpSBzaGVsbF9pbml0LnNo44CBbW90ZCDkuI4gLmJhc2hyY++8iOWQr+WKqC/liJ3lp4vljJbml7bosIPnlKjvvInjgIIKICAgICAqIOazqOaEj++8muS7heWcqOeUqOaIt+S4u+WKqOWIh+aNoui/h+aYvuekuumjjuagvOWQju+8jOaJjeWwiumHjSBkaXNwbGF5X21vZGUg5paH5Lu26YeM6K6w5b2V55qE5qih5byP77ybCiAgICAgKiDlkKbliJnkuIDlvovmjInpu5jorqTjgIzkuK3mlofniYjjgI3mmL7npLrvvIzpgb/lhY3ml6fniYjmrovnlZkgb3B0aW1pemVkIOagh+iusOWvvOiHtOm7mOiupOS4jeaYr+S4reaWh+eJiOOAggogICAgICovCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgYXBwbHkoQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgYm9vbGVhbiB1c2VyQ2hvc2VuID0gY29udGV4dC5nZXRTaGFyZWRQcmVmZXJlbmNlcyhQUkVGU19DTiwgQ29udGV4dC5NT0RFX1BSSVZBVEUpCiAgICAgICAgICAgIC5nZXRCb29sZWFuKEtFWV9VU0VSX0NIT1NFTiwgZmFsc2UpOwogICAgICAgIGludCBtb2RlID0gdXNlckNob3NlbiA/IGdldE1vZGUoY29udGV4dCkgOiBNT0RFX0NMQVNTSUM7CiAgICAgICAgYXBwbHlGaWxlcyhjb250ZXh0LCBtb2RlKTsKICAgIH0KCiAgICAvKioKICAgICAqIOWQjOatpeWGhee9rueahCBzaGVsbF9pbml0LnNo77yI5qyi6L+O6aG1IC8g5o+Q56S656ymIC8g5ZG95Luk6K6h5pe277yJ44CCCiAgICAgKiDlhoXlrrnkuI7lvZPliY3niYjmnKzkuIDoh7Tml7bkuI3ph43lpI3lhpnnm5jvvJvlv4XpobvlnKjliJvlu7rnu4jnq6/kvJror53kuYvliY3lrozmiJDvvIwKICAgICAqIOWQpuWImemmluasoeWQr+WKqOS8muWboOS4uuaWh+S7tuWwmuacqueUn+aIkOiAjOeci+S4jeWIsOasoui/jumhteOAggogICAgICovCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgZW5zdXJlU2hlbGxJbml0KENvbnRleHQgY29udGV4dCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIFN0cmluZyB0cGwgPSByZWFkUmF3KGNvbnRleHQsIFIucmF3LmNuX3NoZWxsX2luaXQpOwogICAgICAgICAgICBpZiAodHBsID09IG51bGwgfHwgdHBsLmlzRW1wdHkoKSkgcmV0dXJuOwogICAgICAgICAgICBTdHJpbmcgY29udGVudCA9IHRwbAogICAgICAgICAgICAgICAgLnJlcGxhY2UoIkBURVJNVVhfUFJFRklYQCIsIFRlcm11eENvbnN0YW50cy5URVJNVVhfUFJFRklYX0RJUl9QQVRIKQogICAgICAgICAgICAgICAgLnJlcGxhY2UoIkBURVJNVVhfSE9NRUAiLCBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0hPTUVfRElSX1BBVEgpOwogICAgICAgICAgICBGaWxlIGYgPSBzaGVsbEluaXRGaWxlKCk7CiAgICAgICAgICAgIGlmIChmLmlzRmlsZSgpICYmIGNvbnRlbnQuZXF1YWxzKHJlYWRUZXh0KGYpKSkgcmV0dXJuOwogICAgICAgICAgICB3cml0ZVRleHQoZiwgY29udGVudCk7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBmLnNldFJlYWRhYmxlKHRydWUsIGZhbHNlKTsKICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGlnbm9yZWQpIHsKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dTdGFja1RyYWNlV2l0aE1lc3NhZ2UoTE9HX1RBRywgIkZhaWxlZCB0byBzeW5jIHNoZWxsX2luaXQuc2giLCBlKTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBpbnQgbW9kZU5hbWVSZXMoaW50IG1vZGUpIHsKICAgICAgICBzd2l0Y2ggKG1vZGUpIHsKICAgICAgICAgICAgY2FzZSBNT0RFX09QVElNSVpFRDogcmV0dXJuIFIuc3RyaW5nLmNuX3NldHRpbmdzX2Rpc3BsYXlfb3B0aW1pemVkOwogICAgICAgICAgICBjYXNlIE1PREVfTkFUSVZFOiByZXR1cm4gUi5zdHJpbmcuY25fc2V0dGluZ3NfZGlzcGxheV9uYXRpdmU7CiAgICAgICAgICAgIGRlZmF1bHQ6IHJldHVybiBSLnN0cmluZy5jbl9zZXR0aW5nc19kaXNwbGF5X2NsYXNzaWM7CiAgICAgICAgfQogICAgfQoKICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgLy8g5ZCv5Yqo5qyi6L+O5byA5YWz77yI5YaZ5YWl5paH5Lu277yMc2hlbGwg5ZCv5Yqo5qyi6L+O5Y2z5pe26K+75Y+W77yJCiAgICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCiAgICBwdWJsaWMgc3RhdGljIGludCBnZXRXZWxjb21lU3R5bGUoQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgRmlsZSBmID0gd2VsY29tZUZpbGUoKTsKICAgICAgICBpZiAoZi5pc0ZpbGUoKSAmJiAib2ZmIi5lcXVhbHMocmVhZFRleHQoZikudHJpbSgpKSkgewogICAgICAgICAgICByZXR1cm4gV0VMQ09NRV9PRkY7CiAgICAgICAgfQogICAgICAgIHJldHVybiBXRUxDT01FX09OOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBzZXRXZWxjb21lU3R5bGUoQ29udGV4dCBjb250ZXh0LCBpbnQgc3R5bGUpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBGaWxlIGYgPSB3ZWxjb21lRmlsZSgpOwogICAgICAgICAgICBGaWxlIGRpciA9IGYuZ2V0UGFyZW50RmlsZSgpOwogICAgICAgICAgICBpZiAoZGlyICE9IG51bGwgJiYgIWRpci5leGlzdHMoKSkgZGlyLm1rZGlycygpOwogICAgICAgICAgICB3cml0ZVRleHQoZiwgKHN0eWxlID09IFdFTENPTUVfT0ZGID8gIm9mZiIgOiAiZGFzaGJvYXJkIikgKyAiXG4iKTsKICAgICAgICAgICAgZW5zdXJlU2hlbGxJbml0KGNvbnRleHQpOwogICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dTdGFja1RyYWNlV2l0aE1lc3NhZ2UoTE9HX1RBRywgIkZhaWxlZCB0byBzZXQgd2VsY29tZSBzdHlsZSIsIGUpOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIGludCB3ZWxjb21lTmFtZVJlcyhpbnQgc3R5bGUpIHsKICAgICAgICByZXR1cm4gc3R5bGUgPT0gV0VMQ09NRV9PRkYgPyBSLnN0cmluZy5jbl93ZWxjb21lX29mZiA6IFIuc3RyaW5nLmNuX3dlbGNvbWVfb247CiAgICB9CgogICAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICAvLyDlkb3ku6TorqHml7borr7nva7vvIjlhpnlhaXmlofku7bvvIxzaGVsbCDmj5DnpLrnrKbmr4/mrKHliLfmlrDml7bor7vlj5bvvIkKICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIHB1YmxpYyBzdGF0aWMgaW50IGdldFRpbWVyTW9kZShDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBGaWxlIGYgPSB0aW1lckZpbGUoKTsKICAgICAgICBpZiAoZi5pc0ZpbGUoKSkgewogICAgICAgICAgICBTdHJpbmcgdiA9IHJlYWRUZXh0KGYpLnRyaW0oKTsKICAgICAgICAgICAgaWYgKCJzbG93Ii5lcXVhbHModikpIHJldHVybiBUSU1FUl9TTE9XOwogICAgICAgICAgICBpZiAoIm9mZiIuZXF1YWxzKHYpKSByZXR1cm4gVElNRVJfT0ZGOwogICAgICAgIH0KICAgICAgICByZXR1cm4gVElNRVJfQUxMOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBzZXRUaW1lck1vZGUoQ29udGV4dCBjb250ZXh0LCBpbnQgbW9kZSkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEZpbGUgZiA9IHRpbWVyRmlsZSgpOwogICAgICAgICAgICBGaWxlIGRpciA9IGYuZ2V0UGFyZW50RmlsZSgpOwogICAgICAgICAgICBpZiAoZGlyICE9IG51bGwgJiYgIWRpci5leGlzdHMoKSkgZGlyLm1rZGlycygpOwogICAgICAgICAgICBTdHJpbmcgdiA9IG1vZGUgPT0gVElNRVJfU0xPVyA/ICJzbG93IiA6IChtb2RlID09IFRJTUVSX09GRiA/ICJvZmYiIDogImFsbCIpOwogICAgICAgICAgICB3cml0ZVRleHQoZiwgdiArICJcbiIpOwogICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dTdGFja1RyYWNlV2l0aE1lc3NhZ2UoTE9HX1RBRywgIkZhaWxlZCB0byBzZXQgdGltZXIgbW9kZSIsIGUpOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIGludCB0aW1lck5hbWVSZXMoaW50IHRpbWVyKSB7CiAgICAgICAgc3dpdGNoICh0aW1lcikgewogICAgICAgICAgICBjYXNlIFRJTUVSX1NMT1c6IHJldHVybiBSLnN0cmluZy5jbl90aW1lcl9zbG93OwogICAgICAgICAgICBjYXNlIFRJTUVSX09GRjogcmV0dXJuIFIuc3RyaW5nLmNuX3RpbWVyX29mZjsKICAgICAgICAgICAgZGVmYXVsdDogcmV0dXJuIFIuc3RyaW5nLmNuX3RpbWVyX2FsbDsKICAgICAgICB9CiAgICB9CgogICAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICAvLyDmlofku7blkIzmraUKICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIHByaXZhdGUgc3RhdGljIHZvaWQgYXBwbHlGaWxlcyhDb250ZXh0IGNvbnRleHQsIGludCBtb2RlKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgRmlsZSBtb2RlRiA9IG1vZGVGaWxlKCk7CiAgICAgICAgICAgIEZpbGUgZGlyID0gbW9kZUYuZ2V0UGFyZW50RmlsZSgpOwogICAgICAgICAgICBpZiAoZGlyICE9IG51bGwgJiYgIWRpci5leGlzdHMoKSkgZGlyLm1rZGlycygpOwoKICAgICAgICAgICAgU3RyaW5nIG1vZGVWYWx1ZSA9IG1vZGUgPT0gTU9ERV9OQVRJVkUgPyAibmF0aXZlIgogICAgICAgICAgICAgICAgOiAobW9kZSA9PSBNT0RFX0NMQVNTSUMgPyAiY2xhc3NpYyIgOiAib3B0aW1pemVkIik7CiAgICAgICAgICAgIHdyaXRlVGV4dChtb2RlRiwgbW9kZVZhbHVlICsgIlxuIik7CgogICAgICAgICAgICAvLyAxLiBtb3Rk77ya5LyY5YyW54mIL+e7j+WFuOeJiOasoui/jumhteeUsSBzaGVsbF9pbml0LnNoIOWKqOaAgei+k+WHuu+8jOi/memHjOa4heepuumBv+WFjemHjeWkje+8mwogICAgICAgICAgICAvLyAgICDljp/nlJ/mqKHlvI/lhpnlm57nu4/lhbggVGVybXV4IOiLseaWh+asoui/juivreOAggogICAgICAgICAgICBGaWxlIG1vdGQgPSBtb3RkRmlsZSgpOwogICAgICAgICAgICBGaWxlIGV0YyA9IG1vdGQuZ2V0UGFyZW50RmlsZSgpOwogICAgICAgICAgICBpZiAoZXRjICE9IG51bGwgJiYgIWV0Yy5leGlzdHMoKSkgZXRjLm1rZGlycygpOwogICAgICAgICAgICBpZiAobW9kZSA9PSBNT0RFX05BVElWRSkgewogICAgICAgICAgICAgICAgU3RyaW5nIHN0b2NrID0gcmVhZFJhdyhjb250ZXh0LCBSLnJhdy5jbl9tb3RkX3N0b2NrKTsKICAgICAgICAgICAgICAgIGlmIChzdG9jayA9PSBudWxsKSBzdG9jayA9ICJXZWxjb21lIHRvIFRlcm11eCFcbiI7CiAgICAgICAgICAgICAgICB3cml0ZVRleHQobW90ZCwgc3RvY2spOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgd3JpdGVUZXh0KG1vdGQsICIiKTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLy8gMi4gfi8uYmFzaHJj77ya5LyY5YyW54mIL+e7j+WFuOeJiOaPkuWFpeWPl+aOp+W8leeUqO+8jOWOn+eUn+aooeW8j+aVtOauteenu+mZpOOAggogICAgICAgICAgICB1cGRhdGVCYXNocmMobW9kZSAhPSBNT0RFX05BVElWRSk7CgogICAgICAgICAgICAvLyAzLiDlkIzmraXlhoXnva4gc2hlbGxfaW5pdC5zaO+8jOS/neivgeaWsOW7uuS8muivneeri+WNs+WPr+eUqAogICAgICAgICAgICBlbnN1cmVTaGVsbEluaXQoY29udGV4dCk7CiAgICAgICAgICAgIExvZ2dlci5sb2dJbmZvKExPR19UQUcsICJBcHBsaWVkIGRpc3BsYXkgbW9kZTogIiArIG1vZGVWYWx1ZSk7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRmFpbGVkIHRvIGFwcGx5IGRpc3BsYXkgbW9kZSIsIGUpOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyB2b2lkIHVwZGF0ZUJhc2hyYyhib29sZWFuIGxvYWRDbkluaXQpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIEZpbGUgYmFzaHJjID0gYmFzaHJjRmlsZSgpOwogICAgICAgIEZpbGUgaG9tZSA9IGJhc2hyYy5nZXRQYXJlbnRGaWxlKCk7CiAgICAgICAgaWYgKGhvbWUgIT0gbnVsbCAmJiAhaG9tZS5leGlzdHMoKSkgaG9tZS5ta2RpcnMoKTsKCiAgICAgICAgTGlzdDxTdHJpbmc+IGtlcHQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBpZiAoYmFzaHJjLmlzRmlsZSgpKSB7CiAgICAgICAgICAgIFN0cmluZyBjb250ZW50ID0gcmVhZFRleHQoYmFzaHJjKTsKICAgICAgICAgICAgYm9vbGVhbiBza2lwcGluZyA9IGZhbHNlOwogICAgICAgICAgICBmb3IgKFN0cmluZyBsaW5lIDogY29udGVudC5zcGxpdCgiXG4iLCAtMSkpIHsKICAgICAgICAgICAgICAgIFN0cmluZyB0ID0gbGluZS50cmltKCk7CiAgICAgICAgICAgICAgICBpZiAodC5lcXVhbHMoQkxPQ0tfU1RBUlQpKSB7CiAgICAgICAgICAgICAgICAgICAgc2tpcHBpbmcgPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHQuZXF1YWxzKEJMT0NLX0VORCkpIHsKICAgICAgICAgICAgICAgICAgICBza2lwcGluZyA9IGZhbHNlOwogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKCFza2lwcGluZykga2VwdC5hZGQobGluZSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gc3BsaXQg5Lya5Lqn55Sf5pyr5bC+56m65Liy77yM5Y675o6J5ZCO5YaN5oyJ6ZyA6KGl5o2i6KGMCiAgICAgICAgICAgIHdoaWxlICgha2VwdC5pc0VtcHR5KCkgJiYga2VwdC5nZXQoa2VwdC5zaXplKCkgLSAxKS5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIGtlcHQucmVtb3ZlKGtlcHQuc2l6ZSgpIC0gMSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGlmIChsb2FkQ25Jbml0KSB7CiAgICAgICAgICAgIGtlcHQuYWRkKEJMT0NLX1NUQVJUKTsKICAgICAgICAgICAga2VwdC5hZGQoU09VUkNFX0xJTkUpOwogICAgICAgICAgICBrZXB0LmFkZChCTE9DS19FTkQpOwogICAgICAgIH0KCiAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgZm9yIChTdHJpbmcgbGluZSA6IGtlcHQpIHsKICAgICAgICAgICAgc2IuYXBwZW5kKGxpbmUpLmFwcGVuZCgnXG4nKTsKICAgICAgICB9CiAgICAgICAgd3JpdGVUZXh0KGJhc2hyYywgc2IudG9TdHJpbmcoKSk7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIHJlYWRUZXh0KEZpbGUgZikgewogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgIHRyeSAoQnVmZmVyZWRSZWFkZXIgYnIgPSBuZXcgQnVmZmVyZWRSZWFkZXIoCiAgICAgICAgICAgIG5ldyBJbnB1dFN0cmVhbVJlYWRlcihuZXcgRmlsZUlucHV0U3RyZWFtKGYpLCBTdGFuZGFyZENoYXJzZXRzLlVURl84KSkpIHsKICAgICAgICAgICAgU3RyaW5nIGxpbmU7CiAgICAgICAgICAgIGJvb2xlYW4gZmlyc3QgPSB0cnVlOwogICAgICAgICAgICB3aGlsZSAoKGxpbmUgPSBici5yZWFkTGluZSgpKSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBpZiAoIWZpcnN0KSBzYi5hcHBlbmQoJ1xuJyk7CiAgICAgICAgICAgICAgICBzYi5hcHBlbmQobGluZSk7CiAgICAgICAgICAgICAgICBmaXJzdCA9IGZhbHNlOwogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGlnbm9yZWQpIHsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNiLnRvU3RyaW5nKCk7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgdm9pZCB3cml0ZVRleHQoRmlsZSBmLCBTdHJpbmcgdGV4dCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgRmlsZSBwYXJlbnQgPSBmLmdldFBhcmVudEZpbGUoKTsKICAgICAgICBpZiAocGFyZW50ICE9IG51bGwgJiYgIXBhcmVudC5leGlzdHMoKSkgcGFyZW50Lm1rZGlycygpOwogICAgICAgIHRyeSAoQnVmZmVyZWRXcml0ZXIgdyA9IG5ldyBCdWZmZXJlZFdyaXRlcigKICAgICAgICAgICAgbmV3IE91dHB1dFN0cmVhbVdyaXRlcihuZXcgRmlsZU91dHB1dFN0cmVhbShmKSwgU3RhbmRhcmRDaGFyc2V0cy5VVEZfOCkpKSB7CiAgICAgICAgICAgIHcud3JpdGUodGV4dCk7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIFN0cmluZyByZWFkUmF3KENvbnRleHQgY29udGV4dCwgaW50IHJlc0lkKSB7CiAgICAgICAgdHJ5IChJbnB1dFN0cmVhbSBpbiA9IGNvbnRleHQuZ2V0UmVzb3VyY2VzKCkub3BlblJhd1Jlc291cmNlKHJlc0lkKSkgewogICAgICAgICAgICBqYXZhLmlvLkJ5dGVBcnJheU91dHB1dFN0cmVhbSBvdXQgPSBuZXcgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW0oKTsKICAgICAgICAgICAgYnl0ZVtdIGJ1ZiA9IG5ldyBieXRlWzQwOTZdOwogICAgICAgICAgICBpbnQgbjsKICAgICAgICAgICAgd2hpbGUgKChuID0gaW4ucmVhZChidWYpKSAhPSAtMSkgb3V0LndyaXRlKGJ1ZiwgMCwgbik7CiAgICAgICAgICAgIHJldHVybiBuZXcgU3RyaW5nKG91dC50b0J5dGVBcnJheSgpLCBTdGFuZGFyZENoYXJzZXRzLlVURl84KTsKICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gZSkgewogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICB9Cn0K
+package com.termux.app;
+
+import android.content.Context;
+
+import com.termux.R;
+import com.termux.shared.logger.Logger;
+import com.termux.shared.termux.TermuxConstants;
+
+import java.io.BufferedReader;
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.OutputStreamWriter;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * 中文优化版：终端“显示风格”与“命令计时”设置。
+ *
+ * 显示风格：
+ * - 中文版（默认）：启动欢迎 + 单行提示符，带命令用时与 Git 分支；
+ * - 优化版：启动欢迎 + 双行提示符，带命令用时与退出码标记；
+ * - 原生 Termux：恢复经典英文欢迎语与 Termux 默认提示符。
+ *
+ * 启动欢迎：中文版与优化版各有独立排版，可在设置中开启或关闭，
+ * 切换后即时预览，结果持久化到 welcome_style 文件。
+ *
+ * 命令计时：在提示符里显示上一条命令的运行时长，可选择每条 / 仅慢命令 / 关闭。
+ */
+public final class CnDisplay {
+
+    private static final String LOG_TAG = "CnDisplay";
+
+    public static final int MODE_OPTIMIZED = 0;
+    public static final int MODE_CLASSIC = 1;
+    public static final int MODE_NATIVE = 2;
+
+    public static final int TIMER_ALL = 0;
+    public static final int TIMER_SLOW = 1;
+    public static final int TIMER_OFF = 2;
+
+    public static final int WELCOME_ON = 0;
+    public static final int WELCOME_OFF = 1;
+
+    private static final String PREFS_CN = "cn_display_prefs";
+    private static final String KEY_USER_CHOSEN = "user_chosen_mode";
+
+    private static final String BLOCK_START = "# >>> termux-cn-prompt >>>";
+    private static final String BLOCK_END = "# <<< termux-cn-prompt <<<";
+    private static final String SOURCE_LINE =
+        "[ -r \"$PREFIX/etc/termux-cn/shell_init.sh\" ] && . \"$PREFIX/etc/termux-cn/shell_init.sh\"";
+
+    private CnDisplay() {}
+
+    private static File cnDir() {
+        return new File(TermuxConstants.TERMUX_PREFIX_DIR_PATH, "etc/termux-cn");
+    }
+
+    private static File modeFile() {
+        return new File(cnDir(), "display_mode");
+    }
+
+    private static File timerFile() {
+        return new File(cnDir(), "cmd_timer");
+    }
+
+    private static File welcomeFile() {
+        return new File(cnDir(), "welcome_style");
+    }
+
+    private static File shellInitFile() {
+        return new File(cnDir(), "shell_init.sh");
+    }
+
+    private static File motdFile() {
+        return new File(TermuxConstants.TERMUX_PREFIX_DIR_PATH, "etc/motd");
+    }
+
+    private static File bashrcFile() {
+        return new File(TermuxConstants.TERMUX_HOME_DIR_PATH, ".bashrc");
+    }
+
+    public static int getMode(Context context) {
+        File f = modeFile();
+        if (f.isFile()) {
+            String mode = readText(f).trim();
+            if ("native".equals(mode)) return MODE_NATIVE;
+            if ("optimized".equals(mode)) return MODE_OPTIMIZED;
+            if ("classic".equals(mode)) return MODE_CLASSIC;
+        }
+        return MODE_CLASSIC;
+    }
+
+    public static void setMode(Context context, int mode) {
+        context.getSharedPreferences(PREFS_CN, Context.MODE_PRIVATE)
+            .edit().putBoolean(KEY_USER_CHOSEN, true).apply();
+        applyFiles(context, mode);
+    }
+
+    /**
+     * 根据已保存的模式同步 shell_init.sh、motd 与 .bashrc（启动/初始化时调用）。
+     * 注意：仅在用户主动切换过显示风格后，才尊重 display_mode 文件里记录的模式；
+     * 否则一律按默认「中文版」显示，避免旧版残留 optimized 标记导致默认不是中文版。
+     */
+    public static void apply(Context context) {
+        boolean userChosen = context.getSharedPreferences(PREFS_CN, Context.MODE_PRIVATE)
+            .getBoolean(KEY_USER_CHOSEN, false);
+        int mode = userChosen ? getMode(context) : MODE_CLASSIC;
+        applyFiles(context, mode);
+    }
+
+    /**
+     * 同步内置的 shell_init.sh（欢迎页 / 提示符 / 命令计时）。
+     * 内容与当前版本一致时不重复写盘；必须在创建终端会话之前完成，
+     * 否则首次启动会因为文件尚未生成而看不到欢迎页。
+     */
+    public static void ensureShellInit(Context context) {
+        try {
+            String tpl = readRaw(context, R.raw.cn_shell_init);
+            if (tpl == null || tpl.isEmpty()) return;
+            String content = tpl
+                .replace("@TERMUX_PREFIX@", TermuxConstants.TERMUX_PREFIX_DIR_PATH)
+                .replace("@TERMUX_HOME@", TermuxConstants.TERMUX_HOME_DIR_PATH);
+            File f = shellInitFile();
+            if (f.isFile() && content.equals(readText(f))) return;
+            writeText(f, content);
+            try {
+                f.setReadable(true, false);
+            } catch (Exception ignored) {
+            }
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to sync shell_init.sh", e);
+        }
+    }
+
+    public static int modeNameRes(int mode) {
+        switch (mode) {
+            case MODE_OPTIMIZED: return R.string.cn_settings_display_optimized;
+            case MODE_NATIVE: return R.string.cn_settings_display_native;
+            default: return R.string.cn_settings_display_classic;
+        }
+    }
+
+    // ---------------------------------------------------------------------
+    // 启动欢迎开关（写入文件，shell 启动欢迎即时读取）
+    // ---------------------------------------------------------------------
+
+    public static int getWelcomeStyle(Context context) {
+        File f = welcomeFile();
+        if (f.isFile() && "off".equals(readText(f).trim())) {
+            return WELCOME_OFF;
+        }
+        return WELCOME_ON;
+    }
+
+    public static void setWelcomeStyle(Context context, int style) {
+        try {
+            File f = welcomeFile();
+            File dir = f.getParentFile();
+            if (dir != null && !dir.exists()) dir.mkdirs();
+            writeText(f, (style == WELCOME_OFF ? "off" : "dashboard") + "\n");
+            ensureShellInit(context);
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to set welcome style", e);
+        }
+    }
+
+    public static int welcomeNameRes(int style) {
+        return style == WELCOME_OFF ? R.string.cn_welcome_off : R.string.cn_welcome_on;
+    }
+
+    // ---------------------------------------------------------------------
+    // 命令计时设置（写入文件，shell 提示符每次刷新时读取）
+    // ---------------------------------------------------------------------
+
+    public static int getTimerMode(Context context) {
+        File f = timerFile();
+        if (f.isFile()) {
+            String v = readText(f).trim();
+            if ("slow".equals(v)) return TIMER_SLOW;
+            if ("off".equals(v)) return TIMER_OFF;
+        }
+        return TIMER_ALL;
+    }
+
+    public static void setTimerMode(Context context, int mode) {
+        try {
+            File f = timerFile();
+            File dir = f.getParentFile();
+            if (dir != null && !dir.exists()) dir.mkdirs();
+            String v = mode == TIMER_SLOW ? "slow" : (mode == TIMER_OFF ? "off" : "all");
+            writeText(f, v + "\n");
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to set timer mode", e);
+        }
+    }
+
+    public static int timerNameRes(int timer) {
+        switch (timer) {
+            case TIMER_SLOW: return R.string.cn_timer_slow;
+            case TIMER_OFF: return R.string.cn_timer_off;
+            default: return R.string.cn_timer_all;
+        }
+    }
+
+    // ---------------------------------------------------------------------
+    // 文件同步
+    // ---------------------------------------------------------------------
+
+    private static void applyFiles(Context context, int mode) {
+        try {
+            File modeF = modeFile();
+            File dir = modeF.getParentFile();
+            if (dir != null && !dir.exists()) dir.mkdirs();
+
+            String modeValue = mode == MODE_NATIVE ? "native"
+                : (mode == MODE_CLASSIC ? "classic" : "optimized");
+            writeText(modeF, modeValue + "\n");
+
+            // 1. motd：优化版/经典版欢迎页由 shell_init.sh 动态输出，这里清空避免重复；
+            //    原生模式写回经典 Termux 英文欢迎语。
+            File motd = motdFile();
+            File etc = motd.getParentFile();
+            if (etc != null && !etc.exists()) etc.mkdirs();
+            if (mode == MODE_NATIVE) {
+                String stock = readRaw(context, R.raw.cn_motd_stock);
+                if (stock == null) stock = "Welcome to Termux!\n";
+                writeText(motd, stock);
+            } else {
+                writeText(motd, "");
+            }
+
+            // 2. ~/.bashrc：优化版/经典版插入受控引用，原生模式整段移除。
+            updateBashrc(mode != MODE_NATIVE);
+
+            // 3. 同步内置 shell_init.sh，保证新建会话立即可用
+            ensureShellInit(context);
+            Logger.logInfo(LOG_TAG, "Applied display mode: " + modeValue);
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Failed to apply display mode", e);
+        }
+    }
+
+    private static void updateBashrc(boolean loadCnInit) throws Exception {
+        File bashrc = bashrcFile();
+        File home = bashrc.getParentFile();
+        if (home != null && !home.exists()) home.mkdirs();
+
+        List<String> kept = new ArrayList<>();
+        if (bashrc.isFile()) {
+            String content = readText(bashrc);
+            boolean skipping = false;
+            for (String line : content.split("\n", -1)) {
+                String t = line.trim();
+                if (t.equals(BLOCK_START)) {
+                    skipping = true;
+                    continue;
+                }
+                if (t.equals(BLOCK_END)) {
+                    skipping = false;
+                    continue;
+                }
+                if (!skipping) kept.add(line);
+            }
+            // split 会产生末尾空串，去掉后再按需补换行
+            while (!kept.isEmpty() && kept.get(kept.size() - 1).isEmpty()) {
+                kept.remove(kept.size() - 1);
+            }
+        }
+
+        if (loadCnInit) {
+            kept.add(BLOCK_START);
+            kept.add(SOURCE_LINE);
+            kept.add(BLOCK_END);
+        }
+
+        StringBuilder sb = new StringBuilder();
+        for (String line : kept) {
+            sb.append(line).append('\n');
+        }
+        writeText(bashrc, sb.toString());
+    }
+
+    private static String readText(File f) {
+        StringBuilder sb = new StringBuilder();
+        try (BufferedReader br = new BufferedReader(
+            new InputStreamReader(new FileInputStream(f), StandardCharsets.UTF_8))) {
+            String line;
+            boolean first = true;
+            while ((line = br.readLine()) != null) {
+                if (!first) sb.append('\n');
+                sb.append(line);
+                first = false;
+            }
+        } catch (Exception ignored) {
+        }
+        return sb.toString();
+    }
+
+    private static void writeText(File f, String text) throws Exception {
+        File parent = f.getParentFile();
+        if (parent != null && !parent.exists()) parent.mkdirs();
+        try (BufferedWriter w = new BufferedWriter(
+            new OutputStreamWriter(new FileOutputStream(f), StandardCharsets.UTF_8))) {
+            w.write(text);
+        }
+    }
+
+    private static String readRaw(Context context, int resId) {
+        try (InputStream in = context.getResources().openRawResource(resId)) {
+            java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();
+            byte[] buf = new byte[4096];
+            int n;
+            while ((n = in.read(buf)) != -1) out.write(buf, 0, n);
+            return new String(out.toByteArray(), StandardCharsets.UTF_8);
+        } catch (Exception e) {
+            return null;
+        }
+    }
+}

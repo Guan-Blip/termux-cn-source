@@ -1,1 +1,12 @@
-IyBBZGQgcHJvamVjdCBzcGVjaWZpYyBQcm9HdWFyZCBydWxlcyBoZXJlLgojIEJ5IGRlZmF1bHQsIHRoZSBmbGFncyBpbiB0aGlzIGZpbGUgYXJlIGFwcGVuZGVkIHRvIGZsYWdzIHNwZWNpZmllZAojIGluIGFuZHJvaWQtc2RrL3Rvb2xzL3Byb2d1YXJkL3Byb2d1YXJkLWFuZHJvaWQudHh0CiMgWW91IGNhbiBlZGl0IHRoZSBpbmNsdWRlIHBhdGggYW5kIG9yZGVyIGJ5IGNoYW5naW5nIHRoZSBwcm9ndWFyZEZpbGVzCiMgZGlyZWN0aXZlIGluIGJ1aWxkLmdyYWRsZS4KIwojIEZvciBtb3JlIGRldGFpbHMsIHNlZQojICAgaHR0cDovL2RldmVsb3Blci5hbmRyb2lkLmNvbS9ndWlkZS9kZXZlbG9waW5nL3Rvb2xzL3Byb2d1YXJkLmh0bWwKCi1kb250b2JmdXNjYXRlCiMtcmVuYW1lc291cmNlZmlsZWF0dHJpYnV0ZSBTb3VyY2VGaWxlCiMta2VlcGF0dHJpYnV0ZXMgU291cmNlRmlsZSxMaW5lTnVtYmVyVGFibGUK
+# Add project specific ProGuard rules here.
+# By default, the flags in this file are appended to flags specified
+# in android-sdk/tools/proguard/proguard-android.txt
+# You can edit the include path and order by changing the proguardFiles
+# directive in build.gradle.
+#
+# For more details, see
+#   http://developer.android.com/guide/developing/tools/proguard.html
+
+-dontobfuscate
+#-renamesourcefileattribute SourceFile
+#-keepattributes SourceFile,LineNumberTable

@@ -1,1 +1,20 @@
-IyBDb3B5aW5nIGFuZCBkaXN0cmlidXRpb24gb2YgdGhpcyBmaWxlLCB3aXRoIG9yIHdpdGhvdXQgbW9kaWZpY2F0aW9uLAojIGFyZSBwZXJtaXR0ZWQgaW4gYW55IG1lZGl1bSB3aXRob3V0IHJveWFsdHkgcHJvdmlkZWQgdGhpcyBub3RpY2UgaXMKIyBwcmVzZXJ2ZWQuICBUaGlzIGZpbGUgaXMgb2ZmZXJlZCBhcy1pcywgd2l0aG91dCBhbnkgd2FycmFudHkuCgojIEVkaXRvckNvbmZpZwojIGh0dHA6Ly9FZGl0b3JDb25maWcub3JnCgojIHRvcC1tb3N0IEVkaXRvckNvbmZpZyBmaWxlCnJvb3QgPSB0cnVlCgpbKl0KZW5kX29mX2xpbmUgPSBsZgppbnNlcnRfZmluYWxfbmV3bGluZSA9IHRydWUKY2hhcnNldCA9IHV0Zi04CmluZGVudF9zdHlsZSA9IHNwYWNlCmluZGVudF9zaXplID0gNAoKWyoueXthLH1tbF0KaW5kZW50X3NpemUgPSAyCmluZGVudF9zdHlsZSA9IHNwYWNlCg==
+# Copying and distribution of this file, with or without modification,
+# are permitted in any medium without royalty provided this notice is
+# preserved.  This file is offered as-is, without any warranty.
+
+# EditorConfig
+# http://EditorConfig.org
+
+# top-most EditorConfig file
+root = true
+
+[*]
+end_of_line = lf
+insert_final_newline = true
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+[*.y{a,}ml]
+indent_size = 2
+indent_style = space

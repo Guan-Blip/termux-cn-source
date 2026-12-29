@@ -1,1 +1,20 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5hY3Rpdml0eTsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5lcnJvcnMuRXJybm87CgpwdWJsaWMgY2xhc3MgQWN0aXZpdHlFcnJubyBleHRlbmRzIEVycm5vIHsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBUWVBFID0gIkFjdGl2aXR5IEVycm9yIjsKCgogICAgLyogRXJyb3JzIGZvciBzdGFydGluZyBhY3Rpdml0aWVzICgxMDAtMTUwKSAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19TVEFSVF9BQ1RJVklUWV9GQUlMRURfV0lUSF9FWENFUFRJT04gPSBuZXcgRXJybm8oVFlQRSwgMTAwLCAiRmFpbGVkIHRvIHN0YXJ0IFwiJTEkc1wiIGFjdGl2aXR5LlxuRXhjZXB0aW9uOiAlMiRzIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX1NUQVJUX0FDVElWSVRZX0ZPUl9SRVNVTFRfRkFJTEVEX1dJVEhfRVhDRVBUSU9OID0gbmV3IEVycm5vKFRZUEUsIDEwMSwgIkZhaWxlZCB0byBzdGFydCBcIiUxJHNcIiBhY3Rpdml0eSBmb3IgcmVzdWx0LlxuRXhjZXB0aW9uOiAlMiRzIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX1NUQVJUSU5HX0FDVElWSVRZX1dJVEhfTlVMTF9DT05URVhUID0gbmV3IEVycm5vKFRZUEUsIDEwMiwgIkNhbm5vdCBzdGFydCBcIiUxJHNcIiBhY3Rpdml0eSB3aXRoIG51bGwgQ29udGV4dCIpOwoKCiAgICBBY3Rpdml0eUVycm5vKGZpbmFsIFN0cmluZyB0eXBlLCBmaW5hbCBpbnQgY29kZSwgZmluYWwgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBzdXBlcih0eXBlLCBjb2RlLCBtZXNzYWdlKTsKICAgIH0KCn0K
+package com.termux.shared.activity;
+
+import com.termux.shared.errors.Errno;
+
+public class ActivityErrno extends Errno {
+
+    public static final String TYPE = "Activity Error";
+
+
+    /* Errors for starting activities (100-150) */
+    public static final Errno ERRNO_START_ACTIVITY_FAILED_WITH_EXCEPTION = new Errno(TYPE, 100, "Failed to start \"%1$s\" activity.\nException: %2$s");
+    public static final Errno ERRNO_START_ACTIVITY_FOR_RESULT_FAILED_WITH_EXCEPTION = new Errno(TYPE, 101, "Failed to start \"%1$s\" activity for result.\nException: %2$s");
+    public static final Errno ERRNO_STARTING_ACTIVITY_WITH_NULL_CONTEXT = new Errno(TYPE, 102, "Cannot start \"%1$s\" activity with null Context");
+
+
+    ActivityErrno(final String type, final int code, final String message) {
+        super(type, code, message);
+    }
+
+}

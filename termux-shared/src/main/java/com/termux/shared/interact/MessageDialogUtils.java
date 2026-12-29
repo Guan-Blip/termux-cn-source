@@ -1,1 +1,99 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5pbnRlcmFjdDsKCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eTsKaW1wb3J0IGFuZHJvaWQuYXBwLkFsZXJ0RGlhbG9nOwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuRGlhbG9nSW50ZXJmYWNlOwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcjsKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcjsKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3OwppbXBvcnQgYW5kcm9pZC53aWRnZXQuQnV0dG9uOwppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXc7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuUjsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CgpwdWJsaWMgY2xhc3MgTWVzc2FnZURpYWxvZ1V0aWxzIHsKCiAgICAvKioKICAgICAqIFNob3cgYSBtZXNzYWdlIGluIGEgZGlhbG9nCiAgICAgKgogICAgICogQHBhcmFtIGNvbnRleHQgVGhlIHtAbGluayBDb250ZXh0fSB0byB1c2UgdG8gc3RhcnQgdGhlIGRpYWxvZy4gQW4ge0BsaW5rIEFjdGl2aXR5fSB7QGxpbmsgQ29udGV4dH0KICAgICAqICAgICAgICAgICAgICAgIG11c3QgYmUgcGFzc2VkLCBvdGhlcndpc2UgZXhjZXB0aW9ucyB3aWxsIGJlIHRocm93bi4KICAgICAqIEBwYXJhbSB0aXRsZVRleHQgVGhlIHRpdGxlIHRleHQgb2YgdGhlIGRpYWxvZy4KICAgICAqIEBwYXJhbSBtZXNzYWdlVGV4dCBUaGUgbWVzc2FnZSB0ZXh0IG9mIHRoZSBkaWFsb2cuCiAgICAgKiBAcGFyYW0gb25EaXNtaXNzIFRoZSB7QGxpbmsgRGlhbG9nSW50ZXJmYWNlLk9uRGlzbWlzc0xpc3RlbmVyfSB0byBydW4gd2hlbiBkaWFsb2cgaXMgZGlzbWlzc2VkLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2hvd01lc3NhZ2UoQ29udGV4dCBjb250ZXh0LCBTdHJpbmcgdGl0bGVUZXh0LCBTdHJpbmcgbWVzc2FnZVRleHQsIGZpbmFsIERpYWxvZ0ludGVyZmFjZS5PbkRpc21pc3NMaXN0ZW5lciBvbkRpc21pc3MpIHsKICAgICAgICBzaG93TWVzc2FnZShjb250ZXh0LCB0aXRsZVRleHQsIG1lc3NhZ2VUZXh0LCBudWxsLCBudWxsLCBudWxsLCBudWxsLCBvbkRpc21pc3MpOwogICAgfQoKICAgIC8qKgogICAgICogU2hvdyBhIG1lc3NhZ2UgaW4gYSBkaWFsb2cKICAgICAqCiAgICAgKiBAcGFyYW0gY29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IHRvIHVzZSB0byBzdGFydCB0aGUgZGlhbG9nLiBBbiB7QGxpbmsgQWN0aXZpdHl9IHtAbGluayBDb250ZXh0fQogICAgICogICAgICAgICAgICAgICAgbXVzdCBiZSBwYXNzZWQsIG90aGVyd2lzZSBleGNlcHRpb25zIHdpbGwgYmUgdGhyb3duLgogICAgICogQHBhcmFtIHRpdGxlVGV4dCBUaGUgdGl0bGUgdGV4dCBvZiB0aGUgZGlhbG9nLgogICAgICogQHBhcmFtIG1lc3NhZ2VUZXh0IFRoZSBtZXNzYWdlIHRleHQgb2YgdGhlIGRpYWxvZy4KICAgICAqIEBwYXJhbSBwb3NpdGl2ZVRleHQgVGhlIHBvc2l0aXZlIGJ1dHRvbiB0ZXh0IG9mIHRoZSBkaWFsb2cuCiAgICAgKiBAcGFyYW0gb25Qb3NpdGl2ZUJ1dHRvbiBUaGUge0BsaW5rIERpYWxvZ0ludGVyZmFjZS5PbkNsaWNrTGlzdGVuZXJ9IHRvIHJ1biB3aGVuIHBvc2l0aXZlIGJ1dHRvbgogICAgICogICAgICAgICAgICAgICAgICAgICAgICAgaXMgcHJlc3NlZC4KICAgICAqIEBwYXJhbSBuZWdhdGl2ZVRleHQgVGhlIG5lZ2F0aXZlIGJ1dHRvbiB0ZXh0IG9mIHRoZSBkaWFsb2cuIElmIHRoaXMgaXMge0Bjb2RlIG51bGx9LCB0aGVuCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICBuZWdhdGl2ZSBidXR0b24gd2lsbCBub3QgYmUgc2hvd24uCiAgICAgKiBAcGFyYW0gb25OZWdhdGl2ZUJ1dHRvbiBUaGUge0BsaW5rIERpYWxvZ0ludGVyZmFjZS5PbkNsaWNrTGlzdGVuZXJ9IHRvIHJ1biB3aGVuIG5lZ2F0aXZlIGJ1dHRvbgogICAgICogICAgICAgICAgICAgICAgICAgICAgICAgaXMgcHJlc3NlZC4KICAgICAqIEBwYXJhbSBvbkRpc21pc3MgVGhlIHtAbGluayBEaWFsb2dJbnRlcmZhY2UuT25EaXNtaXNzTGlzdGVuZXJ9IHRvIHJ1biB3aGVuIGRpYWxvZyBpcyBkaXNtaXNzZWQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBzaG93TWVzc2FnZShDb250ZXh0IGNvbnRleHQsIFN0cmluZyB0aXRsZVRleHQsIFN0cmluZyBtZXNzYWdlVGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgcG9zaXRpdmVUZXh0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIERpYWxvZ0ludGVyZmFjZS5PbkNsaWNrTGlzdGVuZXIgb25Qb3NpdGl2ZUJ1dHRvbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgbmVnYXRpdmVUZXh0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIERpYWxvZ0ludGVyZmFjZS5PbkNsaWNrTGlzdGVuZXIgb25OZWdhdGl2ZUJ1dHRvbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaW5hbCBEaWFsb2dJbnRlcmZhY2UuT25EaXNtaXNzTGlzdGVuZXIgb25EaXNtaXNzKSB7CgogICAgICAgIEFsZXJ0RGlhbG9nLkJ1aWxkZXIgYnVpbGRlciA9IG5ldyBBbGVydERpYWxvZy5CdWlsZGVyKGNvbnRleHQsIGFuZHJvaWR4LmFwcGNvbXBhdC5SLnN0eWxlLlRoZW1lX0FwcENvbXBhdF9MaWdodF9EaWFsb2cpOwoKICAgICAgICBMYXlvdXRJbmZsYXRlciBpbmZsYXRlciA9IChMYXlvdXRJbmZsYXRlcikgY29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKCBDb250ZXh0LkxBWU9VVF9JTkZMQVRFUl9TRVJWSUNFICk7CiAgICAgICAgVmlldyB2aWV3ID0gaW5mbGF0ZXIuaW5mbGF0ZShSLmxheW91dC5kaWFsb2dfc2hvd19tZXNzYWdlLCBudWxsKTsKICAgICAgICBpZiAodmlldyAhPSBudWxsKSB7CiAgICAgICAgICAgIGJ1aWxkZXIuc2V0Vmlldyh2aWV3KTsKCiAgICAgICAgICAgIFRleHRWaWV3IHRpdGxlVmlldyA9IHZpZXcuZmluZFZpZXdCeUlkKFIuaWQuZGlhbG9nX3RpdGxlKTsKICAgICAgICAgICAgaWYgKHRpdGxlVmlldyAhPSBudWxsKQogICAgICAgICAgICAgICAgdGl0bGVWaWV3LnNldFRleHQodGl0bGVUZXh0KTsKCiAgICAgICAgICAgIFRleHRWaWV3IG1lc3NhZ2VWaWV3ID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5kaWFsb2dfbWVzc2FnZSk7CiAgICAgICAgICAgIGlmIChtZXNzYWdlVmlldyAhPSBudWxsKQogICAgICAgICAgICAgICAgbWVzc2FnZVZpZXcuc2V0VGV4dChtZXNzYWdlVGV4dCk7CiAgICAgICAgfQoKICAgICAgICBpZiAocG9zaXRpdmVUZXh0ID09IG51bGwpCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IGNvbnRleHQuZ2V0U3RyaW5nKGFuZHJvaWQuUi5zdHJpbmcub2spOwogICAgICAgIGJ1aWxkZXIuc2V0UG9zaXRpdmVCdXR0b24ocG9zaXRpdmVUZXh0LCBvblBvc2l0aXZlQnV0dG9uKTsKCiAgICAgICAgaWYgKG5lZ2F0aXZlVGV4dCAhPSBudWxsKQogICAgICAgICAgICBidWlsZGVyLnNldE5lZ2F0aXZlQnV0dG9uKG5lZ2F0aXZlVGV4dCwgb25OZWdhdGl2ZUJ1dHRvbik7CgogICAgICAgIGlmIChvbkRpc21pc3MgIT0gbnVsbCkKICAgICAgICAgICAgYnVpbGRlci5zZXRPbkRpc21pc3NMaXN0ZW5lcihvbkRpc21pc3MpOwoKICAgICAgICBBbGVydERpYWxvZyBkaWFsb2cgPSBidWlsZGVyLmNyZWF0ZSgpOwoKICAgICAgICBkaWFsb2cuc2V0T25TaG93TGlzdGVuZXIoZGlhbG9nSW50ZXJmYWNlIC0+IHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKCJkaWFsb2ciKTsKICAgICAgICAgICAgQnV0dG9uIGJ1dHRvbiA9IGRpYWxvZy5nZXRCdXR0b24oQWxlcnREaWFsb2cuQlVUVE9OX1BPU0lUSVZFKTsKICAgICAgICAgICAgaWYgKGJ1dHRvbiAhPSBudWxsKQogICAgICAgICAgICAgICAgYnV0dG9uLnNldFRleHRDb2xvcihDb2xvci5CTEFDSyk7CiAgICAgICAgICAgIGJ1dHRvbiA9IGRpYWxvZy5nZXRCdXR0b24oQWxlcnREaWFsb2cuQlVUVE9OX05FR0FUSVZFKTsKICAgICAgICAgICAgaWYgKGJ1dHRvbiAhPSBudWxsKQogICAgICAgICAgICAgICAgYnV0dG9uLnNldFRleHRDb2xvcihDb2xvci5CTEFDSyk7CiAgICAgICAgfSk7CgogICAgICAgIGRpYWxvZy5zaG93KCk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGV4aXRBcHBXaXRoRXJyb3JNZXNzYWdlKENvbnRleHQgY29udGV4dCwgU3RyaW5nIHRpdGxlVGV4dCwgU3RyaW5nIG1lc3NhZ2VUZXh0KSB7CiAgICAgICAgc2hvd01lc3NhZ2UoY29udGV4dCwgdGl0bGVUZXh0LCBtZXNzYWdlVGV4dCwgZGlhbG9nIC0+IFN5c3RlbS5leGl0KDApKTsKICAgIH0KCn0K
+package com.termux.shared.interact;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.content.Context;
+import android.content.DialogInterface;
+import android.graphics.Color;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.widget.Button;
+import android.widget.TextView;
+
+import com.termux.shared.R;
+import com.termux.shared.logger.Logger;
+
+public class MessageDialogUtils {
+
+    /**
+     * Show a message in a dialog
+     *
+     * @param context The {@link Context} to use to start the dialog. An {@link Activity} {@link Context}
+     *                must be passed, otherwise exceptions will be thrown.
+     * @param titleText The title text of the dialog.
+     * @param messageText The message text of the dialog.
+     * @param onDismiss The {@link DialogInterface.OnDismissListener} to run when dialog is dismissed.
+     */
+    public static void showMessage(Context context, String titleText, String messageText, final DialogInterface.OnDismissListener onDismiss) {
+        showMessage(context, titleText, messageText, null, null, null, null, onDismiss);
+    }
+
+    /**
+     * Show a message in a dialog
+     *
+     * @param context The {@link Context} to use to start the dialog. An {@link Activity} {@link Context}
+     *                must be passed, otherwise exceptions will be thrown.
+     * @param titleText The title text of the dialog.
+     * @param messageText The message text of the dialog.
+     * @param positiveText The positive button text of the dialog.
+     * @param onPositiveButton The {@link DialogInterface.OnClickListener} to run when positive button
+     *                         is pressed.
+     * @param negativeText The negative button text of the dialog. If this is {@code null}, then
+     *                         negative button will not be shown.
+     * @param onNegativeButton The {@link DialogInterface.OnClickListener} to run when negative button
+     *                         is pressed.
+     * @param onDismiss The {@link DialogInterface.OnDismissListener} to run when dialog is dismissed.
+     */
+    public static void showMessage(Context context, String titleText, String messageText,
+                                   String positiveText,
+                                   final DialogInterface.OnClickListener onPositiveButton,
+                                   String negativeText,
+                                   final DialogInterface.OnClickListener onNegativeButton,
+                                   final DialogInterface.OnDismissListener onDismiss) {
+
+        AlertDialog.Builder builder = new AlertDialog.Builder(context, androidx.appcompat.R.style.Theme_AppCompat_Light_Dialog);
+
+        LayoutInflater inflater = (LayoutInflater) context.getSystemService( Context.LAYOUT_INFLATER_SERVICE );
+        View view = inflater.inflate(R.layout.dialog_show_message, null);
+        if (view != null) {
+            builder.setView(view);
+
+            TextView titleView = view.findViewById(R.id.dialog_title);
+            if (titleView != null)
+                titleView.setText(titleText);
+
+            TextView messageView = view.findViewById(R.id.dialog_message);
+            if (messageView != null)
+                messageView.setText(messageText);
+        }
+
+        if (positiveText == null)
+            positiveText = context.getString(android.R.string.ok);
+        builder.setPositiveButton(positiveText, onPositiveButton);
+
+        if (negativeText != null)
+            builder.setNegativeButton(negativeText, onNegativeButton);
+
+        if (onDismiss != null)
+            builder.setOnDismissListener(onDismiss);
+
+        AlertDialog dialog = builder.create();
+
+        dialog.setOnShowListener(dialogInterface -> {
+            Logger.logError("dialog");
+            Button button = dialog.getButton(AlertDialog.BUTTON_POSITIVE);
+            if (button != null)
+                button.setTextColor(Color.BLACK);
+            button = dialog.getButton(AlertDialog.BUTTON_NEGATIVE);
+            if (button != null)
+                button.setTextColor(Color.BLACK);
+        });
+
+        dialog.show();
+    }
+
+    public static void exitAppWithErrorMessage(Context context, String titleText, String messageText) {
+        showMessage(context, titleText, messageText, dialog -> System.exit(0));
+    }
+
+}

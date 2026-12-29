@@ -1,1 +1,502 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5sb2dnZXI7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXI7CmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcjsKaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2c7CmltcG9ydCBhbmRyb2lkLndpZGdldC5Ub2FzdDsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk5vbk51bGw7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuUjsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmRhdGEuRGF0YVV0aWxzOwoKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLmlvLlByaW50V3JpdGVyOwppbXBvcnQgamF2YS5pby5TdHJpbmdXcml0ZXI7CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlMaXN0OwppbXBvcnQgamF2YS51dGlsLkNvbGxlY3Rpb25zOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CgpwdWJsaWMgY2xhc3MgTG9nZ2VyIHsKCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgREVGQVVMVF9MT0dfVEFHID0gIkxvZ2dlciI7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTE9HX0xFVkVMX09GRiA9IDA7IC8vIGxvZyBub3RoaW5nCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBMT0dfTEVWRUxfTk9STUFMID0gMTsgLy8gc3RhcnQgbG9nZ2luZyBlcnJvciwgd2FybiBhbmQgaW5mbyBtZXNzYWdlcyBhbmQgc3RhY2t0cmFjZXMKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IExPR19MRVZFTF9ERUJVRyA9IDI7IC8vIHN0YXJ0IGxvZ2dpbmcgZGVidWcgbWVzc2FnZXMKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IExPR19MRVZFTF9WRVJCT1NFID0gMzsgLy8gc3RhcnQgbG9nZ2luZyB2ZXJib3NlIG1lc3NhZ2VzCgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgREVGQVVMVF9MT0dfTEVWRUwgPSBMT0dfTEVWRUxfTk9STUFMOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUFYX0xPR19MRVZFTCA9IExPR19MRVZFTF9WRVJCT1NFOwogICAgcHJpdmF0ZSBzdGF0aWMgaW50IENVUlJFTlRfTE9HX0xFVkVMID0gREVGQVVMVF9MT0dfTEVWRUw7CgogICAgLyoqCiAgICAgKiBUaGUgbWF4aW11bSBzaXplIG9mIHRoZSBsb2cgZW50cnkgcGF5bG9hZCB0aGF0IGNhbiBiZSB3cml0dGVuIHRvIHRoZSBsb2dnZXIuIEFuIGF0dGVtcHQgdG8KICAgICAqIHdyaXRlIG1vcmUgdGhhbiB0aGlzIGFtb3VudCB3aWxsIHJlc3VsdCBpbiBhIHRydW5jYXRlZCBsb2cgZW50cnkuCiAgICAgKgogICAgICogVGhlIGxpbWl0IGlzIDQwNjggYnV0IHRoaXMgaW5jbHVkZXMgbG9nIHRhZyBhbmQgbG9nIGxldmVsIHByZWZpeCAiRC8iIGJlZm9yZSBsb2cgdGFnIGFuZCAiOiAiCiAgICAgKiBzdWZmaXggYWZ0ZXIgaXQuCiAgICAgKgogICAgICogI2RlZmluZSBMT0dHRVJfRU5UUllfTUFYX1BBWUxPQUQgNDA2OAogICAgICogaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL18vYW5kcm9pZC9wbGF0Zm9ybS9zeXN0ZW0vY29yZS8rL2FuZHJvaWQxMC1yZWxlYXNlOmxpYmxvZy9pbmNsdWRlL2xvZy9sb2dfcmVhZC5oO2w9MTI3CiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IExPR0dFUl9FTlRSWV9NQVhfUEFZTE9BRCA9IDQwNjg7IC8vIDQwNjggYnl0ZXMKCiAgICAvKioKICAgICAqIFRoZSBtYXhpbXVtIHNhZmUgc2l6ZSBvZiB0aGUgbG9nIGVudHJ5IHBheWxvYWQgdGhhdCBjYW4gYmUgd3JpdHRlbiB0byB0aGUgbG9nZ2VyLCBiYXNlZCBvbgogICAgICoge0BsaW5rICNMT0dHRVJfRU5UUllfTUFYX1BBWUxPQUR9LiBVc2luZyA0MDAwIGFzIGEgc2FmZSBsaW1pdCB0byBnaXZlIGxvZyB0YWcgYW5kIGl0cwogICAgICogcHJlZml4L3N1ZmZpeCBtYXggNjggY2hhcmFjdGVycyBmb3IgaXRzZWxmLiBVc2UgImxvZypFeHRlbmRlZCgpIiBmdW5jdGlvbnMgdG8gdXNlIG1heCBwb3NzaWJsZQogICAgICogbGltaXQgaWYgdGFnIGlzIGFscmVhZHkga25vd24uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IExPR0dFUl9FTlRSWV9NQVhfU0FGRV9QQVlMT0FEID0gNDAwMDsgLy8gNDAwMCBieXRlcwoKCgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ01lc3NhZ2UoaW50IGxvZ1ByaW9yaXR5LCBTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGlmIChsb2dQcmlvcml0eSA9PSBMb2cuRVJST1IgJiYgQ1VSUkVOVF9MT0dfTEVWRUwgPj0gTE9HX0xFVkVMX05PUk1BTCkKICAgICAgICAgICAgTG9nLmUoZ2V0RnVsbFRhZyh0YWcpLCBtZXNzYWdlKTsKICAgICAgICBlbHNlIGlmIChsb2dQcmlvcml0eSA9PSBMb2cuV0FSTiAmJiBDVVJSRU5UX0xPR19MRVZFTCA+PSBMT0dfTEVWRUxfTk9STUFMKQogICAgICAgICAgICBMb2cudyhnZXRGdWxsVGFnKHRhZyksIG1lc3NhZ2UpOwogICAgICAgIGVsc2UgaWYgKGxvZ1ByaW9yaXR5ID09IExvZy5JTkZPICYmIENVUlJFTlRfTE9HX0xFVkVMID49IExPR19MRVZFTF9OT1JNQUwpCiAgICAgICAgICAgIExvZy5pKGdldEZ1bGxUYWcodGFnKSwgbWVzc2FnZSk7CiAgICAgICAgZWxzZSBpZiAobG9nUHJpb3JpdHkgPT0gTG9nLkRFQlVHICYmIENVUlJFTlRfTE9HX0xFVkVMID49IExPR19MRVZFTF9ERUJVRykKICAgICAgICAgICAgTG9nLmQoZ2V0RnVsbFRhZyh0YWcpLCBtZXNzYWdlKTsKICAgICAgICBlbHNlIGlmIChsb2dQcmlvcml0eSA9PSBMb2cuVkVSQk9TRSAmJiBDVVJSRU5UX0xPR19MRVZFTCA+PSBMT0dfTEVWRUxfVkVSQk9TRSkKICAgICAgICAgICAgTG9nLnYoZ2V0RnVsbFRhZyh0YWcpLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nRXh0ZW5kZWRNZXNzYWdlKGludCBsb2dMZXZlbCwgU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBpZiAobWVzc2FnZSA9PSBudWxsKSByZXR1cm47CgogICAgICAgIGludCBjdXRPZmZJbmRleDsKICAgICAgICBpbnQgbmV4dE5ld2xpbmVJbmRleDsKICAgICAgICBTdHJpbmcgcHJlZml4ID0gIiI7CgogICAgICAgIC8vIC04IGZvciBwcmVmaXggIih4eC94eCkiIChtYXggOTkgc2VjdGlvbnMpLCAtIGxvZyB0YWcgbGVuZ3RoLCAtNCBmb3IgbG9nIHRhZyBwcmVmaXggIkQvIiBhbmQgc3VmZml4ICI6ICIKICAgICAgICBpbnQgbWF4RW50cnlTaXplID0gTE9HR0VSX0VOVFJZX01BWF9QQVlMT0FEIC0gOCAtIGdldEZ1bGxUYWcodGFnKS5sZW5ndGgoKSAtIDQ7CgogICAgICAgIExpc3Q8U3RyaW5nPiBtZXNzYWdlc0xpc3QgPSBuZXcgQXJyYXlMaXN0PD4oKTsKCiAgICAgICAgd2hpbGUoIW1lc3NhZ2UuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIGlmIChtZXNzYWdlLmxlbmd0aCgpID4gbWF4RW50cnlTaXplKSB7CiAgICAgICAgICAgICAgICBjdXRPZmZJbmRleCA9IG1heEVudHJ5U2l6ZTsKICAgICAgICAgICAgICAgIG5leHROZXdsaW5lSW5kZXggPSBtZXNzYWdlLmxhc3RJbmRleE9mKCdcbicsIGN1dE9mZkluZGV4KTsKICAgICAgICAgICAgICAgIGlmIChuZXh0TmV3bGluZUluZGV4ICE9IC0xKSB7CiAgICAgICAgICAgICAgICAgICAgY3V0T2ZmSW5kZXggPSBuZXh0TmV3bGluZUluZGV4ICsgMTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIG1lc3NhZ2VzTGlzdC5hZGQobWVzc2FnZS5zdWJzdHJpbmcoMCwgY3V0T2ZmSW5kZXgpKTsKICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBtZXNzYWdlLnN1YnN0cmluZyhjdXRPZmZJbmRleCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBtZXNzYWdlc0xpc3QuYWRkKG1lc3NhZ2UpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGZvcihpbnQgaT0wOyBpPG1lc3NhZ2VzTGlzdC5zaXplKCk7IGkrKykgewogICAgICAgICAgICBpZiAobWVzc2FnZXNMaXN0LnNpemUoKSA+IDEpCiAgICAgICAgICAgICAgICBwcmVmaXggPSAiKCIgKyAoaSArIDEpICsgIi8iICsgbWVzc2FnZXNMaXN0LnNpemUoKSArICIpXG4iOwogICAgICAgICAgICBsb2dNZXNzYWdlKGxvZ0xldmVsLCB0YWcsIHByZWZpeCArIG1lc3NhZ2VzTGlzdC5nZXQoaSkpOwogICAgICAgIH0KICAgIH0KCgoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dFcnJvcihTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGxvZ01lc3NhZ2UoTG9nLkVSUk9SLCB0YWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dFcnJvcihTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGxvZ01lc3NhZ2UoTG9nLkVSUk9SLCBERUZBVUxUX0xPR19UQUcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dFcnJvckV4dGVuZGVkKFN0cmluZyB0YWcsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgbG9nRXh0ZW5kZWRNZXNzYWdlKExvZy5FUlJPUiwgdGFnLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nRXJyb3JFeHRlbmRlZChTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGxvZ0V4dGVuZGVkTWVzc2FnZShMb2cuRVJST1IsIERFRkFVTFRfTE9HX1RBRywgbWVzc2FnZSk7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nRXJyb3JQcml2YXRlKFN0cmluZyB0YWcsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgaWYgKENVUlJFTlRfTE9HX0xFVkVMID49IExPR19MRVZFTF9ERUJVRykKICAgICAgICAgICAgbG9nTWVzc2FnZShMb2cuRVJST1IsIHRhZywgbWVzc2FnZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ0Vycm9yUHJpdmF0ZShTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGlmIChDVVJSRU5UX0xPR19MRVZFTCA+PSBMT0dfTEVWRUxfREVCVUcpCiAgICAgICAgICAgIGxvZ01lc3NhZ2UoTG9nLkVSUk9SLCBERUZBVUxUX0xPR19UQUcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dFcnJvclByaXZhdGVFeHRlbmRlZChTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGlmIChDVVJSRU5UX0xPR19MRVZFTCA+PSBMT0dfTEVWRUxfREVCVUcpCiAgICAgICAgICAgIGxvZ0V4dGVuZGVkTWVzc2FnZShMb2cuRVJST1IsIHRhZywgbWVzc2FnZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ0Vycm9yUHJpdmF0ZUV4dGVuZGVkKFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgaWYgKENVUlJFTlRfTE9HX0xFVkVMID49IExPR19MRVZFTF9ERUJVRykKICAgICAgICAgICAgbG9nRXh0ZW5kZWRNZXNzYWdlKExvZy5FUlJPUiwgREVGQVVMVF9MT0dfVEFHLCBtZXNzYWdlKTsKICAgIH0KCgoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dXYXJuKFN0cmluZyB0YWcsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgbG9nTWVzc2FnZShMb2cuV0FSTiwgdGFnLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nV2FybihTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGxvZ01lc3NhZ2UoTG9nLldBUk4sIERFRkFVTFRfTE9HX1RBRywgbWVzc2FnZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ1dhcm5FeHRlbmRlZChTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGxvZ0V4dGVuZGVkTWVzc2FnZShMb2cuV0FSTiwgdGFnLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nV2FybkV4dGVuZGVkKFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgbG9nRXh0ZW5kZWRNZXNzYWdlKExvZy5XQVJOLCBERUZBVUxUX0xPR19UQUcsIG1lc3NhZ2UpOwogICAgfQoKCgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ0luZm8oU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dNZXNzYWdlKExvZy5JTkZPLCB0YWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dJbmZvKFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgbG9nTWVzc2FnZShMb2cuSU5GTywgREVGQVVMVF9MT0dfVEFHLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nSW5mb0V4dGVuZGVkKFN0cmluZyB0YWcsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgbG9nRXh0ZW5kZWRNZXNzYWdlKExvZy5JTkZPLCB0YWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dJbmZvRXh0ZW5kZWQoU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dFeHRlbmRlZE1lc3NhZ2UoTG9nLklORk8sIERFRkFVTFRfTE9HX1RBRywgbWVzc2FnZSk7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nRGVidWcoU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dNZXNzYWdlKExvZy5ERUJVRywgdGFnLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nRGVidWcoU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dNZXNzYWdlKExvZy5ERUJVRywgREVGQVVMVF9MT0dfVEFHLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nRGVidWdFeHRlbmRlZChTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGxvZ0V4dGVuZGVkTWVzc2FnZShMb2cuREVCVUcsIHRhZywgbWVzc2FnZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ0RlYnVnRXh0ZW5kZWQoU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dFeHRlbmRlZE1lc3NhZ2UoTG9nLkRFQlVHLCBERUZBVUxUX0xPR19UQUcsIG1lc3NhZ2UpOwogICAgfQoKCgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ1ZlcmJvc2UoU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dNZXNzYWdlKExvZy5WRVJCT1NFLCB0YWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dWZXJib3NlKFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgbG9nTWVzc2FnZShMb2cuVkVSQk9TRSwgREVGQVVMVF9MT0dfVEFHLCBtZXNzYWdlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nVmVyYm9zZUV4dGVuZGVkKFN0cmluZyB0YWcsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgbG9nRXh0ZW5kZWRNZXNzYWdlKExvZy5WRVJCT1NFLCB0YWcsIG1lc3NhZ2UpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dWZXJib3NlRXh0ZW5kZWQoU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dFeHRlbmRlZE1lc3NhZ2UoTG9nLlZFUkJPU0UsIERFRkFVTFRfTE9HX1RBRywgbWVzc2FnZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ1ZlcmJvc2VGb3JjZShTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIExvZy52KHRhZywgbWVzc2FnZSk7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nSW5mb0FuZFNob3dUb2FzdChDb250ZXh0IGNvbnRleHQsIFN0cmluZyB0YWcsIFN0cmluZyBtZXNzYWdlKSB7CiAgICAgICAgaWYgKENVUlJFTlRfTE9HX0xFVkVMID49IExPR19MRVZFTF9OT1JNQUwpIHsKICAgICAgICAgICAgbG9nSW5mbyh0YWcsIG1lc3NhZ2UpOwogICAgICAgICAgICBzaG93VG9hc3QoY29udGV4dCwgbWVzc2FnZSwgdHJ1ZSk7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBsb2dJbmZvQW5kU2hvd1RvYXN0KENvbnRleHQgY29udGV4dCwgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dJbmZvQW5kU2hvd1RvYXN0KGNvbnRleHQsIERFRkFVTFRfTE9HX1RBRywgbWVzc2FnZSk7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nRXJyb3JBbmRTaG93VG9hc3QoQ29udGV4dCBjb250ZXh0LCBTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIGlmIChDVVJSRU5UX0xPR19MRVZFTCA+PSBMT0dfTEVWRUxfTk9STUFMKSB7CiAgICAgICAgICAgIGxvZ0Vycm9yKHRhZywgbWVzc2FnZSk7CiAgICAgICAgICAgIHNob3dUb2FzdChjb250ZXh0LCBtZXNzYWdlLCB0cnVlKTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ0Vycm9yQW5kU2hvd1RvYXN0KENvbnRleHQgY29udGV4dCwgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dFcnJvckFuZFNob3dUb2FzdChjb250ZXh0LCBERUZBVUxUX0xPR19UQUcsIG1lc3NhZ2UpOwogICAgfQoKCgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ0RlYnVnQW5kU2hvd1RvYXN0KENvbnRleHQgY29udGV4dCwgU3RyaW5nIHRhZywgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBpZiAoQ1VSUkVOVF9MT0dfTEVWRUwgPj0gTE9HX0xFVkVMX0RFQlVHKSB7CiAgICAgICAgICAgIGxvZ0RlYnVnKHRhZywgbWVzc2FnZSk7CiAgICAgICAgICAgIHNob3dUb2FzdChjb250ZXh0LCBtZXNzYWdlLCB0cnVlKTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ0RlYnVnQW5kU2hvd1RvYXN0KENvbnRleHQgY29udGV4dCwgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBsb2dEZWJ1Z0FuZFNob3dUb2FzdChjb250ZXh0LCBERUZBVUxUX0xPR19UQUcsIG1lc3NhZ2UpOwogICAgfQoKCgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSwgVGhyb3dhYmxlIHRocm93YWJsZSkgewogICAgICAgIExvZ2dlci5sb2dFcnJvckV4dGVuZGVkKHRhZywgZ2V0TWVzc2FnZUFuZFN0YWNrVHJhY2VTdHJpbmcobWVzc2FnZSwgdGhyb3dhYmxlKSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShTdHJpbmcgbWVzc2FnZSwgVGhyb3dhYmxlIHRocm93YWJsZSkgewogICAgICAgIGxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShERUZBVUxUX0xPR19UQUcsIG1lc3NhZ2UsIHRocm93YWJsZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ1N0YWNrVHJhY2UoU3RyaW5nIHRhZywgVGhyb3dhYmxlIHRocm93YWJsZSkgewogICAgICAgIGxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZSh0YWcsIG51bGwsIHRocm93YWJsZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGxvZ1N0YWNrVHJhY2UoVGhyb3dhYmxlIHRocm93YWJsZSkgewogICAgICAgIGxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShERUZBVUxUX0xPR19UQUcsIG51bGwsIHRocm93YWJsZSk7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbG9nU3RhY2tUcmFjZXNXaXRoTWVzc2FnZShTdHJpbmcgdGFnLCBTdHJpbmcgbWVzc2FnZSwgTGlzdDxUaHJvd2FibGU+IHRocm93YWJsZXNMaXN0KSB7CiAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yRXh0ZW5kZWQodGFnLCBnZXRNZXNzYWdlQW5kU3RhY2tUcmFjZXNTdHJpbmcobWVzc2FnZSwgdGhyb3dhYmxlc0xpc3QpKTsKICAgIH0KCgoKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldE1lc3NhZ2VBbmRTdGFja1RyYWNlU3RyaW5nKFN0cmluZyBtZXNzYWdlLCBUaHJvd2FibGUgdGhyb3dhYmxlKSB7CiAgICAgICAgaWYgKG1lc3NhZ2UgPT0gbnVsbCAmJiB0aHJvd2FibGUgPT0gbnVsbCkKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgZWxzZSBpZiAobWVzc2FnZSAhPSBudWxsICYmIHRocm93YWJsZSAhPSBudWxsKQogICAgICAgICAgICByZXR1cm4gbWVzc2FnZSArICI6XG4iICsgZ2V0U3RhY2tUcmFjZVN0cmluZyh0aHJvd2FibGUpOwogICAgICAgIGVsc2UgaWYgKHRocm93YWJsZSA9PSBudWxsKQogICAgICAgICAgICByZXR1cm4gbWVzc2FnZTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHJldHVybiBnZXRTdGFja1RyYWNlU3RyaW5nKHRocm93YWJsZSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0TWVzc2FnZUFuZFN0YWNrVHJhY2VzU3RyaW5nKFN0cmluZyBtZXNzYWdlLCBMaXN0PFRocm93YWJsZT4gdGhyb3dhYmxlc0xpc3QpIHsKICAgICAgICBpZiAobWVzc2FnZSA9PSBudWxsICYmICh0aHJvd2FibGVzTGlzdCA9PSBudWxsIHx8IHRocm93YWJsZXNMaXN0LnNpemUoKSA9PSAwKSkKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgZWxzZSBpZiAobWVzc2FnZSAhPSBudWxsICYmICh0aHJvd2FibGVzTGlzdCAhPSBudWxsICYmIHRocm93YWJsZXNMaXN0LnNpemUoKSAhPSAwKSkKICAgICAgICAgICAgcmV0dXJuIG1lc3NhZ2UgKyAiOlxuIiArIGdldFN0YWNrVHJhY2VzU3RyaW5nKG51bGwsIGdldFN0YWNrVHJhY2VzU3RyaW5nQXJyYXkodGhyb3dhYmxlc0xpc3QpKTsKICAgICAgICBlbHNlIGlmICh0aHJvd2FibGVzTGlzdCA9PSBudWxsIHx8IHRocm93YWJsZXNMaXN0LnNpemUoKSA9PSAwKQogICAgICAgICAgICByZXR1cm4gbWVzc2FnZTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHJldHVybiBnZXRTdGFja1RyYWNlc1N0cmluZyhudWxsLCBnZXRTdGFja1RyYWNlc1N0cmluZ0FycmF5KHRocm93YWJsZXNMaXN0KSk7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRTdGFja1RyYWNlU3RyaW5nKFRocm93YWJsZSB0aHJvd2FibGUpIHsKICAgICAgICBpZiAodGhyb3dhYmxlID09IG51bGwpIHJldHVybiBudWxsOwoKICAgICAgICBTdHJpbmcgc3RhY2tUcmFjZVN0cmluZyA9IG51bGw7CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIFN0cmluZ1dyaXRlciBlcnJvcnMgPSBuZXcgU3RyaW5nV3JpdGVyKCk7CiAgICAgICAgICAgIFByaW50V3JpdGVyIHB3ID0gbmV3IFByaW50V3JpdGVyKGVycm9ycyk7CiAgICAgICAgICAgIHRocm93YWJsZS5wcmludFN0YWNrVHJhY2UocHcpOwogICAgICAgICAgICBwdy5jbG9zZSgpOwogICAgICAgICAgICBzdGFja1RyYWNlU3RyaW5nID0gZXJyb3JzLnRvU3RyaW5nKCk7CiAgICAgICAgICAgIGVycm9ycy5jbG9zZSgpOwogICAgICAgIH0gY2F0Y2ggKElPRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKTsKICAgICAgICB9CgogICAgICAgIHJldHVybiBzdGFja1RyYWNlU3RyaW5nOwogICAgfQoKCgogICAgcHVibGljIHN0YXRpYyBTdHJpbmdbXSBnZXRTdGFja1RyYWNlc1N0cmluZ0FycmF5KFRocm93YWJsZSB0aHJvd2FibGUpIHsKICAgICAgICByZXR1cm4gZ2V0U3RhY2tUcmFjZXNTdHJpbmdBcnJheShDb2xsZWN0aW9ucy5zaW5nbGV0b25MaXN0KHRocm93YWJsZSkpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nW10gZ2V0U3RhY2tUcmFjZXNTdHJpbmdBcnJheShMaXN0PFRocm93YWJsZT4gdGhyb3dhYmxlc0xpc3QpIHsKICAgICAgICBpZiAodGhyb3dhYmxlc0xpc3QgPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgZmluYWwgU3RyaW5nW10gc3RhY2tUcmFjZVN0cmluZ0FycmF5ID0gbmV3IFN0cmluZ1t0aHJvd2FibGVzTGlzdC5zaXplKCldOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgdGhyb3dhYmxlc0xpc3Quc2l6ZSgpOyBpKyspIHsKICAgICAgICAgICAgc3RhY2tUcmFjZVN0cmluZ0FycmF5W2ldID0gZ2V0U3RhY2tUcmFjZVN0cmluZyh0aHJvd2FibGVzTGlzdC5nZXQoaSkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gc3RhY2tUcmFjZVN0cmluZ0FycmF5OwogICAgfQoKCgogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0U3RhY2tUcmFjZXNTdHJpbmcoU3RyaW5nIGxhYmVsLCBTdHJpbmdbXSBzdGFja1RyYWNlU3RyaW5nQXJyYXkpIHsKICAgICAgICBpZiAobGFiZWwgPT0gbnVsbCkgbGFiZWwgPSAiU3RhY2tUcmFjZXM6IjsKICAgICAgICBTdHJpbmdCdWlsZGVyIHN0YWNrVHJhY2VzU3RyaW5nID0gbmV3IFN0cmluZ0J1aWxkZXIobGFiZWwpOwoKICAgICAgICBpZiAoc3RhY2tUcmFjZVN0cmluZ0FycmF5ID09IG51bGwgfHwgc3RhY2tUcmFjZVN0cmluZ0FycmF5Lmxlbmd0aCA9PSAwKSB7CiAgICAgICAgICAgIHN0YWNrVHJhY2VzU3RyaW5nLmFwcGVuZCgiIC0iKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSAhPSBzdGFja1RyYWNlU3RyaW5nQXJyYXkubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgICAgIGlmIChzdGFja1RyYWNlU3RyaW5nQXJyYXkubGVuZ3RoID4gMSkKICAgICAgICAgICAgICAgICAgICBzdGFja1RyYWNlc1N0cmluZy5hcHBlbmQoIlxuXG5TdGFja3RyYWNlICIpLmFwcGVuZChpICsgMSk7CgogICAgICAgICAgICAgICAgc3RhY2tUcmFjZXNTdHJpbmcuYXBwZW5kKCJcbmBgYFxuIikuYXBwZW5kKHN0YWNrVHJhY2VTdHJpbmdBcnJheVtpXSkuYXBwZW5kKCJcbmBgYFxuIik7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBzdGFja1RyYWNlc1N0cmluZy50b1N0cmluZygpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldFN0YWNrVHJhY2VzTWFya2Rvd25TdHJpbmcoU3RyaW5nIGxhYmVsLCBTdHJpbmdbXSBzdGFja1RyYWNlU3RyaW5nQXJyYXkpIHsKICAgICAgICBpZiAobGFiZWwgPT0gbnVsbCkgbGFiZWwgPSAiU3RhY2tUcmFjZXMiOwogICAgICAgIFN0cmluZ0J1aWxkZXIgc3RhY2tUcmFjZXNTdHJpbmcgPSBuZXcgU3RyaW5nQnVpbGRlcigiIyMjICIgKyBsYWJlbCk7CgogICAgICAgIGlmIChzdGFja1RyYWNlU3RyaW5nQXJyYXkgPT0gbnVsbCB8fCBzdGFja1RyYWNlU3RyaW5nQXJyYXkubGVuZ3RoID09IDApIHsKICAgICAgICAgICAgc3RhY2tUcmFjZXNTdHJpbmcuYXBwZW5kKCJcblxuYC1gIik7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgIT0gc3RhY2tUcmFjZVN0cmluZ0FycmF5Lmxlbmd0aDsgaSsrKSB7CiAgICAgICAgICAgICAgICBpZiAoc3RhY2tUcmFjZVN0cmluZ0FycmF5Lmxlbmd0aCA+IDEpCiAgICAgICAgICAgICAgICAgICAgc3RhY2tUcmFjZXNTdHJpbmcuYXBwZW5kKCJcblxuXG4jIyMjIFN0YWNrdHJhY2UgIikuYXBwZW5kKGkgKyAxKTsKCiAgICAgICAgICAgICAgICBzdGFja1RyYWNlc1N0cmluZy5hcHBlbmQoIlxuXG5gYGBcbiIpLmFwcGVuZChzdGFja1RyYWNlU3RyaW5nQXJyYXlbaV0pLmFwcGVuZCgiXG5gYGAiKTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgc3RhY2tUcmFjZXNTdHJpbmcuYXBwZW5kKCJcbiMjXG4iKTsKCiAgICAgICAgcmV0dXJuIHN0YWNrVHJhY2VzU3RyaW5nLnRvU3RyaW5nKCk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0U2luZ2xlTGluZUxvZ1N0cmluZ0VudHJ5KFN0cmluZyBsYWJlbCwgT2JqZWN0IG9iamVjdCwgU3RyaW5nIGRlZikgewogICAgICAgIGlmIChvYmplY3QgIT0gbnVsbCkKICAgICAgICAgICAgcmV0dXJuIGxhYmVsICsgIjogYCIgKyBvYmplY3QgKyAiYCI7CiAgICAgICAgZWxzZQogICAgICAgICAgICByZXR1cm4gIGxhYmVsICsgIjogIiAgKyAgZGVmOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldE11bHRpTGluZUxvZ1N0cmluZ0VudHJ5KFN0cmluZyBsYWJlbCwgT2JqZWN0IG9iamVjdCwgU3RyaW5nIGRlZikgewogICAgICAgIGlmIChvYmplY3QgIT0gbnVsbCkKICAgICAgICAgICAgcmV0dXJuIGxhYmVsICsgIjpcbmBgYFxuIiArIG9iamVjdCArICJcbmBgYFxuIjsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHJldHVybiAgbGFiZWwgKyAiOiAiICArICBkZWY7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2hvd1RvYXN0KGZpbmFsIENvbnRleHQgY29udGV4dCwgZmluYWwgU3RyaW5nIHRvYXN0VGV4dCwgYm9vbGVhbiBsb25nRHVyYXRpb24pIHsKICAgICAgICBpZiAoY29udGV4dCA9PSBudWxsIHx8IERhdGFVdGlscy5pc051bGxPckVtcHR5KHRvYXN0VGV4dCkpIHJldHVybjsKCiAgICAgICAgbmV3IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkucG9zdCgoKSAtPiBUb2FzdC5tYWtlVGV4dChjb250ZXh0LCB0b2FzdFRleHQsIGxvbmdEdXJhdGlvbiA/IFRvYXN0LkxFTkdUSF9MT05HIDogVG9hc3QuTEVOR1RIX1NIT1JUKS5zaG93KCkpOwogICAgfQoKCgogICAgcHVibGljIHN0YXRpYyBDaGFyU2VxdWVuY2VbXSBnZXRMb2dMZXZlbHNBcnJheSgpIHsKICAgICAgICByZXR1cm4gbmV3IENoYXJTZXF1ZW5jZVtdewogICAgICAgICAgICBTdHJpbmcudmFsdWVPZihMT0dfTEVWRUxfT0ZGKSwKICAgICAgICAgICAgU3RyaW5nLnZhbHVlT2YoTE9HX0xFVkVMX05PUk1BTCksCiAgICAgICAgICAgIFN0cmluZy52YWx1ZU9mKExPR19MRVZFTF9ERUJVRyksCiAgICAgICAgICAgIFN0cmluZy52YWx1ZU9mKExPR19MRVZFTF9WRVJCT1NFKQogICAgICAgIH07CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBDaGFyU2VxdWVuY2VbXSBnZXRMb2dMZXZlbExhYmVsc0FycmF5KENvbnRleHQgY29udGV4dCwgQ2hhclNlcXVlbmNlW10gbG9nTGV2ZWxzLCBib29sZWFuIGFkZERlZmF1bHRUYWcpIHsKICAgICAgICBpZiAobG9nTGV2ZWxzID09IG51bGwpIHJldHVybiBudWxsOwoKICAgICAgICBDaGFyU2VxdWVuY2VbXSBsb2dMZXZlbExhYmVscyA9IG5ldyBDaGFyU2VxdWVuY2VbbG9nTGV2ZWxzLmxlbmd0aF07CgogICAgICAgIGZvcihpbnQgaT0wOyBpPGxvZ0xldmVscy5sZW5ndGg7IGkrKykgewogICAgICAgICAgICBsb2dMZXZlbExhYmVsc1tpXSA9IGdldExvZ0xldmVsTGFiZWwoY29udGV4dCwgSW50ZWdlci5wYXJzZUludChsb2dMZXZlbHNbaV0udG9TdHJpbmcoKSksIGFkZERlZmF1bHRUYWcpOwogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIGxvZ0xldmVsTGFiZWxzOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldExvZ0xldmVsTGFiZWwoZmluYWwgQ29udGV4dCBjb250ZXh0LCBmaW5hbCBpbnQgbG9nTGV2ZWwsIGZpbmFsIGJvb2xlYW4gYWRkRGVmYXVsdFRhZykgewogICAgICAgIFN0cmluZyBsb2dMYWJlbDsKICAgICAgICBzd2l0Y2ggKGxvZ0xldmVsKSB7CiAgICAgICAgICAgIGNhc2UgTE9HX0xFVkVMX09GRjogbG9nTGFiZWwgPSBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5sb2dfbGV2ZWxfb2ZmKTsgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgTE9HX0xFVkVMX05PUk1BTDogbG9nTGFiZWwgPSBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5sb2dfbGV2ZWxfbm9ybWFsKTsgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgTE9HX0xFVkVMX0RFQlVHOiBsb2dMYWJlbCA9IGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmxvZ19sZXZlbF9kZWJ1Zyk7IGJyZWFrOwogICAgICAgICAgICBjYXNlIExPR19MRVZFTF9WRVJCT1NFOiBsb2dMYWJlbCA9IGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmxvZ19sZXZlbF92ZXJib3NlKTsgYnJlYWs7CiAgICAgICAgICAgIGRlZmF1bHQ6IGxvZ0xhYmVsID0gY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcubG9nX2xldmVsX3Vua25vd24pOyBicmVhazsKICAgICAgICB9CgogICAgICAgIGlmIChhZGREZWZhdWx0VGFnICYmIGxvZ0xldmVsID09IERFRkFVTFRfTE9HX0xFVkVMKQogICAgICAgICAgICByZXR1cm4gbG9nTGFiZWwgKyAiIChkZWZhdWx0KSI7CiAgICAgICAgZWxzZQogICAgICAgICAgICByZXR1cm4gbG9nTGFiZWw7CiAgICB9CgoKCiAgICBATm9uTnVsbAogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0RGVmYXVsdExvZ1RhZygpIHsKICAgICAgICByZXR1cm4gREVGQVVMVF9MT0dfVEFHOwogICAgfQoKICAgIC8qKgogICAgICogSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uIHdpbGwgYmUgdGhyb3duIGlmIHRhZy5sZW5ndGgoKSA+IDIzIGZvciBOb3VnYXQgKDcuMCkgYW5kIHByaW9yIHJlbGVhc2VzLgogICAgICogaHR0cHM6Ly9kZXZlbG9wZXIuYW5kcm9pZC5jb20vcmVmZXJlbmNlL2FuZHJvaWQvdXRpbC9Mb2cjaXNMb2dnYWJsZShqYXZhLmxhbmcuU3RyaW5nLCUyMGludCkgKi8KICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBzZXREZWZhdWx0TG9nVGFnKEBOb25OdWxsIFN0cmluZyBkZWZhdWx0TG9nVGFnKSB7CiAgICAgICAgREVGQVVMVF9MT0dfVEFHID0gZGVmYXVsdExvZ1RhZy5sZW5ndGgoKSA+PSAyMyA/IGRlZmF1bHRMb2dUYWcuc3Vic3RyaW5nKDAsIDIyKSA6IGRlZmF1bHRMb2dUYWc7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIGludCBnZXRMb2dMZXZlbCgpIHsKICAgICAgICByZXR1cm4gQ1VSUkVOVF9MT0dfTEVWRUw7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBpbnQgc2V0TG9nTGV2ZWwoQ29udGV4dCBjb250ZXh0LCBpbnQgbG9nTGV2ZWwpIHsKICAgICAgICBpZiAoaXNMb2dMZXZlbFZhbGlkKGxvZ0xldmVsKSkKICAgICAgICAgICAgQ1VSUkVOVF9MT0dfTEVWRUwgPSBsb2dMZXZlbDsKICAgICAgICBlbHNlCiAgICAgICAgICAgIENVUlJFTlRfTE9HX0xFVkVMID0gREVGQVVMVF9MT0dfTEVWRUw7CgogICAgICAgIGlmIChjb250ZXh0ICE9IG51bGwpCiAgICAgICAgICAgIHNob3dUb2FzdChjb250ZXh0LCBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5sb2dfbGV2ZWxfdmFsdWUsIGdldExvZ0xldmVsTGFiZWwoY29udGV4dCwgQ1VSUkVOVF9MT0dfTEVWRUwsIGZhbHNlKSksdHJ1ZSk7CgogICAgICAgIHJldHVybiBDVVJSRU5UX0xPR19MRVZFTDsKICAgIH0KCiAgICAvKiogVGhlIGNvbG9uIGNoYXJhY3RlciAiOiIgbXVzdCBub3QgZXhpc3QgaW5zaWRlIHRoZSB0YWcsIG90aGVyd2lzZSB0aGUgYGxvZ2NhdGAgY29tbWFuZAogICAgICogZmlsdGVyc3BlY3MgYXJndW1lbnRzIGA8dGFnPls6cHJpb3JpdHldYCB3aWxsIG5vdCB3b3JrIGFuZCB3aWxsIHRocm93IGBJbnZhbGlkIGZpbHRlciBleHByZXNzaW9uYAogICAgICogZXJyb3IuCiAgICAgKiBodHRwczovL2NzLmFuZHJvaWQuY29tL2FuZHJvaWQvcGxhdGZvcm0vc3VwZXJwcm9qZWN0LysvYW5kcm9pZC0xMi4wLjBfcjQ6c3lzdGVtL2xvZ2dpbmcvbGlibG9nL2xvZ3ByaW50LmNwcDtsPTM2MwogICAgICogaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL3BsYXRmb3JtL3N1cGVycHJvamVjdC8rL2FuZHJvaWQtMTIuMC4wX3I0OnN5c3RlbS9sb2dnaW5nL2xvZ2NhdC9sb2djYXQuY3BwO2w9ODg0CiAgICAgKiAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0RnVsbFRhZyhTdHJpbmcgdGFnKSB7CiAgICAgICAgaWYgKERFRkFVTFRfTE9HX1RBRy5lcXVhbHModGFnKSkKICAgICAgICAgICAgcmV0dXJuIHRhZzsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHJldHVybiBERUZBVUxUX0xPR19UQUcgKyAiLiIgKyB0YWc7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGlzTG9nTGV2ZWxWYWxpZChJbnRlZ2VyIGxvZ0xldmVsKSB7CiAgICAgICAgcmV0dXJuIChsb2dMZXZlbCAhPSBudWxsICYmIGxvZ0xldmVsID49IExPR19MRVZFTF9PRkYgJiYgbG9nTGV2ZWwgPD0gTUFYX0xPR19MRVZFTCk7CiAgICB9CgogICAgLyoqIENoZWNrIGlmIGN1c3RvbSBsb2cgbGV2ZWwgaXMgdmFsaWQgYW5kID49IHtAbGluayAjQ1VSUkVOVF9MT0dfTEVWRUx9LiBJZiBjdXN0b20gbG9nIGxldmVsIGlzCiAgICAgKiBub3QgdmFsaWQgdGhlbiB7QGxpbmsgI0xPR19MRVZFTF9WRVJCT1NFfSBtdXN0IGJlID49IHtAbGluayAjQ1VSUkVOVF9MT0dfTEVWRUx9LiAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIHNob3VsZEVuYWJsZUxvZ2dpbmdGb3JDdXN0b21Mb2dMZXZlbChJbnRlZ2VyIGN1c3RvbUxvZ0xldmVsKSB7CiAgICAgICAgaWYgKENVUlJFTlRfTE9HX0xFVkVMIDw9IExPR19MRVZFTF9PRkYpIHJldHVybiBmYWxzZTsKICAgICAgICBpZiAoY3VzdG9tTG9nTGV2ZWwgPT0gbnVsbCkgcmV0dXJuIENVUlJFTlRfTE9HX0xFVkVMID49IExPR19MRVZFTF9WRVJCT1NFOyAvLyBVc2UgZGVmYXVsdCBhcHAgbG9nIGxldmVsCiAgICAgICAgaWYgKGN1c3RvbUxvZ0xldmVsIDw9IExPR19MRVZFTF9PRkYpIHJldHVybiBmYWxzZTsKICAgICAgICBjdXN0b21Mb2dMZXZlbCA9IExvZ2dlci5pc0xvZ0xldmVsVmFsaWQoY3VzdG9tTG9nTGV2ZWwpID8gY3VzdG9tTG9nTGV2ZWw6IExvZ2dlci5MT0dfTEVWRUxfVkVSQk9TRTsKICAgICAgICByZXR1cm4gKGN1c3RvbUxvZ0xldmVsID49IENVUlJFTlRfTE9HX0xFVkVMKTsKICAgIH0KCn0K
+package com.termux.shared.logger;
+
+import android.content.Context;
+import android.os.Handler;
+import android.os.Looper;
+import android.util.Log;
+import android.widget.Toast;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.R;
+import com.termux.shared.data.DataUtils;
+
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.io.StringWriter;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+public class Logger {
+
+    private static String DEFAULT_LOG_TAG = "Logger";
+
+    public static final int LOG_LEVEL_OFF = 0; // log nothing
+    public static final int LOG_LEVEL_NORMAL = 1; // start logging error, warn and info messages and stacktraces
+    public static final int LOG_LEVEL_DEBUG = 2; // start logging debug messages
+    public static final int LOG_LEVEL_VERBOSE = 3; // start logging verbose messages
+
+    public static final int DEFAULT_LOG_LEVEL = LOG_LEVEL_NORMAL;
+    public static final int MAX_LOG_LEVEL = LOG_LEVEL_VERBOSE;
+    private static int CURRENT_LOG_LEVEL = DEFAULT_LOG_LEVEL;
+
+    /**
+     * The maximum size of the log entry payload that can be written to the logger. An attempt to
+     * write more than this amount will result in a truncated log entry.
+     *
+     * The limit is 4068 but this includes log tag and log level prefix "D/" before log tag and ": "
+     * suffix after it.
+     *
+     * #define LOGGER_ENTRY_MAX_PAYLOAD 4068
+     * https://cs.android.com/android/_/android/platform/system/core/+/android10-release:liblog/include/log/log_read.h;l=127
+     */
+    public static final int LOGGER_ENTRY_MAX_PAYLOAD = 4068; // 4068 bytes
+
+    /**
+     * The maximum safe size of the log entry payload that can be written to the logger, based on
+     * {@link #LOGGER_ENTRY_MAX_PAYLOAD}. Using 4000 as a safe limit to give log tag and its
+     * prefix/suffix max 68 characters for itself. Use "log*Extended()" functions to use max possible
+     * limit if tag is already known.
+     */
+    public static final int LOGGER_ENTRY_MAX_SAFE_PAYLOAD = 4000; // 4000 bytes
+
+
+
+    public static void logMessage(int logPriority, String tag, String message) {
+        if (logPriority == Log.ERROR && CURRENT_LOG_LEVEL >= LOG_LEVEL_NORMAL)
+            Log.e(getFullTag(tag), message);
+        else if (logPriority == Log.WARN && CURRENT_LOG_LEVEL >= LOG_LEVEL_NORMAL)
+            Log.w(getFullTag(tag), message);
+        else if (logPriority == Log.INFO && CURRENT_LOG_LEVEL >= LOG_LEVEL_NORMAL)
+            Log.i(getFullTag(tag), message);
+        else if (logPriority == Log.DEBUG && CURRENT_LOG_LEVEL >= LOG_LEVEL_DEBUG)
+            Log.d(getFullTag(tag), message);
+        else if (logPriority == Log.VERBOSE && CURRENT_LOG_LEVEL >= LOG_LEVEL_VERBOSE)
+            Log.v(getFullTag(tag), message);
+    }
+
+    public static void logExtendedMessage(int logLevel, String tag, String message) {
+        if (message == null) return;
+
+        int cutOffIndex;
+        int nextNewlineIndex;
+        String prefix = "";
+
+        // -8 for prefix "(xx/xx)" (max 99 sections), - log tag length, -4 for log tag prefix "D/" and suffix ": "
+        int maxEntrySize = LOGGER_ENTRY_MAX_PAYLOAD - 8 - getFullTag(tag).length() - 4;
+
+        List<String> messagesList = new ArrayList<>();
+
+        while(!message.isEmpty()) {
+            if (message.length() > maxEntrySize) {
+                cutOffIndex = maxEntrySize;
+                nextNewlineIndex = message.lastIndexOf('\n', cutOffIndex);
+                if (nextNewlineIndex != -1) {
+                    cutOffIndex = nextNewlineIndex + 1;
+                }
+                messagesList.add(message.substring(0, cutOffIndex));
+                message = message.substring(cutOffIndex);
+            } else {
+                messagesList.add(message);
+                break;
+            }
+        }
+
+        for(int i=0; i<messagesList.size(); i++) {
+            if (messagesList.size() > 1)
+                prefix = "(" + (i + 1) + "/" + messagesList.size() + ")\n";
+            logMessage(logLevel, tag, prefix + messagesList.get(i));
+        }
+    }
+
+
+
+    public static void logError(String tag, String message) {
+        logMessage(Log.ERROR, tag, message);
+    }
+
+    public static void logError(String message) {
+        logMessage(Log.ERROR, DEFAULT_LOG_TAG, message);
+    }
+
+    public static void logErrorExtended(String tag, String message) {
+        logExtendedMessage(Log.ERROR, tag, message);
+    }
+
+    public static void logErrorExtended(String message) {
+        logExtendedMessage(Log.ERROR, DEFAULT_LOG_TAG, message);
+    }
+
+
+
+    public static void logErrorPrivate(String tag, String message) {
+        if (CURRENT_LOG_LEVEL >= LOG_LEVEL_DEBUG)
+            logMessage(Log.ERROR, tag, message);
+    }
+
+    public static void logErrorPrivate(String message) {
+        if (CURRENT_LOG_LEVEL >= LOG_LEVEL_DEBUG)
+            logMessage(Log.ERROR, DEFAULT_LOG_TAG, message);
+    }
+
+    public static void logErrorPrivateExtended(String tag, String message) {
+        if (CURRENT_LOG_LEVEL >= LOG_LEVEL_DEBUG)
+            logExtendedMessage(Log.ERROR, tag, message);
+    }
+
+    public static void logErrorPrivateExtended(String message) {
+        if (CURRENT_LOG_LEVEL >= LOG_LEVEL_DEBUG)
+            logExtendedMessage(Log.ERROR, DEFAULT_LOG_TAG, message);
+    }
+
+
+
+    public static void logWarn(String tag, String message) {
+        logMessage(Log.WARN, tag, message);
+    }
+
+    public static void logWarn(String message) {
+        logMessage(Log.WARN, DEFAULT_LOG_TAG, message);
+    }
+
+    public static void logWarnExtended(String tag, String message) {
+        logExtendedMessage(Log.WARN, tag, message);
+    }
+
+    public static void logWarnExtended(String message) {
+        logExtendedMessage(Log.WARN, DEFAULT_LOG_TAG, message);
+    }
+
+
+
+    public static void logInfo(String tag, String message) {
+        logMessage(Log.INFO, tag, message);
+    }
+
+    public static void logInfo(String message) {
+        logMessage(Log.INFO, DEFAULT_LOG_TAG, message);
+    }
+
+    public static void logInfoExtended(String tag, String message) {
+        logExtendedMessage(Log.INFO, tag, message);
+    }
+
+    public static void logInfoExtended(String message) {
+        logExtendedMessage(Log.INFO, DEFAULT_LOG_TAG, message);
+    }
+
+
+
+    public static void logDebug(String tag, String message) {
+        logMessage(Log.DEBUG, tag, message);
+    }
+
+    public static void logDebug(String message) {
+        logMessage(Log.DEBUG, DEFAULT_LOG_TAG, message);
+    }
+
+    public static void logDebugExtended(String tag, String message) {
+        logExtendedMessage(Log.DEBUG, tag, message);
+    }
+
+    public static void logDebugExtended(String message) {
+        logExtendedMessage(Log.DEBUG, DEFAULT_LOG_TAG, message);
+    }
+
+
+
+    public static void logVerbose(String tag, String message) {
+        logMessage(Log.VERBOSE, tag, message);
+    }
+
+    public static void logVerbose(String message) {
+        logMessage(Log.VERBOSE, DEFAULT_LOG_TAG, message);
+    }
+
+    public static void logVerboseExtended(String tag, String message) {
+        logExtendedMessage(Log.VERBOSE, tag, message);
+    }
+
+    public static void logVerboseExtended(String message) {
+        logExtendedMessage(Log.VERBOSE, DEFAULT_LOG_TAG, message);
+    }
+
+    public static void logVerboseForce(String tag, String message) {
+        Log.v(tag, message);
+    }
+
+
+
+    public static void logInfoAndShowToast(Context context, String tag, String message) {
+        if (CURRENT_LOG_LEVEL >= LOG_LEVEL_NORMAL) {
+            logInfo(tag, message);
+            showToast(context, message, true);
+        }
+    }
+
+    public static void logInfoAndShowToast(Context context, String message) {
+        logInfoAndShowToast(context, DEFAULT_LOG_TAG, message);
+    }
+
+
+
+    public static void logErrorAndShowToast(Context context, String tag, String message) {
+        if (CURRENT_LOG_LEVEL >= LOG_LEVEL_NORMAL) {
+            logError(tag, message);
+            showToast(context, message, true);
+        }
+    }
+
+    public static void logErrorAndShowToast(Context context, String message) {
+        logErrorAndShowToast(context, DEFAULT_LOG_TAG, message);
+    }
+
+
+
+    public static void logDebugAndShowToast(Context context, String tag, String message) {
+        if (CURRENT_LOG_LEVEL >= LOG_LEVEL_DEBUG) {
+            logDebug(tag, message);
+            showToast(context, message, true);
+        }
+    }
+
+    public static void logDebugAndShowToast(Context context, String message) {
+        logDebugAndShowToast(context, DEFAULT_LOG_TAG, message);
+    }
+
+
+
+    public static void logStackTraceWithMessage(String tag, String message, Throwable throwable) {
+        Logger.logErrorExtended(tag, getMessageAndStackTraceString(message, throwable));
+    }
+
+    public static void logStackTraceWithMessage(String message, Throwable throwable) {
+        logStackTraceWithMessage(DEFAULT_LOG_TAG, message, throwable);
+    }
+
+    public static void logStackTrace(String tag, Throwable throwable) {
+        logStackTraceWithMessage(tag, null, throwable);
+    }
+
+    public static void logStackTrace(Throwable throwable) {
+        logStackTraceWithMessage(DEFAULT_LOG_TAG, null, throwable);
+    }
+
+
+
+    public static void logStackTracesWithMessage(String tag, String message, List<Throwable> throwablesList) {
+        Logger.logErrorExtended(tag, getMessageAndStackTracesString(message, throwablesList));
+    }
+
+
+
+    public static String getMessageAndStackTraceString(String message, Throwable throwable) {
+        if (message == null && throwable == null)
+            return null;
+        else if (message != null && throwable != null)
+            return message + ":\n" + getStackTraceString(throwable);
+        else if (throwable == null)
+            return message;
+        else
+            return getStackTraceString(throwable);
+    }
+
+    public static String getMessageAndStackTracesString(String message, List<Throwable> throwablesList) {
+        if (message == null && (throwablesList == null || throwablesList.size() == 0))
+            return null;
+        else if (message != null && (throwablesList != null && throwablesList.size() != 0))
+            return message + ":\n" + getStackTracesString(null, getStackTracesStringArray(throwablesList));
+        else if (throwablesList == null || throwablesList.size() == 0)
+            return message;
+        else
+            return getStackTracesString(null, getStackTracesStringArray(throwablesList));
+    }
+
+
+
+    public static String getStackTraceString(Throwable throwable) {
+        if (throwable == null) return null;
+
+        String stackTraceString = null;
+
+        try {
+            StringWriter errors = new StringWriter();
+            PrintWriter pw = new PrintWriter(errors);
+            throwable.printStackTrace(pw);
+            pw.close();
+            stackTraceString = errors.toString();
+            errors.close();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+
+        return stackTraceString;
+    }
+
+
+
+    public static String[] getStackTracesStringArray(Throwable throwable) {
+        return getStackTracesStringArray(Collections.singletonList(throwable));
+    }
+
+    public static String[] getStackTracesStringArray(List<Throwable> throwablesList) {
+        if (throwablesList == null) return null;
+        final String[] stackTraceStringArray = new String[throwablesList.size()];
+        for (int i = 0; i < throwablesList.size(); i++) {
+            stackTraceStringArray[i] = getStackTraceString(throwablesList.get(i));
+        }
+        return stackTraceStringArray;
+    }
+
+
+
+    public static String getStackTracesString(String label, String[] stackTraceStringArray) {
+        if (label == null) label = "StackTraces:";
+        StringBuilder stackTracesString = new StringBuilder(label);
+
+        if (stackTraceStringArray == null || stackTraceStringArray.length == 0) {
+            stackTracesString.append(" -");
+        } else {
+            for (int i = 0; i != stackTraceStringArray.length; i++) {
+                if (stackTraceStringArray.length > 1)
+                    stackTracesString.append("\n\nStacktrace ").append(i + 1);
+
+                stackTracesString.append("\n```\n").append(stackTraceStringArray[i]).append("\n```\n");
+            }
+        }
+
+        return stackTracesString.toString();
+    }
+
+    public static String getStackTracesMarkdownString(String label, String[] stackTraceStringArray) {
+        if (label == null) label = "StackTraces";
+        StringBuilder stackTracesString = new StringBuilder("### " + label);
+
+        if (stackTraceStringArray == null || stackTraceStringArray.length == 0) {
+            stackTracesString.append("\n\n`-`");
+        } else {
+            for (int i = 0; i != stackTraceStringArray.length; i++) {
+                if (stackTraceStringArray.length > 1)
+                    stackTracesString.append("\n\n\n#### Stacktrace ").append(i + 1);
+
+                stackTracesString.append("\n\n```\n").append(stackTraceStringArray[i]).append("\n```");
+            }
+        }
+
+        stackTracesString.append("\n##\n");
+
+        return stackTracesString.toString();
+    }
+
+    public static String getSingleLineLogStringEntry(String label, Object object, String def) {
+        if (object != null)
+            return label + ": `" + object + "`";
+        else
+            return  label + ": "  +  def;
+    }
+
+    public static String getMultiLineLogStringEntry(String label, Object object, String def) {
+        if (object != null)
+            return label + ":\n```\n" + object + "\n```\n";
+        else
+            return  label + ": "  +  def;
+    }
+
+
+
+    public static void showToast(final Context context, final String toastText, boolean longDuration) {
+        if (context == null || DataUtils.isNullOrEmpty(toastText)) return;
+
+        new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, toastText, longDuration ? Toast.LENGTH_LONG : Toast.LENGTH_SHORT).show());
+    }
+
+
+
+    public static CharSequence[] getLogLevelsArray() {
+        return new CharSequence[]{
+            String.valueOf(LOG_LEVEL_OFF),
+            String.valueOf(LOG_LEVEL_NORMAL),
+            String.valueOf(LOG_LEVEL_DEBUG),
+            String.valueOf(LOG_LEVEL_VERBOSE)
+        };
+    }
+
+    public static CharSequence[] getLogLevelLabelsArray(Context context, CharSequence[] logLevels, boolean addDefaultTag) {
+        if (logLevels == null) return null;
+
+        CharSequence[] logLevelLabels = new CharSequence[logLevels.length];
+
+        for(int i=0; i<logLevels.length; i++) {
+            logLevelLabels[i] = getLogLevelLabel(context, Integer.parseInt(logLevels[i].toString()), addDefaultTag);
+        }
+
+        return logLevelLabels;
+    }
+
+    public static String getLogLevelLabel(final Context context, final int logLevel, final boolean addDefaultTag) {
+        String logLabel;
+        switch (logLevel) {
+            case LOG_LEVEL_OFF: logLabel = context.getString(R.string.log_level_off); break;
+            case LOG_LEVEL_NORMAL: logLabel = context.getString(R.string.log_level_normal); break;
+            case LOG_LEVEL_DEBUG: logLabel = context.getString(R.string.log_level_debug); break;
+            case LOG_LEVEL_VERBOSE: logLabel = context.getString(R.string.log_level_verbose); break;
+            default: logLabel = context.getString(R.string.log_level_unknown); break;
+        }
+
+        if (addDefaultTag && logLevel == DEFAULT_LOG_LEVEL)
+            return logLabel + " (default)";
+        else
+            return logLabel;
+    }
+
+
+
+    @NonNull
+    public static String getDefaultLogTag() {
+        return DEFAULT_LOG_TAG;
+    }
+
+    /**
+     * IllegalArgumentException will be thrown if tag.length() > 23 for Nougat (7.0) and prior releases.
+     * https://developer.android.com/reference/android/util/Log#isLoggable(java.lang.String,%20int) */
+    public static void setDefaultLogTag(@NonNull String defaultLogTag) {
+        DEFAULT_LOG_TAG = defaultLogTag.length() >= 23 ? defaultLogTag.substring(0, 22) : defaultLogTag;
+    }
+
+
+
+    public static int getLogLevel() {
+        return CURRENT_LOG_LEVEL;
+    }
+
+    public static int setLogLevel(Context context, int logLevel) {
+        if (isLogLevelValid(logLevel))
+            CURRENT_LOG_LEVEL = logLevel;
+        else
+            CURRENT_LOG_LEVEL = DEFAULT_LOG_LEVEL;
+
+        if (context != null)
+            showToast(context, context.getString(R.string.log_level_value, getLogLevelLabel(context, CURRENT_LOG_LEVEL, false)),true);
+
+        return CURRENT_LOG_LEVEL;
+    }
+
+    /** The colon character ":" must not exist inside the tag, otherwise the `logcat` command
+     * filterspecs arguments `<tag>[:priority]` will not work and will throw `Invalid filter expression`
+     * error.
+     * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:system/logging/liblog/logprint.cpp;l=363
+     * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:system/logging/logcat/logcat.cpp;l=884
+     * */
+    public static String getFullTag(String tag) {
+        if (DEFAULT_LOG_TAG.equals(tag))
+            return tag;
+        else
+            return DEFAULT_LOG_TAG + "." + tag;
+    }
+
+    public static boolean isLogLevelValid(Integer logLevel) {
+        return (logLevel != null && logLevel >= LOG_LEVEL_OFF && logLevel <= MAX_LOG_LEVEL);
+    }
+
+    /** Check if custom log level is valid and >= {@link #CURRENT_LOG_LEVEL}. If custom log level is
+     * not valid then {@link #LOG_LEVEL_VERBOSE} must be >= {@link #CURRENT_LOG_LEVEL}. */
+    public static boolean shouldEnableLoggingForCustomLogLevel(Integer customLogLevel) {
+        if (CURRENT_LOG_LEVEL <= LOG_LEVEL_OFF) return false;
+        if (customLogLevel == null) return CURRENT_LOG_LEVEL >= LOG_LEVEL_VERBOSE; // Use default app log level
+        if (customLogLevel <= LOG_LEVEL_OFF) return false;
+        customLogLevel = Logger.isLogLevelValid(customLogLevel) ? customLogLevel: Logger.LOG_LEVEL_VERBOSE;
+        return (customLogLevel >= CURRENT_LOG_LEVEL);
+    }
+
+}

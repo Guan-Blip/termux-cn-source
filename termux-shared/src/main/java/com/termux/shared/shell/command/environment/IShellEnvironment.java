@@ -1,1 +1,52 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kLmVudmlyb25tZW50OwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2hlbGwuY29tbWFuZC5FeGVjdXRpb25Db21tYW5kOwoKaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOwoKcHVibGljIGludGVyZmFjZSBJU2hlbGxFbnZpcm9ubWVudCB7CgogICAgLyoqCiAgICAgKiBHZXQgdGhlIGRlZmF1bHQgd29ya2luZyBkaXJlY3RvcnkgcGF0aCBmb3IgdGhlIGVudmlyb25tZW50IGluIGNhc2UgdGhlIHBhdGggdGhhdCB3YXMgcGFzc2VkCiAgICAgKiB3YXMge0Bjb2RlIG51bGx9IG9yIGVtcHR5LgogICAgICoKICAgICAqIEByZXR1cm4gU2hvdWxkIHJldHVybiB0aGUgZGVmYXVsdCB3b3JraW5nIGRpcmVjdG9yeSBwYXRoLgogICAgICovCiAgICBATm9uTnVsbAogICAgU3RyaW5nIGdldERlZmF1bHRXb3JraW5nRGlyZWN0b3J5UGF0aCgpOwoKICAgIC8qKgogICAgICogR2V0IHRoZSBkZWZhdWx0ICIvYmluIiBwYXRoLCBsaWtlICRQUkVGSVgvYmluLgogICAgICoKICAgICAqIEByZXR1cm4gU2hvdWxkIHJldHVybiB0aGUgIi9iaW4iIHBhdGguCiAgICAgKi8KICAgIEBOb25OdWxsCiAgICBTdHJpbmcgZ2V0RGVmYXVsdEJpblBhdGgoKTsKCiAgICAvKioKICAgICAqIFNldHVwIHNoZWxsIGNvbW1hbmQgYXJndW1lbnRzIGZvciB0aGUgZmlsZSB0byBleGVjdXRlLCBsaWtlIGludGVycHJldGVyLCBldGMuCiAgICAgKgogICAgICogQHBhcmFtIGZpbGVUb0V4ZWN1dGUgVGhlIGZpbGUgdG8gZXhlY3V0ZS4KICAgICAqIEBwYXJhbSBhcmd1bWVudHMgVGhlIGFyZ3VtZW50cyB0byBwYXNzIHRvIHRoZSBleGVjdXRhYmxlLgogICAgICogQHJldHVybiBTaG91bGQgcmV0dXJuIHRoZSBmaW5hbCBwcm9jZXNzIGFyZ3VtZW50cy4KICAgICAqLwogICAgQE5vbk51bGwKICAgIFN0cmluZ1tdIHNldHVwU2hlbGxDb21tYW5kQXJndW1lbnRzKEBOb25OdWxsIFN0cmluZyBmaWxlVG9FeGVjdXRlLCBATnVsbGFibGUgU3RyaW5nW10gYXJndW1lbnRzKTsKCiAgICAvKioKICAgICAqIFNldHVwIHNoZWxsIGNvbW1hbmQgZW52aXJvbm1lbnQgdG8gYmUgdXNlZCBmb3IgY29tbWFuZHMuCiAgICAgKgogICAgICogQHBhcmFtIGN1cnJlbnRQYWNrYWdlQ29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IGZvciB0aGUgY3VycmVudCBwYWNrYWdlLgogICAgICogQHBhcmFtIGV4ZWN1dGlvbkNvbW1hbmQgVGhlIHtAbGluayBFeGVjdXRpb25Db21tYW5kfSBmb3Igd2hpY2ggdG8gc2V0IGVudmlyb25tZW50LgogICAgICogQHJldHVybiBTaG91bGQgcmV0dXJuIHRoZSBzaGVsbCBlbnZpcm9ubWVudC4KICAgICAqLwogICAgQE5vbk51bGwKICAgIEhhc2hNYXA8U3RyaW5nLCBTdHJpbmc+IHNldHVwU2hlbGxDb21tYW5kRW52aXJvbm1lbnQoQE5vbk51bGwgQ29udGV4dCBjdXJyZW50UGFja2FnZUNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEBOb25OdWxsIEV4ZWN1dGlvbkNvbW1hbmQgZXhlY3V0aW9uQ29tbWFuZCk7Cgp9Cg==
+package com.termux.shared.shell.command.environment;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.shell.command.ExecutionCommand;
+
+import java.util.HashMap;
+
+public interface IShellEnvironment {
+
+    /**
+     * Get the default working directory path for the environment in case the path that was passed
+     * was {@code null} or empty.
+     *
+     * @return Should return the default working directory path.
+     */
+    @NonNull
+    String getDefaultWorkingDirectoryPath();
+
+    /**
+     * Get the default "/bin" path, like $PREFIX/bin.
+     *
+     * @return Should return the "/bin" path.
+     */
+    @NonNull
+    String getDefaultBinPath();
+
+    /**
+     * Setup shell command arguments for the file to execute, like interpreter, etc.
+     *
+     * @param fileToExecute The file to execute.
+     * @param arguments The arguments to pass to the executable.
+     * @return Should return the final process arguments.
+     */
+    @NonNull
+    String[] setupShellCommandArguments(@NonNull String fileToExecute, @Nullable String[] arguments);
+
+    /**
+     * Setup shell command environment to be used for commands.
+     *
+     * @param currentPackageContext The {@link Context} for the current package.
+     * @param executionCommand The {@link ExecutionCommand} for which to set environment.
+     * @return Should return the shell environment.
+     */
+    @NonNull
+    HashMap<String, String> setupShellCommandEnvironment(@NonNull Context currentPackageContext,
+                                                         @NonNull ExecutionCommand executionCommand);
+
+}

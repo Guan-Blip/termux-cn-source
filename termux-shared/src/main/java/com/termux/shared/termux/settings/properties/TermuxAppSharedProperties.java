@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJvcGVydGllczsKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk5vbk51bGw7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LlRlcm11eENvbnN0YW50czsKCnB1YmxpYyBjbGFzcyBUZXJtdXhBcHBTaGFyZWRQcm9wZXJ0aWVzIGV4dGVuZHMgVGVybXV4U2hhcmVkUHJvcGVydGllcyB7CgogICAgcHJpdmF0ZSBzdGF0aWMgVGVybXV4QXBwU2hhcmVkUHJvcGVydGllcyBwcm9wZXJ0aWVzOwoKCiAgICBwcml2YXRlIFRlcm11eEFwcFNoYXJlZFByb3BlcnRpZXMoQE5vbk51bGwgQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgc3VwZXIoY29udGV4dCwgVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9BUFBfTkFNRSwKICAgICAgICAgICAgVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9QUk9QRVJUSUVTX0ZJTEVfUEFUSFNfTElTVCwgVGVybXV4UHJvcGVydHlDb25zdGFudHMuVEVSTVVYX0FQUF9QUk9QRVJUSUVTX0xJU1QsCiAgICAgICAgICAgIG5ldyBUZXJtdXhTaGFyZWRQcm9wZXJ0aWVzLlNoYXJlZFByb3BlcnRpZXNQYXJzZXJDbGllbnQoKSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbml0aWFsaXplIHRoZSB7QGxpbmsgI3Byb3BlcnRpZXN9IGFuZCBsb2FkIHByb3BlcnRpZXMgZnJvbSBkaXNrLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gZm9yIG9wZXJhdGlvbnMuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIHtAbGluayBUZXJtdXhBcHBTaGFyZWRQcm9wZXJ0aWVzfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBUZXJtdXhBcHBTaGFyZWRQcm9wZXJ0aWVzIGluaXQoQE5vbk51bGwgQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgaWYgKHByb3BlcnRpZXMgPT0gbnVsbCkKICAgICAgICAgICAgcHJvcGVydGllcyA9IG5ldyBUZXJtdXhBcHBTaGFyZWRQcm9wZXJ0aWVzKGNvbnRleHQpOwoKICAgICAgICByZXR1cm4gcHJvcGVydGllczsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB0aGUge0BsaW5rICNwcm9wZXJ0aWVzfS4KICAgICAqCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIHtAbGluayBUZXJtdXhBcHBTaGFyZWRQcm9wZXJ0aWVzfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBUZXJtdXhBcHBTaGFyZWRQcm9wZXJ0aWVzIGdldFByb3BlcnRpZXMoKSB7CiAgICAgICAgcmV0dXJuIHByb3BlcnRpZXM7CiAgICB9Cgp9Cg==
+package com.termux.shared.termux.settings.properties;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.termux.TermuxConstants;
+
+public class TermuxAppSharedProperties extends TermuxSharedProperties {
+
+    private static TermuxAppSharedProperties properties;
+
+
+    private TermuxAppSharedProperties(@NonNull Context context) {
+        super(context, TermuxConstants.TERMUX_APP_NAME,
+            TermuxConstants.TERMUX_PROPERTIES_FILE_PATHS_LIST, TermuxPropertyConstants.TERMUX_APP_PROPERTIES_LIST,
+            new TermuxSharedProperties.SharedPropertiesParserClient());
+    }
+
+    /**
+     * Initialize the {@link #properties} and load properties from disk.
+     *
+     * @param context The {@link Context} for operations.
+     * @return Returns the {@link TermuxAppSharedProperties}.
+     */
+    public static TermuxAppSharedProperties init(@NonNull Context context) {
+        if (properties == null)
+            properties = new TermuxAppSharedProperties(context);
+
+        return properties;
+    }
+
+    /**
+     * Get the {@link #properties}.
+     *
+     * @return Returns the {@link TermuxAppSharedProperties}.
+     */
+    public static TermuxAppSharedProperties getProperties() {
+        return properties;
+    }
+
+}

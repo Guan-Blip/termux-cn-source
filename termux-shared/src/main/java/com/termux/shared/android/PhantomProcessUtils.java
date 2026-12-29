@@ -1,1 +1,115 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5hbmRyb2lkOwoKaW1wb3J0IGFuZHJvaWQuTWFuaWZlc3Q7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk5vbk51bGw7CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk51bGxhYmxlOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kLmVudmlyb25tZW50LkFuZHJvaWRTaGVsbEVudmlyb25tZW50OwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2hlbGwuY29tbWFuZC5FeGVjdXRpb25Db21tYW5kOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2hlbGwuY29tbWFuZC5ydW5uZXIuYXBwLkFwcFNoZWxsOwoKLyoqCiAqIFV0aWxzIGZvciBwaGFudG9tIHByb2Nlc3NlcyBhZGRlZCBpbiBhbmRyb2lkIDEyLgogKgogKiBodHRwczovL2dpdGh1Yi5jb20vdGVybXV4L3Rlcm11eC1hcHAvaXNzdWVzLzIzNjYKICogaHR0cHM6Ly9pc3N1ZXRyYWNrZXIuZ29vZ2xlLmNvbS91LzEvaXNzdWVzLzIwNTE1Njk2NiNjb21tZW50MjgKICogaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL18vYW5kcm9pZC9wbGF0Zm9ybS9mcmFtZXdvcmtzL2Jhc2UvKy8wOWRjZGFkNQogKiBodHRwczovL2dpdGh1Yi5jb20vYWdub3N0aWMtYXBvbGxvL0FuZHJvaWQtRG9jcy90cmVlL21hc3Rlci9vY3MvYXBwcy9wcm9jZXNzZXMvcGhhbnRvbS1jYWNoZWQtYW5kLWVtcHR5LXByb2Nlc3Nlcy5tZAogKi8KcHVibGljIGNsYXNzIFBoYW50b21Qcm9jZXNzVXRpbHMgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIlBoYW50b21Qcm9jZXNzVXRpbHMiOwoKICAgIC8qKgogICAgICogSWYgZmVhdHVyZSBmbGFnIHNldCB0byBmYWxzZSwgdGhlbiB3aWxsIGRpc2FibGUgdHJpbW1pbmcgb2YgcGhhbnRvbSBwcm9jZXNzIGFuZCBwcm9jZXNzZXMgdXNpbmcKICAgICAqIGV4Y2Vzc2l2ZSBDUFUuIEZsYWcgaXMgYXZhaWxhYmxlIG9uIFBpeGVsIEFuZHJvaWQgMTJMIGJldGEgMyBhbmQgQW5kcm9pZCAxMy4gQXZhaWxhYmlsaXR5IG9uCiAgICAgKiBvdGhlciBkZXZpY2VzIHdpbGwgZGVwZW5kIG9uIGlmIG90aGVyIHZlbmRvcnMgbWVyZ2VkIHRoZSAwOWRjZGFkNSBjb21taXQgb3Igbm90IGluIHRoZWlyIHJlbGVhc2VzCiAgICAgKiBhbmQgaWYgdGhleSBhY3R1YWxseSB3YW50IHRvIHN1cHBvcnQgdGhlIGZsYWcuIENoZWNrIHtAbGluayBGZWF0dXJlRmxhZ1V0aWxzfSBqYXZhZG9jcyBmb3IKICAgICAqIG1vcmUgZGV0YWlscy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRkVBVFVSRV9GTEFHX1NFVFRJTkdTX0VOQUJMRV9NT05JVE9SX1BIQU5UT01fUFJPQ1MgPSAic2V0dGluZ3NfZW5hYmxlX21vbml0b3JfcGhhbnRvbV9wcm9jcyI7CgogICAgLyoqCiAgICAgKiBNYXhpbXVtIG51bWJlciBvZiBhbGxvd2VkIHBoYW50b20gcHJvY2Vzc2VzLiBJdCBpcyBhbHNvIHVzZWQgYXMgdGhlIGxhYmVsIGZvciB0aGUgY3VycmVudGx5CiAgICAgKiBlbmZvcmNlZCBBY3Rpdml0eU1hbmFnZXJDb25zdGFudHMgTUFYX1BIQU5UT01fUFJPQ0VTU0VTIHZhbHVlIGluIHRoZSBgZHVtcHN5cyBhY3Rpdml0eSBzZXR0aW5nc2AKICAgICAqIG91dHB1dC4KICAgICAqCiAgICAgKiBodHRwczovL2NzLmFuZHJvaWQuY29tL2FuZHJvaWQvcGxhdGZvcm0vc3VwZXJwcm9qZWN0LysvYW5kcm9pZC0xMi4wLjBfcjQ6ZnJhbWV3b3Jrcy9iYXNlL3NlcnZpY2VzL2NvcmUvamF2YS9jb20vYW5kcm9pZC9zZXJ2ZXIvYW0vQWN0aXZpdHlNYW5hZ2VyQ29uc3RhbnRzLmphdmE7bD01NzQKICAgICAqIGh0dHBzOi8vY3MuYW5kcm9pZC5jb20vYW5kcm9pZC9wbGF0Zm9ybS9zdXBlcnByb2plY3QvKy9hbmRyb2lkLTEyLjAuMF9yNDpmcmFtZXdvcmtzL2Jhc2Uvc2VydmljZXMvY29yZS9qYXZhL2NvbS9hbmRyb2lkL3NlcnZlci9hbS9BY3Rpdml0eU1hbmFnZXJDb25zdGFudHMuamF2YTtsPTE3MgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBLRVlfTUFYX1BIQU5UT01fUFJPQ0VTU0VTID0gIm1heF9waGFudG9tX3Byb2Nlc3NlcyI7CgogICAgLyoqCiAgICAgKiBXaGV0aGVyIG9yIG5vdCBzeW5jcyAoYnVsayBzZXQgb3BlcmF0aW9ucykgZm9yIERldmljZUNvbmZpZyBhcmUgZGlzYWJsZWQgY3VycmVudGx5LiBUaGUgdmFsdWUKICAgICAqIGlzIGJvb2xlYW4gKDEgb3IgMCkuIFRoZSB2YWx1ZSAnMScgbWVhbnMgdGhhdCBEZXZpY2VDb25maWcjc2V0UHJvcGVydGllcyhEZXZpY2VDb25maWcuUHJvcGVydGllcykKICAgICAqIHdpbGwgcmV0dXJuIHtAY29kZSBmYWxzZX0uCiAgICAgKgogICAgICogaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL3BsYXRmb3JtL3N1cGVycHJvamVjdC8rL2FuZHJvaWQtMTIuMC4wX3I0OmZyYW1ld29ya3MvYmFzZS9jb3JlL2phdmEvYW5kcm9pZC9wcm92aWRlci9EZXZpY2VDb25maWcuamF2YQogICAgICogaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL3BsYXRmb3JtL3N1cGVycHJvamVjdC8rL2FuZHJvaWQtMTIuMC4wX3I0OmZyYW1ld29ya3MvYmFzZS9wYWNrYWdlcy9TZXR0aW5nc1Byb3ZpZGVyL3NyYy9jb20vYW5kcm9pZC9wcm92aWRlcnMvc2V0dGluZ3MvU2V0dGluZ3NQcm92aWRlci5qYXZhO2w9MTE4NgogICAgICogaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL3BsYXRmb3JtL3N1cGVycHJvamVjdC8rL2FuZHJvaWQtMTIuMC4wX3I0OmZyYW1ld29ya3MvYmFzZS9wYWNrYWdlcy9TZXR0aW5nc1Byb3ZpZGVyL3NyYy9jb20vYW5kcm9pZC9wcm92aWRlcnMvc2V0dGluZ3MvU2V0dGluZ3NQcm92aWRlci5qYXZhO2w9MTE0MgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBTRVRUSU5HU19HTE9CQUxfREVWSUNFX0NPTkZJR19TWU5DX0RJU0FCTEVEID0gImRldmljZV9jb25maWdfc3luY19kaXNhYmxlZCI7CgogICAgLyoqCiAgICAgKiBHZXQge0BsaW5rICNGRUFUVVJFX0ZMQUdfU0VUVElOR1NfRU5BQkxFX01PTklUT1JfUEhBTlRPTV9QUk9DU30gZmVhdHVyZSBmbGFnIHZhbHVlLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gZm9yIG9wZXJhdGlvbnMuCiAgICAgKiBAcmV0dXJuIFJldHVybnMge0BsaW5rIEZlYXR1cmVGbGFnVXRpbHMuRmVhdHVyZUZsYWdWYWx1ZX0uCiAgICAgKi8KICAgIEBOb25OdWxsCiAgICBwdWJsaWMgc3RhdGljIEZlYXR1cmVGbGFnVXRpbHMuRmVhdHVyZUZsYWdWYWx1ZSBnZXRGZWF0dXJlRmxhZ01vbml0b3JQaGFudG9tUHJvY3NWYWx1ZVN0cmluZyhATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICByZXR1cm4gRmVhdHVyZUZsYWdVdGlscy5nZXRGZWF0dXJlRmxhZ1ZhbHVlU3RyaW5nKGNvbnRleHQsIEZFQVRVUkVfRkxBR19TRVRUSU5HU19FTkFCTEVfTU9OSVRPUl9QSEFOVE9NX1BST0NTKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCBjdXJyZW50bHkgZW5mb3JjZWQgQWN0aXZpdHlNYW5hZ2VyQ29uc3RhbnRzIE1BWF9QSEFOVE9NX1BST0NFU1NFUyB2YWx1ZSwgZGVmYXVsdHMgdG8gMzIuCiAgICAgKiBDYW4gYmUgY2hhbmdlZCBieSBtb2RpZnlpbmcgZGV2aWNlIGNvbmZpZyBhY3Rpdml0eV9tYW5hZ2VyIG5hbWVzcGFjZSAibWF4X3BoYW50b21fcHJvY2Vzc2VzIiB2YWx1ZS4KICAgICAqCiAgICAgKiBAcGFyYW0gY29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IGZvciBvcGVyYXRpb25zLgogICAgICogQHJldHVybiBSZXR1cm5zIHtAbGluayBJbnRlZ2VyfS4KICAgICAqLwogICAgQE51bGxhYmxlCiAgICBwdWJsaWMgc3RhdGljIEludGVnZXIgZ2V0QWN0aXZpdHlNYW5hZ2VyTWF4UGhhbnRvbVByb2Nlc3NlcyhATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBpZiAoIVBlcm1pc3Npb25VdGlscy5jaGVja1Blcm1pc3Npb25zKGNvbnRleHQsIG5ldyBTdHJpbmdbXXtNYW5pZmVzdC5wZXJtaXNzaW9uLkRVTVAsIE1hbmlmZXN0LnBlcm1pc3Npb24uUEFDS0FHRV9VU0FHRV9TVEFUU30pKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KCiAgICAgICAgLy8gRHVtcHN5cyBsb2dzIHRoZSBjdXJyZW50bHkgZW5mb3JjZWQgTUFYX1BIQU5UT01fUFJPQ0VTU0VTIHZhbHVlIGFuZCBub3QgdGhlIGRldmljZSBjb25maWcgc2V0dGluZy4KICAgICAgICBTdHJpbmcgc2NyaXB0ID0gIi9zeXN0ZW0vYmluL2R1bXBzeXMgYWN0aXZpdHkgc2V0dGluZ3MgfCAvc3lzdGVtL2Jpbi9ncmVwIC1pRSAnXltcdCBdKyIgKyBLRVlfTUFYX1BIQU5UT01fUFJPQ0VTU0VTICsgIj1bMC05XSskJyB8IC9zeXN0ZW0vYmluL2N1dCAtZCA9IC1mMiI7CiAgICAgICAgRXhlY3V0aW9uQ29tbWFuZCBleGVjdXRpb25Db21tYW5kID0gbmV3IEV4ZWN1dGlvbkNvbW1hbmQoLTEsICIvc3lzdGVtL2Jpbi9zaCIsIG51bGwsCiAgICAgICAgICAgIHNjcmlwdCArICJcbiIsICIvIiwgRXhlY3V0aW9uQ29tbWFuZC5SdW5uZXIuQVBQX1NIRUxMLmdldE5hbWUoKSwgdHJ1ZSk7CiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5jb21tYW5kTGFiZWwgPSAiIEFjdGl2aXR5TWFuYWdlciAiICsgS0VZX01BWF9QSEFOVE9NX1BST0NFU1NFUyArICIgQ29tbWFuZCI7CiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5iYWNrZ3JvdW5kQ3VzdG9tTG9nTGV2ZWwgPSBMb2dnZXIuTE9HX0xFVkVMX09GRjsKICAgICAgICBBcHBTaGVsbCBhcHBTaGVsbCA9IEFwcFNoZWxsLmV4ZWN1dGUoY29udGV4dCwgZXhlY3V0aW9uQ29tbWFuZCwgbnVsbCwgbmV3IEFuZHJvaWRTaGVsbEVudmlyb25tZW50KCksIG51bGwsIHRydWUpOwogICAgICAgIGJvb2xlYW4gc3RkZXJyU2V0ID0gIWV4ZWN1dGlvbkNvbW1hbmQucmVzdWx0RGF0YS5zdGRlcnIudG9TdHJpbmcoKS5pc0VtcHR5KCk7CiAgICAgICAgaWYgKGFwcFNoZWxsID09IG51bGwgfHwgIWV4ZWN1dGlvbkNvbW1hbmQuaXNTdWNjZXNzZnVsKCkgfHwgZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHREYXRhLmV4aXRDb2RlICE9IDAgfHwgc3RkZXJyU2V0KSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dFcnJvckV4dGVuZGVkKExPR19UQUcsIGV4ZWN1dGlvbkNvbW1hbmQudG9TdHJpbmcoKSk7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmV0dXJuIEludGVnZXIucGFyc2VJbnQoZXhlY3V0aW9uQ29tbWFuZC5yZXN1bHREYXRhLnN0ZG91dC50b1N0cmluZygpLnRyaW0oKSk7CiAgICAgICAgfSBjYXRjaCAoTnVtYmVyRm9ybWF0RXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiVGhlICIgKyBleGVjdXRpb25Db21tYW5kLmNvbW1hbmRMYWJlbCArICIgZGlkIG5vdCByZXR1cm4gYSB2YWxpZCBpbnRlZ2VyIiwgZSk7CiAgICAgICAgICAgIExvZ2dlci5sb2dFcnJvckV4dGVuZGVkKExPR19UQUcsIGV4ZWN1dGlvbkNvbW1hbmQudG9TdHJpbmcoKSk7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgI1NFVFRJTkdTX0dMT0JBTF9ERVZJQ0VfQ09ORklHX1NZTkNfRElTQUJMRUR9IHNldHRpbmdzIHZhbHVlLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gZm9yIG9wZXJhdGlvbnMuCiAgICAgKiBAcmV0dXJuIFJldHVybnMge0BsaW5rIEludGVnZXJ9LgogICAgICovCiAgICBATnVsbGFibGUKICAgIHB1YmxpYyBzdGF0aWMgSW50ZWdlciBnZXRTZXR0aW5nc0dsb2JhbERldmljZUNvbmZpZ1N5bmNEaXNhYmxlZChATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICByZXR1cm4gKEludGVnZXIpIFNldHRpbmdzUHJvdmlkZXJVdGlscy5nZXRTZXR0aW5nc1ZhbHVlKGNvbnRleHQsIFNldHRpbmdzUHJvdmlkZXJVdGlscy5TZXR0aW5nTmFtZXNwYWNlLkdMT0JBTCwKICAgICAgICAgICAgU2V0dGluZ3NQcm92aWRlclV0aWxzLlNldHRpbmdUeXBlLklOVCwgU0VUVElOR1NfR0xPQkFMX0RFVklDRV9DT05GSUdfU1lOQ19ESVNBQkxFRCwgbnVsbCk7CiAgICB9Cgp9Cg==
+package com.termux.shared.android;
+
+import android.Manifest;
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.logger.Logger;
+import com.termux.shared.shell.command.environment.AndroidShellEnvironment;
+import com.termux.shared.shell.command.ExecutionCommand;
+import com.termux.shared.shell.command.runner.app.AppShell;
+
+/**
+ * Utils for phantom processes added in android 12.
+ *
+ * https://github.com/termux/termux-app/issues/2366
+ * https://issuetracker.google.com/u/1/issues/205156966#comment28
+ * https://cs.android.com/android/_/android/platform/frameworks/base/+/09dcdad5
+ * https://github.com/agnostic-apollo/Android-Docs/tree/master/ocs/apps/processes/phantom-cached-and-empty-processes.md
+ */
+public class PhantomProcessUtils {
+
+    private static final String LOG_TAG = "PhantomProcessUtils";
+
+    /**
+     * If feature flag set to false, then will disable trimming of phantom process and processes using
+     * excessive CPU. Flag is available on Pixel Android 12L beta 3 and Android 13. Availability on
+     * other devices will depend on if other vendors merged the 09dcdad5 commit or not in their releases
+     * and if they actually want to support the flag. Check {@link FeatureFlagUtils} javadocs for
+     * more details.
+     */
+    public static final String FEATURE_FLAG_SETTINGS_ENABLE_MONITOR_PHANTOM_PROCS = "settings_enable_monitor_phantom_procs";
+
+    /**
+     * Maximum number of allowed phantom processes. It is also used as the label for the currently
+     * enforced ActivityManagerConstants MAX_PHANTOM_PROCESSES value in the `dumpsys activity settings`
+     * output.
+     *
+     * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:frameworks/base/services/core/java/com/android/server/am/ActivityManagerConstants.java;l=574
+     * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:frameworks/base/services/core/java/com/android/server/am/ActivityManagerConstants.java;l=172
+     */
+    public static final String KEY_MAX_PHANTOM_PROCESSES = "max_phantom_processes";
+
+    /**
+     * Whether or not syncs (bulk set operations) for DeviceConfig are disabled currently. The value
+     * is boolean (1 or 0). The value '1' means that DeviceConfig#setProperties(DeviceConfig.Properties)
+     * will return {@code false}.
+     *
+     * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:frameworks/base/core/java/android/provider/DeviceConfig.java
+     * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:frameworks/base/packages/SettingsProvider/src/com/android/providers/settings/SettingsProvider.java;l=1186
+     * https://cs.android.com/android/platform/superproject/+/android-12.0.0_r4:frameworks/base/packages/SettingsProvider/src/com/android/providers/settings/SettingsProvider.java;l=1142
+     */
+    public static final String SETTINGS_GLOBAL_DEVICE_CONFIG_SYNC_DISABLED = "device_config_sync_disabled";
+
+    /**
+     * Get {@link #FEATURE_FLAG_SETTINGS_ENABLE_MONITOR_PHANTOM_PROCS} feature flag value.
+     *
+     * @param context The {@link Context} for operations.
+     * @return Returns {@link FeatureFlagUtils.FeatureFlagValue}.
+     */
+    @NonNull
+    public static FeatureFlagUtils.FeatureFlagValue getFeatureFlagMonitorPhantomProcsValueString(@NonNull Context context) {
+        return FeatureFlagUtils.getFeatureFlagValueString(context, FEATURE_FLAG_SETTINGS_ENABLE_MONITOR_PHANTOM_PROCS);
+    }
+
+    /**
+     * Get currently enforced ActivityManagerConstants MAX_PHANTOM_PROCESSES value, defaults to 32.
+     * Can be changed by modifying device config activity_manager namespace "max_phantom_processes" value.
+     *
+     * @param context The {@link Context} for operations.
+     * @return Returns {@link Integer}.
+     */
+    @Nullable
+    public static Integer getActivityManagerMaxPhantomProcesses(@NonNull Context context) {
+        if (!PermissionUtils.checkPermissions(context, new String[]{Manifest.permission.DUMP, Manifest.permission.PACKAGE_USAGE_STATS})) {
+            return null;
+        }
+
+        // Dumpsys logs the currently enforced MAX_PHANTOM_PROCESSES value and not the device config setting.
+        String script = "/system/bin/dumpsys activity settings | /system/bin/grep -iE '^[\t ]+" + KEY_MAX_PHANTOM_PROCESSES + "=[0-9]+$' | /system/bin/cut -d = -f2";
+        ExecutionCommand executionCommand = new ExecutionCommand(-1, "/system/bin/sh", null,
+            script + "\n", "/", ExecutionCommand.Runner.APP_SHELL.getName(), true);
+        executionCommand.commandLabel = " ActivityManager " + KEY_MAX_PHANTOM_PROCESSES + " Command";
+        executionCommand.backgroundCustomLogLevel = Logger.LOG_LEVEL_OFF;
+        AppShell appShell = AppShell.execute(context, executionCommand, null, new AndroidShellEnvironment(), null, true);
+        boolean stderrSet = !executionCommand.resultData.stderr.toString().isEmpty();
+        if (appShell == null || !executionCommand.isSuccessful() || executionCommand.resultData.exitCode != 0 || stderrSet) {
+            Logger.logErrorExtended(LOG_TAG, executionCommand.toString());
+            return null;
+        }
+
+        try {
+            return Integer.parseInt(executionCommand.resultData.stdout.toString().trim());
+        } catch (NumberFormatException e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "The " + executionCommand.commandLabel + " did not return a valid integer", e);
+            Logger.logErrorExtended(LOG_TAG, executionCommand.toString());
+        }
+
+        return null;
+    }
+
+    /**
+     * Get {@link #SETTINGS_GLOBAL_DEVICE_CONFIG_SYNC_DISABLED} settings value.
+     *
+     * @param context The {@link Context} for operations.
+     * @return Returns {@link Integer}.
+     */
+    @Nullable
+    public static Integer getSettingsGlobalDeviceConfigSyncDisabled(@NonNull Context context) {
+        return (Integer) SettingsProviderUtils.getSettingsValue(context, SettingsProviderUtils.SettingNamespace.GLOBAL,
+            SettingsProviderUtils.SettingType.INT, SETTINGS_GLOBAL_DEVICE_CONFIG_SYNC_DISABLED, null);
+    }
+
+}

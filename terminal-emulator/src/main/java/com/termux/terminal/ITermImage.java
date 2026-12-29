@@ -1,1 +1,399 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKaW1wb3J0IGFuZHJvaWQudXRpbC5CYXNlNjQ7CgppbXBvcnQgamF2YS51dGlsLkFycmF5czsKCi8qKgogKiBBbiBpVGVybSBpbWFnZSByZWNlaXZlZCB2aWEgYE9TQyAxMzM3YC4KICoKICogLSBodHRwczovL2l0ZXJtMi5jb20vZG9jdW1lbnRhdGlvbi1pbWFnZXMuaHRtbAogKi8KcHVibGljIGNsYXNzIElUZXJtSW1hZ2UgewoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIExPR19UQUcgPSAiSVRlcm1JbWFnZSI7CgoKCiAgICAvKiogVGhlIHtAbGluayBFbnVtfSB0aGF0IGRlZmluZXMge0BsaW5rIElUZXJtSW1hZ2V9IHN0YXRlLiAqLwogICAgcHVibGljIGVudW0gSW1hZ2VTdGF0ZSB7CgogICAgICAgIElOSVQoImluaXQiLCAwKSwKICAgICAgICBBUkdVTUVOVFNfUkVBRCgiYXJndW1lbnRzX3JlYWQiLCAxKSwKICAgICAgICBJTUFHRV9SRUFESU5HKCJpbWFnZV9yZWFkaW5nIiwgMiksCiAgICAgICAgSU1BR0VfUkVBRCgiaW1hZ2VfcmVhZCIsIDMpLAogICAgICAgIElNQUdFX0RFQ09ERUQoImltYWdlX2RlY29kZWQiLCA0KSwKICAgICAgICBGQUlMRUQoIkZhaWxlZCIsIDUpOwoKICAgICAgICBwcml2YXRlIGZpbmFsIFN0cmluZyBuYW1lOwogICAgICAgIHByaXZhdGUgZmluYWwgaW50IHZhbHVlOwoKICAgICAgICBJbWFnZVN0YXRlKGZpbmFsIFN0cmluZyBuYW1lLCBmaW5hbCBpbnQgdmFsdWUpIHsKICAgICAgICAgICAgdGhpcy5uYW1lID0gbmFtZTsKICAgICAgICAgICAgdGhpcy52YWx1ZSA9IHZhbHVlOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIFN0cmluZyBnZXROYW1lKCkgewogICAgICAgICAgICByZXR1cm4gbmFtZTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBpbnQgZ2V0VmFsdWUoKSB7CiAgICAgICAgICAgIHJldHVybiB2YWx1ZTsKICAgICAgICB9CgogICAgfQoKCgogICAgcHJvdGVjdGVkIGZpbmFsIFRlcm1pbmFsU2Vzc2lvbkNsaWVudCBtQ2xpZW50OwoKICAgIHByb3RlY3RlZCBmaW5hbCBib29sZWFuIG1Jc011bHRpcGFydDsKCiAgICBwcm90ZWN0ZWQgaW50IG1XaWR0aCA9IC0xOwogICAgcHJvdGVjdGVkIGludCBtSGVpZ2h0ID0gLTE7CgogICAgcHJvdGVjdGVkIGJvb2xlYW4gbUlubGluZSA9IGZhbHNlOwoKICAgIHByb3RlY3RlZCBib29sZWFuIG1QcmVzZXJ2ZUFzcGVjdFJhdGlvID0gdHJ1ZTsKCiAgICBwcm90ZWN0ZWQgZmluYWwgU3RyaW5nQnVpbGRlciBtRW5jb2RlZEltYWdlID0gbmV3IFN0cmluZ0J1aWxkZXIoLyogSW5pdGlhbCBjYXBhY2l0eS4gKi8gNDA5Nik7CiAgICBwcm90ZWN0ZWQgYnl0ZVtdIG1EZWNvZGVkSW1hZ2U7CgogICAgLyoqIFRoZSBjdXJyZW50IHN0YXRlIG9mIHRoZSB7QGxpbmsgSW1hZ2VTdGF0ZX0uICovCiAgICBwcm90ZWN0ZWQgSW1hZ2VTdGF0ZSBtQ3VycmVudFN0YXRlID0gSW1hZ2VTdGF0ZS5JTklUOwogICAgLyoqIFRoZSBwcmV2aW91cyBzdGF0ZSBvZiB0aGUge0BsaW5rIEltYWdlU3RhdGV9LiAqLwogICAgcHJvdGVjdGVkIEltYWdlU3RhdGUgbVByZXZpb3VzU3RhdGUgPSBJbWFnZVN0YXRlLklOSVQ7CgoKCiAgICBwcm90ZWN0ZWQgSVRlcm1JbWFnZShUZXJtaW5hbFNlc3Npb25DbGllbnQgY2xpZW50LCBib29sZWFuIGlzTXVsdGlQYXJ0KSB7CiAgICAgICAgbUNsaWVudCA9IGNsaWVudDsKCiAgICAgICAgbUlzTXVsdGlwYXJ0ID0gaXNNdWx0aVBhcnQ7CiAgICB9CgoKCiAgICBwdWJsaWMgVGVybWluYWxTZXNzaW9uQ2xpZW50IGdldENsaWVudCgpIHsKICAgICAgICByZXR1cm4gbUNsaWVudDsKICAgIH0KCgogICAgcHVibGljIGJvb2xlYW4gaXNNdWx0aXBhcnQoKSB7CiAgICAgICAgcmV0dXJuIG1Jc011bHRpcGFydDsKICAgIH0KCgogICAgcHVibGljIGludCBnZXRXaWR0aCgpIHsKICAgICAgICByZXR1cm4gbVdpZHRoOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0SGVpZ2h0KCkgewogICAgICAgIHJldHVybiBtSGVpZ2h0OwogICAgfQoKCiAgICBwdWJsaWMgYm9vbGVhbiBpc0lubGluZSgpIHsKICAgICAgICByZXR1cm4gbUlubGluZTsKICAgIH0KCgogICAgcHVibGljIGJvb2xlYW4gc2hvdWxkUHJlc2VydmVBc3BlY3RSYXRpbygpIHsKICAgICAgICByZXR1cm4gbVByZXNlcnZlQXNwZWN0UmF0aW87CiAgICB9CgoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0RW5jb2RlZEltYWdlKCkgewogICAgICAgIHJldHVybiBtRW5jb2RlZEltYWdlLnRvU3RyaW5nKCk7CiAgICB9CgogICAgcHVibGljIGJ5dGVbXSBnZXREZWNvZGVkSW1hZ2UoKSB7CiAgICAgICAgcmV0dXJuIG1EZWNvZGVkSW1hZ2U7CiAgICB9CgoKICAgIHB1YmxpYyBzeW5jaHJvbml6ZWQgSW1hZ2VTdGF0ZSBnZXRDdXJyZW50U3RhdGUoKSB7CiAgICAgICAgcmV0dXJuIG1DdXJyZW50U3RhdGU7CiAgICB9CgogICAgcHVibGljIHN5bmNocm9uaXplZCBJbWFnZVN0YXRlIGdldFByZXZpb3VzU3RhdGUoKSB7CiAgICAgICAgcmV0dXJuIG1QcmV2aW91c1N0YXRlOwogICAgfQoKCiAgICBwcm90ZWN0ZWQgc3luY2hyb25pemVkIGJvb2xlYW4gc2V0U3RhdGUoSW1hZ2VTdGF0ZSBuZXdTdGF0ZSkgewogICAgICAgIC8vIFRoZSBzdGF0ZSB0cmFuc2l0aW9uIGNhbm5vdCBnbyBiYWNrIG9yIGNoYW5nZSBpZiBhbHJlYWR5IGF0IGBJbWFnZVN0YXRlLklNQUdFX0RFQ09ERURgCiAgICAgICAgaWYgKG5ld1N0YXRlLmdldFZhbHVlKCkgPCBtQ3VycmVudFN0YXRlLmdldFZhbHVlKCkgfHwgbUN1cnJlbnRTdGF0ZSA9PSBJbWFnZVN0YXRlLklNQUdFX0RFQ09ERUQpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKG1DbGllbnQsIExPR19UQUcsCiAgICAgICAgICAgICAgICAiSW52YWxpZCBpbWFnZSBzdGF0ZSB0cmFuc2l0aW9uIGZyb20gXCIiICsgbUN1cnJlbnRTdGF0ZS5nZXROYW1lKCkgKyAiXCIgdG8gIiArICAiXCIiICsgbmV3U3RhdGUuZ2V0TmFtZSgpICsgIlwiIik7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CgogICAgICAgIC8vIFRoZSBgSW1hZ2VTdGF0ZS5GQUlMRURgIGNhbiBiZSBzZXQgYWdhaW4sIGxpa2UgdG8gYWRkIG1vcmUgZXJyb3JzLCBidXQgd2UgZG9uJ3QgdXBkYXRlCiAgICAgICAgLy8gYG1QcmV2aW91c1N0YXRlYCB3aXRoIHRoZSBgbUN1cnJlbnRTdGF0ZWAgdmFsdWUgaWYgaXRzIGF0IGBJbWFnZVN0YXRlLkZBSUxFRGAgdG8KICAgICAgICAvLyBwcmVzZXJ2ZSB0aGUgbGFzdCB2YWxpZCBzdGF0ZS4KICAgICAgICBpZiAobUN1cnJlbnRTdGF0ZSAhPSBJbWFnZVN0YXRlLkZBSUxFRCkKICAgICAgICAgICAgbVByZXZpb3VzU3RhdGUgPSBtQ3VycmVudFN0YXRlOwoKICAgICAgICBtQ3VycmVudFN0YXRlID0gbmV3U3RhdGU7CiAgICAgICAgcmV0dXJuICB0cnVlOwogICAgfQoKCiAgICBwcm90ZWN0ZWQgc3luY2hyb25pemVkIGJvb2xlYW4gc2V0U3RhdGVGYWlsZWQoU3RyaW5nIGVycm9yKSB7CiAgICAgICAgaWYgKGVycm9yICE9IG51bGwpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKG1DbGllbnQsIExPR19UQUcsIGVycm9yKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNldFN0YXRlKEltYWdlU3RhdGUuRkFJTEVEKTsKICAgIH0KCgogICAgcHJvdGVjdGVkIHN5bmNocm9uaXplZCBib29sZWFuIGVuc3VyZVN0YXRlKEltYWdlU3RhdGUgZXhwZWN0ZWRTdGF0ZSkgewogICAgICAgIHJldHVybiBlbnN1cmVTdGF0ZShleHBlY3RlZFN0YXRlLCBudWxsKTsKICAgIH0KCiAgICBwcm90ZWN0ZWQgc3luY2hyb25pemVkIGJvb2xlYW4gZW5zdXJlU3RhdGUoSW1hZ2VTdGF0ZSBleHBlY3RlZFN0YXRlLCBTdHJpbmcgZnVuY3Rpb25OYW1lKSB7CiAgICAgICAgaWYgKG1DdXJyZW50U3RhdGUgIT0gZXhwZWN0ZWRTdGF0ZSkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IobUNsaWVudCwgTE9HX1RBRywKICAgICAgICAgICAgICAgICJUaGUgY3VycmVudCBpbWFnZSBzdGF0ZSBpcyBcIiIgKyBtQ3VycmVudFN0YXRlLmdldE5hbWUoKSArICJcIiBidXQgZXhwZWN0ZWQgXCIiICsgZXhwZWN0ZWRTdGF0ZS5nZXROYW1lKCkgKyAiXCIiICsKICAgICAgICAgICAgICAgIChmdW5jdGlvbk5hbWUgIT0gbnVsbCA/ICIgd2hpbGUgY2FsbGluZyAnIiArIGZ1bmN0aW9uTmFtZSA6ICInIikgKwogICAgICAgICAgICAgICAgIiBmb3IgIiArICghbUlzTXVsdGlwYXJ0ID8gInNpbmdsZXBhcnQiIDogIm11bHRpcGFydCIpICsgIiBpbWFnZSIpOwogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlOwogICAgfQoKCiAgICBwdWJsaWMgc3luY2hyb25pemVkIGJvb2xlYW4gaXNBcmd1bWVudHNSZWFkKCkgewogICAgICAgIHJldHVybiBtQ3VycmVudFN0YXRlID09IEltYWdlU3RhdGUuQVJHVU1FTlRTX1JFQUQ7CiAgICB9CgogICAgcHVibGljIHN5bmNocm9uaXplZCBib29sZWFuIGlzSW1hZ2VSZWFkaW5nKCkgewogICAgICAgIHJldHVybiBtQ3VycmVudFN0YXRlID09IEltYWdlU3RhdGUuSU1BR0VfUkVBRElORzsKICAgIH0KCiAgICBwdWJsaWMgc3luY2hyb25pemVkIGJvb2xlYW4gaXNJbWFnZVJlYWQoKSB7CiAgICAgICAgcmV0dXJuIG1DdXJyZW50U3RhdGUgPT0gSW1hZ2VTdGF0ZS5JTUFHRV9SRUFEOwogICAgfQoKICAgIHB1YmxpYyBzeW5jaHJvbml6ZWQgYm9vbGVhbiBpc0ltYWdlRGVjb2RlZCgpIHsKICAgICAgICByZXR1cm4gbUN1cnJlbnRTdGF0ZSA9PSBJbWFnZVN0YXRlLklNQUdFX0RFQ09ERUQ7CiAgICB9CgoKCiAgICBwdWJsaWMgc3luY2hyb25pemVkIGludCByZWFkQXJndW1lbnRzKFRlcm1pbmFsRW11bGF0b3IgdGVybWluYWxFbXVsYXRvciwgU3RyaW5nQnVpbGRlciBvc2NBcmdzLCBpbnQgaW5kZXgpIHsKICAgICAgICBpZiAoIWVuc3VyZVN0YXRlKEltYWdlU3RhdGUuSU5JVCwgIkltYWdlU3RhdGUucmVhZEFyZ3VtZW50cygpIikpIHsKICAgICAgICAgICAgcmV0dXJuIC0xOwogICAgICAgIH0KCiAgICAgICAgYm9vbGVhbiBsYXN0UGFyYW0gPSBmYWxzZTsKICAgICAgICB3aGlsZSAoaW5kZXggPCBvc2NBcmdzLmxlbmd0aCgpKSB7CiAgICAgICAgICAgIGNoYXIgY2ggPSBvc2NBcmdzLmNoYXJBdChpbmRleCk7CiAgICAgICAgICAgIC8vIEVuZCBvZiBvcHRpb25hbCBhcmd1bWVudHMuCiAgICAgICAgICAgIGlmIChjaCA9PSAnOicgJiYgIW1Jc011bHRpcGFydCkgewogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0gZWxzZSBpZiAoY2ggPT0gJyAnKSB7CiAgICAgICAgICAgICAgICBpbmRleCsrOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGludCBrZXlFbmRJbmRleCA9IG9zY0FyZ3MuaW5kZXhPZigiPSIsIGluZGV4KTsKICAgICAgICAgICAgaWYgKGtleUVuZEluZGV4ID09IC0xKSB7CiAgICAgICAgICAgICAgICBzZXRTdGF0ZUZhaWxlZCgiVGhlIGtleSBmb3IgYW4gYXJndW1lbnQgbm90IGZvdW5kIGFmdGVyIGluZGV4ICIgKyBpbmRleCArICIgaW4gb3NjIGFyZ3VtZW50IHN0cmluZzogIiArIG9zY0FyZ3MpOwogICAgICAgICAgICAgICAgcmV0dXJuIC0xOwogICAgICAgICAgICB9CiAgICAgICAgICAgIFN0cmluZyBhcmdLZXkgPSBvc2NBcmdzLnN1YnN0cmluZyhpbmRleCwga2V5RW5kSW5kZXgpOwoKICAgICAgICAgICAgaW50IHZhbHVlRW5kSW5kZXggPSBvc2NBcmdzLmluZGV4T2YoIjsiLCBrZXlFbmRJbmRleCk7CiAgICAgICAgICAgIGlmICh2YWx1ZUVuZEluZGV4ID09IC0xKSB7CiAgICAgICAgICAgICAgICBpZiAoIW1Jc011bHRpcGFydCkgewogICAgICAgICAgICAgICAgICAgIC8vIFRoZSBsYXN0IGtleSB2YWx1ZSBmb3IgYEZpbGU9YCBjb21tYW5kIGFyZ3VtZW50cyBtYXkgZW5kIHdpdGggYSBjb2xvbiBgOmAgaW5zdGVhZCBvZiBhIHNlbWkgY29sb24gYDtgLgogICAgICAgICAgICAgICAgICAgIHZhbHVlRW5kSW5kZXggPSBvc2NBcmdzLmluZGV4T2YoIjoiLCBrZXlFbmRJbmRleCk7CiAgICAgICAgICAgICAgICAgICAgaWYgKHZhbHVlRW5kSW5kZXggPT0gLTEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2V0U3RhdGVGYWlsZWQoIlRoZSB2YWx1ZSBmb3IgYW4gYXJndW1lbnQgbm90IGZvdW5kIGFmdGVyIGluZGV4ICIgKyBpbmRleCArICIgaW4gb3NjIGFyZ3VtZW50IHN0cmluZzogIiArIG9zY0FyZ3MpOwogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gLTE7CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgaW5kZXggPSB2YWx1ZUVuZEluZGV4OwogICAgICAgICAgICAgICAgICAgICAgICBsYXN0UGFyYW0gPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgLy8gVGhlIGxhc3Qga2V5IHZhbHVlIGZvciBgTXVsdGlwYXJ0RmlsZT1gIGNvbW1hbmQgYXJndW1lbnRzIG1heSBlbmQgd2l0aG91dCBhIHNlbWkgY29sb24gYDtgLgogICAgICAgICAgICAgICAgICAgIHZhbHVlRW5kSW5kZXggPSBvc2NBcmdzLmxlbmd0aCgpOwogICAgICAgICAgICAgICAgICAgIGluZGV4ID0gdmFsdWVFbmRJbmRleDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGluZGV4ID0gdmFsdWVFbmRJbmRleCArIDE7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmICh2YWx1ZUVuZEluZGV4IDw9IGtleUVuZEluZGV4KSB7CiAgICAgICAgICAgICAgICBzZXRTdGF0ZUZhaWxlZCgiVGhlIGFyZ3VtZW50IGtleSBlbmQgaW5kZXggIiArIGtleUVuZEluZGV4ICsKICAgICAgICAgICAgICAgICAgICAiIGlzIDw9IHZhbHVlIGVuZCBpbmRleCAiICsgdmFsdWVFbmRJbmRleCArICIgaW4gb3NjIGFyZ3VtZW50IHN0cmluZzogIiArIG9zY0FyZ3MpOwogICAgICAgICAgICAgICAgcmV0dXJuIC0xOwogICAgICAgICAgICB9CgogICAgICAgICAgICBTdHJpbmcgYXJnVmFsdWUgPSBvc2NBcmdzLnN1YnN0cmluZyhrZXlFbmRJbmRleCArIDEsIHZhbHVlRW5kSW5kZXgpOwoKICAgICAgICAgICAgaWYgKGFyZ0tleS5lcXVhbHNJZ25vcmVDYXNlKCJpbmxpbmUiKSkgewogICAgICAgICAgICAgICAgbUlubGluZSA9IGFyZ1ZhbHVlLmVxdWFscygiMSIpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgaWYgKGFyZ0tleS5lcXVhbHNJZ25vcmVDYXNlKCJwcmVzZXJ2ZUFzcGVjdFJhdGlvIikpIHsKICAgICAgICAgICAgICAgIG1QcmVzZXJ2ZUFzcGVjdFJhdGlvID0gIWFyZ1ZhbHVlLmVxdWFscygiMCIpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgaWYgKGFyZ0tleS5lcXVhbHNJZ25vcmVDYXNlKCJ3aWR0aCIpKSB7CiAgICAgICAgICAgICAgICBkb3VibGUgZmFjdG9yID0gdGVybWluYWxFbXVsYXRvci5nZXRDZWxsV2lkdGhQaXhlbHMoKTsKICAgICAgICAgICAgICAgIGludCBpbnRWYWx1ZUVuZEluZGV4ID0gYXJnVmFsdWUubGVuZ3RoKCk7CiAgICAgICAgICAgICAgICBpZiAoYXJnVmFsdWUuZW5kc1dpdGgoInB4IikpIHsKICAgICAgICAgICAgICAgICAgICBmYWN0b3IgPSAxOwogICAgICAgICAgICAgICAgICAgIGludFZhbHVlRW5kSW5kZXggLT0gMjsKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAoYXJnVmFsdWUuZW5kc1dpdGgoIiUiKSkgewogICAgICAgICAgICAgICAgICAgIGZhY3RvciA9IDAuMDEgKiB0ZXJtaW5hbEVtdWxhdG9yLmdldENlbGxXaWR0aFBpeGVscygpICogdGVybWluYWxFbXVsYXRvci5nZXRDb2x1bW5zKCk7CiAgICAgICAgICAgICAgICAgICAgaW50VmFsdWVFbmRJbmRleCAtPSAxOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBtV2lkdGggPSAoaW50KSAoZmFjdG9yICogSW50ZWdlci5wYXJzZUludChhcmdWYWx1ZS5zdWJzdHJpbmcoMCwgaW50VmFsdWVFbmRJbmRleCkpKTsKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSBpZiAoYXJnS2V5LmVxdWFsc0lnbm9yZUNhc2UoImhlaWdodCIpKSB7CiAgICAgICAgICAgICAgICBkb3VibGUgZmFjdG9yID0gdGVybWluYWxFbXVsYXRvci5nZXRDZWxsSGVpZ2h0UGl4ZWxzKCk7CiAgICAgICAgICAgICAgICBpbnQgaW50VmFsdWVFbmRJbmRleCA9IGFyZ1ZhbHVlLmxlbmd0aCgpOwogICAgICAgICAgICAgICAgaWYgKGFyZ1ZhbHVlLmVuZHNXaXRoKCJweCIpKSB7CiAgICAgICAgICAgICAgICAgICAgZmFjdG9yID0gMTsKICAgICAgICAgICAgICAgICAgICBpbnRWYWx1ZUVuZEluZGV4IC09IDI7CiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGFyZ1ZhbHVlLmVuZHNXaXRoKCIlIikpIHsKICAgICAgICAgICAgICAgICAgICBmYWN0b3IgPSAwLjAxICogdGVybWluYWxFbXVsYXRvci5nZXRDZWxsSGVpZ2h0UGl4ZWxzKCkgKiB0ZXJtaW5hbEVtdWxhdG9yLmdldFJvd3MoKTsKICAgICAgICAgICAgICAgICAgICBpbnRWYWx1ZUVuZEluZGV4IC09IDE7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIG1IZWlnaHQgPSAoaW50KSAoZmFjdG9yICogSW50ZWdlci5wYXJzZUludChhcmdWYWx1ZS5zdWJzdHJpbmcoMCwgaW50VmFsdWVFbmRJbmRleCkpKTsKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAvLyBgbmFtZWAgYW5kIGBzaXplYCBrZXlzIGFyZSBub3Qgc3VwcG9ydGVkLgogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAobGFzdFBhcmFtKSB7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgc2V0U3RhdGUoSW1hZ2VTdGF0ZS5BUkdVTUVOVFNfUkVBRCk7CgogICAgICAgIHJldHVybiBpbmRleDsKICAgIH0KCgogICAgcHVibGljIHN5bmNocm9uaXplZCBib29sZWFuIHJlYWRJbWFnZShTdHJpbmdCdWlsZGVyIG9zY0FyZ3MsIGludCBpbmRleCkgewogICAgICAgIGlmICghbUlzTXVsdGlwYXJ0KSB7CiAgICAgICAgICAgIGlmICghZW5zdXJlU3RhdGUoSW1hZ2VTdGF0ZS5BUkdVTUVOVFNfUkVBRCwgIkltYWdlU3RhdGUucmVhZEltYWdlKCkiKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoaW5kZXggPCBvc2NBcmdzLmxlbmd0aCgpKSB7CiAgICAgICAgICAgICAgICBpbnQgY29sb25JbmRleCA9IG9zY0FyZ3MuaW5kZXhPZigiOiIsIGluZGV4KTsKICAgICAgICAgICAgICAgIGlmIChjb2xvbkluZGV4ID49IDAgJiYgY29sb25JbmRleCArIDEgPCBvc2NBcmdzLmxlbmd0aCgpKSB7CiAgICAgICAgICAgICAgICAgICAgc2V0U3RhdGUoSW1hZ2VTdGF0ZS5JTUFHRV9SRUFESU5HKTsKICAgICAgICAgICAgICAgICAgICBpbnQgaW1hZ2VTdGFydEluZGV4ID0gY29sb25JbmRleCArIDE7CgogICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIEFwcGVuZGluZyBjYW4gY2F1c2UgYW4gaW5jcmVhc2UgaW4gY2FwYWNpdHkgYW5kIGNhdXNlIGFuIE9PTS4KICAgICAgICAgICAgICAgICAgICAgICAgbUVuY29kZWRJbWFnZS5hcHBlbmQob3NjQXJncy5zdWJzdHJpbmcoaW1hZ2VTdGFydEluZGV4KSk7CiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlIHQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHQgaW5zdGFuY2VvZiBPdXRPZk1lbW9yeUVycm9yKSBTeXN0ZW0uZ2MoKTsKICAgICAgICAgICAgICAgICAgICAgICAgc2V0U3RhdGVGYWlsZWQoIkNvbGxlY3Rpbmcgc2luZ2xlcGFydCBpbWFnZSIgKyAiIGluIG9zYyBhcmd1bWVudCBzdHJpbmcgZmFpbGVkOiAiICsgdC5nZXRNZXNzYWdlKCkpOwogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICBzZXRTdGF0ZShJbWFnZVN0YXRlLklNQUdFX1JFQUQpOwogICAgICAgICAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBzZXRTdGF0ZUZhaWxlZCgiRmFpbGVkIHRvIHJlYWQgc2luZ2xlcGFydCBpbWFnZSBmcm9tIGluZGV4ICIgKyBpbmRleCArICIgaW4gb3NjIGFyZ3VtZW50IHN0cmluZzogIiArIG9zY0FyZ3MpOwogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaWYgKG1DdXJyZW50U3RhdGUgIT0gSW1hZ2VTdGF0ZS5JTUFHRV9SRUFESU5HICYmCiAgICAgICAgICAgICAgICAhZW5zdXJlU3RhdGUoSW1hZ2VTdGF0ZS5BUkdVTUVOVFNfUkVBRCwgIkltYWdlU3RhdGUucmVhZEltYWdlKCkiKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyBBbiBlbXB0eSBgRmlsZVBhcnQ9YCBjb21tYW5kIGNvdWxkIGJlIHJlY2VpdmVkIGFzIHdlbGwsIHNvIGNoYW5nZSBzdGF0ZSBiZWZvcmUgYGlmYCBiZWxvdy4KICAgICAgICAgICAgc2V0U3RhdGUoSW1hZ2VTdGF0ZS5JTUFHRV9SRUFESU5HKTsKCiAgICAgICAgICAgIGlmIChpbmRleCA8IG9zY0FyZ3MubGVuZ3RoKCkpIHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgLy8gQXBwZW5kaW5nIGNhbiBjYXVzZSBhbiBpbmNyZWFzZSBpbiBjYXBhY2l0eSBhbmQgY2F1c2UgYW4gT09NLgogICAgICAgICAgICAgICAgICAgIG1FbmNvZGVkSW1hZ2UuYXBwZW5kKG9zY0FyZ3Muc3Vic3RyaW5nKGluZGV4KSk7CiAgICAgICAgICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgdCkgewogICAgICAgICAgICAgICAgICAgIGlmICh0IGluc3RhbmNlb2YgT3V0T2ZNZW1vcnlFcnJvcikgU3lzdGVtLmdjKCk7CiAgICAgICAgICAgICAgICAgICAgc2V0U3RhdGVGYWlsZWQoIkNvbGxlY3RpbmcgbXVsdGlwYXJ0IGltYWdlIiArICIgaW4gb3NjIGFyZ3VtZW50IHN0cmluZyBmYWlsZWQ6ICIgKyB0LmdldE1lc3NhZ2UoKSk7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHNldFN0YXRlRmFpbGVkKCJGYWlsZWQgdG8gcmVhZCBtdWx0aXBhcnQgaW1hZ2UiICsgIiBpbiBvc2MgYXJndW1lbnQgc3RyaW5nOiAiICsgb3NjQXJncyk7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIHN5bmNocm9uaXplZCBib29sZWFuIHNldE11bHRpUGFydEltYWdlUmVhZCgpIHsKICAgICAgICBpZiAoIW1Jc011bHRpcGFydCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IobUNsaWVudCwgTE9HX1RBRywgIkF0dGVtcHRpbmcgdG8gY2FsbCAnSW1hZ2VTdGF0ZS5zZXRNdWx0aVBhcnRJbWFnZVJlYWQoKScgZm9yIGEgc2luZ2xlcGFydCBpbWFnZSIpOwogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQoKICAgICAgICAvLyBBIGBGaWxlRW5kYCBjb21tYW5kIG1heSBoYXZlIGJlZW4gcmVjZWl2ZWQgd2l0aG91dCBhIGBGaWxlUGFydD1gIGNvbW1hbmQgcHJlY2VkaW5nIGl0LgogICAgICAgIGlmICghZW5zdXJlU3RhdGUoSW1hZ2VTdGF0ZS5JTUFHRV9SRUFESU5HLCAiSW1hZ2VTdGF0ZS5zZXRNdWx0aVBhcnRJbWFnZVJlYWQoKSIpKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CgogICAgICAgIHNldFN0YXRlKEltYWdlU3RhdGUuSU1BR0VfUkVBRCk7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CgoKICAgIHB1YmxpYyBzeW5jaHJvbml6ZWQgYm9vbGVhbiBkZWNvZGVJbWFnZSgpIHsKICAgICAgICBpZiAoIWVuc3VyZVN0YXRlKEltYWdlU3RhdGUuSU1BR0VfUkVBRCwgIkltYWdlU3RhdGUuZGVjb2RlSW1hZ2UoKSIpKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CgogICAgICAgIFN0cmluZyBlbmNvZGVkSW1hZ2VTdHJpbmcgPSBudWxsOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmIChtRW5jb2RlZEltYWdlLmxlbmd0aCgpIDwgMSkgewogICAgICAgICAgICAgICAgc2V0U3RhdGVGYWlsZWQoIkNhbm5vdCBkZWNvZGVkIGFuIGVtcHR5IGltYWdlIik7CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHdoaWxlIChtRW5jb2RlZEltYWdlLmxlbmd0aCgpICUgNCAhPSAwKSB7CiAgICAgICAgICAgICAgICBtRW5jb2RlZEltYWdlLmFwcGVuZCgnPScpOwogICAgICAgICAgICB9CgogICAgICAgICAgICBlbmNvZGVkSW1hZ2VTdHJpbmcgPSBtRW5jb2RlZEltYWdlLnRvU3RyaW5nKCk7CgogICAgICAgICAgICAvLyBDbGVhciBvcmlnaW5hbCBlbmNvZGVkIGltYWdlIGZyb20gbWVtb3J5IGFzIGl0IGlzIG5vIGxvbmdlciBuZWVkZWQuCiAgICAgICAgICAgIG1FbmNvZGVkSW1hZ2Uuc2V0TGVuZ3RoKDApOwogICAgICAgICAgICBtRW5jb2RlZEltYWdlLnRyaW1Ub1NpemUoKTsKCiAgICAgICAgICAgIG1EZWNvZGVkSW1hZ2UgPSBCYXNlNjQuZGVjb2RlKGVuY29kZWRJbWFnZVN0cmluZywgQmFzZTY0LkRFRkFVTFQpOwogICAgICAgICAgICBpZiAobURlY29kZWRJbWFnZSA9PSBudWxsIHx8IG1EZWNvZGVkSW1hZ2UubGVuZ3RoIDwgMikgewogICAgICAgICAgICAgICAgc2V0U3RhdGVGYWlsZWQoIlRoZSBkZWNvZGVkIGltYWdlIGlzIG5vdCB2YWxpZDogIiArIEFycmF5cy50b1N0cmluZyhtRGVjb2RlZEltYWdlKSArICJcbmltYWdlOiAiICsgZW5jb2RlZEltYWdlU3RyaW5nKTsKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgc2V0U3RhdGUoSW1hZ2VTdGF0ZS5JTUFHRV9ERUNPREVEKTsKICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlIHQpIHsKICAgICAgICAgICAgaWYgKHQgaW5zdGFuY2VvZiBPdXRPZk1lbW9yeUVycm9yKSB7CiAgICAgICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IobUNsaWVudCwgTE9HX1RBRywgIkZhaWxlZCB0byBkZWNvZGUgaW1hZ2U6ICIgKyB0LmdldE1lc3NhZ2UoKSk7CiAgICAgICAgICAgICAgICBTeXN0ZW0uZ2MoKTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIExvZ2dlci5sb2dTdGFja1RyYWNlV2l0aE1lc3NhZ2UobUNsaWVudCwgTE9HX1RBRywgIkZhaWxlZCB0byBkZWNvZGUgaW1hZ2U6ICIgKyBlbmNvZGVkSW1hZ2VTdHJpbmcsIHQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHNldFN0YXRlRmFpbGVkKG51bGwpOwogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgfQoKfQo=
+package com.termux.terminal;
+
+import android.util.Base64;
+
+import java.util.Arrays;
+
+/**
+ * An iTerm image received via `OSC 1337`.
+ *
+ * - https://iterm2.com/documentation-images.html
+ */
+public class ITermImage {
+
+    public static final String LOG_TAG = "ITermImage";
+
+
+
+    /** The {@link Enum} that defines {@link ITermImage} state. */
+    public enum ImageState {
+
+        INIT("init", 0),
+        ARGUMENTS_READ("arguments_read", 1),
+        IMAGE_READING("image_reading", 2),
+        IMAGE_READ("image_read", 3),
+        IMAGE_DECODED("image_decoded", 4),
+        FAILED("Failed", 5);
+
+        private final String name;
+        private final int value;
+
+        ImageState(final String name, final int value) {
+            this.name = name;
+            this.value = value;
+        }
+
+        public String getName() {
+            return name;
+        }
+
+        public int getValue() {
+            return value;
+        }
+
+    }
+
+
+
+    protected final TerminalSessionClient mClient;
+
+    protected final boolean mIsMultipart;
+
+    protected int mWidth = -1;
+    protected int mHeight = -1;
+
+    protected boolean mInline = false;
+
+    protected boolean mPreserveAspectRatio = true;
+
+    protected final StringBuilder mEncodedImage = new StringBuilder(/* Initial capacity. */ 4096);
+    protected byte[] mDecodedImage;
+
+    /** The current state of the {@link ImageState}. */
+    protected ImageState mCurrentState = ImageState.INIT;
+    /** The previous state of the {@link ImageState}. */
+    protected ImageState mPreviousState = ImageState.INIT;
+
+
+
+    protected ITermImage(TerminalSessionClient client, boolean isMultiPart) {
+        mClient = client;
+
+        mIsMultipart = isMultiPart;
+    }
+
+
+
+    public TerminalSessionClient getClient() {
+        return mClient;
+    }
+
+
+    public boolean isMultipart() {
+        return mIsMultipart;
+    }
+
+
+    public int getWidth() {
+        return mWidth;
+    }
+
+    public int getHeight() {
+        return mHeight;
+    }
+
+
+    public boolean isInline() {
+        return mInline;
+    }
+
+
+    public boolean shouldPreserveAspectRatio() {
+        return mPreserveAspectRatio;
+    }
+
+
+    public String getEncodedImage() {
+        return mEncodedImage.toString();
+    }
+
+    public byte[] getDecodedImage() {
+        return mDecodedImage;
+    }
+
+
+    public synchronized ImageState getCurrentState() {
+        return mCurrentState;
+    }
+
+    public synchronized ImageState getPreviousState() {
+        return mPreviousState;
+    }
+
+
+    protected synchronized boolean setState(ImageState newState) {
+        // The state transition cannot go back or change if already at `ImageState.IMAGE_DECODED`
+        if (newState.getValue() < mCurrentState.getValue() || mCurrentState == ImageState.IMAGE_DECODED) {
+            Logger.logError(mClient, LOG_TAG,
+                "Invalid image state transition from \"" + mCurrentState.getName() + "\" to " +  "\"" + newState.getName() + "\"");
+            return false;
+        }
+
+        // The `ImageState.FAILED` can be set again, like to add more errors, but we don't update
+        // `mPreviousState` with the `mCurrentState` value if its at `ImageState.FAILED` to
+        // preserve the last valid state.
+        if (mCurrentState != ImageState.FAILED)
+            mPreviousState = mCurrentState;
+
+        mCurrentState = newState;
+        return  true;
+    }
+
+
+    protected synchronized boolean setStateFailed(String error) {
+        if (error != null) {
+            Logger.logError(mClient, LOG_TAG, error);
+        }
+        return setState(ImageState.FAILED);
+    }
+
+
+    protected synchronized boolean ensureState(ImageState expectedState) {
+        return ensureState(expectedState, null);
+    }
+
+    protected synchronized boolean ensureState(ImageState expectedState, String functionName) {
+        if (mCurrentState != expectedState) {
+            Logger.logError(mClient, LOG_TAG,
+                "The current image state is \"" + mCurrentState.getName() + "\" but expected \"" + expectedState.getName() + "\"" +
+                (functionName != null ? " while calling '" + functionName : "'") +
+                " for " + (!mIsMultipart ? "singlepart" : "multipart") + " image");
+            return false;
+        }
+        return true;
+    }
+
+
+    public synchronized boolean isArgumentsRead() {
+        return mCurrentState == ImageState.ARGUMENTS_READ;
+    }
+
+    public synchronized boolean isImageReading() {
+        return mCurrentState == ImageState.IMAGE_READING;
+    }
+
+    public synchronized boolean isImageRead() {
+        return mCurrentState == ImageState.IMAGE_READ;
+    }
+
+    public synchronized boolean isImageDecoded() {
+        return mCurrentState == ImageState.IMAGE_DECODED;
+    }
+
+
+
+    public synchronized int readArguments(TerminalEmulator terminalEmulator, StringBuilder oscArgs, int index) {
+        if (!ensureState(ImageState.INIT, "ImageState.readArguments()")) {
+            return -1;
+        }
+
+        boolean lastParam = false;
+        while (index < oscArgs.length()) {
+            char ch = oscArgs.charAt(index);
+            // End of optional arguments.
+            if (ch == ':' && !mIsMultipart) {
+                break;
+            } else if (ch == ' ') {
+                index++;
+                continue;
+            }
+
+            int keyEndIndex = oscArgs.indexOf("=", index);
+            if (keyEndIndex == -1) {
+                setStateFailed("The key for an argument not found after index " + index + " in osc argument string: " + oscArgs);
+                return -1;
+            }
+            String argKey = oscArgs.substring(index, keyEndIndex);
+
+            int valueEndIndex = oscArgs.indexOf(";", keyEndIndex);
+            if (valueEndIndex == -1) {
+                if (!mIsMultipart) {
+                    // The last key value for `File=` command arguments may end with a colon `:` instead of a semi colon `;`.
+                    valueEndIndex = oscArgs.indexOf(":", keyEndIndex);
+                    if (valueEndIndex == -1) {
+                        setStateFailed("The value for an argument not found after index " + index + " in osc argument string: " + oscArgs);
+                        return -1;
+                    } else {
+                        index = valueEndIndex;
+                        lastParam = true;
+                    }
+                } else {
+                    // The last key value for `MultipartFile=` command arguments may end without a semi colon `;`.
+                    valueEndIndex = oscArgs.length();
+                    index = valueEndIndex;
+                }
+            } else {
+                index = valueEndIndex + 1;
+            }
+
+            if (valueEndIndex <= keyEndIndex) {
+                setStateFailed("The argument key end index " + keyEndIndex +
+                    " is <= value end index " + valueEndIndex + " in osc argument string: " + oscArgs);
+                return -1;
+            }
+
+            String argValue = oscArgs.substring(keyEndIndex + 1, valueEndIndex);
+
+            if (argKey.equalsIgnoreCase("inline")) {
+                mInline = argValue.equals("1");
+            }
+            else if (argKey.equalsIgnoreCase("preserveAspectRatio")) {
+                mPreserveAspectRatio = !argValue.equals("0");
+            }
+            else if (argKey.equalsIgnoreCase("width")) {
+                double factor = terminalEmulator.getCellWidthPixels();
+                int intValueEndIndex = argValue.length();
+                if (argValue.endsWith("px")) {
+                    factor = 1;
+                    intValueEndIndex -= 2;
+                } else if (argValue.endsWith("%")) {
+                    factor = 0.01 * terminalEmulator.getCellWidthPixels() * terminalEmulator.getColumns();
+                    intValueEndIndex -= 1;
+                }
+                try {
+                    mWidth = (int) (factor * Integer.parseInt(argValue.substring(0, intValueEndIndex)));
+                } catch (Exception e) {
+                }
+            }
+            else if (argKey.equalsIgnoreCase("height")) {
+                double factor = terminalEmulator.getCellHeightPixels();
+                int intValueEndIndex = argValue.length();
+                if (argValue.endsWith("px")) {
+                    factor = 1;
+                    intValueEndIndex -= 2;
+                } else if (argValue.endsWith("%")) {
+                    factor = 0.01 * terminalEmulator.getCellHeightPixels() * terminalEmulator.getRows();
+                    intValueEndIndex -= 1;
+                }
+                try {
+                    mHeight = (int) (factor * Integer.parseInt(argValue.substring(0, intValueEndIndex)));
+                } catch (Exception e) {
+                }
+            } else {
+                // `name` and `size` keys are not supported.
+            }
+
+            if (lastParam) {
+                break;
+            }
+        }
+
+        setState(ImageState.ARGUMENTS_READ);
+
+        return index;
+    }
+
+
+    public synchronized boolean readImage(StringBuilder oscArgs, int index) {
+        if (!mIsMultipart) {
+            if (!ensureState(ImageState.ARGUMENTS_READ, "ImageState.readImage()")) {
+                return false;
+            }
+
+            if (index < oscArgs.length()) {
+                int colonIndex = oscArgs.indexOf(":", index);
+                if (colonIndex >= 0 && colonIndex + 1 < oscArgs.length()) {
+                    setState(ImageState.IMAGE_READING);
+                    int imageStartIndex = colonIndex + 1;
+
+                    try {
+                        // Appending can cause an increase in capacity and cause an OOM.
+                        mEncodedImage.append(oscArgs.substring(imageStartIndex));
+                    } catch (Throwable t) {
+                        if (t instanceof OutOfMemoryError) System.gc();
+                        setStateFailed("Collecting singlepart image" + " in osc argument string failed: " + t.getMessage());
+                        return false;
+                    }
+
+                    setState(ImageState.IMAGE_READ);
+                    return true;
+                }
+            }
+
+            setStateFailed("Failed to read singlepart image from index " + index + " in osc argument string: " + oscArgs);
+            return false;
+        } else {
+            if (mCurrentState != ImageState.IMAGE_READING &&
+                !ensureState(ImageState.ARGUMENTS_READ, "ImageState.readImage()")) {
+                return false;
+            }
+
+            // An empty `FilePart=` command could be received as well, so change state before `if` below.
+            setState(ImageState.IMAGE_READING);
+
+            if (index < oscArgs.length()) {
+                try {
+                    // Appending can cause an increase in capacity and cause an OOM.
+                    mEncodedImage.append(oscArgs.substring(index));
+                } catch (Throwable t) {
+                    if (t instanceof OutOfMemoryError) System.gc();
+                    setStateFailed("Collecting multipart image" + " in osc argument string failed: " + t.getMessage());
+                    return false;
+                }
+                return true;
+            }
+
+            setStateFailed("Failed to read multipart image" + " in osc argument string: " + oscArgs);
+            return false;
+        }
+    }
+
+    public synchronized boolean setMultiPartImageRead() {
+        if (!mIsMultipart) {
+            Logger.logError(mClient, LOG_TAG, "Attempting to call 'ImageState.setMultiPartImageRead()' for a singlepart image");
+            return false;
+        }
+
+        // A `FileEnd` command may have been received without a `FilePart=` command preceding it.
+        if (!ensureState(ImageState.IMAGE_READING, "ImageState.setMultiPartImageRead()")) {
+            return false;
+        }
+
+        setState(ImageState.IMAGE_READ);
+        return true;
+    }
+
+
+    public synchronized boolean decodeImage() {
+        if (!ensureState(ImageState.IMAGE_READ, "ImageState.decodeImage()")) {
+            return false;
+        }
+
+        String encodedImageString = null;
+        try {
+            if (mEncodedImage.length() < 1) {
+                setStateFailed("Cannot decoded an empty image");
+                return false;
+            }
+
+            while (mEncodedImage.length() % 4 != 0) {
+                mEncodedImage.append('=');
+            }
+
+            encodedImageString = mEncodedImage.toString();
+
+            // Clear original encoded image from memory as it is no longer needed.
+            mEncodedImage.setLength(0);
+            mEncodedImage.trimToSize();
+
+            mDecodedImage = Base64.decode(encodedImageString, Base64.DEFAULT);
+            if (mDecodedImage == null || mDecodedImage.length < 2) {
+                setStateFailed("The decoded image is not valid: " + Arrays.toString(mDecodedImage) + "\nimage: " + encodedImageString);
+                return false;
+            }
+
+            setState(ImageState.IMAGE_DECODED);
+            return true;
+        } catch (Throwable t) {
+            if (t instanceof OutOfMemoryError) {
+                Logger.logError(mClient, LOG_TAG, "Failed to decode image: " + t.getMessage());
+                System.gc();
+            } else {
+                Logger.logStackTraceWithMessage(mClient, LOG_TAG, "Failed to decode image: " + encodedImageString, t);
+            }
+            setStateFailed(null);
+            return false;
+        }
+    }
+
+}

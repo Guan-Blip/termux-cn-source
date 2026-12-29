@@ -1,1 +1,47 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5uZXQuc29ja2V0LmxvY2FsOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuZXJyb3JzLkVycm9yOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubG9nZ2VyLkxvZ2dlcjsKCi8qKiBCYXNlIGhlbHBlciBpbXBsZW1lbnRhdGlvbiBmb3Ige0BsaW5rIElMb2NhbFNvY2tldE1hbmFnZXJ9LiAqLwpwdWJsaWMgYWJzdHJhY3QgY2xhc3MgTG9jYWxTb2NrZXRNYW5hZ2VyQ2xpZW50QmFzZSBpbXBsZW1lbnRzIElMb2NhbFNvY2tldE1hbmFnZXIgewoKICAgIEBOdWxsYWJsZQogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgVGhyZWFkLlVuY2F1Z2h0RXhjZXB0aW9uSGFuZGxlciBnZXRMb2NhbFNvY2tldE1hbmFnZXJDbGllbnRUaHJlYWRVRUgoCiAgICAgICAgQE5vbk51bGwgTG9jYWxTb2NrZXRNYW5hZ2VyIGxvY2FsU29ja2V0TWFuYWdlcikgewogICAgICAgIHJldHVybiBudWxsOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgb25FcnJvcihATm9uTnVsbCBMb2NhbFNvY2tldE1hbmFnZXIgbG9jYWxTb2NrZXRNYW5hZ2VyLAogICAgICAgICAgICAgICAgICAgICAgICBATnVsbGFibGUgTG9jYWxDbGllbnRTb2NrZXQgY2xpZW50U29ja2V0LCBATm9uTnVsbCBFcnJvciBlcnJvcikgewogICAgICAgIC8vIE9ubHkgbG9nIGlmIGxvZyBsZXZlbCBpcyBkZWJ1ZyBvciBoaWdoZXIgc2luY2UgUGVlckNyZWQuY21kbGluZSBtYXkgY29udGFpbiBwcml2YXRlIGluZm8KICAgICAgICBMb2dnZXIubG9nRXJyb3JQcml2YXRlKGdldExvZ1RhZygpLCAib25FcnJvciIpOwogICAgICAgIExvZ2dlci5sb2dFcnJvclByaXZhdGVFeHRlbmRlZChnZXRMb2dUYWcoKSwgTG9jYWxTb2NrZXRNYW5hZ2VyLmdldEVycm9yTG9nU3RyaW5nKGVycm9yLAogICAgICAgICAgICBsb2NhbFNvY2tldE1hbmFnZXIuZ2V0TG9jYWxTb2NrZXRSdW5Db25maWcoKSwgY2xpZW50U29ja2V0KSk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBvbkRpc2FsbG93ZWRDbGllbnRDb25uZWN0ZWQoQE5vbk51bGwgTG9jYWxTb2NrZXRNYW5hZ2VyIGxvY2FsU29ja2V0TWFuYWdlciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATm9uTnVsbCBMb2NhbENsaWVudFNvY2tldCBjbGllbnRTb2NrZXQsIEBOb25OdWxsIEVycm9yIGVycm9yKSB7CiAgICAgICAgTG9nZ2VyLmxvZ1dhcm4oZ2V0TG9nVGFnKCksICJvbkRpc2FsbG93ZWRDbGllbnRDb25uZWN0ZWQiKTsKICAgICAgICBMb2dnZXIubG9nV2FybkV4dGVuZGVkKGdldExvZ1RhZygpLCBMb2NhbFNvY2tldE1hbmFnZXIuZ2V0RXJyb3JMb2dTdHJpbmcoZXJyb3IsCiAgICAgICAgICAgIGxvY2FsU29ja2V0TWFuYWdlci5nZXRMb2NhbFNvY2tldFJ1bkNvbmZpZygpLCBjbGllbnRTb2NrZXQpKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyB2b2lkIG9uQ2xpZW50QWNjZXB0ZWQoQE5vbk51bGwgTG9jYWxTb2NrZXRNYW5hZ2VyIGxvY2FsU29ja2V0TWFuYWdlciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQE5vbk51bGwgTG9jYWxDbGllbnRTb2NrZXQgY2xpZW50U29ja2V0KSB7CiAgICAgICAgLy8gSnVzdCBjbG9zZSBzb2NrZXQgYW5kIGxldCBjaGlsZCBjbGFzcyBoYW5kbGUgYW55IHJlcXVpcmVkIGNvbW11bmljYXRpb24KICAgICAgICBjbGllbnRTb2NrZXQuY2xvc2VDbGllbnRTb2NrZXQodHJ1ZSk7CiAgICB9CgoKCiAgICBwcm90ZWN0ZWQgYWJzdHJhY3QgU3RyaW5nIGdldExvZ1RhZygpOwoKfQo=
+package com.termux.shared.net.socket.local;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.errors.Error;
+import com.termux.shared.logger.Logger;
+
+/** Base helper implementation for {@link ILocalSocketManager}. */
+public abstract class LocalSocketManagerClientBase implements ILocalSocketManager {
+
+    @Nullable
+    @Override
+    public Thread.UncaughtExceptionHandler getLocalSocketManagerClientThreadUEH(
+        @NonNull LocalSocketManager localSocketManager) {
+        return null;
+    }
+
+    @Override
+    public void onError(@NonNull LocalSocketManager localSocketManager,
+                        @Nullable LocalClientSocket clientSocket, @NonNull Error error) {
+        // Only log if log level is debug or higher since PeerCred.cmdline may contain private info
+        Logger.logErrorPrivate(getLogTag(), "onError");
+        Logger.logErrorPrivateExtended(getLogTag(), LocalSocketManager.getErrorLogString(error,
+            localSocketManager.getLocalSocketRunConfig(), clientSocket));
+    }
+
+    @Override
+    public void onDisallowedClientConnected(@NonNull LocalSocketManager localSocketManager,
+                                            @NonNull LocalClientSocket clientSocket, @NonNull Error error) {
+        Logger.logWarn(getLogTag(), "onDisallowedClientConnected");
+        Logger.logWarnExtended(getLogTag(), LocalSocketManager.getErrorLogString(error,
+            localSocketManager.getLocalSocketRunConfig(), clientSocket));
+    }
+
+    @Override
+    public void onClientAccepted(@NonNull LocalSocketManager localSocketManager,
+                                 @NonNull LocalClientSocket clientSocket) {
+        // Just close socket and let child class handle any required communication
+        clientSocket.closeClientSocket(true);
+    }
+
+
+
+    protected abstract String getLogTag();
+
+}

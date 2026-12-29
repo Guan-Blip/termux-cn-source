@@ -1,1 +1,49 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC5mcmFnbWVudHMuc2V0dGluZ3M7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZTsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXA7CmltcG9ydCBhbmRyb2lkeC5wcmVmZXJlbmNlLlByZWZlcmVuY2VEYXRhU3RvcmU7CmltcG9ydCBhbmRyb2lkeC5wcmVmZXJlbmNlLlByZWZlcmVuY2VGcmFnbWVudENvbXBhdDsKaW1wb3J0IGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZU1hbmFnZXI7CgppbXBvcnQgY29tLnRlcm11eC5SOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnNldHRpbmdzLnByZWZlcmVuY2VzLlRlcm11eFRhc2tlckFwcFNoYXJlZFByZWZlcmVuY2VzOwoKQEtlZXAKcHVibGljIGNsYXNzIFRlcm11eFRhc2tlclByZWZlcmVuY2VzRnJhZ21lbnQgZXh0ZW5kcyBQcmVmZXJlbmNlRnJhZ21lbnRDb21wYXQgewoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgb25DcmVhdGVQcmVmZXJlbmNlcyhCdW5kbGUgc2F2ZWRJbnN0YW5jZVN0YXRlLCBTdHJpbmcgcm9vdEtleSkgewogICAgICAgIENvbnRleHQgY29udGV4dCA9IGdldENvbnRleHQoKTsKICAgICAgICBpZiAoY29udGV4dCA9PSBudWxsKSByZXR1cm47CgogICAgICAgIFByZWZlcmVuY2VNYW5hZ2VyIHByZWZlcmVuY2VNYW5hZ2VyID0gZ2V0UHJlZmVyZW5jZU1hbmFnZXIoKTsKICAgICAgICBwcmVmZXJlbmNlTWFuYWdlci5zZXRQcmVmZXJlbmNlRGF0YVN0b3JlKFRlcm11eFRhc2tlclByZWZlcmVuY2VzRGF0YVN0b3JlLmdldEluc3RhbmNlKGNvbnRleHQpKTsKCiAgICAgICAgc2V0UHJlZmVyZW5jZXNGcm9tUmVzb3VyY2UoUi54bWwudGVybXV4X3Rhc2tlcl9wcmVmZXJlbmNlcywgcm9vdEtleSk7CiAgICB9Cgp9CgpjbGFzcyBUZXJtdXhUYXNrZXJQcmVmZXJlbmNlc0RhdGFTdG9yZSBleHRlbmRzIFByZWZlcmVuY2VEYXRhU3RvcmUgewoKICAgIHByaXZhdGUgZmluYWwgQ29udGV4dCBtQ29udGV4dDsKICAgIHByaXZhdGUgZmluYWwgVGVybXV4VGFza2VyQXBwU2hhcmVkUHJlZmVyZW5jZXMgbVByZWZlcmVuY2VzOwoKICAgIHByaXZhdGUgc3RhdGljIFRlcm11eFRhc2tlclByZWZlcmVuY2VzRGF0YVN0b3JlIG1JbnN0YW5jZTsKCiAgICBwcml2YXRlIFRlcm11eFRhc2tlclByZWZlcmVuY2VzRGF0YVN0b3JlKENvbnRleHQgY29udGV4dCkgewogICAgICAgIG1Db250ZXh0ID0gY29udGV4dDsKICAgICAgICBtUHJlZmVyZW5jZXMgPSBUZXJtdXhUYXNrZXJBcHBTaGFyZWRQcmVmZXJlbmNlcy5idWlsZChjb250ZXh0LCB0cnVlKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHN5bmNocm9uaXplZCBUZXJtdXhUYXNrZXJQcmVmZXJlbmNlc0RhdGFTdG9yZSBnZXRJbnN0YW5jZShDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBpZiAobUluc3RhbmNlID09IG51bGwpIHsKICAgICAgICAgICAgbUluc3RhbmNlID0gbmV3IFRlcm11eFRhc2tlclByZWZlcmVuY2VzRGF0YVN0b3JlKGNvbnRleHQpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbUluc3RhbmNlOwogICAgfQoKfQo=
+package com.termux.app.fragments.settings;
+
+import android.content.Context;
+import android.os.Bundle;
+
+import androidx.annotation.Keep;
+import androidx.preference.PreferenceDataStore;
+import androidx.preference.PreferenceFragmentCompat;
+import androidx.preference.PreferenceManager;
+
+import com.termux.R;
+import com.termux.shared.termux.settings.preferences.TermuxTaskerAppSharedPreferences;
+
+@Keep
+public class TermuxTaskerPreferencesFragment extends PreferenceFragmentCompat {
+
+    @Override
+    public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
+        Context context = getContext();
+        if (context == null) return;
+
+        PreferenceManager preferenceManager = getPreferenceManager();
+        preferenceManager.setPreferenceDataStore(TermuxTaskerPreferencesDataStore.getInstance(context));
+
+        setPreferencesFromResource(R.xml.termux_tasker_preferences, rootKey);
+    }
+
+}
+
+class TermuxTaskerPreferencesDataStore extends PreferenceDataStore {
+
+    private final Context mContext;
+    private final TermuxTaskerAppSharedPreferences mPreferences;
+
+    private static TermuxTaskerPreferencesDataStore mInstance;
+
+    private TermuxTaskerPreferencesDataStore(Context context) {
+        mContext = context;
+        mPreferences = TermuxTaskerAppSharedPreferences.build(context, true);
+    }
+
+    public static synchronized TermuxTaskerPreferencesDataStore getInstance(Context context) {
+        if (mInstance == null) {
+            mInstance = new TermuxTaskerPreferencesDataStore(context);
+        }
+        return mInstance;
+    }
+
+}

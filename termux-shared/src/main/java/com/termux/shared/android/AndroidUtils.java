@@ -1,1 +1,270 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5hbmRyb2lkOwoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5BcHBsaWNhdGlvbkluZm87CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucG0uUGFja2FnZUluZm87CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBjb20uZ29vZ2xlLmNvbW1vbi5iYXNlLkpvaW5lcjsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLlI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5kYXRhLkRhdGFVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5tYXJrZG93bi5NYXJrZG93blV0aWxzOwoKaW1wb3J0IGphdmEuaW8uQnVmZmVyZWRSZWFkZXI7CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW1SZWFkZXI7CmltcG9ydCBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdDsKaW1wb3J0IGphdmEudXRpbC5EYXRlOwppbXBvcnQgamF2YS51dGlsLlByb3BlcnRpZXM7CmltcG9ydCBqYXZhLnV0aWwuVGltZVpvbmU7CmltcG9ydCBqYXZhLnV0aWwucmVnZXguTWF0Y2hlcjsKaW1wb3J0IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuOwoKcHVibGljIGNsYXNzIEFuZHJvaWRVdGlscyB7CgogICAgLyoqCiAgICAgKiBHZXQgYSBtYXJrZG93biB7QGxpbmsgU3RyaW5nfSBmb3IgdGhlIGFwcCBpbmZvIGZvciB0aGUgcGFja2FnZSBhc3NvY2lhdGVkIHdpdGggdGhlIHtAY29kZSBjb250ZXh0fS4KICAgICAqIFRoaXMgd2lsbCBjb250YWluIGFkZGl0aW9uYWwgaW5mbyBhYm91dCB0aGUgYXBwIGluIGFkZGl0aW9uIHRvIHRoZSBvbmUgcmV0dXJuZWQgYnkKICAgICAqIHtAbGluayAjZ2V0QXBwSW5mb01hcmtkb3duU3RyaW5nKENvbnRleHQsIFN0cmluZyl9LCB3aGljaCB3aWxsIGJlIGdvdCB2aWEgdGhlIHtAY29kZSBjb250ZXh0fQogICAgICogb2JqZWN0LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSBjb250ZXh0IGZvciBvcGVyYXRpb25zIGZvciB0aGUgcGFja2FnZS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUgbWFya2Rvd24ge0BsaW5rIFN0cmluZ30uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldEFwcEluZm9NYXJrZG93blN0cmluZyhATm9uTnVsbCBmaW5hbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBTdHJpbmdCdWlsZGVyIG1hcmtkb3duU3RyaW5nID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKCiAgICAgICAgU3RyaW5nIGFwcEluZm8gPSBnZXRBcHBJbmZvTWFya2Rvd25TdHJpbmcoY29udGV4dCwgY29udGV4dC5nZXRQYWNrYWdlTmFtZSgpKTsKICAgICAgICBpZiAoYXBwSW5mbyA9PSBudWxsKQogICAgICAgICAgICByZXR1cm4gbWFya2Rvd25TdHJpbmcudG9TdHJpbmcoKTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZChhcHBJbmZvKTsKCiAgICAgICAgU3RyaW5nIGZpbGVzRGlyID0gY29udGV4dC5nZXRGaWxlc0RpcigpLmdldEFic29sdXRlUGF0aCgpOwogICAgICAgIGlmICghZmlsZXNEaXIuZXF1YWxzKCIvZGF0YS91c2VyLzAvIiArIGNvbnRleHQuZ2V0UGFja2FnZU5hbWUoKSArICIvZmlsZXMiKSAmJgogICAgICAgICAgICAhZmlsZXNEaXIuZXF1YWxzKCIvZGF0YS9kYXRhLyIgKyBjb250ZXh0LmdldFBhY2thZ2VOYW1lKCkgKyAiL2ZpbGVzIikpCiAgICAgICAgICAgIEFuZHJvaWRVdGlscy5hcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsIkZJTEVTX0RJUiIsIGZpbGVzRGlyKTsKCgogICAgICAgIGlmKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk4pIHsKICAgICAgICAgICAgTG9uZyB1c2VySWQgPSBQYWNrYWdlVXRpbHMuZ2V0VXNlcklkRm9yUGFja2FnZShjb250ZXh0KTsKICAgICAgICAgICAgaWYgKHVzZXJJZCA9PSBudWxsIHx8IHVzZXJJZCAhPSAwKQogICAgICAgICAgICAgICAgQW5kcm9pZFV0aWxzLmFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIlVTRVJfSUQiLCB1c2VySWQpOwogICAgICAgIH0KCiAgICAgICAgQW5kcm9pZFV0aWxzLmFwcGVuZFByb3BlcnR5VG9NYXJrZG93bklmU2V0KG1hcmtkb3duU3RyaW5nLCJQUk9GSUxFX09XTkVSIiwgUGFja2FnZVV0aWxzLmdldFByb2ZpbGVPd25lclBhY2thZ2VOYW1lRm9yVXNlcihjb250ZXh0KSk7CgogICAgICAgIHJldHVybiBtYXJrZG93blN0cmluZy50b1N0cmluZygpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IGEgbWFya2Rvd24ge0BsaW5rIFN0cmluZ30gZm9yIHRoZSBhcHAgaW5mbyBmb3IgdGhlIHtAY29kZSBwYWNrYWdlTmFtZX0uCiAgICAgKgogICAgICogQHBhcmFtIGNvbnRleHQgVGhlIHtAbGluayBDb250ZXh0fSBmb3Igb3BlcmF0aW9ucy4KICAgICAqIEBwYXJhbSBwYWNrYWdlTmFtZSBUaGUgcGFja2FnZSBuYW1lIG9mIHRoZSBwYWNrYWdlLgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSBtYXJrZG93biB7QGxpbmsgU3RyaW5nfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0QXBwSW5mb01hcmtkb3duU3RyaW5nKEBOb25OdWxsIGZpbmFsIENvbnRleHQgY29udGV4dCwgQE5vbk51bGwgZmluYWwgU3RyaW5nIHBhY2thZ2VOYW1lKSB7CiAgICAgICAgUGFja2FnZUluZm8gcGFja2FnZUluZm8gPSBQYWNrYWdlVXRpbHMuZ2V0UGFja2FnZUluZm9Gb3JQYWNrYWdlKGNvbnRleHQsIHBhY2thZ2VOYW1lKTsKICAgICAgICBpZiAocGFja2FnZUluZm8gPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgQXBwbGljYXRpb25JbmZvIGFwcGxpY2F0aW9uSW5mbyA9IFBhY2thZ2VVdGlscy5nZXRBcHBsaWNhdGlvbkluZm9Gb3JQYWNrYWdlKGNvbnRleHQsIHBhY2thZ2VOYW1lKTsKICAgICAgICBpZiAoYXBwbGljYXRpb25JbmZvID09IG51bGwpIHJldHVybiBudWxsOwoKICAgICAgICBTdHJpbmdCdWlsZGVyIG1hcmtkb3duU3RyaW5nID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKCiAgICAgICAgQW5kcm9pZFV0aWxzLmFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywiQVBQX05BTUUiLCBQYWNrYWdlVXRpbHMuZ2V0QXBwTmFtZUZvclBhY2thZ2UoY29udGV4dCwgYXBwbGljYXRpb25JbmZvKSk7CiAgICAgICAgQW5kcm9pZFV0aWxzLmFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywiUEFDS0FHRV9OQU1FIiwgUGFja2FnZVV0aWxzLmdldFBhY2thZ2VOYW1lRm9yUGFja2FnZShhcHBsaWNhdGlvbkluZm8pKTsKICAgICAgICBBbmRyb2lkVXRpbHMuYXBwZW5kUHJvcGVydHlUb01hcmtkb3duKG1hcmtkb3duU3RyaW5nLCJWRVJTSU9OX05BTUUiLCBQYWNrYWdlVXRpbHMuZ2V0VmVyc2lvbk5hbWVGb3JQYWNrYWdlKHBhY2thZ2VJbmZvKSk7CiAgICAgICAgQW5kcm9pZFV0aWxzLmFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywiVkVSU0lPTl9DT0RFIiwgUGFja2FnZVV0aWxzLmdldFZlcnNpb25Db2RlRm9yUGFja2FnZShwYWNrYWdlSW5mbykpOwogICAgICAgIEFuZHJvaWRVdGlscy5hcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsIlVJRCIsIFBhY2thZ2VVdGlscy5nZXRVaWRGb3JQYWNrYWdlKGFwcGxpY2F0aW9uSW5mbykpOwogICAgICAgIEFuZHJvaWRVdGlscy5hcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsIlRBUkdFVF9TREsiLCBQYWNrYWdlVXRpbHMuZ2V0VGFyZ2V0U0RLRm9yUGFja2FnZShhcHBsaWNhdGlvbkluZm8pKTsKICAgICAgICBBbmRyb2lkVXRpbHMuYXBwZW5kUHJvcGVydHlUb01hcmtkb3duKG1hcmtkb3duU3RyaW5nLCJJU19ERUJVR0dBQkxFX0JVSUxEIiwgUGFja2FnZVV0aWxzLmlzQXBwRm9yUGFja2FnZUFEZWJ1Z2dhYmxlQnVpbGQoYXBwbGljYXRpb25JbmZvKSk7CgogICAgICAgIGlmIChQYWNrYWdlVXRpbHMuaXNBcHBJbnN0YWxsZWRPbkV4dGVybmFsU3RvcmFnZShhcHBsaWNhdGlvbkluZm8pKSB7CiAgICAgICAgICAgIEFuZHJvaWRVdGlscy5hcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsIkFQS19QQVRIIiwgUGFja2FnZVV0aWxzLmdldEJhc2VBUEtQYXRoRm9yUGFja2FnZShhcHBsaWNhdGlvbkluZm8pKTsKICAgICAgICAgICAgQW5kcm9pZFV0aWxzLmFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywiSVNfSU5TVEFMTEVEX09OX0VYVEVSTkFMX1NUT1JBR0UiLCB0cnVlKTsKICAgICAgICB9CgogICAgICAgIEFuZHJvaWRVdGlscy5hcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsIlNFX1BST0NFU1NfQ09OVEVYVCIsIFNFTGludXhVdGlscy5nZXRDb250ZXh0KCkpOwogICAgICAgIEFuZHJvaWRVdGlscy5hcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsIlNFX0ZJTEVfQ09OVEVYVCIsIFNFTGludXhVdGlscy5nZXRGaWxlQ29udGV4dChjb250ZXh0LmdldEZpbGVzRGlyKCkuZ2V0QWJzb2x1dGVQYXRoKCkpKTsKCiAgICAgICAgU3RyaW5nIHNlSW5mb1VzZXIgPSBQYWNrYWdlVXRpbHMuZ2V0QXBwbGljYXRpb25JbmZvU2VJbmZvVXNlckZvclBhY2thZ2UoYXBwbGljYXRpb25JbmZvKTsKICAgICAgICBBbmRyb2lkVXRpbHMuYXBwZW5kUHJvcGVydHlUb01hcmtkb3duKG1hcmtkb3duU3RyaW5nLCJTRV9JTkZPIiwgUGFja2FnZVV0aWxzLmdldEFwcGxpY2F0aW9uSW5mb1NlSW5mb0ZvclBhY2thZ2UoYXBwbGljYXRpb25JbmZvKSArCiAgICAgICAgICAgIChEYXRhVXRpbHMuaXNOdWxsT3JFbXB0eShzZUluZm9Vc2VyKSA/ICIiIDogc2VJbmZvVXNlcikpOwoKICAgICAgICByZXR1cm4gbWFya2Rvd25TdHJpbmcudG9TdHJpbmcoKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXREZXZpY2VJbmZvTWFya2Rvd25TdHJpbmcoQE5vbk51bGwgZmluYWwgQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgcmV0dXJuIGdldERldmljZUluZm9NYXJrZG93blN0cmluZyhjb250ZXh0LCBmYWxzZSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgYSBtYXJrZG93biB7QGxpbmsgU3RyaW5nfSBmb3IgdGhlIGRldmljZSBpbmZvLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSBjb250ZXh0IGZvciBvcGVyYXRpb25zLgogICAgICogQHBhcmFtIGFkZFBoYW50b21Qcm9jZXNzZXNJbmZvIElmIHBoYW50b20gcHJvY2Vzc2VzIGluZm8gc2hvdWxkIGJlIGFkZGVkIG9uIEFuZHJvaWQgPj0gMTIuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIG1hcmtkb3duIHtAbGluayBTdHJpbmd9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXREZXZpY2VJbmZvTWFya2Rvd25TdHJpbmcoQE5vbk51bGwgZmluYWwgQ29udGV4dCBjb250ZXh0LCBib29sZWFuIGFkZFBoYW50b21Qcm9jZXNzZXNJbmZvKSB7CiAgICAgICAgLy8gU29tZSBwcm9wZXJ0aWVzIGNhbm5vdCBiZSByZWFkIHdpdGgge0BsaW5rIFN5c3RlbSNnZXRQcm9wZXJ0eShTdHJpbmcpfSBidXQgY2FuIGJlIHJlYWQKICAgICAgICAvLyBkaXJlY3RseSBieSBydW5uaW5nIGdldHByb3AgY29tbWFuZAogICAgICAgIFByb3BlcnRpZXMgc3lzdGVtUHJvcGVydGllcyA9IGdldFN5c3RlbVByb3BlcnRpZXMoKTsKCiAgICAgICAgU3RyaW5nQnVpbGRlciBtYXJrZG93blN0cmluZyA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CgogICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZCgiIyMgRGV2aWNlIEluZm8iKTsKCiAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcblxuIyMjIFNvZnR3YXJlXG4iKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsIk9TX1ZFUlNJT04iLCBnZXRTeXN0ZW1Qcm9wZXJ0eVdpdGhBbmRyb2lkQVBJKCJvcy52ZXJzaW9uIikpOwogICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIlNES19JTlQiLCBCdWlsZC5WRVJTSU9OLlNES19JTlQpOwogICAgICAgIC8vIElmIGl0cyBhIHJlbGVhc2UgdmVyc2lvbgogICAgICAgIGlmICgiUkVMIi5lcXVhbHMoQnVpbGQuVkVSU0lPTi5DT0RFTkFNRSkpCiAgICAgICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIlJFTEVBU0UiLCBCdWlsZC5WRVJTSU9OLlJFTEVBU0UpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgYXBwZW5kUHJvcGVydHlUb01hcmtkb3duKG1hcmtkb3duU3RyaW5nLCAiQ09ERU5BTUUiLCBCdWlsZC5WRVJTSU9OLkNPREVOQU1FKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsICJJRCIsIEJ1aWxkLklEKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsICJESVNQTEFZIiwgQnVpbGQuRElTUExBWSk7CiAgICAgICAgYXBwZW5kUHJvcGVydHlUb01hcmtkb3duKG1hcmtkb3duU3RyaW5nLCAiSU5DUkVNRU5UQUwiLCBCdWlsZC5WRVJTSU9OLklOQ1JFTUVOVEFMKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd25JZlNldChtYXJrZG93blN0cmluZywgIlNFQ1VSSVRZX1BBVENIIiwgc3lzdGVtUHJvcGVydGllcy5nZXRQcm9wZXJ0eSgicm8uYnVpbGQudmVyc2lvbi5zZWN1cml0eV9wYXRjaCIpKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd25JZlNldChtYXJrZG93blN0cmluZywgIklTX0RFQlVHR0FCTEUiLCBzeXN0ZW1Qcm9wZXJ0aWVzLmdldFByb3BlcnR5KCJyby5kZWJ1Z2dhYmxlIikpOwogICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bklmU2V0KG1hcmtkb3duU3RyaW5nLCAiSVNfRU1VTEFUT1IiLCBzeXN0ZW1Qcm9wZXJ0aWVzLmdldFByb3BlcnR5KCJyby5ib290LnFlbXUiKSk7CiAgICAgICAgYXBwZW5kUHJvcGVydHlUb01hcmtkb3duSWZTZXQobWFya2Rvd25TdHJpbmcsICJJU19UUkVCTEVfRU5BQkxFRCIsIHN5c3RlbVByb3BlcnRpZXMuZ2V0UHJvcGVydHkoInJvLnRyZWJsZS5lbmFibGVkIikpOwogICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIlRZUEUiLCBCdWlsZC5UWVBFKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsICJUQUdTIiwgQnVpbGQuVEFHUyk7CgogICAgICAgIC8vIElmIG9uIEFuZHJvaWQgPj0gMTIKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID4gQnVpbGQuVkVSU0lPTl9DT0RFUy5SKSB7CiAgICAgICAgICAgIEludGVnZXIgbWF4UGhhbnRvbVByb2Nlc3NlcyA9IFBoYW50b21Qcm9jZXNzVXRpbHMuZ2V0QWN0aXZpdHlNYW5hZ2VyTWF4UGhhbnRvbVByb2Nlc3Nlcyhjb250ZXh0KTsKICAgICAgICAgICAgaWYgKG1heFBoYW50b21Qcm9jZXNzZXMgIT0gbnVsbCkKICAgICAgICAgICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIk1BWF9QSEFOVE9NX1BST0NFU1NFUyIsIG1heFBoYW50b21Qcm9jZXNzZXMpOwogICAgICAgICAgICBlbHNlCiAgICAgICAgICAgICAgICBhcHBlbmRMaXRlcmFsUHJvcGVydHlUb01hcmtkb3duKG1hcmtkb3duU3RyaW5nLCAiTUFYX1BIQU5UT01fUFJPQ0VTU0VTIiwgIi0gKCoiICsgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcubXNnX3JlcXVpcmVzX2R1bXBfYW5kX3BhY2thZ2VfdXNhZ2Vfc3RhdHNfcGVybWlzc2lvbnMpICsgIiopIik7CgogICAgICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsICJNT05JVE9SX1BIQU5UT01fUFJPQ1MiLCBQaGFudG9tUHJvY2Vzc1V0aWxzLmdldEZlYXR1cmVGbGFnTW9uaXRvclBoYW50b21Qcm9jc1ZhbHVlU3RyaW5nKGNvbnRleHQpLmdldE5hbWUoKSk7CiAgICAgICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIkRFVklDRV9DT05GSUdfU1lOQ19ESVNBQkxFRCIsIFBoYW50b21Qcm9jZXNzVXRpbHMuZ2V0U2V0dGluZ3NHbG9iYWxEZXZpY2VDb25maWdTeW5jRGlzYWJsZWQoY29udGV4dCkpOwogICAgICAgIH0KCiAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcblxuIyMjIEhhcmR3YXJlXG4iKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsICJNQU5VRkFDVFVSRVIiLCBCdWlsZC5NQU5VRkFDVFVSRVIpOwogICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIkJSQU5EIiwgQnVpbGQuQlJBTkQpOwogICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIk1PREVMIiwgQnVpbGQuTU9ERUwpOwogICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIlBST0RVQ1QiLCBCdWlsZC5QUk9EVUNUKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsICJCT0FSRCIsIEJ1aWxkLkJPQVJEKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsICJIQVJEV0FSRSIsIEJ1aWxkLkhBUkRXQVJFKTsKICAgICAgICBhcHBlbmRQcm9wZXJ0eVRvTWFya2Rvd24obWFya2Rvd25TdHJpbmcsICJERVZJQ0UiLCBCdWlsZC5ERVZJQ0UpOwogICAgICAgIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihtYXJrZG93blN0cmluZywgIlNVUFBPUlRFRF9BQklTIiwgSm9pbmVyLm9uKCIsICIpLnNraXBOdWxscygpLmpvaW4oQnVpbGQuU1VQUE9SVEVEX0FCSVMpKTsKCiAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcbiMjXG4iKTsKCiAgICAgICAgcmV0dXJuIG1hcmtkb3duU3RyaW5nLnRvU3RyaW5nKCk7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIFByb3BlcnRpZXMgZ2V0U3lzdGVtUHJvcGVydGllcygpIHsKICAgICAgICBQcm9wZXJ0aWVzIHN5c3RlbVByb3BlcnRpZXMgPSBuZXcgUHJvcGVydGllcygpOwoKICAgICAgICAvLyBnZXRwcm9wIGNvbW1hbmRzIHJldHVybnMgdmFsdWVzIGluIHRoZSBmb3JtYXQgYFtrZXldOiBbdmFsdWVdYAogICAgICAgIC8vIFJlZ2V4IG1hdGNoZXMgc3RyaW5nIHN0YXJ0aW5nIHdpdGggYSBsaXRlcmFsIGBbYCwKICAgICAgICAvLyBmb2xsb3dlZCBieSBvbmUgb3IgbW9yZSBjaGFyYWN0ZXJzIHRoYXQgZG8gbm90IG1hdGNoIGEgY2xvc2luZyBzcXVhcmUgYnJhY2tldCBhcyB0aGUga2V5LAogICAgICAgIC8vIGZvbGxvd2VkIGJ5IGEgbGl0ZXJhbCBgXTogW2AsCiAgICAgICAgLy8gZm9sbG93ZWQgYnkgb25lIG9yIG1vcmUgY2hhcmFjdGVycyBhcyB0aGUgdmFsdWUsCiAgICAgICAgLy8gZm9sbG93ZWQgYnkgc3RyaW5nIGVuZGluZyB3aXRoIGxpdGVyYWwgYF1gCiAgICAgICAgLy8gbXVsdGlsaW5lIHZhbHVlcyB3aWxsIGJlIGlnbm9yZWQKICAgICAgICBQYXR0ZXJuIHByb3BlcnRpZXNQYXR0ZXJuID0gUGF0dGVybi5jb21waWxlKCJeXFxbKFteXV0rKV06IFxcWyguKyldJCIpOwoKICAgICAgICB0cnkgewogICAgICAgICAgICBQcm9jZXNzIHByb2Nlc3MgPSBuZXcgUHJvY2Vzc0J1aWxkZXIoKQogICAgICAgICAgICAgICAgLmNvbW1hbmQoIi9zeXN0ZW0vYmluL2dldHByb3AiKQogICAgICAgICAgICAgICAgLnJlZGlyZWN0RXJyb3JTdHJlYW0odHJ1ZSkKICAgICAgICAgICAgICAgIC5zdGFydCgpOwoKICAgICAgICAgICAgSW5wdXRTdHJlYW0gaW5wdXRTdHJlYW0gPSBwcm9jZXNzLmdldElucHV0U3RyZWFtKCk7CiAgICAgICAgICAgIEJ1ZmZlcmVkUmVhZGVyIGJ1ZmZlcmVkUmVhZGVyID0gbmV3IEJ1ZmZlcmVkUmVhZGVyKG5ldyBJbnB1dFN0cmVhbVJlYWRlcihpbnB1dFN0cmVhbSkpOwogICAgICAgICAgICBTdHJpbmcgbGluZSwga2V5LCB2YWx1ZTsKCiAgICAgICAgICAgIHdoaWxlICgobGluZSA9IGJ1ZmZlcmVkUmVhZGVyLnJlYWRMaW5lKCkpICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIE1hdGNoZXIgbWF0Y2hlciA9IHByb3BlcnRpZXNQYXR0ZXJuLm1hdGNoZXIobGluZSk7CiAgICAgICAgICAgICAgICBpZiAobWF0Y2hlci5tYXRjaGVzKCkpIHsKICAgICAgICAgICAgICAgICAgICBrZXkgPSBtYXRjaGVyLmdyb3VwKDEpOwogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gbWF0Y2hlci5ncm91cCgyKTsKICAgICAgICAgICAgICAgICAgICBpZiAoa2V5ICE9IG51bGwgJiYgdmFsdWUgIT0gbnVsbCAmJiAha2V5LmlzRW1wdHkoKSAmJiAhdmFsdWUuaXNFbXB0eSgpKQogICAgICAgICAgICAgICAgICAgICAgICBzeXN0ZW1Qcm9wZXJ0aWVzLnB1dChrZXksIHZhbHVlKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgYnVmZmVyZWRSZWFkZXIuY2xvc2UoKTsKICAgICAgICAgICAgcHJvY2Vzcy5kZXN0cm95KCk7CgogICAgICAgIH0gY2F0Y2ggKElPRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZSgiRmFpbGVkIHRvIGdldCBydW4gXCIvc3lzdGVtL2Jpbi9nZXRwcm9wXCIgdG8gZ2V0IHN5c3RlbSBwcm9wZXJ0aWVzLiIsIGUpOwogICAgICAgIH0KCiAgICAgICAgLy9mb3IgKFN0cmluZyBrZXkgOiBzeXN0ZW1Qcm9wZXJ0aWVzLnN0cmluZ1Byb3BlcnR5TmFtZXMoKSkgewogICAgICAgIC8vICAgIExvZ2dlci5sb2dWZXJib3NlKGtleSArICI6ICIgKyAgc3lzdGVtUHJvcGVydGllcy5nZXQoa2V5KSk7CiAgICAgICAgLy99CgogICAgICAgIHJldHVybiBzeXN0ZW1Qcm9wZXJ0aWVzOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldFN5c3RlbVByb3BlcnR5V2l0aEFuZHJvaWRBUEkoQE5vbk51bGwgU3RyaW5nIHByb3BlcnR5KSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmV0dXJuIFN5c3RlbS5nZXRQcm9wZXJ0eShwcm9wZXJ0eSk7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1ZlcmJvc2UoIkZhaWxlZCB0byBnZXQgc3lzdGVtIHByb3BlcnR5IFwiIiArIHByb3BlcnR5ICsgIlwiOiIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgYXBwZW5kUHJvcGVydHlUb01hcmtkb3duSWZTZXQoU3RyaW5nQnVpbGRlciBtYXJrZG93blN0cmluZywgU3RyaW5nIGxhYmVsLCBPYmplY3QgdmFsdWUpIHsKICAgICAgICBpZiAodmFsdWUgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgIGlmICh2YWx1ZSBpbnN0YW5jZW9mIFN0cmluZyAmJiAoKChTdHJpbmcpIHZhbHVlKS5pc0VtcHR5KCkpIHx8ICJSRUwiLmVxdWFscyh2YWx1ZSkpIHJldHVybjsKICAgICAgICBtYXJrZG93blN0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKGdldFByb3BlcnR5TWFya2Rvd24obGFiZWwsIHZhbHVlKSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyB2b2lkIGFwcGVuZFByb3BlcnR5VG9NYXJrZG93bihTdHJpbmdCdWlsZGVyIG1hcmtkb3duU3RyaW5nLCBTdHJpbmcgbGFiZWwsIE9iamVjdCB2YWx1ZSkgewogICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoZ2V0UHJvcGVydHlNYXJrZG93bihsYWJlbCwgdmFsdWUpKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRQcm9wZXJ0eU1hcmtkb3duKFN0cmluZyBsYWJlbCwgT2JqZWN0IHZhbHVlKSB7CiAgICAgICAgcmV0dXJuIE1hcmtkb3duVXRpbHMuZ2V0U2luZ2xlTGluZU1hcmtkb3duU3RyaW5nRW50cnkobGFiZWwsIHZhbHVlLCAiLSIpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBhcHBlbmRMaXRlcmFsUHJvcGVydHlUb01hcmtkb3duKFN0cmluZ0J1aWxkZXIgbWFya2Rvd25TdHJpbmcsIFN0cmluZyBsYWJlbCwgT2JqZWN0IHZhbHVlKSB7CiAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChnZXRMaXRlcmFsUHJvcGVydHlNYXJrZG93bihsYWJlbCwgdmFsdWUpKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRMaXRlcmFsUHJvcGVydHlNYXJrZG93bihTdHJpbmcgbGFiZWwsIE9iamVjdCB2YWx1ZSkgewogICAgICAgIHJldHVybiBNYXJrZG93blV0aWxzLmdldExpdGVyYWxTaW5nbGVMaW5lTWFya2Rvd25TdHJpbmdFbnRyeShsYWJlbCwgdmFsdWUsICItIik7CiAgICB9CgoKCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRDdXJyZW50VGltZVN0YW1wKCkgewogICAgICAgIEBTdXBwcmVzc0xpbnQoIlNpbXBsZURhdGVGb3JtYXQiKQogICAgICAgIGZpbmFsIFNpbXBsZURhdGVGb3JtYXQgZGYgPSBuZXcgU2ltcGxlRGF0ZUZvcm1hdCgieXl5eS1NTS1kZCBISDptbTpzcyB6Iik7CiAgICAgICAgZGYuc2V0VGltZVpvbmUoVGltZVpvbmUuZ2V0VGltZVpvbmUoIlVUQyIpKTsKICAgICAgICByZXR1cm4gZGYuZm9ybWF0KG5ldyBEYXRlKCkpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldEN1cnJlbnRNaWxsaVNlY29uZFVUQ1RpbWVTdGFtcCgpIHsKICAgICAgICBAU3VwcHJlc3NMaW50KCJTaW1wbGVEYXRlRm9ybWF0IikKICAgICAgICBmaW5hbCBTaW1wbGVEYXRlRm9ybWF0IGRmID0gbmV3IFNpbXBsZURhdGVGb3JtYXQoInl5eXktTU0tZGQgSEg6bW06c3MuU1NTIHoiKTsKICAgICAgICBkZi5zZXRUaW1lWm9uZShUaW1lWm9uZS5nZXRUaW1lWm9uZSgiVVRDIikpOwogICAgICAgIHJldHVybiBkZi5mb3JtYXQobmV3IERhdGUoKSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0Q3VycmVudE1pbGxpU2Vjb25kTG9jYWxUaW1lU3RhbXAoKSB7CiAgICAgICAgQFN1cHByZXNzTGludCgiU2ltcGxlRGF0ZUZvcm1hdCIpCiAgICAgICAgZmluYWwgU2ltcGxlRGF0ZUZvcm1hdCBkZiA9IG5ldyBTaW1wbGVEYXRlRm9ybWF0KCJ5eXl5LU1NLWRkX0hILm1tLnNzLlNTUyIpOwogICAgICAgIGRmLnNldFRpbWVab25lKFRpbWVab25lLmdldERlZmF1bHQoKSk7CiAgICAgICAgcmV0dXJuIGRmLmZvcm1hdChuZXcgRGF0ZSgpKTsKICAgIH0KCn0K
+package com.termux.shared.android;
+
+import android.annotation.SuppressLint;
+import android.content.Context;
+import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageInfo;
+import android.os.Build;
+
+import androidx.annotation.NonNull;
+
+import com.google.common.base.Joiner;
+import com.termux.shared.R;
+import com.termux.shared.data.DataUtils;
+import com.termux.shared.logger.Logger;
+import com.termux.shared.markdown.MarkdownUtils;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.Properties;
+import java.util.TimeZone;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+public class AndroidUtils {
+
+    /**
+     * Get a markdown {@link String} for the app info for the package associated with the {@code context}.
+     * This will contain additional info about the app in addition to the one returned by
+     * {@link #getAppInfoMarkdownString(Context, String)}, which will be got via the {@code context}
+     * object.
+     *
+     * @param context The context for operations for the package.
+     * @return Returns the markdown {@link String}.
+     */
+    public static String getAppInfoMarkdownString(@NonNull final Context context) {
+        StringBuilder markdownString = new StringBuilder();
+
+        String appInfo = getAppInfoMarkdownString(context, context.getPackageName());
+        if (appInfo == null)
+            return markdownString.toString();
+        else
+            markdownString.append(appInfo);
+
+        String filesDir = context.getFilesDir().getAbsolutePath();
+        if (!filesDir.equals("/data/user/0/" + context.getPackageName() + "/files") &&
+            !filesDir.equals("/data/data/" + context.getPackageName() + "/files"))
+            AndroidUtils.appendPropertyToMarkdown(markdownString,"FILES_DIR", filesDir);
+
+
+        if(Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            Long userId = PackageUtils.getUserIdForPackage(context);
+            if (userId == null || userId != 0)
+                AndroidUtils.appendPropertyToMarkdown(markdownString, "USER_ID", userId);
+        }
+
+        AndroidUtils.appendPropertyToMarkdownIfSet(markdownString,"PROFILE_OWNER", PackageUtils.getProfileOwnerPackageNameForUser(context));
+
+        return markdownString.toString();
+    }
+
+    /**
+     * Get a markdown {@link String} for the app info for the {@code packageName}.
+     *
+     * @param context The {@link Context} for operations.
+     * @param packageName The package name of the package.
+     * @return Returns the markdown {@link String}.
+     */
+    public static String getAppInfoMarkdownString(@NonNull final Context context, @NonNull final String packageName) {
+        PackageInfo packageInfo = PackageUtils.getPackageInfoForPackage(context, packageName);
+        if (packageInfo == null) return null;
+        ApplicationInfo applicationInfo = PackageUtils.getApplicationInfoForPackage(context, packageName);
+        if (applicationInfo == null) return null;
+
+        StringBuilder markdownString = new StringBuilder();
+
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"APP_NAME", PackageUtils.getAppNameForPackage(context, applicationInfo));
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"PACKAGE_NAME", PackageUtils.getPackageNameForPackage(applicationInfo));
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"VERSION_NAME", PackageUtils.getVersionNameForPackage(packageInfo));
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"VERSION_CODE", PackageUtils.getVersionCodeForPackage(packageInfo));
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"UID", PackageUtils.getUidForPackage(applicationInfo));
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"TARGET_SDK", PackageUtils.getTargetSDKForPackage(applicationInfo));
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"IS_DEBUGGABLE_BUILD", PackageUtils.isAppForPackageADebuggableBuild(applicationInfo));
+
+        if (PackageUtils.isAppInstalledOnExternalStorage(applicationInfo)) {
+            AndroidUtils.appendPropertyToMarkdown(markdownString,"APK_PATH", PackageUtils.getBaseAPKPathForPackage(applicationInfo));
+            AndroidUtils.appendPropertyToMarkdown(markdownString,"IS_INSTALLED_ON_EXTERNAL_STORAGE", true);
+        }
+
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"SE_PROCESS_CONTEXT", SELinuxUtils.getContext());
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"SE_FILE_CONTEXT", SELinuxUtils.getFileContext(context.getFilesDir().getAbsolutePath()));
+
+        String seInfoUser = PackageUtils.getApplicationInfoSeInfoUserForPackage(applicationInfo);
+        AndroidUtils.appendPropertyToMarkdown(markdownString,"SE_INFO", PackageUtils.getApplicationInfoSeInfoForPackage(applicationInfo) +
+            (DataUtils.isNullOrEmpty(seInfoUser) ? "" : seInfoUser));
+
+        return markdownString.toString();
+    }
+
+    public static String getDeviceInfoMarkdownString(@NonNull final Context context) {
+        return getDeviceInfoMarkdownString(context, false);
+    }
+
+    /**
+     * Get a markdown {@link String} for the device info.
+     *
+     * @param context The context for operations.
+     * @param addPhantomProcessesInfo If phantom processes info should be added on Android >= 12.
+     * @return Returns the markdown {@link String}.
+     */
+    public static String getDeviceInfoMarkdownString(@NonNull final Context context, boolean addPhantomProcessesInfo) {
+        // Some properties cannot be read with {@link System#getProperty(String)} but can be read
+        // directly by running getprop command
+        Properties systemProperties = getSystemProperties();
+
+        StringBuilder markdownString = new StringBuilder();
+
+        markdownString.append("## Device Info");
+
+        markdownString.append("\n\n### Software\n");
+        appendPropertyToMarkdown(markdownString,"OS_VERSION", getSystemPropertyWithAndroidAPI("os.version"));
+        appendPropertyToMarkdown(markdownString, "SDK_INT", Build.VERSION.SDK_INT);
+        // If its a release version
+        if ("REL".equals(Build.VERSION.CODENAME))
+            appendPropertyToMarkdown(markdownString, "RELEASE", Build.VERSION.RELEASE);
+        else
+            appendPropertyToMarkdown(markdownString, "CODENAME", Build.VERSION.CODENAME);
+        appendPropertyToMarkdown(markdownString, "ID", Build.ID);
+        appendPropertyToMarkdown(markdownString, "DISPLAY", Build.DISPLAY);
+        appendPropertyToMarkdown(markdownString, "INCREMENTAL", Build.VERSION.INCREMENTAL);
+        appendPropertyToMarkdownIfSet(markdownString, "SECURITY_PATCH", systemProperties.getProperty("ro.build.version.security_patch"));
+        appendPropertyToMarkdownIfSet(markdownString, "IS_DEBUGGABLE", systemProperties.getProperty("ro.debuggable"));
+        appendPropertyToMarkdownIfSet(markdownString, "IS_EMULATOR", systemProperties.getProperty("ro.boot.qemu"));
+        appendPropertyToMarkdownIfSet(markdownString, "IS_TREBLE_ENABLED", systemProperties.getProperty("ro.treble.enabled"));
+        appendPropertyToMarkdown(markdownString, "TYPE", Build.TYPE);
+        appendPropertyToMarkdown(markdownString, "TAGS", Build.TAGS);
+
+        // If on Android >= 12
+        if (Build.VERSION.SDK_INT > Build.VERSION_CODES.R) {
+            Integer maxPhantomProcesses = PhantomProcessUtils.getActivityManagerMaxPhantomProcesses(context);
+            if (maxPhantomProcesses != null)
+                appendPropertyToMarkdown(markdownString, "MAX_PHANTOM_PROCESSES", maxPhantomProcesses);
+            else
+                appendLiteralPropertyToMarkdown(markdownString, "MAX_PHANTOM_PROCESSES", "- (*" + context.getString(R.string.msg_requires_dump_and_package_usage_stats_permissions) + "*)");
+
+            appendPropertyToMarkdown(markdownString, "MONITOR_PHANTOM_PROCS", PhantomProcessUtils.getFeatureFlagMonitorPhantomProcsValueString(context).getName());
+            appendPropertyToMarkdown(markdownString, "DEVICE_CONFIG_SYNC_DISABLED", PhantomProcessUtils.getSettingsGlobalDeviceConfigSyncDisabled(context));
+        }
+
+        markdownString.append("\n\n### Hardware\n");
+        appendPropertyToMarkdown(markdownString, "MANUFACTURER", Build.MANUFACTURER);
+        appendPropertyToMarkdown(markdownString, "BRAND", Build.BRAND);
+        appendPropertyToMarkdown(markdownString, "MODEL", Build.MODEL);
+        appendPropertyToMarkdown(markdownString, "PRODUCT", Build.PRODUCT);
+        appendPropertyToMarkdown(markdownString, "BOARD", Build.BOARD);
+        appendPropertyToMarkdown(markdownString, "HARDWARE", Build.HARDWARE);
+        appendPropertyToMarkdown(markdownString, "DEVICE", Build.DEVICE);
+        appendPropertyToMarkdown(markdownString, "SUPPORTED_ABIS", Joiner.on(", ").skipNulls().join(Build.SUPPORTED_ABIS));
+
+        markdownString.append("\n##\n");
+
+        return markdownString.toString();
+    }
+
+
+
+    public static Properties getSystemProperties() {
+        Properties systemProperties = new Properties();
+
+        // getprop commands returns values in the format `[key]: [value]`
+        // Regex matches string starting with a literal `[`,
+        // followed by one or more characters that do not match a closing square bracket as the key,
+        // followed by a literal `]: [`,
+        // followed by one or more characters as the value,
+        // followed by string ending with literal `]`
+        // multiline values will be ignored
+        Pattern propertiesPattern = Pattern.compile("^\\[([^]]+)]: \\[(.+)]$");
+
+        try {
+            Process process = new ProcessBuilder()
+                .command("/system/bin/getprop")
+                .redirectErrorStream(true)
+                .start();
+
+            InputStream inputStream = process.getInputStream();
+            BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream));
+            String line, key, value;
+
+            while ((line = bufferedReader.readLine()) != null) {
+                Matcher matcher = propertiesPattern.matcher(line);
+                if (matcher.matches()) {
+                    key = matcher.group(1);
+                    value = matcher.group(2);
+                    if (key != null && value != null && !key.isEmpty() && !value.isEmpty())
+                        systemProperties.put(key, value);
+                }
+            }
+
+            bufferedReader.close();
+            process.destroy();
+
+        } catch (IOException e) {
+            Logger.logStackTraceWithMessage("Failed to get run \"/system/bin/getprop\" to get system properties.", e);
+        }
+
+        //for (String key : systemProperties.stringPropertyNames()) {
+        //    Logger.logVerbose(key + ": " +  systemProperties.get(key));
+        //}
+
+        return systemProperties;
+    }
+
+    public static String getSystemPropertyWithAndroidAPI(@NonNull String property) {
+        try {
+            return System.getProperty(property);
+        } catch (Exception e) {
+            Logger.logVerbose("Failed to get system property \"" + property + "\":" + e.getMessage());
+            return null;
+        }
+    }
+
+    public static void appendPropertyToMarkdownIfSet(StringBuilder markdownString, String label, Object value) {
+        if (value == null) return;
+        if (value instanceof String && (((String) value).isEmpty()) || "REL".equals(value)) return;
+        markdownString.append("\n").append(getPropertyMarkdown(label, value));
+    }
+
+    public static void appendPropertyToMarkdown(StringBuilder markdownString, String label, Object value) {
+        markdownString.append("\n").append(getPropertyMarkdown(label, value));
+    }
+
+    public static String getPropertyMarkdown(String label, Object value) {
+        return MarkdownUtils.getSingleLineMarkdownStringEntry(label, value, "-");
+    }
+
+    public static void appendLiteralPropertyToMarkdown(StringBuilder markdownString, String label, Object value) {
+        markdownString.append("\n").append(getLiteralPropertyMarkdown(label, value));
+    }
+
+    public static String getLiteralPropertyMarkdown(String label, Object value) {
+        return MarkdownUtils.getLiteralSingleLineMarkdownStringEntry(label, value, "-");
+    }
+
+
+
+    public static String getCurrentTimeStamp() {
+        @SuppressLint("SimpleDateFormat")
+        final SimpleDateFormat df = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss z");
+        df.setTimeZone(TimeZone.getTimeZone("UTC"));
+        return df.format(new Date());
+    }
+
+    public static String getCurrentMilliSecondUTCTimeStamp() {
+        @SuppressLint("SimpleDateFormat")
+        final SimpleDateFormat df = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS z");
+        df.setTimeZone(TimeZone.getTimeZone("UTC"));
+        return df.format(new Date());
+    }
+
+    public static String getCurrentMilliSecondLocalTimeStamp() {
+        @SuppressLint("SimpleDateFormat")
+        final SimpleDateFormat df = new SimpleDateFormat("yyyy-MM-dd_HH.mm.ss.SSS");
+        df.setTimeZone(TimeZone.getDefault());
+        return df.format(new Date());
+    }
+
+}

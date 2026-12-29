@@ -1,1 +1,296 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2hlbGwuY29tbWFuZC5ydW5uZXIudGVybWluYWw7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLnN5c3RlbS5Pc0NvbnN0YW50czsKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk5vbk51bGw7CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk51bGxhYmxlOwoKaW1wb3J0IGNvbS5nb29nbGUuY29tbW9uLmJhc2UuSm9pbmVyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuUjsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNoZWxsLmNvbW1hbmQuRXhlY3V0aW9uQ29tbWFuZDsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNoZWxsLmNvbW1hbmQuZW52aXJvbm1lbnQuU2hlbGxFbnZpcm9ubWVudFV0aWxzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2hlbGwuY29tbWFuZC5lbnZpcm9ubWVudC5Vbml4U2hlbGxFbnZpcm9ubWVudDsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNoZWxsLmNvbW1hbmQucmVzdWx0LlJlc3VsdERhdGE7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5lcnJvcnMuRXJybm87CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuc2hlbGwuY29tbWFuZC5lbnZpcm9ubWVudC5JU2hlbGxFbnZpcm9ubWVudDsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNoZWxsLlNoZWxsVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnRlcm1pbmFsLlRlcm1pbmFsU2Vzc2lvbjsKaW1wb3J0IGNvbS50ZXJtdXgudGVybWluYWwuVGVybWluYWxTZXNzaW9uQ2xpZW50OwoKaW1wb3J0IGphdmEuaW8uRmlsZTsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uczsKaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CgovKioKICogQSBjbGFzcyB0aGF0IG1haW50YWlucyBpbmZvIGZvciBmb3JlZ3JvdW5kIFRlcm11eCBzZXNzaW9ucy4KICogSXQgYWxzbyBwcm92aWRlcyBhIHdheSB0byBsaW5rIGVhY2gge0BsaW5rIFRlcm1pbmFsU2Vzc2lvbn0gd2l0aCB0aGUge0BsaW5rIEV4ZWN1dGlvbkNvbW1hbmR9CiAqIHRoYXQgc3RhcnRlZCBpdC4KICovCnB1YmxpYyBjbGFzcyBUZXJtdXhTZXNzaW9uIHsKCiAgICBwcml2YXRlIGZpbmFsIFRlcm1pbmFsU2Vzc2lvbiBtVGVybWluYWxTZXNzaW9uOwogICAgcHJpdmF0ZSBmaW5hbCBFeGVjdXRpb25Db21tYW5kIG1FeGVjdXRpb25Db21tYW5kOwogICAgcHJpdmF0ZSBmaW5hbCBUZXJtdXhTZXNzaW9uQ2xpZW50IG1UZXJtdXhTZXNzaW9uQ2xpZW50OwogICAgcHJpdmF0ZSBmaW5hbCBib29sZWFuIG1TZXRTdGRvdXRPbkV4aXQ7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIExPR19UQUcgPSAiVGVybXV4U2Vzc2lvbiI7CgogICAgcHJpdmF0ZSBUZXJtdXhTZXNzaW9uKEBOb25OdWxsIGZpbmFsIFRlcm1pbmFsU2Vzc2lvbiB0ZXJtaW5hbFNlc3Npb24sIEBOb25OdWxsIGZpbmFsIEV4ZWN1dGlvbkNvbW1hbmQgZXhlY3V0aW9uQ29tbWFuZCwKICAgICAgICAgICAgICAgICAgICAgICAgICBmaW5hbCBUZXJtdXhTZXNzaW9uQ2xpZW50IHRlcm11eFNlc3Npb25DbGllbnQsIGZpbmFsIGJvb2xlYW4gc2V0U3Rkb3V0T25FeGl0KSB7CiAgICAgICAgdGhpcy5tVGVybWluYWxTZXNzaW9uID0gdGVybWluYWxTZXNzaW9uOwogICAgICAgIHRoaXMubUV4ZWN1dGlvbkNvbW1hbmQgPSBleGVjdXRpb25Db21tYW5kOwogICAgICAgIHRoaXMubVRlcm11eFNlc3Npb25DbGllbnQgPSB0ZXJtdXhTZXNzaW9uQ2xpZW50OwogICAgICAgIHRoaXMubVNldFN0ZG91dE9uRXhpdCA9IHNldFN0ZG91dE9uRXhpdDsKICAgIH0KCiAgICAvKioKICAgICAqIFN0YXJ0IGV4ZWN1dGlvbiBvZiBhbiB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZH0gd2l0aCB7QGxpbmsgUnVudGltZSNleGVjKFN0cmluZ1tdLCBTdHJpbmdbXSwgRmlsZSl9LgogICAgICoKICAgICAqIFRoZSB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZCNleGVjdXRhYmxlfSwgbXVzdCBiZSBzZXQsIHtAbGluayBFeGVjdXRpb25Db21tYW5kI2NvbW1hbmRMYWJlbH0sCiAgICAgKiB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZCNhcmd1bWVudHN9IGFuZCB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZCN3b3JraW5nRGlyZWN0b3J5fSBtYXkgb3B0aW9uYWxseQogICAgICogYmUgc2V0LgogICAgICoKICAgICAqIElmIHtAbGluayBFeGVjdXRpb25Db21tYW5kI2V4ZWN1dGFibGV9IGlzIHtAY29kZSBudWxsfSwgdGhlbiBhIGRlZmF1bHQgc2hlbGwgaXMgYXV0b21hdGljYWxseQogICAgICogY2hvc2VuLgogICAgICoKICAgICAqIEBwYXJhbSBjdXJyZW50UGFja2FnZUNvbnRleHQgVGhlIHtAbGluayBDb250ZXh0fSBmb3Igb3BlcmF0aW9ucy4gVGhpcyBtdXN0IGJlIHRoZSBjb250ZXh0IGZvcgogICAgICogICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aGUgY3VycmVudCBwYWNrYWdlIGFuZCBub3QgdGhlIGNvbnRleHQgb2YgYSBgc2hhcmVkVXNlcklkYCBwYWNrYWdlLAogICAgICogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaW5jZSBlbnZpcm9ubWVudCBzZXR1cCBtYXkgYmUgZGVwZW5kZW50IG9uIGN1cnJlbnQgcGFja2FnZS4KICAgICAqIEBwYXJhbSBleGVjdXRpb25Db21tYW5kIFRoZSB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZH0gY29udGFpbmluZyB0aGUgaW5mb3JtYXRpb24gZm9yIGV4ZWN1dGlvbiBjb21tYW5kLgogICAgICogQHBhcmFtIHRlcm1pbmFsU2Vzc2lvbkNsaWVudCBUaGUge0BsaW5rIFRlcm1pbmFsU2Vzc2lvbkNsaWVudH0gaW50ZXJmYWNlIGltcGxlbWVudGF0aW9uLgogICAgICogQHBhcmFtIHRlcm11eFNlc3Npb25DbGllbnQgVGhlIHtAbGluayBUZXJtdXhTZXNzaW9uQ2xpZW50fSBpbnRlcmZhY2UgaW1wbGVtZW50YXRpb24uCiAgICAgKiBAcGFyYW0gc2hlbGxFbnZpcm9ubWVudENsaWVudCBUaGUge0BsaW5rIElTaGVsbEVudmlyb25tZW50fSBpbnRlcmZhY2UgaW1wbGVtZW50YXRpb24uCiAgICAgKiBAcGFyYW0gYWRkaXRpb25hbEVudmlyb25tZW50IFRoZSBhZGRpdGlvbmFsIHNoZWxsIGVudmlyb25tZW50IHZhcmlhYmxlcyB0byBleHBvcnQuIEV4aXN0aW5nCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhcmlhYmxlcyB3aWxsIGJlIG92ZXJyaWRkZW4uCiAgICAgKiBAcGFyYW0gc2V0U3Rkb3V0T25FeGl0IElmIHNldCB0byB7QGNvZGUgdHJ1ZX0sIHRoZW4gdGhlIHtAbGluayBSZXN1bHREYXRhI3N0ZG91dH0KICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgYXZhaWxhYmxlIGluIHRoZSB7QGxpbmsgVGVybXV4U2Vzc2lvbkNsaWVudCNvblRlcm11eFNlc3Npb25FeGl0ZWQoVGVybXV4U2Vzc2lvbil9CiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgIGNhbGxiYWNrIHdpbGwgYmUgc2V0IHRvIHRoZSB7QGxpbmsgVGVybWluYWxTZXNzaW9ufSB0cmFuc2NyaXB0LiBUaGUgc2Vzc2lvbgogICAgICogICAgICAgICAgICAgICAgICAgICAgICB0cmFuc2NyaXB0IHdpbGwgY29udGFpbiBib3RoIHN0ZG91dCBhbmQgc3RkZXJyIGNvbWJpbmVkLCBiYXNpY2FsbHkKICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgYW55dGhpbmcgc2VudCB0byB0aGUgdGhlIHBzZXVkbyB0ZXJtaW5hbCAvZGV2L3B0cywgaW5jbHVkaW5nIFBTMSBwcmVmaXhlcy4KICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgU2V0IHRoaXMgdG8ge0Bjb2RlIHRydWV9IG9ubHkgaWYgdGhlIHNlc3Npb24gdHJhbnNjcmlwdCBpcyByZXF1aXJlZCwKICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgc2luY2UgdGhpcyByZXF1aXJlcyBleHRyYSBwcm9jZXNzaW5nIHRvIGdldCBpdC4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFRlcm11eFNlc3Npb259LiBUaGlzIHdpbGwgYmUge0Bjb2RlIG51bGx9IGlmIGZhaWxlZCB0byBzdGFydCB0aGUgZXhlY3V0aW9uIGNvbW1hbmQuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgVGVybXV4U2Vzc2lvbiBleGVjdXRlKEBOb25OdWxsIGZpbmFsIENvbnRleHQgY3VycmVudFBhY2thZ2VDb250ZXh0LCBATm9uTnVsbCBFeGVjdXRpb25Db21tYW5kIGV4ZWN1dGlvbkNvbW1hbmQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATm9uTnVsbCBmaW5hbCBUZXJtaW5hbFNlc3Npb25DbGllbnQgdGVybWluYWxTZXNzaW9uQ2xpZW50LCBmaW5hbCBUZXJtdXhTZXNzaW9uQ2xpZW50IHRlcm11eFNlc3Npb25DbGllbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATm9uTnVsbCBmaW5hbCBJU2hlbGxFbnZpcm9ubWVudCBzaGVsbEVudmlyb25tZW50Q2xpZW50LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQE51bGxhYmxlIEhhc2hNYXA8U3RyaW5nLCBTdHJpbmc+IGFkZGl0aW9uYWxFbnZpcm9ubWVudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIGJvb2xlYW4gc2V0U3Rkb3V0T25FeGl0KSB7CiAgICAgICAgaWYgKGV4ZWN1dGlvbkNvbW1hbmQuZXhlY3V0YWJsZSAhPSBudWxsICYmIGV4ZWN1dGlvbkNvbW1hbmQuZXhlY3V0YWJsZS5pc0VtcHR5KCkpCiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuZXhlY3V0YWJsZSA9IG51bGw7CiAgICAgICAgaWYgKGV4ZWN1dGlvbkNvbW1hbmQud29ya2luZ0RpcmVjdG9yeSA9PSBudWxsIHx8IGV4ZWN1dGlvbkNvbW1hbmQud29ya2luZ0RpcmVjdG9yeS5pc0VtcHR5KCkpCiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQud29ya2luZ0RpcmVjdG9yeSA9IHNoZWxsRW52aXJvbm1lbnRDbGllbnQuZ2V0RGVmYXVsdFdvcmtpbmdEaXJlY3RvcnlQYXRoKCk7CiAgICAgICAgaWYgKGV4ZWN1dGlvbkNvbW1hbmQud29ya2luZ0RpcmVjdG9yeS5pc0VtcHR5KCkpCiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQud29ya2luZ0RpcmVjdG9yeSA9ICIvIjsKCiAgICAgICAgU3RyaW5nIGRlZmF1bHRCaW5QYXRoID0gc2hlbGxFbnZpcm9ubWVudENsaWVudC5nZXREZWZhdWx0QmluUGF0aCgpOwogICAgICAgIGlmIChkZWZhdWx0QmluUGF0aC5pc0VtcHR5KCkpCiAgICAgICAgICAgIGRlZmF1bHRCaW5QYXRoID0gIi9zeXN0ZW0vYmluIjsKCiAgICAgICAgYm9vbGVhbiBpc0xvZ2luU2hlbGwgPSBmYWxzZTsKICAgICAgICBpZiAoZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlID09IG51bGwpIHsKICAgICAgICAgICAgaWYgKCFleGVjdXRpb25Db21tYW5kLmlzRmFpbHNhZmUpIHsKICAgICAgICAgICAgICAgIGZvciAoU3RyaW5nIHNoZWxsQmluYXJ5IDogVW5peFNoZWxsRW52aXJvbm1lbnQuTE9HSU5fU0hFTExfQklOQVJJRVMpIHsKICAgICAgICAgICAgICAgICAgICBGaWxlIHNoZWxsRmlsZSA9IG5ldyBGaWxlKGRlZmF1bHRCaW5QYXRoLCBzaGVsbEJpbmFyeSk7CiAgICAgICAgICAgICAgICAgICAgaWYgKHNoZWxsRmlsZS5jYW5FeGVjdXRlKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlID0gc2hlbGxGaWxlLmdldEFic29sdXRlUGF0aCgpOwogICAgICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChleGVjdXRpb25Db21tYW5kLmV4ZWN1dGFibGUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgLy8gRmFsbCBiYWNrIHRvIHN5c3RlbSBzaGVsbCBhcyBsYXN0IHJlc29ydDoKICAgICAgICAgICAgICAgIC8vIERvIG5vdCBzdGFydCBhIGxvZ2luIHNoZWxsIHNpbmNlIH4vLnByb2ZpbGUgbWF5IGNhdXNlIHN0YXJ0dXAgZmFpbHVyZSBpZiBpdHMgaW52YWxpZC4KICAgICAgICAgICAgICAgIC8vIC9zeXN0ZW0vYmluL3NoIGlzIHByb3ZpZGVkIGJ5IG1rc2ggKG5vdCB0b3lib3gpIGFuZCBkb2VzIGxvYWQgLm1rc2hyYyBidXQgZm9yIGFuZHJvaWQgaXRzIHNldAogICAgICAgICAgICAgICAgLy8gdG8gL3N5c3RlbS9ldGMvbWtzaHJjIGV2ZW4gdGhvdWdoIGl0cyBkZWZhdWx0IGlzIH4vLm1rc2hyYy4KICAgICAgICAgICAgICAgIC8vIFNvIC9zeXN0ZW0vZXRjL21rc2hyYyBtdXN0IHN0aWxsIGJlIHZhbGlkIGZvciBmYWlsc2FmZSBzZXNzaW9uIHRvIHN0YXJ0IHByb3Blcmx5LgogICAgICAgICAgICAgICAgLy8gaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL3BsYXRmb3JtL3N1cGVycHJvamVjdC8rL2FuZHJvaWQtMTEuMC4wX3IzOmV4dGVybmFsL21rc2gvc3JjL21haW4uYztsPTY2MwogICAgICAgICAgICAgICAgLy8gaHR0cHM6Ly9jcy5hbmRyb2lkLmNvbS9hbmRyb2lkL3BsYXRmb3JtL3N1cGVycHJvamVjdC8rL2FuZHJvaWQtMTEuMC4wX3IzOmV4dGVybmFsL21rc2gvc3JjL21haW4uYztsPTQxCiAgICAgICAgICAgICAgICAvLyBodHRwczovL2NzLmFuZHJvaWQuY29tL2FuZHJvaWQvcGxhdGZvcm0vc3VwZXJwcm9qZWN0LysvYW5kcm9pZC0xMS4wLjBfcjM6ZXh0ZXJuYWwvbWtzaC9BbmRyb2lkLmJwO2w9MTE0CiAgICAgICAgICAgICAgICBleGVjdXRpb25Db21tYW5kLmV4ZWN1dGFibGUgPSAiL3N5c3RlbS9iaW4vc2giOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaXNMb2dpblNoZWxsID0gdHJ1ZTsKICAgICAgICAgICAgfQoKICAgICAgICB9CgogICAgICAgIC8vIFNldHVwIGNvbW1hbmQgYXJncwogICAgICAgIFN0cmluZ1tdIGNvbW1hbmRBcmdzID0gc2hlbGxFbnZpcm9ubWVudENsaWVudC5zZXR1cFNoZWxsQ29tbWFuZEFyZ3VtZW50cyhleGVjdXRpb25Db21tYW5kLmV4ZWN1dGFibGUsIGV4ZWN1dGlvbkNvbW1hbmQuYXJndW1lbnRzKTsKCiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlID0gY29tbWFuZEFyZ3NbMF07CiAgICAgICAgU3RyaW5nIHByb2Nlc3NOYW1lID0gKGlzTG9naW5TaGVsbCA/ICItIiA6ICIiKSArIFNoZWxsVXRpbHMuZ2V0RXhlY3V0YWJsZUJhc2VuYW1lKGV4ZWN1dGlvbkNvbW1hbmQuZXhlY3V0YWJsZSk7CgogICAgICAgIFN0cmluZ1tdIGFyZ3VtZW50cyA9IG5ldyBTdHJpbmdbY29tbWFuZEFyZ3MubGVuZ3RoXTsKICAgICAgICBhcmd1bWVudHNbMF0gPSBwcm9jZXNzTmFtZTsKICAgICAgICBpZiAoY29tbWFuZEFyZ3MubGVuZ3RoID4gMSkgU3lzdGVtLmFycmF5Y29weShjb21tYW5kQXJncywgMSwgYXJndW1lbnRzLCAxLCBjb21tYW5kQXJncy5sZW5ndGggLSAxKTsKCiAgICAgICAgZXhlY3V0aW9uQ29tbWFuZC5hcmd1bWVudHMgPSBhcmd1bWVudHM7CgogICAgICAgIGlmIChleGVjdXRpb25Db21tYW5kLmNvbW1hbmRMYWJlbCA9PSBudWxsKQogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kLmNvbW1hbmRMYWJlbCA9IHByb2Nlc3NOYW1lOwoKICAgICAgICAvLyBTZXR1cCBjb21tYW5kIGVudmlyb25tZW50CiAgICAgICAgSGFzaE1hcDxTdHJpbmcsIFN0cmluZz4gZW52aXJvbm1lbnQgPSBzaGVsbEVudmlyb25tZW50Q2xpZW50LnNldHVwU2hlbGxDb21tYW5kRW52aXJvbm1lbnQoY3VycmVudFBhY2thZ2VDb250ZXh0LAogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kKTsKICAgICAgICBpZiAoYWRkaXRpb25hbEVudmlyb25tZW50ICE9IG51bGwpCiAgICAgICAgICAgIGVudmlyb25tZW50LnB1dEFsbChhZGRpdGlvbmFsRW52aXJvbm1lbnQpOwogICAgICAgIExpc3Q8U3RyaW5nPiBlbnZpcm9ubWVudExpc3QgPSBTaGVsbEVudmlyb25tZW50VXRpbHMuY29udmVydEVudmlyb25tZW50VG9FbnZpcm9uKGVudmlyb25tZW50KTsKICAgICAgICBDb2xsZWN0aW9ucy5zb3J0KGVudmlyb25tZW50TGlzdCk7CiAgICAgICAgU3RyaW5nW10gZW52aXJvbm1lbnRBcnJheSA9IGVudmlyb25tZW50TGlzdC50b0FycmF5KG5ldyBTdHJpbmdbMF0pOwoKICAgICAgICBpZiAoIWV4ZWN1dGlvbkNvbW1hbmQuc2V0U3RhdGUoRXhlY3V0aW9uQ29tbWFuZC5FeGVjdXRpb25TdGF0ZS5FWEVDVVRJTkcpKSB7CiAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuc2V0U3RhdGVGYWlsZWQoRXJybm8uRVJSTk9fRkFJTEVELmdldENvZGUoKSwgY3VycmVudFBhY2thZ2VDb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5lcnJvcl9mYWlsZWRfdG9fZXhlY3V0ZV90ZXJtdXhfc2Vzc2lvbl9jb21tYW5kLCBleGVjdXRpb25Db21tYW5kLmdldENvbW1hbmRJZEFuZExhYmVsTG9nU3RyaW5nKCkpKTsKICAgICAgICAgICAgVGVybXV4U2Vzc2lvbi5wcm9jZXNzVGVybXV4U2Vzc2lvblJlc3VsdChudWxsLCBleGVjdXRpb25Db21tYW5kKTsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQoKICAgICAgICBMb2dnZXIubG9nRGVidWdFeHRlbmRlZChMT0dfVEFHLCBleGVjdXRpb25Db21tYW5kLnRvU3RyaW5nKCkpOwogICAgICAgIExvZ2dlci5sb2dWZXJib3NlRXh0ZW5kZWQoTE9HX1RBRywgIlwiIiArIGV4ZWN1dGlvbkNvbW1hbmQuZ2V0Q29tbWFuZElkQW5kTGFiZWxMb2dTdHJpbmcoKSArICJcIiBUZXJtdXhTZXNzaW9uIEVudmlyb25tZW50OlxuIiArCiAgICAgICAgICAgIEpvaW5lci5vbigiXG4iKS5qb2luKGVudmlyb25tZW50QXJyYXkpKTsKCiAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJSdW5uaW5nIFwiIiArIGV4ZWN1dGlvbkNvbW1hbmQuZ2V0Q29tbWFuZElkQW5kTGFiZWxMb2dTdHJpbmcoKSArICJcIiBUZXJtdXhTZXNzaW9uIik7CiAgICAgICAgVGVybWluYWxTZXNzaW9uIHRlcm1pbmFsU2Vzc2lvbiA9IG5ldyBUZXJtaW5hbFNlc3Npb24oZXhlY3V0aW9uQ29tbWFuZC5leGVjdXRhYmxlLAogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kLndvcmtpbmdEaXJlY3RvcnksIGV4ZWN1dGlvbkNvbW1hbmQuYXJndW1lbnRzLCBlbnZpcm9ubWVudEFycmF5LAogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kLnRlcm1pbmFsVHJhbnNjcmlwdFJvd3MsIHRlcm1pbmFsU2Vzc2lvbkNsaWVudCk7CgogICAgICAgIGlmIChleGVjdXRpb25Db21tYW5kLnNoZWxsTmFtZSAhPSBudWxsKSB7CiAgICAgICAgICAgIHRlcm1pbmFsU2Vzc2lvbi5tU2Vzc2lvbk5hbWUgPSBleGVjdXRpb25Db21tYW5kLnNoZWxsTmFtZTsKICAgICAgICB9CgogICAgICAgIHJldHVybiBuZXcgVGVybXV4U2Vzc2lvbih0ZXJtaW5hbFNlc3Npb24sIGV4ZWN1dGlvbkNvbW1hbmQsIHRlcm11eFNlc3Npb25DbGllbnQsIHNldFN0ZG91dE9uRXhpdCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBTaWduYWwgdGhhdCB0aGlzIHtAbGluayBUZXJtdXhTZXNzaW9ufSBoYXMgZmluaXNoZWQuICBUaGlzIHNob3VsZCBiZSBjYWxsZWQgd2hlbgogICAgICoge0BsaW5rIFRlcm1pbmFsU2Vzc2lvbkNsaWVudCNvblNlc3Npb25GaW5pc2hlZChUZXJtaW5hbFNlc3Npb24pfSBjYWxsYmFjayBpcyByZWNlaXZlZCBieSB0aGUgY2FsbGVyLgogICAgICoKICAgICAqIElmIHRoZSBwcm9jZXNzZXMgaGFzIGZpbmlzaGVkLCB0aGVuIHNldHMge0BsaW5rIFJlc3VsdERhdGEjc3Rkb3V0fSwge0BsaW5rIFJlc3VsdERhdGEjc3RkZXJyfQogICAgICogYW5kIHtAbGluayBSZXN1bHREYXRhI2V4aXRDb2RlfSBmb3IgdGhlIHtAbGluayAjbUV4ZWN1dGlvbkNvbW1hbmR9IG9mIHRoZSB7QGNvZGUgdGVybXV4VGFza30KICAgICAqIGFuZCB0aGVuIGNhbGxzIHtAbGluayAjcHJvY2Vzc1Rlcm11eFNlc3Npb25SZXN1bHQoVGVybXV4U2Vzc2lvbiwgRXhlY3V0aW9uQ29tbWFuZCl9IHRvIHByb2Nlc3MgdGhlIHJlc3VsdH0uCiAgICAgKgogICAgICovCiAgICBwdWJsaWMgdm9pZCBmaW5pc2goKSB7CiAgICAgICAgLy8gSWYgcHJvY2VzcyBpcyBzdGlsbCBydW5uaW5nLCB0aGVuIGlnbm9yZSB0aGUgY2FsbAogICAgICAgIGlmIChtVGVybWluYWxTZXNzaW9uLmlzUnVubmluZygpKSByZXR1cm47CgogICAgICAgIGludCBleGl0Q29kZSA9IG1UZXJtaW5hbFNlc3Npb24uZ2V0RXhpdFN0YXR1cygpOwoKICAgICAgICBpZiAoZXhpdENvZGUgPT0gMCkKICAgICAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJUaGUgXCIiICsgbUV4ZWN1dGlvbkNvbW1hbmQuZ2V0Q29tbWFuZElkQW5kTGFiZWxMb2dTdHJpbmcoKSArICJcIiBUZXJtdXhTZXNzaW9uIGV4aXRlZCBub3JtYWxseSIpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJUaGUgXCIiICsgbUV4ZWN1dGlvbkNvbW1hbmQuZ2V0Q29tbWFuZElkQW5kTGFiZWxMb2dTdHJpbmcoKSArICJcIiBUZXJtdXhTZXNzaW9uIGV4aXRlZCB3aXRoIGNvZGU6ICIgKyBleGl0Q29kZSk7CgogICAgICAgIC8vIElmIHRoZSBleGVjdXRpb24gY29tbWFuZCBoYXMgYWxyZWFkeSBmYWlsZWQsIGxpa2UgU0lHS0lMTCB3YXMgc2VudCwgdGhlbiBkb24ndCBjb250aW51ZQogICAgICAgIGlmIChtRXhlY3V0aW9uQ29tbWFuZC5pc1N0YXRlRmFpbGVkKCkpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJJZ25vcmluZyBzZXR0aW5nIFwiIiArIG1FeGVjdXRpb25Db21tYW5kLmdldENvbW1hbmRJZEFuZExhYmVsTG9nU3RyaW5nKCkgKyAiXCIgVGVybXV4U2Vzc2lvbiBzdGF0ZSB0byBFeGVjdXRpb25TdGF0ZS5FWEVDVVRFRCBhbmQgcHJvY2Vzc2luZyByZXN1bHRzIHNpbmNlIGl0IGhhcyBhbHJlYWR5IGZhaWxlZCIpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQoKICAgICAgICBtRXhlY3V0aW9uQ29tbWFuZC5yZXN1bHREYXRhLmV4aXRDb2RlID0gZXhpdENvZGU7CgogICAgICAgIGlmICh0aGlzLm1TZXRTdGRvdXRPbkV4aXQpCiAgICAgICAgICAgIG1FeGVjdXRpb25Db21tYW5kLnJlc3VsdERhdGEuc3Rkb3V0LmFwcGVuZChTaGVsbFV0aWxzLmdldFRlcm1pbmFsU2Vzc2lvblRyYW5zY3JpcHRUZXh0KG1UZXJtaW5hbFNlc3Npb24sIHRydWUsIGZhbHNlKSk7CgogICAgICAgIGlmICghbUV4ZWN1dGlvbkNvbW1hbmQuc2V0U3RhdGUoRXhlY3V0aW9uQ29tbWFuZC5FeGVjdXRpb25TdGF0ZS5FWEVDVVRFRCkpCiAgICAgICAgICAgIHJldHVybjsKCiAgICAgICAgVGVybXV4U2Vzc2lvbi5wcm9jZXNzVGVybXV4U2Vzc2lvblJlc3VsdCh0aGlzLCBudWxsKTsKICAgIH0KCiAgICAvKioKICAgICAqIEtpbGwgdGhpcyB7QGxpbmsgVGVybXV4U2Vzc2lvbn0gYnkgc2VuZGluZyBhIHtAbGluayBPc0NvbnN0YW50cyNTSUdJTEx9IHRvIGl0cyB7QGxpbmsgI21UZXJtaW5hbFNlc3Npb259CiAgICAgKiBpZiBpdHMgc3RpbGwgZXhlY3V0aW5nLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gZm9yIG9wZXJhdGlvbnMuCiAgICAgKiBAcGFyYW0gcHJvY2Vzc1Jlc3VsdCBJZiBzZXQgdG8ge0Bjb2RlIHRydWV9LCB0aGVuIHRoZSB7QGxpbmsgI3Byb2Nlc3NUZXJtdXhTZXNzaW9uUmVzdWx0KFRlcm11eFNlc3Npb24sIEV4ZWN1dGlvbkNvbW1hbmQpfQogICAgICogICAgICAgICAgICAgICAgICAgICAgd2lsbCBiZSBjYWxsZWQgdG8gcHJvY2VzcyB0aGUgZmFpbHVyZS4KICAgICAqLwogICAgcHVibGljIHZvaWQga2lsbElmRXhlY3V0aW5nKEBOb25OdWxsIGZpbmFsIENvbnRleHQgY29udGV4dCwgYm9vbGVhbiBwcm9jZXNzUmVzdWx0KSB7CiAgICAgICAgLy8gSWYgZXhlY3V0aW9uIGNvbW1hbmQgaGFzIGFscmVhZHkgZmluaXNoZWQgZXhlY3V0aW5nLCB0aGVuIG5vIG5lZWQgdG8gcHJvY2VzcyByZXN1bHRzIG9yIHNlbmQgU0lHS0lMTAogICAgICAgIGlmIChtRXhlY3V0aW9uQ29tbWFuZC5oYXNFeGVjdXRlZCgpKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dEZWJ1ZyhMT0dfVEFHLCAiSWdub3Jpbmcgc2VuZGluZyBTSUdLSUxMIHRvIFwiIiArIG1FeGVjdXRpb25Db21tYW5kLmdldENvbW1hbmRJZEFuZExhYmVsTG9nU3RyaW5nKCkgKyAiXCIgVGVybXV4U2Vzc2lvbiBzaW5jZSBpdCBoYXMgYWxyZWFkeSBmaW5pc2hlZCBleGVjdXRpbmciKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJTZW5kIFNJR0tJTEwgdG8gXCIiICsgbUV4ZWN1dGlvbkNvbW1hbmQuZ2V0Q29tbWFuZElkQW5kTGFiZWxMb2dTdHJpbmcoKSArICJcIiBUZXJtdXhTZXNzaW9uIik7CiAgICAgICAgaWYgKG1FeGVjdXRpb25Db21tYW5kLnNldFN0YXRlRmFpbGVkKEVycm5vLkVSUk5PX0ZBSUxFRC5nZXRDb2RlKCksIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmVycm9yX3NlbmRpbmdfc2lna2lsbF90b19wcm9jZXNzKSkpIHsKICAgICAgICAgICAgaWYgKHByb2Nlc3NSZXN1bHQpIHsKICAgICAgICAgICAgICAgIG1FeGVjdXRpb25Db21tYW5kLnJlc3VsdERhdGEuZXhpdENvZGUgPSAxMzc7IC8vIFNJR0tJTEwKCiAgICAgICAgICAgICAgICAvLyBHZXQgd2hhdGV2ZXIgb3V0cHV0IGhhcyBiZWVuIHNldCB0aWxsIG5vdyBpbiBjYXNlIGl0cyBuZWVkZWQKICAgICAgICAgICAgICAgIGlmICh0aGlzLm1TZXRTdGRvdXRPbkV4aXQpCiAgICAgICAgICAgICAgICAgICAgbUV4ZWN1dGlvbkNvbW1hbmQucmVzdWx0RGF0YS5zdGRvdXQuYXBwZW5kKFNoZWxsVXRpbHMuZ2V0VGVybWluYWxTZXNzaW9uVHJhbnNjcmlwdFRleHQobVRlcm1pbmFsU2Vzc2lvbiwgdHJ1ZSwgZmFsc2UpKTsKCiAgICAgICAgICAgICAgICBUZXJtdXhTZXNzaW9uLnByb2Nlc3NUZXJtdXhTZXNzaW9uUmVzdWx0KHRoaXMsIG51bGwpOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLyBTZW5kIFNJR0tJTEwgdG8gcHJvY2VzcwogICAgICAgIG1UZXJtaW5hbFNlc3Npb24uZmluaXNoSWZSdW5uaW5nKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBQcm9jZXNzIHRoZSByZXN1bHRzIG9mIHtAbGluayBUZXJtdXhTZXNzaW9ufSBvciB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZH0uCiAgICAgKgogICAgICogT25seSBvbmUgb2Yge0Bjb2RlIHRlcm11eFNlc3Npb259IGFuZCB7QGNvZGUgZXhlY3V0aW9uQ29tbWFuZH0gbXVzdCBiZSBzZXQuCiAgICAgKgogICAgICogSWYgdGhlIHtAY29kZSB0ZXJtdXhTZXNzaW9ufSBhbmQgaXRzIHtAbGluayAjbVRlcm11eFNlc3Npb25DbGllbnR9IGFyZSBub3Qge0Bjb2RlIG51bGx9LAogICAgICogdGhlbiB0aGUge0BsaW5rIFRlcm11eFNlc3Npb24uVGVybXV4U2Vzc2lvbkNsaWVudCNvblRlcm11eFNlc3Npb25FeGl0ZWQoVGVybXV4U2Vzc2lvbil9CiAgICAgKiBjYWxsYmFjayB3aWxsIGJlIGNhbGxlZC4KICAgICAqCiAgICAgKiBAcGFyYW0gdGVybXV4U2Vzc2lvbiBUaGUge0BsaW5rIFRlcm11eFNlc3Npb259LCB3aGljaCBzaG91bGQgYmUgc2V0IGlmCiAgICAgKiAgICAgICAgICAgICAgICAgIHtAbGluayAjZXhlY3V0ZShDb250ZXh0LCBFeGVjdXRpb25Db21tYW5kLCBUZXJtaW5hbFNlc3Npb25DbGllbnQsIFRlcm11eFNlc3Npb25DbGllbnQsIElTaGVsbEVudmlyb25tZW50LCBIYXNoTWFwLCBib29sZWFuKX0KICAgICAqICAgICAgICAgICAgICAgICAgIHN1Y2Nlc3NmdWxseSBzdGFydGVkIHRoZSBwcm9jZXNzLgogICAgICogQHBhcmFtIGV4ZWN1dGlvbkNvbW1hbmQgVGhlIHtAbGluayBFeGVjdXRpb25Db21tYW5kfSwgd2hpY2ggc2hvdWxkIGJlIHNldCBpZgogICAgICogICAgICAgICAgICAgICAgICAgICAgICAgIHtAbGluayAjZXhlY3V0ZShDb250ZXh0LCBFeGVjdXRpb25Db21tYW5kLCBUZXJtaW5hbFNlc3Npb25DbGllbnQsIFRlcm11eFNlc3Npb25DbGllbnQsIElTaGVsbEVudmlyb25tZW50LCBIYXNoTWFwLCBib29sZWFuKX0KICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgICBmYWlsZWQgdG8gc3RhcnQgdGhlIHByb2Nlc3MuCiAgICAgKi8KICAgIHByaXZhdGUgc3RhdGljIHZvaWQgcHJvY2Vzc1Rlcm11eFNlc3Npb25SZXN1bHQoZmluYWwgVGVybXV4U2Vzc2lvbiB0ZXJtdXhTZXNzaW9uLCBFeGVjdXRpb25Db21tYW5kIGV4ZWN1dGlvbkNvbW1hbmQpIHsKICAgICAgICBpZiAodGVybXV4U2Vzc2lvbiAhPSBudWxsKQogICAgICAgICAgICBleGVjdXRpb25Db21tYW5kID0gdGVybXV4U2Vzc2lvbi5tRXhlY3V0aW9uQ29tbWFuZDsKCiAgICAgICAgaWYgKGV4ZWN1dGlvbkNvbW1hbmQgPT0gbnVsbCkgcmV0dXJuOwoKICAgICAgICBpZiAoZXhlY3V0aW9uQ29tbWFuZC5zaG91bGROb3RQcm9jZXNzUmVzdWx0cygpKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dEZWJ1ZyhMT0dfVEFHLCAiSWdub3JpbmcgZHVwbGljYXRlIGNhbGwgdG8gcHJvY2VzcyBcIiIgKyBleGVjdXRpb25Db21tYW5kLmdldENvbW1hbmRJZEFuZExhYmVsTG9nU3RyaW5nKCkgKyAiXCIgVGVybXV4U2Vzc2lvbiByZXN1bHQiKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJQcm9jZXNzaW5nIFwiIiArIGV4ZWN1dGlvbkNvbW1hbmQuZ2V0Q29tbWFuZElkQW5kTGFiZWxMb2dTdHJpbmcoKSArICJcIiBUZXJtdXhTZXNzaW9uIHJlc3VsdCIpOwoKICAgICAgICBpZiAodGVybXV4U2Vzc2lvbiAhPSBudWxsICYmIHRlcm11eFNlc3Npb24ubVRlcm11eFNlc3Npb25DbGllbnQgIT0gbnVsbCkgewogICAgICAgICAgICB0ZXJtdXhTZXNzaW9uLm1UZXJtdXhTZXNzaW9uQ2xpZW50Lm9uVGVybXV4U2Vzc2lvbkV4aXRlZCh0ZXJtdXhTZXNzaW9uKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAvLyBJZiBhIGNhbGxiYWNrIGlzIG5vdCBzZXQgYW5kIGV4ZWN1dGlvbiBjb21tYW5kIGRpZG4ndCBmYWlsLCB0aGVuIHdlIHNldCBzdWNjZXNzIHN0YXRlIG5vdwogICAgICAgICAgICAvLyBPdGhlcndpc2UsIHRoZSBjYWxsYmFjayBob3N0IGNhbiBzZXQgaXQgaGltc2VsZiB3aGVuIGl0cyBkb25lIHdpdGggdGhlIHRlcm11eFNlc3Npb24KICAgICAgICAgICAgaWYgKCFleGVjdXRpb25Db21tYW5kLmlzU3RhdGVGYWlsZWQoKSkKICAgICAgICAgICAgICAgIGV4ZWN1dGlvbkNvbW1hbmQuc2V0U3RhdGUoRXhlY3V0aW9uQ29tbWFuZC5FeGVjdXRpb25TdGF0ZS5TVUNDRVNTKTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIFRlcm1pbmFsU2Vzc2lvbiBnZXRUZXJtaW5hbFNlc3Npb24oKSB7CiAgICAgICAgcmV0dXJuIG1UZXJtaW5hbFNlc3Npb247CiAgICB9CgogICAgcHVibGljIEV4ZWN1dGlvbkNvbW1hbmQgZ2V0RXhlY3V0aW9uQ29tbWFuZCgpIHsKICAgICAgICByZXR1cm4gbUV4ZWN1dGlvbkNvbW1hbmQ7CiAgICB9CgoKCiAgICBwdWJsaWMgaW50ZXJmYWNlIFRlcm11eFNlc3Npb25DbGllbnQgewoKICAgICAgICAvKioKICAgICAgICAgKiBDYWxsYmFjayBmdW5jdGlvbiBmb3Igd2hlbiB7QGxpbmsgVGVybXV4U2Vzc2lvbn0gZXhpdHMuCiAgICAgICAgICoKICAgICAgICAgKiBAcGFyYW0gdGVybXV4U2Vzc2lvbiBUaGUge0BsaW5rIFRlcm11eFNlc3Npb259IHRoYXQgZXhpdGVkLgogICAgICAgICAqLwogICAgICAgIHZvaWQgb25UZXJtdXhTZXNzaW9uRXhpdGVkKFRlcm11eFNlc3Npb24gdGVybXV4U2Vzc2lvbik7CgogICAgfQoKfQo=
+package com.termux.shared.termux.shell.command.runner.terminal;
+
+import android.content.Context;
+import android.system.OsConstants;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.google.common.base.Joiner;
+import com.termux.shared.R;
+import com.termux.shared.shell.command.ExecutionCommand;
+import com.termux.shared.shell.command.environment.ShellEnvironmentUtils;
+import com.termux.shared.shell.command.environment.UnixShellEnvironment;
+import com.termux.shared.shell.command.result.ResultData;
+import com.termux.shared.errors.Errno;
+import com.termux.shared.logger.Logger;
+import com.termux.shared.shell.command.environment.IShellEnvironment;
+import com.termux.shared.shell.ShellUtils;
+import com.termux.terminal.TerminalSession;
+import com.termux.terminal.TerminalSessionClient;
+
+import java.io.File;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.List;
+
+/**
+ * A class that maintains info for foreground Termux sessions.
+ * It also provides a way to link each {@link TerminalSession} with the {@link ExecutionCommand}
+ * that started it.
+ */
+public class TermuxSession {
+
+    private final TerminalSession mTerminalSession;
+    private final ExecutionCommand mExecutionCommand;
+    private final TermuxSessionClient mTermuxSessionClient;
+    private final boolean mSetStdoutOnExit;
+
+    private static final String LOG_TAG = "TermuxSession";
+
+    private TermuxSession(@NonNull final TerminalSession terminalSession, @NonNull final ExecutionCommand executionCommand,
+                          final TermuxSessionClient termuxSessionClient, final boolean setStdoutOnExit) {
+        this.mTerminalSession = terminalSession;
+        this.mExecutionCommand = executionCommand;
+        this.mTermuxSessionClient = termuxSessionClient;
+        this.mSetStdoutOnExit = setStdoutOnExit;
+    }
+
+    /**
+     * Start execution of an {@link ExecutionCommand} with {@link Runtime#exec(String[], String[], File)}.
+     *
+     * The {@link ExecutionCommand#executable}, must be set, {@link ExecutionCommand#commandLabel},
+     * {@link ExecutionCommand#arguments} and {@link ExecutionCommand#workingDirectory} may optionally
+     * be set.
+     *
+     * If {@link ExecutionCommand#executable} is {@code null}, then a default shell is automatically
+     * chosen.
+     *
+     * @param currentPackageContext The {@link Context} for operations. This must be the context for
+     *                              the current package and not the context of a `sharedUserId` package,
+     *                              since environment setup may be dependent on current package.
+     * @param executionCommand The {@link ExecutionCommand} containing the information for execution command.
+     * @param terminalSessionClient The {@link TerminalSessionClient} interface implementation.
+     * @param termuxSessionClient The {@link TermuxSessionClient} interface implementation.
+     * @param shellEnvironmentClient The {@link IShellEnvironment} interface implementation.
+     * @param additionalEnvironment The additional shell environment variables to export. Existing
+     *                              variables will be overridden.
+     * @param setStdoutOnExit If set to {@code true}, then the {@link ResultData#stdout}
+     *                        available in the {@link TermuxSessionClient#onTermuxSessionExited(TermuxSession)}
+     *                        callback will be set to the {@link TerminalSession} transcript. The session
+     *                        transcript will contain both stdout and stderr combined, basically
+     *                        anything sent to the the pseudo terminal /dev/pts, including PS1 prefixes.
+     *                        Set this to {@code true} only if the session transcript is required,
+     *                        since this requires extra processing to get it.
+     * @return Returns the {@link TermuxSession}. This will be {@code null} if failed to start the execution command.
+     */
+    public static TermuxSession execute(@NonNull final Context currentPackageContext, @NonNull ExecutionCommand executionCommand,
+                                        @NonNull final TerminalSessionClient terminalSessionClient, final TermuxSessionClient termuxSessionClient,
+                                        @NonNull final IShellEnvironment shellEnvironmentClient,
+                                        @Nullable HashMap<String, String> additionalEnvironment,
+                                        final boolean setStdoutOnExit) {
+        if (executionCommand.executable != null && executionCommand.executable.isEmpty())
+            executionCommand.executable = null;
+        if (executionCommand.workingDirectory == null || executionCommand.workingDirectory.isEmpty())
+            executionCommand.workingDirectory = shellEnvironmentClient.getDefaultWorkingDirectoryPath();
+        if (executionCommand.workingDirectory.isEmpty())
+            executionCommand.workingDirectory = "/";
+
+        String defaultBinPath = shellEnvironmentClient.getDefaultBinPath();
+        if (defaultBinPath.isEmpty())
+            defaultBinPath = "/system/bin";
+
+        boolean isLoginShell = false;
+        if (executionCommand.executable == null) {
+            if (!executionCommand.isFailsafe) {
+                for (String shellBinary : UnixShellEnvironment.LOGIN_SHELL_BINARIES) {
+                    File shellFile = new File(defaultBinPath, shellBinary);
+                    if (shellFile.canExecute()) {
+                        executionCommand.executable = shellFile.getAbsolutePath();
+                        break;
+                    }
+                }
+            }
+
+            if (executionCommand.executable == null) {
+                // Fall back to system shell as last resort:
+                // Do not start a login shell since ~/.profile may cause startup failure if its invalid.
+                // /system/bin/sh is provided by mksh (not toybox) and does load .mkshrc but for android its set
+                // to /system/etc/mkshrc even though its default is ~/.mkshrc.
+                // So /system/etc/mkshrc must still be valid for failsafe session to start properly.
+                // https://cs.android.com/android/platform/superproject/+/android-11.0.0_r3:external/mksh/src/main.c;l=663
+                // https://cs.android.com/android/platform/superproject/+/android-11.0.0_r3:external/mksh/src/main.c;l=41
+                // https://cs.android.com/android/platform/superproject/+/android-11.0.0_r3:external/mksh/Android.bp;l=114
+                executionCommand.executable = "/system/bin/sh";
+            } else {
+                isLoginShell = true;
+            }
+
+        }
+
+        // Setup command args
+        String[] commandArgs = shellEnvironmentClient.setupShellCommandArguments(executionCommand.executable, executionCommand.arguments);
+
+        executionCommand.executable = commandArgs[0];
+        String processName = (isLoginShell ? "-" : "") + ShellUtils.getExecutableBasename(executionCommand.executable);
+
+        String[] arguments = new String[commandArgs.length];
+        arguments[0] = processName;
+        if (commandArgs.length > 1) System.arraycopy(commandArgs, 1, arguments, 1, commandArgs.length - 1);
+
+        executionCommand.arguments = arguments;
+
+        if (executionCommand.commandLabel == null)
+            executionCommand.commandLabel = processName;
+
+        // Setup command environment
+        HashMap<String, String> environment = shellEnvironmentClient.setupShellCommandEnvironment(currentPackageContext,
+            executionCommand);
+        if (additionalEnvironment != null)
+            environment.putAll(additionalEnvironment);
+        List<String> environmentList = ShellEnvironmentUtils.convertEnvironmentToEnviron(environment);
+        Collections.sort(environmentList);
+        String[] environmentArray = environmentList.toArray(new String[0]);
+
+        if (!executionCommand.setState(ExecutionCommand.ExecutionState.EXECUTING)) {
+            executionCommand.setStateFailed(Errno.ERRNO_FAILED.getCode(), currentPackageContext.getString(R.string.error_failed_to_execute_termux_session_command, executionCommand.getCommandIdAndLabelLogString()));
+            TermuxSession.processTermuxSessionResult(null, executionCommand);
+            return null;
+        }
+
+        Logger.logDebugExtended(LOG_TAG, executionCommand.toString());
+        Logger.logVerboseExtended(LOG_TAG, "\"" + executionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession Environment:\n" +
+            Joiner.on("\n").join(environmentArray));
+
+        Logger.logDebug(LOG_TAG, "Running \"" + executionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession");
+        TerminalSession terminalSession = new TerminalSession(executionCommand.executable,
+            executionCommand.workingDirectory, executionCommand.arguments, environmentArray,
+            executionCommand.terminalTranscriptRows, terminalSessionClient);
+
+        if (executionCommand.shellName != null) {
+            terminalSession.mSessionName = executionCommand.shellName;
+        }
+
+        return new TermuxSession(terminalSession, executionCommand, termuxSessionClient, setStdoutOnExit);
+    }
+
+    /**
+     * Signal that this {@link TermuxSession} has finished.  This should be called when
+     * {@link TerminalSessionClient#onSessionFinished(TerminalSession)} callback is received by the caller.
+     *
+     * If the processes has finished, then sets {@link ResultData#stdout}, {@link ResultData#stderr}
+     * and {@link ResultData#exitCode} for the {@link #mExecutionCommand} of the {@code termuxTask}
+     * and then calls {@link #processTermuxSessionResult(TermuxSession, ExecutionCommand)} to process the result}.
+     *
+     */
+    public void finish() {
+        // If process is still running, then ignore the call
+        if (mTerminalSession.isRunning()) return;
+
+        int exitCode = mTerminalSession.getExitStatus();
+
+        if (exitCode == 0)
+            Logger.logDebug(LOG_TAG, "The \"" + mExecutionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession exited normally");
+        else
+            Logger.logDebug(LOG_TAG, "The \"" + mExecutionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession exited with code: " + exitCode);
+
+        // If the execution command has already failed, like SIGKILL was sent, then don't continue
+        if (mExecutionCommand.isStateFailed()) {
+            Logger.logDebug(LOG_TAG, "Ignoring setting \"" + mExecutionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession state to ExecutionState.EXECUTED and processing results since it has already failed");
+            return;
+        }
+
+        mExecutionCommand.resultData.exitCode = exitCode;
+
+        if (this.mSetStdoutOnExit)
+            mExecutionCommand.resultData.stdout.append(ShellUtils.getTerminalSessionTranscriptText(mTerminalSession, true, false));
+
+        if (!mExecutionCommand.setState(ExecutionCommand.ExecutionState.EXECUTED))
+            return;
+
+        TermuxSession.processTermuxSessionResult(this, null);
+    }
+
+    /**
+     * Kill this {@link TermuxSession} by sending a {@link OsConstants#SIGILL} to its {@link #mTerminalSession}
+     * if its still executing.
+     *
+     * @param context The {@link Context} for operations.
+     * @param processResult If set to {@code true}, then the {@link #processTermuxSessionResult(TermuxSession, ExecutionCommand)}
+     *                      will be called to process the failure.
+     */
+    public void killIfExecuting(@NonNull final Context context, boolean processResult) {
+        // If execution command has already finished executing, then no need to process results or send SIGKILL
+        if (mExecutionCommand.hasExecuted()) {
+            Logger.logDebug(LOG_TAG, "Ignoring sending SIGKILL to \"" + mExecutionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession since it has already finished executing");
+            return;
+        }
+
+        Logger.logDebug(LOG_TAG, "Send SIGKILL to \"" + mExecutionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession");
+        if (mExecutionCommand.setStateFailed(Errno.ERRNO_FAILED.getCode(), context.getString(R.string.error_sending_sigkill_to_process))) {
+            if (processResult) {
+                mExecutionCommand.resultData.exitCode = 137; // SIGKILL
+
+                // Get whatever output has been set till now in case its needed
+                if (this.mSetStdoutOnExit)
+                    mExecutionCommand.resultData.stdout.append(ShellUtils.getTerminalSessionTranscriptText(mTerminalSession, true, false));
+
+                TermuxSession.processTermuxSessionResult(this, null);
+            }
+        }
+
+        // Send SIGKILL to process
+        mTerminalSession.finishIfRunning();
+    }
+
+    /**
+     * Process the results of {@link TermuxSession} or {@link ExecutionCommand}.
+     *
+     * Only one of {@code termuxSession} and {@code executionCommand} must be set.
+     *
+     * If the {@code termuxSession} and its {@link #mTermuxSessionClient} are not {@code null},
+     * then the {@link TermuxSession.TermuxSessionClient#onTermuxSessionExited(TermuxSession)}
+     * callback will be called.
+     *
+     * @param termuxSession The {@link TermuxSession}, which should be set if
+     *                  {@link #execute(Context, ExecutionCommand, TerminalSessionClient, TermuxSessionClient, IShellEnvironment, HashMap, boolean)}
+     *                   successfully started the process.
+     * @param executionCommand The {@link ExecutionCommand}, which should be set if
+     *                          {@link #execute(Context, ExecutionCommand, TerminalSessionClient, TermuxSessionClient, IShellEnvironment, HashMap, boolean)}
+     *                          failed to start the process.
+     */
+    private static void processTermuxSessionResult(final TermuxSession termuxSession, ExecutionCommand executionCommand) {
+        if (termuxSession != null)
+            executionCommand = termuxSession.mExecutionCommand;
+
+        if (executionCommand == null) return;
+
+        if (executionCommand.shouldNotProcessResults()) {
+            Logger.logDebug(LOG_TAG, "Ignoring duplicate call to process \"" + executionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession result");
+            return;
+        }
+
+        Logger.logDebug(LOG_TAG, "Processing \"" + executionCommand.getCommandIdAndLabelLogString() + "\" TermuxSession result");
+
+        if (termuxSession != null && termuxSession.mTermuxSessionClient != null) {
+            termuxSession.mTermuxSessionClient.onTermuxSessionExited(termuxSession);
+        } else {
+            // If a callback is not set and execution command didn't fail, then we set success state now
+            // Otherwise, the callback host can set it himself when its done with the termuxSession
+            if (!executionCommand.isStateFailed())
+                executionCommand.setState(ExecutionCommand.ExecutionState.SUCCESS);
+        }
+    }
+
+    public TerminalSession getTerminalSession() {
+        return mTerminalSession;
+    }
+
+    public ExecutionCommand getExecutionCommand() {
+        return mExecutionCommand;
+    }
+
+
+
+    public interface TermuxSessionClient {
+
+        /**
+         * Callback function for when {@link TermuxSession} exits.
+         *
+         * @param termuxSession The {@link TermuxSession} that exited.
+         */
+        void onTermuxSessionExited(TermuxSession termuxSession);
+
+    }
+
+}

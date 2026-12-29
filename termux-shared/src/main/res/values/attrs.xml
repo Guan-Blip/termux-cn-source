@@ -1,1 +1,7 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxhdHRyIG5hbWU9ImV4dHJhS2V5c0J1dHRvblRleHRDb2xvciIgZm9ybWF0PSJyZWZlcmVuY2UiIC8+CiAgICA8YXR0ciBuYW1lPSJleHRyYUtleXNCdXR0b25BY3RpdmVUZXh0Q29sb3IiIGZvcm1hdD0icmVmZXJlbmNlIiAvPgogICAgPGF0dHIgbmFtZT0iZXh0cmFLZXlzQnV0dG9uQmFja2dyb3VuZENvbG9yIiBmb3JtYXQ9InJlZmVyZW5jZSIgLz4KICAgIDxhdHRyIG5hbWU9ImV4dHJhS2V5c0J1dHRvbkFjdGl2ZUJhY2tncm91bmRDb2xvciIgZm9ybWF0PSJyZWZlcmVuY2UiIC8+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="extraKeysButtonTextColor" format="reference" />
+    <attr name="extraKeysButtonActiveTextColor" format="reference" />
+    <attr name="extraKeysButtonBackgroundColor" format="reference" />
+    <attr name="extraKeysButtonActiveBackgroundColor" format="reference" />
+</resources>

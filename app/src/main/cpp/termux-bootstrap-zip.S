@@ -1,1 +1,18 @@
-ICAgICAuZ2xvYmFsIGJsb2IKICAgICAuZ2xvYmFsIGJsb2Jfc2l6ZQogICAgIC5zZWN0aW9uIC5yb2RhdGEKIGJsb2I6CiAjaWYgZGVmaW5lZCBfX2k2ODZfXwogICAgIC5pbmNiaW4gImJvb3RzdHJhcC1pNjg2LnppcCIKICNlbGlmIGRlZmluZWQgX194ODZfNjRfXwogICAgIC5pbmNiaW4gImJvb3RzdHJhcC14ODZfNjQuemlwIgogI2VsaWYgZGVmaW5lZCBfX2FhcmNoNjRfXwogICAgIC5pbmNiaW4gImJvb3RzdHJhcC1hYXJjaDY0LnppcCIKICNlbGlmIGRlZmluZWQgX19hcm1fXwogICAgIC5pbmNiaW4gImJvb3RzdHJhcC1hcm0uemlwIgogI2Vsc2UKICMgZXJyb3IgVW5zdXBwb3J0ZWQgYXJjaAogI2VuZGlmCiAxOgogYmxvYl9zaXplOgogICAgIC5pbnQgMWIgLSBibG9iCg==
+     .global blob
+     .global blob_size
+     .section .rodata
+ blob:
+ #if defined __i686__
+     .incbin "bootstrap-i686.zip"
+ #elif defined __x86_64__
+     .incbin "bootstrap-x86_64.zip"
+ #elif defined __aarch64__
+     .incbin "bootstrap-aarch64.zip"
+ #elif defined __arm__
+     .incbin "bootstrap-arm.zip"
+ #else
+ # error Unsupported arch
+ #endif
+ 1:
+ blob_size:
+     .int 1b - blob

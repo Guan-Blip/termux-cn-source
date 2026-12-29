@@ -1,1 +1,5 @@
-IyEvYmluL2Jhc2gKCmVjaG8gIkdlbmVyYXRpbmcgZmVhdHVyZSBncmFwaGljcyB0byB+L3Rlcm11eC1pY29ucy90ZXJtdXgtZmVhdHVyZS1ncmFwaGljLnBuZy4uLiIKbWtkaXIgLXAgfi90ZXJtdXgtaWNvbnMvCnJzdmctY29udmVydCBmZWF0dXJlLWdyYXBoaWMuc3ZnID4gfi90ZXJtdXgtaWNvbnMvZmVhdHVyZS1ncmFwaGljLnBuZwo=
+#!/bin/bash
+
+echo "Generating feature graphics to ~/termux-icons/termux-feature-graphic.png..."
+mkdir -p ~/termux-icons/
+rsvg-convert feature-graphic.svg > ~/termux-icons/feature-graphic.png

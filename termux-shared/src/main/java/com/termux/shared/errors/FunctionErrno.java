@@ -1,1 +1,22 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5lcnJvcnM7CgovKiogVGhlIHtAbGluayBDbGFzc30gdGhhdCBkZWZpbmVzIGZ1bmN0aW9uIGVycm9yIG1lc3NhZ2VzIGFuZCBjb2Rlcy4gKi8KcHVibGljIGNsYXNzIEZ1bmN0aW9uRXJybm8gZXh0ZW5kcyBFcnJubyB7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgVFlQRSA9ICJGdW5jdGlvbiBFcnJvciI7CgoKICAgIC8qIEVycm9ycyBmb3IgbnVsbCBvciBlbXB0eSBwYXJhbWV0ZXJzICgxMDAtMTUwKSAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19OVUxMX09SX0VNUFRZX1BBUkFNRVRFUiA9IG5ldyBFcnJubyhUWVBFLCAxMDAsICJUaGUgJTEkcyBwYXJhbWV0ZXIgcGFzc2VkIHRvIFwiJTIkc1wiIGlzIG51bGwgb3IgZW1wdHkuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX05VTExfT1JfRU1QVFlfUEFSQU1FVEVSUyA9IG5ldyBFcnJubyhUWVBFLCAxMDEsICJUaGUgJTEkcyBwYXJhbWV0ZXJzIHBhc3NlZCB0byBcIiUyJHNcIiBhcmUgbnVsbCBvciBlbXB0eS4iKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fVU5TRVRfUEFSQU1FVEVSID0gbmV3IEVycm5vKFRZUEUsIDEwMiwgIlRoZSAlMSRzIHBhcmFtZXRlciBwYXNzZWQgdG8gXCIlMiRzXCIgbXVzdCBiZSBzZXQuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX1VOU0VUX1BBUkFNRVRFUlMgPSBuZXcgRXJybm8oVFlQRSwgMTAzLCAiVGhlICUxJHMgcGFyYW1ldGVycyBwYXNzZWQgdG8gXCIlMiRzXCIgbXVzdCBiZSBzZXQuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0lOVkFMSURfUEFSQU1FVEVSID0gbmV3IEVycm5vKFRZUEUsIDEwNCwgIlRoZSAlMSRzIHBhcmFtZXRlciBwYXNzZWQgdG8gXCIlMiRzXCIgaXMgaW52YWxpZC5cIiUzJHNcIiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19QQVJBTUVURVJfTk9UX0lOU1RBTkNFX09GID0gbmV3IEVycm5vKFRZUEUsIDEwNCwgIlRoZSAlMSRzIHBhcmFtZXRlciBwYXNzZWQgdG8gXCIlMiRzXCIgaXMgbm90IGFuIGluc3RhbmNlIG9mICUzJHMuIik7CgoKICAgIEZ1bmN0aW9uRXJybm8oZmluYWwgU3RyaW5nIHR5cGUsIGZpbmFsIGludCBjb2RlLCBmaW5hbCBTdHJpbmcgbWVzc2FnZSkgewogICAgICAgIHN1cGVyKHR5cGUsIGNvZGUsIG1lc3NhZ2UpOwogICAgfQoKfQo=
+package com.termux.shared.errors;
+
+/** The {@link Class} that defines function error messages and codes. */
+public class FunctionErrno extends Errno {
+
+    public static final String TYPE = "Function Error";
+
+
+    /* Errors for null or empty parameters (100-150) */
+    public static final Errno ERRNO_NULL_OR_EMPTY_PARAMETER = new Errno(TYPE, 100, "The %1$s parameter passed to \"%2$s\" is null or empty.");
+    public static final Errno ERRNO_NULL_OR_EMPTY_PARAMETERS = new Errno(TYPE, 101, "The %1$s parameters passed to \"%2$s\" are null or empty.");
+    public static final Errno ERRNO_UNSET_PARAMETER = new Errno(TYPE, 102, "The %1$s parameter passed to \"%2$s\" must be set.");
+    public static final Errno ERRNO_UNSET_PARAMETERS = new Errno(TYPE, 103, "The %1$s parameters passed to \"%2$s\" must be set.");
+    public static final Errno ERRNO_INVALID_PARAMETER = new Errno(TYPE, 104, "The %1$s parameter passed to \"%2$s\" is invalid.\"%3$s\"");
+    public static final Errno ERRNO_PARAMETER_NOT_INSTANCE_OF = new Errno(TYPE, 104, "The %1$s parameter passed to \"%2$s\" is not an instance of %3$s.");
+
+
+    FunctionErrno(final String type, final int code, final String message) {
+        super(type, code, message);
+    }
+
+}

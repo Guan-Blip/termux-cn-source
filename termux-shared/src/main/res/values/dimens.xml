@@ -1,1 +1,11 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDwhLS0gRGVmYXVsdCBzY3JlZW4gbWFyZ2lucywgcGVyIHRoZSBBbmRyb2lkIERlc2lnbiBndWlkZWxpbmVzLiAtLT4KICAgIDxkaW1lbiBuYW1lPSJhY3Rpdml0eV9ob3Jpem9udGFsX21hcmdpbiI+MTZkcDwvZGltZW4+CiAgICA8ZGltZW4gbmFtZT0iYWN0aXZpdHlfdmVydGljYWxfbWFyZ2luIj4xNmRwPC9kaW1lbj4KCiAgICA8ZGltZW4gbmFtZT0iY29udGVudF9wYWRkaW5nX2hhbGYiPjRkaXA8L2RpbWVuPgogICAgPGRpbWVuIG5hbWU9ImNvbnRlbnRfcGFkZGluZyI+OGRpcDwvZGltZW4+CiAgICA8ZGltZW4gbmFtZT0iY29udGVudF9wYWRkaW5nX2RvdWJsZSI+MTZkaXA8L2RpbWVuPgogICAgPGRpbWVuIG5hbWU9ImNvbnRlbnRfcGFkZGluZ190cmlwbGUiPjMyZGlwPC9kaW1lbj4KPC9yZXNvdXJjZXM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+
+    <dimen name="content_padding_half">4dip</dimen>
+    <dimen name="content_padding">8dip</dimen>
+    <dimen name="content_padding_double">16dip</dimen>
+    <dimen name="content_padding_triple">32dip</dimen>
+</resources>

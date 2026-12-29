@@ -1,1 +1,170 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kLnJlc3VsdDsKCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50OwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubWFya2Rvd24uTWFya2Rvd25VdGlsczsKCmltcG9ydCBqYXZhLnV0aWwuRm9ybWF0dGVyOwoKcHVibGljIGNsYXNzIFJlc3VsdENvbmZpZyB7CgogICAgLyoqIERlZmluZXMge0BsaW5rIFBlbmRpbmdJbnRlbnR9IHRoYXQgc2hvdWxkIGJlIHNlbnQgd2l0aCB0aGUgcmVzdWx0IG9mIHRoZSBjb21tYW5kLiBXZSBjYW5ub3QKICAgICAqIGltcGxlbWVudCB7QGxpbmsgamF2YS5pby5TZXJpYWxpemFibGV9IGJlY2F1c2Uge0BsaW5rIFBlbmRpbmdJbnRlbnR9IGNhbm5vdCBiZSBzZXJpYWxpemVkLiAqLwogICAgcHVibGljIFBlbmRpbmdJbnRlbnQgcmVzdWx0UGVuZGluZ0ludGVudDsKICAgIC8qKiBUaGUga2V5IHdpdGggd2hpY2ggdG8gc2VuZCByZXN1bHQge0BsaW5rIGFuZHJvaWQub3MuQnVuZGxlfSBpbiB7QGxpbmsgI3Jlc3VsdFBlbmRpbmdJbnRlbnR9LiAqLwogICAgcHVibGljIFN0cmluZyByZXN1bHRCdW5kbGVLZXk7CiAgICAvKiogVGhlIGtleSB3aXRoIHdoaWNoIHRvIHNlbmQge0BsaW5rIFJlc3VsdERhdGEjc3Rkb3V0fSBpbiB7QGxpbmsgI3Jlc3VsdFBlbmRpbmdJbnRlbnR9LiAqLwogICAgcHVibGljIFN0cmluZyByZXN1bHRTdGRvdXRLZXk7CiAgICAvKiogVGhlIGtleSB3aXRoIHdoaWNoIHRvIHNlbmQge0BsaW5rIFJlc3VsdERhdGEjc3RkZXJyfSBpbiB7QGxpbmsgI3Jlc3VsdFBlbmRpbmdJbnRlbnR9LiAqLwogICAgcHVibGljIFN0cmluZyByZXN1bHRTdGRlcnJLZXk7CiAgICAvKiogVGhlIGtleSB3aXRoIHdoaWNoIHRvIHNlbmQge0BsaW5rIFJlc3VsdERhdGEjZXhpdENvZGV9IGluIHtAbGluayAjcmVzdWx0UGVuZGluZ0ludGVudH0uICovCiAgICBwdWJsaWMgU3RyaW5nIHJlc3VsdEV4aXRDb2RlS2V5OwogICAgLyoqIFRoZSBrZXkgd2l0aCB3aGljaCB0byBzZW5kIHtAbGluayBSZXN1bHREYXRhI2Vycm9yc0xpc3R9IGVyckNvZGUgaW4ge0BsaW5rICNyZXN1bHRQZW5kaW5nSW50ZW50fS4gKi8KICAgIHB1YmxpYyBTdHJpbmcgcmVzdWx0RXJyQ29kZUtleTsKICAgIC8qKiBUaGUga2V5IHdpdGggd2hpY2ggdG8gc2VuZCB7QGxpbmsgUmVzdWx0RGF0YSNlcnJvcnNMaXN0fSBlcnJtc2cgaW4ge0BsaW5rICNyZXN1bHRQZW5kaW5nSW50ZW50fS4gKi8KICAgIHB1YmxpYyBTdHJpbmcgcmVzdWx0RXJybXNnS2V5OwogICAgLyoqIFRoZSBrZXkgd2l0aCB3aGljaCB0byBzZW5kIG9yaWdpbmFsIGxlbmd0aCBvZiB7QGxpbmsgUmVzdWx0RGF0YSNzdGRvdXR9IGluIHtAbGluayAjcmVzdWx0UGVuZGluZ0ludGVudH0uICovCiAgICBwdWJsaWMgU3RyaW5nIHJlc3VsdFN0ZG91dE9yaWdpbmFsTGVuZ3RoS2V5OwogICAgLyoqIFRoZSBrZXkgd2l0aCB3aGljaCB0byBzZW5kIG9yaWdpbmFsIGxlbmd0aCBvZiB7QGxpbmsgUmVzdWx0RGF0YSNzdGRlcnJ9IGluIHtAbGluayAjcmVzdWx0UGVuZGluZ0ludGVudH0uICovCiAgICBwdWJsaWMgU3RyaW5nIHJlc3VsdFN0ZGVyck9yaWdpbmFsTGVuZ3RoS2V5OwoKCiAgICAvKiogRGVmaW5lcyB0aGUgZGlyZWN0b3J5IHBhdGggaW4gd2hpY2ggdG8gd3JpdGUgdGhlIHJlc3VsdCBvZiB0aGUgY29tbWFuZC4gKi8KICAgIHB1YmxpYyBTdHJpbmcgcmVzdWx0RGlyZWN0b3J5UGF0aDsKICAgIC8qKiBEZWZpbmVzIHRoZSBkaXJlY3RvcnkgcGF0aCB1bmRlciB3aGljaCB7QGxpbmsgI3Jlc3VsdERpcmVjdG9yeVBhdGh9IGNhbiBleGlzdC4gKi8KICAgIHB1YmxpYyBTdHJpbmcgcmVzdWx0RGlyZWN0b3J5QWxsb3dlZFBhcmVudFBhdGg7CiAgICAvKiogRGVmaW5lcyB3aGV0aGVyIHRoZSByZXN1bHQgc2hvdWxkIGJlIHdyaXR0ZW4gdG8gYSBzaW5nbGUgZmlsZSBvciBtdWx0aXBsZSBmaWxlcwogICAgICogKGVyciwgZXJyb3IsIHN0ZG91dCwgc3RkZXJyLCBleGl0X2NvZGUpIGluIHtAbGluayAjcmVzdWx0RGlyZWN0b3J5UGF0aH0uICovCiAgICBwdWJsaWMgYm9vbGVhbiByZXN1bHRTaW5nbGVGaWxlOwogICAgLyoqIERlZmluZXMgdGhlIGJhc2VuYW1lIG9mIHRoZSByZXN1bHQgZmlsZSB0aGF0IHNob3VsZCBiZSBjcmVhdGVkIGluIHtAbGluayAjcmVzdWx0RGlyZWN0b3J5UGF0aH0KICAgICAqIGlmIHtAbGluayAjcmVzdWx0U2luZ2xlRmlsZX0gaXMge0Bjb2RlIHRydWV9LiAqLwogICAgcHVibGljIFN0cmluZyByZXN1bHRGaWxlQmFzZW5hbWU7CiAgICAvKiogRGVmaW5lcyB0aGUgb3V0cHV0IHtAbGluayBGb3JtYXR0ZXJ9IGZvcm1hdCBvZiB0aGUge0BsaW5rICNyZXN1bHRGaWxlQmFzZW5hbWV9IHJlc3VsdCBmaWxlLiAqLwogICAgcHVibGljIFN0cmluZyByZXN1bHRGaWxlT3V0cHV0Rm9ybWF0OwogICAgLyoqIERlZmluZXMgdGhlIGVycm9yIHtAbGluayBGb3JtYXR0ZXJ9IGZvcm1hdCBvZiB0aGUge0BsaW5rICNyZXN1bHRGaWxlQmFzZW5hbWV9IHJlc3VsdCBmaWxlLiAqLwogICAgcHVibGljIFN0cmluZyByZXN1bHRGaWxlRXJyb3JGb3JtYXQ7CiAgICAvKiogRGVmaW5lcyB0aGUgc3VmZml4IG9mIHRoZSByZXN1bHQgZmlsZXMgdGhhdCBzaG91bGQgYmUgY3JlYXRlZCBpbiB7QGxpbmsgI3Jlc3VsdERpcmVjdG9yeVBhdGh9CiAgICAgKiBpZiB7QGxpbmsgI3Jlc3VsdFNpbmdsZUZpbGV9IGlzIHtAY29kZSB0cnVlfS4gKi8KICAgIHB1YmxpYyBTdHJpbmcgcmVzdWx0RmlsZXNTdWZmaXg7CgoKICAgIHB1YmxpYyBSZXN1bHRDb25maWcoKSB7CiAgICB9CgoKICAgIHB1YmxpYyBib29sZWFuIGlzQ29tbWFuZFdpdGhQZW5kaW5nUmVzdWx0KCkgewogICAgICAgIHJldHVybiByZXN1bHRQZW5kaW5nSW50ZW50ICE9IG51bGwgfHwgcmVzdWx0RGlyZWN0b3J5UGF0aCAhPSBudWxsOwogICAgfQoKCiAgICBATm9uTnVsbAogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgU3RyaW5nIHRvU3RyaW5nKCkgewogICAgICAgIHJldHVybiBnZXRSZXN1bHRDb25maWdMb2dTdHJpbmcodGhpcywgdHJ1ZSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgYSBsb2cgZnJpZW5kbHkge0BsaW5rIFN0cmluZ30gZm9yIHtAbGluayBSZXN1bHRDb25maWd9IHBhcmFtZXRlcnMuCiAgICAgKgogICAgICogQHBhcmFtIHJlc3VsdENvbmZpZyBUaGUge0BsaW5rIFJlc3VsdENvbmZpZ30gdG8gY29udmVydC4KICAgICAqIEBwYXJhbSBpZ25vcmVOdWxsIFNldCB0byB7QGNvZGUgdHJ1ZX0gaWYgbm9uLWNyaXRpY2FsIHtAY29kZSBudWxsfSB2YWx1ZXMgYXJlIHRvIGJlIGlnbm9yZWQuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIGxvZyBmcmllbmRseSB7QGxpbmsgU3RyaW5nfS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0UmVzdWx0Q29uZmlnTG9nU3RyaW5nKGZpbmFsIFJlc3VsdENvbmZpZyByZXN1bHRDb25maWcsIGJvb2xlYW4gaWdub3JlTnVsbCkgewogICAgICAgIGlmIChyZXN1bHRDb25maWcgPT0gbnVsbCkgcmV0dXJuICJudWxsIjsKCiAgICAgICAgU3RyaW5nQnVpbGRlciBsb2dTdHJpbmcgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwoKICAgICAgICBsb2dTdHJpbmcuYXBwZW5kKCJSZXN1bHQgUGVuZGluZzogYCIpLmFwcGVuZChyZXN1bHRDb25maWcuaXNDb21tYW5kV2l0aFBlbmRpbmdSZXN1bHQoKSkuYXBwZW5kKCJgXG4iKTsKCiAgICAgICAgaWYgKHJlc3VsdENvbmZpZy5yZXN1bHRQZW5kaW5nSW50ZW50ICE9IG51bGwpIHsKICAgICAgICAgICAgbG9nU3RyaW5nLmFwcGVuZChyZXN1bHRDb25maWcuZ2V0UmVzdWx0UGVuZGluZ0ludGVudFZhcmlhYmxlc0xvZ1N0cmluZyhpZ25vcmVOdWxsKSk7CiAgICAgICAgICAgIGlmIChyZXN1bHRDb25maWcucmVzdWx0RGlyZWN0b3J5UGF0aCAhPSBudWxsKQogICAgICAgICAgICAgICAgbG9nU3RyaW5nLmFwcGVuZCgiXG4iKTsKICAgICAgICB9CgogICAgICAgIGlmIChyZXN1bHRDb25maWcucmVzdWx0RGlyZWN0b3J5UGF0aCAhPSBudWxsICYmICFyZXN1bHRDb25maWcucmVzdWx0RGlyZWN0b3J5UGF0aC5pc0VtcHR5KCkpCiAgICAgICAgICAgIGxvZ1N0cmluZy5hcHBlbmQocmVzdWx0Q29uZmlnLmdldFJlc3VsdERpcmVjdG9yeVZhcmlhYmxlc0xvZ1N0cmluZyhpZ25vcmVOdWxsKSk7CgogICAgICAgIHJldHVybiBsb2dTdHJpbmcudG9TdHJpbmcoKTsKICAgIH0KICAgIAogICAgcHVibGljIFN0cmluZyBnZXRSZXN1bHRQZW5kaW5nSW50ZW50VmFyaWFibGVzTG9nU3RyaW5nKGJvb2xlYW4gaWdub3JlTnVsbCkgewogICAgICAgIGlmIChyZXN1bHRQZW5kaW5nSW50ZW50ID09IG51bGwpIHJldHVybiAiUmVzdWx0IFBlbmRpbmdJbnRlbnQgQ3JlYXRvcjogLSI7CgogICAgICAgIFN0cmluZ0J1aWxkZXIgcmVzdWx0UGVuZGluZ0ludGVudFZhcmlhYmxlc1N0cmluZyA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CgogICAgICAgIHJlc3VsdFBlbmRpbmdJbnRlbnRWYXJpYWJsZXNTdHJpbmcuYXBwZW5kKCJSZXN1bHQgUGVuZGluZ0ludGVudCBDcmVhdG9yOiBgIikuYXBwZW5kKHJlc3VsdFBlbmRpbmdJbnRlbnQuZ2V0Q3JlYXRvclBhY2thZ2UoKSkuYXBwZW5kKCJgIik7CgogICAgICAgIGlmICghaWdub3JlTnVsbCB8fCByZXN1bHRCdW5kbGVLZXkgIT0gbnVsbCkKICAgICAgICAgICAgcmVzdWx0UGVuZGluZ0ludGVudFZhcmlhYmxlc1N0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKExvZ2dlci5nZXRTaW5nbGVMaW5lTG9nU3RyaW5nRW50cnkoIlJlc3VsdCBCdW5kbGUgS2V5IiwgcmVzdWx0QnVuZGxlS2V5LCAiLSIpKTsKICAgICAgICBpZiAoIWlnbm9yZU51bGwgfHwgcmVzdWx0U3Rkb3V0S2V5ICE9IG51bGwpCiAgICAgICAgICAgIHJlc3VsdFBlbmRpbmdJbnRlbnRWYXJpYWJsZXNTdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChMb2dnZXIuZ2V0U2luZ2xlTGluZUxvZ1N0cmluZ0VudHJ5KCJSZXN1bHQgU3Rkb3V0IEtleSIsIHJlc3VsdFN0ZG91dEtleSwgIi0iKSk7CiAgICAgICAgaWYgKCFpZ25vcmVOdWxsIHx8IHJlc3VsdFN0ZGVycktleSAhPSBudWxsKQogICAgICAgICAgICByZXN1bHRQZW5kaW5nSW50ZW50VmFyaWFibGVzU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTG9nZ2VyLmdldFNpbmdsZUxpbmVMb2dTdHJpbmdFbnRyeSgiUmVzdWx0IFN0ZGVyciBLZXkiLCByZXN1bHRTdGRlcnJLZXksICItIikpOwogICAgICAgIGlmICghaWdub3JlTnVsbCB8fCByZXN1bHRFeGl0Q29kZUtleSAhPSBudWxsKQogICAgICAgICAgICByZXN1bHRQZW5kaW5nSW50ZW50VmFyaWFibGVzU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTG9nZ2VyLmdldFNpbmdsZUxpbmVMb2dTdHJpbmdFbnRyeSgiUmVzdWx0IEV4aXQgQ29kZSBLZXkiLCByZXN1bHRFeGl0Q29kZUtleSwgIi0iKSk7CiAgICAgICAgaWYgKCFpZ25vcmVOdWxsIHx8IHJlc3VsdEVyckNvZGVLZXkgIT0gbnVsbCkKICAgICAgICAgICAgcmVzdWx0UGVuZGluZ0ludGVudFZhcmlhYmxlc1N0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKExvZ2dlci5nZXRTaW5nbGVMaW5lTG9nU3RyaW5nRW50cnkoIlJlc3VsdCBFcnIgQ29kZSBLZXkiLCByZXN1bHRFcnJDb2RlS2V5LCAiLSIpKTsKICAgICAgICBpZiAoIWlnbm9yZU51bGwgfHwgcmVzdWx0RXJybXNnS2V5ICE9IG51bGwpCiAgICAgICAgICAgIHJlc3VsdFBlbmRpbmdJbnRlbnRWYXJpYWJsZXNTdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChMb2dnZXIuZ2V0U2luZ2xlTGluZUxvZ1N0cmluZ0VudHJ5KCJSZXN1bHQgRXJyb3IgS2V5IiwgcmVzdWx0RXJybXNnS2V5LCAiLSIpKTsKICAgICAgICBpZiAoIWlnbm9yZU51bGwgfHwgcmVzdWx0U3Rkb3V0T3JpZ2luYWxMZW5ndGhLZXkgIT0gbnVsbCkKICAgICAgICAgICAgcmVzdWx0UGVuZGluZ0ludGVudFZhcmlhYmxlc1N0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKExvZ2dlci5nZXRTaW5nbGVMaW5lTG9nU3RyaW5nRW50cnkoIlJlc3VsdCBTdGRvdXQgT3JpZ2luYWwgTGVuZ3RoIEtleSIsIHJlc3VsdFN0ZG91dE9yaWdpbmFsTGVuZ3RoS2V5LCAiLSIpKTsKICAgICAgICBpZiAoIWlnbm9yZU51bGwgfHwgcmVzdWx0U3RkZXJyT3JpZ2luYWxMZW5ndGhLZXkgIT0gbnVsbCkKICAgICAgICAgICAgcmVzdWx0UGVuZGluZ0ludGVudFZhcmlhYmxlc1N0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKExvZ2dlci5nZXRTaW5nbGVMaW5lTG9nU3RyaW5nRW50cnkoIlJlc3VsdCBTdGRlcnIgT3JpZ2luYWwgTGVuZ3RoIEtleSIsIHJlc3VsdFN0ZGVyck9yaWdpbmFsTGVuZ3RoS2V5LCAiLSIpKTsKCiAgICAgICAgcmV0dXJuIHJlc3VsdFBlbmRpbmdJbnRlbnRWYXJpYWJsZXNTdHJpbmcudG9TdHJpbmcoKTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldFJlc3VsdERpcmVjdG9yeVZhcmlhYmxlc0xvZ1N0cmluZyhib29sZWFuIGlnbm9yZU51bGwpIHsKICAgICAgICBpZiAocmVzdWx0RGlyZWN0b3J5UGF0aCA9PSBudWxsKSByZXR1cm4gIlJlc3VsdCBEaXJlY3RvcnkgUGF0aDogLSI7CgogICAgICAgIFN0cmluZ0J1aWxkZXIgcmVzdWx0RGlyZWN0b3J5VmFyaWFibGVzU3RyaW5nID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKCiAgICAgICAgcmVzdWx0RGlyZWN0b3J5VmFyaWFibGVzU3RyaW5nLmFwcGVuZChMb2dnZXIuZ2V0U2luZ2xlTGluZUxvZ1N0cmluZ0VudHJ5KCJSZXN1bHQgRGlyZWN0b3J5IFBhdGgiLCByZXN1bHREaXJlY3RvcnlQYXRoLCAiLSIpKTsKCiAgICAgICAgcmVzdWx0RGlyZWN0b3J5VmFyaWFibGVzU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTG9nZ2VyLmdldFNpbmdsZUxpbmVMb2dTdHJpbmdFbnRyeSgiUmVzdWx0IFNpbmdsZSBGaWxlIiwgcmVzdWx0U2luZ2xlRmlsZSwgIi0iKSk7CiAgICAgICAgaWYgKCFpZ25vcmVOdWxsIHx8IHJlc3VsdEZpbGVCYXNlbmFtZSAhPSBudWxsKQogICAgICAgICAgICByZXN1bHREaXJlY3RvcnlWYXJpYWJsZXNTdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChMb2dnZXIuZ2V0U2luZ2xlTGluZUxvZ1N0cmluZ0VudHJ5KCJSZXN1bHQgRmlsZSBCYXNlbmFtZSIsIHJlc3VsdEZpbGVCYXNlbmFtZSwgIi0iKSk7CiAgICAgICAgaWYgKCFpZ25vcmVOdWxsIHx8IHJlc3VsdEZpbGVPdXRwdXRGb3JtYXQgIT0gbnVsbCkKICAgICAgICAgICAgcmVzdWx0RGlyZWN0b3J5VmFyaWFibGVzU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTG9nZ2VyLmdldFNpbmdsZUxpbmVMb2dTdHJpbmdFbnRyeSgiUmVzdWx0IEZpbGUgT3V0cHV0IEZvcm1hdCIsIHJlc3VsdEZpbGVPdXRwdXRGb3JtYXQsICItIikpOwogICAgICAgIGlmICghaWdub3JlTnVsbCB8fCByZXN1bHRGaWxlRXJyb3JGb3JtYXQgIT0gbnVsbCkKICAgICAgICAgICAgcmVzdWx0RGlyZWN0b3J5VmFyaWFibGVzU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTG9nZ2VyLmdldFNpbmdsZUxpbmVMb2dTdHJpbmdFbnRyeSgiUmVzdWx0IEZpbGUgRXJyb3IgRm9ybWF0IiwgcmVzdWx0RmlsZUVycm9yRm9ybWF0LCAiLSIpKTsKICAgICAgICBpZiAoIWlnbm9yZU51bGwgfHwgcmVzdWx0RmlsZXNTdWZmaXggIT0gbnVsbCkKICAgICAgICAgICAgcmVzdWx0RGlyZWN0b3J5VmFyaWFibGVzU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTG9nZ2VyLmdldFNpbmdsZUxpbmVMb2dTdHJpbmdFbnRyeSgiUmVzdWx0IEZpbGVzIFN1ZmZpeCIsIHJlc3VsdEZpbGVzU3VmZml4LCAiLSIpKTsKCiAgICAgICAgcmV0dXJuIHJlc3VsdERpcmVjdG9yeVZhcmlhYmxlc1N0cmluZy50b1N0cmluZygpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IGEgbWFya2Rvd24ge0BsaW5rIFN0cmluZ30gZm9yIHtAbGluayBSZXN1bHRDb25maWd9LgogICAgICoKICAgICAqIEBwYXJhbSByZXN1bHRDb25maWcgVGhlIHtAbGluayBSZXN1bHRDb25maWd9IHRvIGNvbnZlcnQuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIG1hcmtkb3duIHtAbGluayBTdHJpbmd9LgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBnZXRSZXN1bHRDb25maWdNYXJrZG93blN0cmluZyhmaW5hbCBSZXN1bHRDb25maWcgcmVzdWx0Q29uZmlnKSB7CiAgICAgICAgaWYgKHJlc3VsdENvbmZpZyA9PSBudWxsKSByZXR1cm4gIm51bGwiOwoKICAgICAgICBTdHJpbmdCdWlsZGVyIG1hcmtkb3duU3RyaW5nID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKCiAgICAgICAgaWYgKHJlc3VsdENvbmZpZy5yZXN1bHRQZW5kaW5nSW50ZW50ICE9IG51bGwpCiAgICAgICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZChNYXJrZG93blV0aWxzLmdldFNpbmdsZUxpbmVNYXJrZG93blN0cmluZ0VudHJ5KCJSZXN1bHQgUGVuZGluZ0ludGVudCBDcmVhdG9yIiwgcmVzdWx0Q29uZmlnLnJlc3VsdFBlbmRpbmdJbnRlbnQuZ2V0Q3JlYXRvclBhY2thZ2UoKSwgIi0iKSk7CiAgICAgICAgZWxzZQogICAgICAgICAgICBtYXJrZG93blN0cmluZy5hcHBlbmQoIioqUmVzdWx0IFBlbmRpbmdJbnRlbnQgQ3JlYXRvcjoqKiAtICAiKTsKCiAgICAgICAgaWYgKHJlc3VsdENvbmZpZy5yZXN1bHREaXJlY3RvcnlQYXRoICE9IG51bGwpIHsKICAgICAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChNYXJrZG93blV0aWxzLmdldFNpbmdsZUxpbmVNYXJrZG93blN0cmluZ0VudHJ5KCJSZXN1bHQgRGlyZWN0b3J5IFBhdGgiLCByZXN1bHRDb25maWcucmVzdWx0RGlyZWN0b3J5UGF0aCwgIi0iKSk7CiAgICAgICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTWFya2Rvd25VdGlscy5nZXRTaW5nbGVMaW5lTWFya2Rvd25TdHJpbmdFbnRyeSgiUmVzdWx0IFNpbmdsZSBGaWxlIiwgcmVzdWx0Q29uZmlnLnJlc3VsdFNpbmdsZUZpbGUsICItIikpOwogICAgICAgICAgICBtYXJrZG93blN0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKE1hcmtkb3duVXRpbHMuZ2V0U2luZ2xlTGluZU1hcmtkb3duU3RyaW5nRW50cnkoIlJlc3VsdCBGaWxlIEJhc2VuYW1lIiwgcmVzdWx0Q29uZmlnLnJlc3VsdEZpbGVCYXNlbmFtZSwgIi0iKSk7CiAgICAgICAgICAgIG1hcmtkb3duU3RyaW5nLmFwcGVuZCgiXG4iKS5hcHBlbmQoTWFya2Rvd25VdGlscy5nZXRTaW5nbGVMaW5lTWFya2Rvd25TdHJpbmdFbnRyeSgiUmVzdWx0IEZpbGUgT3V0cHV0IEZvcm1hdCIsIHJlc3VsdENvbmZpZy5yZXN1bHRGaWxlT3V0cHV0Rm9ybWF0LCAiLSIpKTsKICAgICAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChNYXJrZG93blV0aWxzLmdldFNpbmdsZUxpbmVNYXJrZG93blN0cmluZ0VudHJ5KCJSZXN1bHQgRmlsZSBFcnJvciBGb3JtYXQiLCByZXN1bHRDb25maWcucmVzdWx0RmlsZUVycm9yRm9ybWF0LCAiLSIpKTsKICAgICAgICAgICAgbWFya2Rvd25TdHJpbmcuYXBwZW5kKCJcbiIpLmFwcGVuZChNYXJrZG93blV0aWxzLmdldFNpbmdsZUxpbmVNYXJrZG93blN0cmluZ0VudHJ5KCJSZXN1bHQgRmlsZXMgU3VmZml4IiwgcmVzdWx0Q29uZmlnLnJlc3VsdEZpbGVzU3VmZml4LCAiLSIpKTsKICAgICAgICB9CgogICAgICAgIHJldHVybiBtYXJrZG93blN0cmluZy50b1N0cmluZygpOwogICAgfQoKfQo=
+package com.termux.shared.shell.command.result;
+
+import android.app.PendingIntent;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.logger.Logger;
+import com.termux.shared.markdown.MarkdownUtils;
+
+import java.util.Formatter;
+
+public class ResultConfig {
+
+    /** Defines {@link PendingIntent} that should be sent with the result of the command. We cannot
+     * implement {@link java.io.Serializable} because {@link PendingIntent} cannot be serialized. */
+    public PendingIntent resultPendingIntent;
+    /** The key with which to send result {@link android.os.Bundle} in {@link #resultPendingIntent}. */
+    public String resultBundleKey;
+    /** The key with which to send {@link ResultData#stdout} in {@link #resultPendingIntent}. */
+    public String resultStdoutKey;
+    /** The key with which to send {@link ResultData#stderr} in {@link #resultPendingIntent}. */
+    public String resultStderrKey;
+    /** The key with which to send {@link ResultData#exitCode} in {@link #resultPendingIntent}. */
+    public String resultExitCodeKey;
+    /** The key with which to send {@link ResultData#errorsList} errCode in {@link #resultPendingIntent}. */
+    public String resultErrCodeKey;
+    /** The key with which to send {@link ResultData#errorsList} errmsg in {@link #resultPendingIntent}. */
+    public String resultErrmsgKey;
+    /** The key with which to send original length of {@link ResultData#stdout} in {@link #resultPendingIntent}. */
+    public String resultStdoutOriginalLengthKey;
+    /** The key with which to send original length of {@link ResultData#stderr} in {@link #resultPendingIntent}. */
+    public String resultStderrOriginalLengthKey;
+
+
+    /** Defines the directory path in which to write the result of the command. */
+    public String resultDirectoryPath;
+    /** Defines the directory path under which {@link #resultDirectoryPath} can exist. */
+    public String resultDirectoryAllowedParentPath;
+    /** Defines whether the result should be written to a single file or multiple files
+     * (err, error, stdout, stderr, exit_code) in {@link #resultDirectoryPath}. */
+    public boolean resultSingleFile;
+    /** Defines the basename of the result file that should be created in {@link #resultDirectoryPath}
+     * if {@link #resultSingleFile} is {@code true}. */
+    public String resultFileBasename;
+    /** Defines the output {@link Formatter} format of the {@link #resultFileBasename} result file. */
+    public String resultFileOutputFormat;
+    /** Defines the error {@link Formatter} format of the {@link #resultFileBasename} result file. */
+    public String resultFileErrorFormat;
+    /** Defines the suffix of the result files that should be created in {@link #resultDirectoryPath}
+     * if {@link #resultSingleFile} is {@code true}. */
+    public String resultFilesSuffix;
+
+
+    public ResultConfig() {
+    }
+
+
+    public boolean isCommandWithPendingResult() {
+        return resultPendingIntent != null || resultDirectoryPath != null;
+    }
+
+
+    @NonNull
+    @Override
+    public String toString() {
+        return getResultConfigLogString(this, true);
+    }
+
+    /**
+     * Get a log friendly {@link String} for {@link ResultConfig} parameters.
+     *
+     * @param resultConfig The {@link ResultConfig} to convert.
+     * @param ignoreNull Set to {@code true} if non-critical {@code null} values are to be ignored.
+     * @return Returns the log friendly {@link String}.
+     */
+    public static String getResultConfigLogString(final ResultConfig resultConfig, boolean ignoreNull) {
+        if (resultConfig == null) return "null";
+
+        StringBuilder logString = new StringBuilder();
+
+        logString.append("Result Pending: `").append(resultConfig.isCommandWithPendingResult()).append("`\n");
+
+        if (resultConfig.resultPendingIntent != null) {
+            logString.append(resultConfig.getResultPendingIntentVariablesLogString(ignoreNull));
+            if (resultConfig.resultDirectoryPath != null)
+                logString.append("\n");
+        }
+
+        if (resultConfig.resultDirectoryPath != null && !resultConfig.resultDirectoryPath.isEmpty())
+            logString.append(resultConfig.getResultDirectoryVariablesLogString(ignoreNull));
+
+        return logString.toString();
+    }
+    
+    public String getResultPendingIntentVariablesLogString(boolean ignoreNull) {
+        if (resultPendingIntent == null) return "Result PendingIntent Creator: -";
+
+        StringBuilder resultPendingIntentVariablesString = new StringBuilder();
+
+        resultPendingIntentVariablesString.append("Result PendingIntent Creator: `").append(resultPendingIntent.getCreatorPackage()).append("`");
+
+        if (!ignoreNull || resultBundleKey != null)
+            resultPendingIntentVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Bundle Key", resultBundleKey, "-"));
+        if (!ignoreNull || resultStdoutKey != null)
+            resultPendingIntentVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Stdout Key", resultStdoutKey, "-"));
+        if (!ignoreNull || resultStderrKey != null)
+            resultPendingIntentVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Stderr Key", resultStderrKey, "-"));
+        if (!ignoreNull || resultExitCodeKey != null)
+            resultPendingIntentVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Exit Code Key", resultExitCodeKey, "-"));
+        if (!ignoreNull || resultErrCodeKey != null)
+            resultPendingIntentVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Err Code Key", resultErrCodeKey, "-"));
+        if (!ignoreNull || resultErrmsgKey != null)
+            resultPendingIntentVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Error Key", resultErrmsgKey, "-"));
+        if (!ignoreNull || resultStdoutOriginalLengthKey != null)
+            resultPendingIntentVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Stdout Original Length Key", resultStdoutOriginalLengthKey, "-"));
+        if (!ignoreNull || resultStderrOriginalLengthKey != null)
+            resultPendingIntentVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Stderr Original Length Key", resultStderrOriginalLengthKey, "-"));
+
+        return resultPendingIntentVariablesString.toString();
+    }
+
+    public String getResultDirectoryVariablesLogString(boolean ignoreNull) {
+        if (resultDirectoryPath == null) return "Result Directory Path: -";
+
+        StringBuilder resultDirectoryVariablesString = new StringBuilder();
+
+        resultDirectoryVariablesString.append(Logger.getSingleLineLogStringEntry("Result Directory Path", resultDirectoryPath, "-"));
+
+        resultDirectoryVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Single File", resultSingleFile, "-"));
+        if (!ignoreNull || resultFileBasename != null)
+            resultDirectoryVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result File Basename", resultFileBasename, "-"));
+        if (!ignoreNull || resultFileOutputFormat != null)
+            resultDirectoryVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result File Output Format", resultFileOutputFormat, "-"));
+        if (!ignoreNull || resultFileErrorFormat != null)
+            resultDirectoryVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result File Error Format", resultFileErrorFormat, "-"));
+        if (!ignoreNull || resultFilesSuffix != null)
+            resultDirectoryVariablesString.append("\n").append(Logger.getSingleLineLogStringEntry("Result Files Suffix", resultFilesSuffix, "-"));
+
+        return resultDirectoryVariablesString.toString();
+    }
+
+    /**
+     * Get a markdown {@link String} for {@link ResultConfig}.
+     *
+     * @param resultConfig The {@link ResultConfig} to convert.
+     * @return Returns the markdown {@link String}.
+     */
+    public static String getResultConfigMarkdownString(final ResultConfig resultConfig) {
+        if (resultConfig == null) return "null";
+
+        StringBuilder markdownString = new StringBuilder();
+
+        if (resultConfig.resultPendingIntent != null)
+            markdownString.append(MarkdownUtils.getSingleLineMarkdownStringEntry("Result PendingIntent Creator", resultConfig.resultPendingIntent.getCreatorPackage(), "-"));
+        else
+            markdownString.append("**Result PendingIntent Creator:** -  ");
+
+        if (resultConfig.resultDirectoryPath != null) {
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("Result Directory Path", resultConfig.resultDirectoryPath, "-"));
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("Result Single File", resultConfig.resultSingleFile, "-"));
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("Result File Basename", resultConfig.resultFileBasename, "-"));
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("Result File Output Format", resultConfig.resultFileOutputFormat, "-"));
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("Result File Error Format", resultConfig.resultFileErrorFormat, "-"));
+            markdownString.append("\n").append(MarkdownUtils.getSingleLineMarkdownStringEntry("Result Files Suffix", resultConfig.resultFilesSuffix, "-"));
+        }
+
+        return markdownString.toString();
+    }
+
+}

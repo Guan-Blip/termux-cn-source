@@ -1,1 +1,109 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXgubm90aWZpY2F0aW9uOwoKaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbjsKaW1wb3J0IGFuZHJvaWQuYXBwLlBlbmRpbmdJbnRlbnQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuSWNvbjsKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQ7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5SOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuYW5kcm9pZC5yZXNvdXJjZS5SZXNvdXJjZVV0aWxzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubm90aWZpY2F0aW9uLk5vdGlmaWNhdGlvblV0aWxzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnNldHRpbmdzLnByZWZlcmVuY2VzLlRlcm11eEFwcFNoYXJlZFByZWZlcmVuY2VzOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnNldHRpbmdzLnByZWZlcmVuY2VzLlRlcm11eFByZWZlcmVuY2VDb25zdGFudHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguVGVybXV4Q29uc3RhbnRzOwoKcHVibGljIGNsYXNzIFRlcm11eE5vdGlmaWNhdGlvblV0aWxzIHsKICAgIC8qKgogICAgICogVHJ5IHRvIGdldCB0aGUgbmV4dCB1bmlxdWUgbm90aWZpY2F0aW9uIGlkIHRoYXQgaXNuJ3QgYWxyZWFkeSBiZWluZyB1c2VkIGJ5IHRoZSBhcHAuCiAgICAgKgogICAgICogVGVybXV4IGFwcCBhbmQgaXRzIHBsdWdpbiBtdXN0IHVzZSB1bmlxdWUgbm90aWZpY2F0aW9uIGlkcyBmcm9tIHRoZSBzYW1lIHBvb2wgZHVlIHRvIHVzYWdlIG9mIGFuZHJvaWQ6c2hhcmVkVXNlcklkLgogICAgICogaHR0cHM6Ly9jb21tb25zd2FyZS5jb20vYmxvZy8yMDE3LzA2LzA3L2pvYnNjaGVkdWxlci1qb2ItaWRzLWxpYnJhcmllcy5odG1sCiAgICAgKgogICAgICogQHBhcmFtIGNvbnRleHQgVGhlIHtAbGluayBDb250ZXh0fSBmb3Igb3BlcmF0aW9ucy4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUgbm90aWZpY2F0aW9uIGlkIHRoYXQgc2hvdWxkIGJlIHNhZmUgdG8gdXNlLgogICAgICovCiAgICBwdWJsaWMgc3luY2hyb25pemVkIHN0YXRpYyBpbnQgZ2V0TmV4dE5vdGlmaWNhdGlvbklkKGZpbmFsIENvbnRleHQgY29udGV4dCkgewogICAgICAgIGlmIChjb250ZXh0ID09IG51bGwpIHJldHVybiBUZXJtdXhQcmVmZXJlbmNlQ29uc3RhbnRzLlRFUk1VWF9BUFAuREVGQVVMVF9WQUxVRV9LRVlfTEFTVF9OT1RJRklDQVRJT05fSUQ7CgogICAgICAgIFRlcm11eEFwcFNoYXJlZFByZWZlcmVuY2VzIHByZWZlcmVuY2VzID0gVGVybXV4QXBwU2hhcmVkUHJlZmVyZW5jZXMuYnVpbGQoY29udGV4dCk7CiAgICAgICAgaWYgKHByZWZlcmVuY2VzID09IG51bGwpIHJldHVybiBUZXJtdXhQcmVmZXJlbmNlQ29uc3RhbnRzLlRFUk1VWF9BUFAuREVGQVVMVF9WQUxVRV9LRVlfTEFTVF9OT1RJRklDQVRJT05fSUQ7CgogICAgICAgIGludCBsYXN0Tm90aWZpY2F0aW9uSWQgPSBwcmVmZXJlbmNlcy5nZXRMYXN0Tm90aWZpY2F0aW9uSWQoKTsKCiAgICAgICAgaW50IG5leHROb3RpZmljYXRpb25JZCA9IGxhc3ROb3RpZmljYXRpb25JZCArIDE7CiAgICAgICAgd2hpbGUobmV4dE5vdGlmaWNhdGlvbklkID09IFRlcm11eENvbnN0YW50cy5URVJNVVhfQVBQX05PVElGSUNBVElPTl9JRCB8fCBuZXh0Tm90aWZpY2F0aW9uSWQgPT0gVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9SVU5fQ09NTUFORF9OT1RJRklDQVRJT05fSUQpIHsKICAgICAgICAgICAgbmV4dE5vdGlmaWNhdGlvbklkKys7CiAgICAgICAgfQoKICAgICAgICBpZiAobmV4dE5vdGlmaWNhdGlvbklkID09IEludGVnZXIuTUFYX1ZBTFVFIHx8IG5leHROb3RpZmljYXRpb25JZCA8IDApCiAgICAgICAgICAgIG5leHROb3RpZmljYXRpb25JZCA9IFRlcm11eFByZWZlcmVuY2VDb25zdGFudHMuVEVSTVVYX0FQUC5ERUZBVUxUX1ZBTFVFX0tFWV9MQVNUX05PVElGSUNBVElPTl9JRDsKCiAgICAgICAgcHJlZmVyZW5jZXMuc2V0TGFzdE5vdGlmaWNhdGlvbklkKG5leHROb3RpZmljYXRpb25JZCk7CiAgICAgICAgcmV0dXJuIG5leHROb3RpZmljYXRpb25JZDsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgTm90aWZpY2F0aW9uLkJ1aWxkZXJ9IGZvciB0ZXJtdXggYXBwIG9yIGl0cyBwbHVnaW4uCiAgICAgKgogICAgICogQHBhcmFtIGN1cnJlbnRQYWNrYWdlQ29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IG9mIGN1cnJlbnQgcGFja2FnZS4KICAgICAqIEBwYXJhbSB0ZXJtdXhQYWNrYWdlQ29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IG9mIHRlcm11eCBwYWNrYWdlLgogICAgICogQHBhcmFtIGNoYW5uZWxJZCBUaGUgY2hhbm5lbCBpZCBmb3IgdGhlIG5vdGlmaWNhdGlvbi4KICAgICAqIEBwYXJhbSBwcmlvcml0eSBUaGUgcHJpb3JpdHkgZm9yIHRoZSBub3RpZmljYXRpb24uCiAgICAgKiBAcGFyYW0gdGl0bGUgVGhlIHRpdGxlIGZvciB0aGUgbm90aWZpY2F0aW9uLgogICAgICogQHBhcmFtIG5vdGlmaWNhdGlvblRleHQgVGhlIHNlY29uZCBsaW5lIHRleHQgb2YgdGhlIG5vdGlmaWNhdGlvbi4KICAgICAqIEBwYXJhbSBub3RpZmljYXRpb25CaWdUZXh0IFRoZSBmdWxsIHRleHQgb2YgdGhlIG5vdGlmaWNhdGlvbiB0aGF0IG1heSBvcHRpb25hbGx5IGJlIHN0eWxlZC4KICAgICAqIEBwYXJhbSBjb250ZW50SW50ZW50IFRoZSB7QGxpbmsgUGVuZGluZ0ludGVudH0gd2hpY2ggc2hvdWxkIGJlIHNlbnQgd2hlbiBub3RpZmljYXRpb24gaXMgY2xpY2tlZC4KICAgICAqIEBwYXJhbSBkZWxldGVJbnRlbnQgVGhlIHtAbGluayBQZW5kaW5nSW50ZW50fSB3aGljaCBzaG91bGQgYmUgc2VudCB3aGVuIG5vdGlmaWNhdGlvbiBpcyBkZWxldGVkLgogICAgICogQHBhcmFtIG5vdGlmaWNhdGlvbk1vZGUgVGhlIG5vdGlmaWNhdGlvbiBtb2RlLiBJdCBtdXN0IGJlIG9uZSBvZiB7QGNvZGUgTm90aWZpY2F0aW9uVXRpbHMuTk9USUZJQ0FUSU9OX01PREVfKn0uCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIHtAbGluayBOb3RpZmljYXRpb24uQnVpbGRlcn0uCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBOb3RpZmljYXRpb24uQnVpbGRlciBnZXRUZXJtdXhPclBsdWdpbkFwcE5vdGlmaWNhdGlvbkJ1aWxkZXIoZmluYWwgQ29udGV4dCBjdXJyZW50UGFja2FnZUNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIENvbnRleHQgdGVybXV4UGFja2FnZUNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIFN0cmluZyBjaGFubmVsSWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIGludCBwcmlvcml0eSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmluYWwgQ2hhclNlcXVlbmNlIHRpdGxlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaW5hbCBDaGFyU2VxdWVuY2Ugbm90aWZpY2F0aW9uVGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmluYWwgQ2hhclNlcXVlbmNlIG5vdGlmaWNhdGlvbkJpZ1RleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIFBlbmRpbmdJbnRlbnQgY29udGVudEludGVudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmluYWwgUGVuZGluZ0ludGVudCBkZWxldGVJbnRlbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbmFsIGludCBub3RpZmljYXRpb25Nb2RlKSB7CiAgICAgICAgTm90aWZpY2F0aW9uLkJ1aWxkZXIgYnVpbGRlciA9ICBOb3RpZmljYXRpb25VdGlscy5nZU5vdGlmaWNhdGlvbkJ1aWxkZXIodGVybXV4UGFja2FnZUNvbnRleHQsCiAgICAgICAgICAgIGNoYW5uZWxJZCwgcHJpb3JpdHksCiAgICAgICAgICAgIHRpdGxlLCBub3RpZmljYXRpb25UZXh0LCBub3RpZmljYXRpb25CaWdUZXh0LCBjb250ZW50SW50ZW50LCBkZWxldGVJbnRlbnQsIG5vdGlmaWNhdGlvbk1vZGUpOwoKICAgICAgICBpZiAoYnVpbGRlciA9PSBudWxsKSAgcmV0dXJuIG51bGw7CgogICAgICAgIC8vIEVuYWJsZSB0aW1lc3RhbXAKICAgICAgICBidWlsZGVyLnNldFNob3dXaGVuKHRydWUpOwoKICAgICAgICAvLyBTZXQgbm90aWZpY2F0aW9uIGljb24KICAgICAgICAvLyBJZiBhIG5vdGlmaWNhdGlvbiBpcyB0byBiZSBzaG93biBieSBhIHRlcm11eCBwbHVnaW4gYXBwLCB0aGVuIHdlIGNhbid0IHVzZSB0aGUgZHJhd2FibGUKICAgICAgICAvLyByZXNvdXJjZSBpZCBmb3IgdGhlIHBsdWdpbiBhcHAgd2l0aCBzZXRTbWFsbEljb24oQERyYXdhYmxlUmVzIGludCBpY29uKSBzaW5jZSBub3RpZmljYXRpb24KICAgICAgICAvLyBpcyBzaG93biB3aXRoIHRlcm11eFBhY2thZ2VDb250ZXh0IGFuZCB0ZXJtdXgtYXBwIHBhY2thZ2Ugd291bGQgaGF2ZSBhIGRpZmZlcmVudCBpZCBhbmQKICAgICAgICAvLyB3aGVuIGFuZHJvaWQgdHJpZXMgdG8gbG9hZCB0aGUgZHJhd2FibGUgYW4gZXhjZXB0aW9uIHdvdWxkIGJlIHRocm93biBhbmQgbm90aWZpY2F0aW9uIHdpbGwKICAgICAgICAvLyBub3QgYmUgdGhyb3duLgogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5NKSB7CiAgICAgICAgICAgIC8vIFNldCBJY29uIGluc3RlYWQgb2YgZHJhd2FibGUgcmVzb3VyY2UgaWQKICAgICAgICAgICAgYnVpbGRlci5zZXRTbWFsbEljb24oSWNvbi5jcmVhdGVXaXRoUmVzb3VyY2UoY3VycmVudFBhY2thZ2VDb250ZXh0LCBSLmRyYXdhYmxlLmljX2Vycm9yX25vdGlmaWNhdGlvbikpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIC8vIFNldCBkcmF3YWJsZSByZXNvdXJjZSBpZCB1c2VkIGJ5IHRlcm11eC1hcHAgcGFja2FnZQogICAgICAgICAgICBJbnRlZ2VyIGljb25SZXNJZCA9IFJlc291cmNlVXRpbHMuZ2V0RHJhd2FibGVSZXNvdXJjZUlkKHRlcm11eFBhY2thZ2VDb250ZXh0LCAiaWNfZXJyb3Jfbm90aWZpY2F0aW9uIiwKICAgICAgICAgICAgICAgIHRlcm11eFBhY2thZ2VDb250ZXh0LmdldFBhY2thZ2VOYW1lKCksIHRydWUpOwogICAgICAgICAgICBpZiAoaWNvblJlc0lkICE9IG51bGwpCiAgICAgICAgICAgICAgICBidWlsZGVyLnNldFNtYWxsSWNvbihpY29uUmVzSWQpOwogICAgICAgIH0KCiAgICAgICAgLy8gU2V0IGJhY2tncm91bmQgY29sb3IgZm9yIHNtYWxsIG5vdGlmaWNhdGlvbiBpY29uCiAgICAgICAgYnVpbGRlci5zZXRDb2xvcigweEZGNjA3RDhCKTsKCiAgICAgICAgLy8gRGlzbWlzcyBvbiBjbGljawogICAgICAgIGJ1aWxkZXIuc2V0QXV0b0NhbmNlbCh0cnVlKTsKCiAgICAgICAgcmV0dXJuIGJ1aWxkZXI7CiAgICB9Cgp9Cg==
+package com.termux.shared.termux.notification;
+
+import android.app.Notification;
+import android.app.PendingIntent;
+import android.content.Context;
+import android.graphics.drawable.Icon;
+import android.os.Build;
+
+import androidx.annotation.Nullable;
+
+import com.termux.shared.R;
+import com.termux.shared.android.resource.ResourceUtils;
+import com.termux.shared.notification.NotificationUtils;
+import com.termux.shared.termux.settings.preferences.TermuxAppSharedPreferences;
+import com.termux.shared.termux.settings.preferences.TermuxPreferenceConstants;
+import com.termux.shared.termux.TermuxConstants;
+
+public class TermuxNotificationUtils {
+    /**
+     * Try to get the next unique notification id that isn't already being used by the app.
+     *
+     * Termux app and its plugin must use unique notification ids from the same pool due to usage of android:sharedUserId.
+     * https://commonsware.com/blog/2017/06/07/jobscheduler-job-ids-libraries.html
+     *
+     * @param context The {@link Context} for operations.
+     * @return Returns the notification id that should be safe to use.
+     */
+    public synchronized static int getNextNotificationId(final Context context) {
+        if (context == null) return TermuxPreferenceConstants.TERMUX_APP.DEFAULT_VALUE_KEY_LAST_NOTIFICATION_ID;
+
+        TermuxAppSharedPreferences preferences = TermuxAppSharedPreferences.build(context);
+        if (preferences == null) return TermuxPreferenceConstants.TERMUX_APP.DEFAULT_VALUE_KEY_LAST_NOTIFICATION_ID;
+
+        int lastNotificationId = preferences.getLastNotificationId();
+
+        int nextNotificationId = lastNotificationId + 1;
+        while(nextNotificationId == TermuxConstants.TERMUX_APP_NOTIFICATION_ID || nextNotificationId == TermuxConstants.TERMUX_RUN_COMMAND_NOTIFICATION_ID) {
+            nextNotificationId++;
+        }
+
+        if (nextNotificationId == Integer.MAX_VALUE || nextNotificationId < 0)
+            nextNotificationId = TermuxPreferenceConstants.TERMUX_APP.DEFAULT_VALUE_KEY_LAST_NOTIFICATION_ID;
+
+        preferences.setLastNotificationId(nextNotificationId);
+        return nextNotificationId;
+    }
+
+    /**
+     * Get {@link Notification.Builder} for termux app or its plugin.
+     *
+     * @param currentPackageContext The {@link Context} of current package.
+     * @param termuxPackageContext The {@link Context} of termux package.
+     * @param channelId The channel id for the notification.
+     * @param priority The priority for the notification.
+     * @param title The title for the notification.
+     * @param notificationText The second line text of the notification.
+     * @param notificationBigText The full text of the notification that may optionally be styled.
+     * @param contentIntent The {@link PendingIntent} which should be sent when notification is clicked.
+     * @param deleteIntent The {@link PendingIntent} which should be sent when notification is deleted.
+     * @param notificationMode The notification mode. It must be one of {@code NotificationUtils.NOTIFICATION_MODE_*}.
+     * @return Returns the {@link Notification.Builder}.
+     */
+    @Nullable
+    public static Notification.Builder getTermuxOrPluginAppNotificationBuilder(final Context currentPackageContext,
+                                                                                 final Context termuxPackageContext,
+                                                                                 final String channelId,
+                                                                                 final int priority,
+                                                                                 final CharSequence title,
+                                                                                 final CharSequence notificationText,
+                                                                                 final CharSequence notificationBigText,
+                                                                                 final PendingIntent contentIntent,
+                                                                                 final PendingIntent deleteIntent,
+                                                                                 final int notificationMode) {
+        Notification.Builder builder =  NotificationUtils.geNotificationBuilder(termuxPackageContext,
+            channelId, priority,
+            title, notificationText, notificationBigText, contentIntent, deleteIntent, notificationMode);
+
+        if (builder == null)  return null;
+
+        // Enable timestamp
+        builder.setShowWhen(true);
+
+        // Set notification icon
+        // If a notification is to be shown by a termux plugin app, then we can't use the drawable
+        // resource id for the plugin app with setSmallIcon(@DrawableRes int icon) since notification
+        // is shown with termuxPackageContext and termux-app package would have a different id and
+        // when android tries to load the drawable an exception would be thrown and notification will
+        // not be thrown.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            // Set Icon instead of drawable resource id
+            builder.setSmallIcon(Icon.createWithResource(currentPackageContext, R.drawable.ic_error_notification));
+        } else {
+            // Set drawable resource id used by termux-app package
+            Integer iconResId = ResourceUtils.getDrawableResourceId(termuxPackageContext, "ic_error_notification",
+                termuxPackageContext.getPackageName(), true);
+            if (iconResId != null)
+                builder.setSmallIcon(iconResId);
+        }
+
+        // Set background color for small notification icon
+        builder.setColor(0xFF607D8B);
+
+        // Dismiss on click
+        builder.setAutoCancel(true);
+
+        return builder;
+    }
+
+}

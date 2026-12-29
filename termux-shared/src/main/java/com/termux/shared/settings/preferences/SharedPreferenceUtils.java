@@ -1,1 +1,432 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zZXR0aW5ncy5wcmVmZXJlbmNlczsKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuU2hhcmVkUHJlZmVyZW5jZXM7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubG9nZ2VyLkxvZ2dlcjsKCmltcG9ydCBqYXZhLnV0aWwuU2V0OwoKcHVibGljIGNsYXNzIFNoYXJlZFByZWZlcmVuY2VVdGlscyB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIExPR19UQUcgPSAiU2hhcmVkUHJlZmVyZW5jZVV0aWxzIjsKCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IGluc3RhbmNlIG9mIHRoZSBwcmVmZXJlbmNlcyBmaWxlICduYW1lJyB3aXRoIHRoZSBvcGVyYXRpbmcgbW9kZQogICAgICoge0BsaW5rIENvbnRleHQjTU9ERV9QUklWQVRFfS4gVGhpcyBmaWxlIHdpbGwgYmUgY3JlYXRlZCBpbiB0aGUgYXBwIHBhY2thZ2UncyBkZWZhdWx0CiAgICAgKiBzaGFyZWQgcHJlZmVyZW5jZXMgZGlyZWN0b3J5LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gdG8gZ2V0IHRoZSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IGluc3RhbmNlLgogICAgICogQHBhcmFtIG5hbWUgVGhlIHByZWZlcmVuY2VzIGZpbGUgYmFzZW5hbWUgd2l0aG91dCBleHRlbnNpb24uCiAgICAgKiBAcmV0dXJuIFRoZSBzaW5nbGUge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSBpbnN0YW5jZSB0aGF0IGNhbiBiZSB1c2VkIHRvIHJldHJpZXZlIGFuZAogICAgICogbW9kaWZ5IHRoZSBwcmVmZXJlbmNlIHZhbHVlcy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTaGFyZWRQcmVmZXJlbmNlcyBnZXRQcml2YXRlU2hhcmVkUHJlZmVyZW5jZXMoQ29udGV4dCBjb250ZXh0LCBTdHJpbmcgbmFtZSkgewogICAgICAgIHJldHVybiBjb250ZXh0LmdldFNoYXJlZFByZWZlcmVuY2VzKG5hbWUsIENvbnRleHQuTU9ERV9QUklWQVRFKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IGluc3RhbmNlIG9mIHRoZSBwcmVmZXJlbmNlcyBmaWxlICduYW1lJyB3aXRoIHRoZSBvcGVyYXRpbmcgbW9kZQogICAgICoge0BsaW5rIENvbnRleHQjTU9ERV9QUklWQVRFfSBhbmQge0BsaW5rIENvbnRleHQjTU9ERV9NVUxUSV9QUk9DRVNTfS4gVGhpcyBmaWxlIHdpbGwgYmUKICAgICAqIGNyZWF0ZWQgaW4gdGhlIGFwcCBwYWNrYWdlJ3MgZGVmYXVsdCBzaGFyZWQgcHJlZmVyZW5jZXMgZGlyZWN0b3J5LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gdG8gZ2V0IHRoZSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IGluc3RhbmNlLgogICAgICogQHBhcmFtIG5hbWUgVGhlIHByZWZlcmVuY2VzIGZpbGUgYmFzZW5hbWUgd2l0aG91dCBleHRlbnNpb24uCiAgICAgKiBAcmV0dXJuIFRoZSBzaW5nbGUge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSBpbnN0YW5jZSB0aGF0IGNhbiBiZSB1c2VkIHRvIHJldHJpZXZlIGFuZAogICAgICogbW9kaWZ5IHRoZSBwcmVmZXJlbmNlIHZhbHVlcy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTaGFyZWRQcmVmZXJlbmNlcyBnZXRQcml2YXRlQW5kTXVsdGlQcm9jZXNzU2hhcmVkUHJlZmVyZW5jZXMoQ29udGV4dCBjb250ZXh0LCBTdHJpbmcgbmFtZSkgewogICAgICAgIHJldHVybiBjb250ZXh0LmdldFNoYXJlZFByZWZlcmVuY2VzKG5hbWUsIENvbnRleHQuTU9ERV9QUklWQVRFIHwgQ29udGV4dC5NT0RFX01VTFRJX1BST0NFU1MpOwogICAgfQoKCgogICAgLyoqCiAgICAgKiBHZXQgYSB7QGNvZGUgYm9vbGVhbn0gZnJvbSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBzaGFyZWRQcmVmZXJlbmNlcyBUaGUge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSB0byBnZXQgdGhlIHZhbHVlIGZyb20uCiAgICAgKiBAcGFyYW0ga2V5IFRoZSBrZXkgZm9yIHRoZSB2YWx1ZS4KICAgICAqIEBwYXJhbSBkZWYgVGhlIGRlZmF1bHQgdmFsdWUgaWYgZmFpbGVkIHRvIHJlYWQgYSB2YWxpZCB2YWx1ZS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0Bjb2RlIGJvb2xlYW59IHZhbHVlIHN0b3JlZCBpbiB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LCBvdGhlcndpc2UgcmV0dXJucwogICAgICogZGVmYXVsdCBpZiBmYWlsZWQgdG8gcmVhZCBhIHZhbGlkIHZhbHVlLCBsaWtlIGluIGNhc2Ugb2YgYW4gZXhjZXB0aW9uLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGJvb2xlYW4gZ2V0Qm9vbGVhbihTaGFyZWRQcmVmZXJlbmNlcyBzaGFyZWRQcmVmZXJlbmNlcywgU3RyaW5nIGtleSwgYm9vbGVhbiBkZWYpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIkVycm9yIGdldHRpbmcgYm9vbGVhbiB2YWx1ZSBmb3IgdGhlIFwiIiArIGtleSArICJcIiBrZXkgZnJvbSBudWxsIHNoYXJlZCBwcmVmZXJlbmNlcy4gUmV0dXJuaW5nIGRlZmF1bHQgdmFsdWUgXCIiICsgZGVmICsgIlwiLiIpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmV0dXJuIHNoYXJlZFByZWZlcmVuY2VzLmdldEJvb2xlYW4oa2V5LCBkZWYpOwogICAgICAgIH0KICAgICAgICBjYXRjaCAoQ2xhc3NDYXN0RXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRXJyb3IgZ2V0dGluZyBib29sZWFuIHZhbHVlIGZvciB0aGUgXCIiICsga2V5ICsgIlwiIGtleSBmcm9tIHNoYXJlZCBwcmVmZXJlbmNlcy4gUmV0dXJuaW5nIGRlZmF1bHQgdmFsdWUgXCIiICsgZGVmICsgIlwiLiIsIGUpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFNldCBhIHtAY29kZSBib29sZWFufSBpbiB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBzaGFyZWRQcmVmZXJlbmNlcyBUaGUge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSB0byBzZXQgdGhlIHZhbHVlIGluLgogICAgICogQHBhcmFtIGtleSBUaGUga2V5IGZvciB0aGUgdmFsdWUuCiAgICAgKiBAcGFyYW0gdmFsdWUgVGhlIHZhbHVlIHRvIHN0b3JlLgogICAgICogQHBhcmFtIGNvbW1pdFRvRmlsZSBJZiBzZXQgdG8ge0Bjb2RlIHRydWV9LCB0aGVuIHZhbHVlIHdpbGwgYmUgc2V0IHRvIHNoYXJlZCBwcmVmZXJlbmNlcwogICAgICogICAgICAgICAgICAgICAgICAgICBpbi1tZW1vcnkgY2FjaGUgYW5kIHRoZSBmaWxlIHN5bmNocm9ub3VzbHkuIElkZWFsbHksIG9ubHkgdG8gYmUgdXNlZCBmb3IKICAgICAqICAgICAgICAgICAgICAgICAgICAgbXVsdGktcHJvY2VzcyB1c2UtY2FzZXMuCiAgICAgKi8KICAgIEBTdXBwcmVzc0xpbnQoIkFwcGx5U2hhcmVkUHJlZiIpCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2V0Qm9vbGVhbihTaGFyZWRQcmVmZXJlbmNlcyBzaGFyZWRQcmVmZXJlbmNlcywgU3RyaW5nIGtleSwgYm9vbGVhbiB2YWx1ZSwgYm9vbGVhbiBjb21taXRUb0ZpbGUpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIklnbm9yaW5nIHNldHRpbmcgYm9vbGVhbiB2YWx1ZSBcIiIgKyB2YWx1ZSArICJcIiBmb3IgdGhlIFwiIiArIGtleSArICJcIiBrZXkgaW50byBudWxsIHNoYXJlZCBwcmVmZXJlbmNlcy4iKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgaWYgKGNvbW1pdFRvRmlsZSkKICAgICAgICAgICAgc2hhcmVkUHJlZmVyZW5jZXMuZWRpdCgpLnB1dEJvb2xlYW4oa2V5LCB2YWx1ZSkuY29tbWl0KCk7CiAgICAgICAgZWxzZQogICAgICAgICAgICBzaGFyZWRQcmVmZXJlbmNlcy5lZGl0KCkucHV0Qm9vbGVhbihrZXksIHZhbHVlKS5hcHBseSgpOwoKICAgIH0KCgoKICAgIC8qKgogICAgICogR2V0IGEge0Bjb2RlIGZsb2F0fSBmcm9tIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30uCiAgICAgKgogICAgICogQHBhcmFtIHNoYXJlZFByZWZlcmVuY2VzIFRoZSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IHRvIGdldCB0aGUgdmFsdWUgZnJvbS4KICAgICAqIEBwYXJhbSBrZXkgVGhlIGtleSBmb3IgdGhlIHZhbHVlLgogICAgICogQHBhcmFtIGRlZiBUaGUgZGVmYXVsdCB2YWx1ZSBpZiBmYWlsZWQgdG8gcmVhZCBhIHZhbGlkIHZhbHVlLgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSB7QGNvZGUgZmxvYXR9IHZhbHVlIHN0b3JlZCBpbiB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LCBvdGhlcndpc2UgcmV0dXJucwogICAgICogZGVmYXVsdCBpZiBmYWlsZWQgdG8gcmVhZCBhIHZhbGlkIHZhbHVlLCBsaWtlIGluIGNhc2Ugb2YgYW4gZXhjZXB0aW9uLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZsb2F0IGdldEZsb2F0KFNoYXJlZFByZWZlcmVuY2VzIHNoYXJlZFByZWZlcmVuY2VzLCBTdHJpbmcga2V5LCBmbG9hdCBkZWYpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIkVycm9yIGdldHRpbmcgZmxvYXQgdmFsdWUgZm9yIHRoZSBcIiIgKyBrZXkgKyAiXCIga2V5IGZyb20gbnVsbCBzaGFyZWQgcHJlZmVyZW5jZXMuIFJldHVybmluZyBkZWZhdWx0IHZhbHVlIFwiIiArIGRlZiArICJcIi4iKTsKICAgICAgICAgICAgcmV0dXJuIGRlZjsKICAgICAgICB9CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybiBzaGFyZWRQcmVmZXJlbmNlcy5nZXRGbG9hdChrZXksIGRlZik7CiAgICAgICAgfQogICAgICAgIGNhdGNoIChDbGFzc0Nhc3RFeGNlcHRpb24gZSkgewogICAgICAgICAgICBMb2dnZXIubG9nU3RhY2tUcmFjZVdpdGhNZXNzYWdlKExPR19UQUcsICJFcnJvciBnZXR0aW5nIGZsb2F0IHZhbHVlIGZvciB0aGUgXCIiICsga2V5ICsgIlwiIGtleSBmcm9tIHNoYXJlZCBwcmVmZXJlbmNlcy4gUmV0dXJuaW5nIGRlZmF1bHQgdmFsdWUgXCIiICsgZGVmICsgIlwiLiIsIGUpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFNldCBhIHtAY29kZSBmbG9hdH0gaW4ge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfS4KICAgICAqCiAgICAgKiBAcGFyYW0gc2hhcmVkUHJlZmVyZW5jZXMgVGhlIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30gdG8gc2V0IHRoZSB2YWx1ZSBpbi4KICAgICAqIEBwYXJhbSBrZXkgVGhlIGtleSBmb3IgdGhlIHZhbHVlLgogICAgICogQHBhcmFtIHZhbHVlIFRoZSB2YWx1ZSB0byBzdG9yZS4KICAgICAqIEBwYXJhbSBjb21taXRUb0ZpbGUgSWYgc2V0IHRvIHtAY29kZSB0cnVlfSwgdGhlbiB2YWx1ZSB3aWxsIGJlIHNldCB0byBzaGFyZWQgcHJlZmVyZW5jZXMKICAgICAqICAgICAgICAgICAgICAgICAgICAgaW4tbWVtb3J5IGNhY2hlIGFuZCB0aGUgZmlsZSBzeW5jaHJvbm91c2x5LiBJZGVhbGx5LCBvbmx5IHRvIGJlIHVzZWQgZm9yCiAgICAgKiAgICAgICAgICAgICAgICAgICAgIG11bHRpLXByb2Nlc3MgdXNlLWNhc2VzLgogICAgICovCiAgICBAU3VwcHJlc3NMaW50KCJBcHBseVNoYXJlZFByZWYiKQogICAgcHVibGljIHN0YXRpYyB2b2lkIHNldEZsb2F0KFNoYXJlZFByZWZlcmVuY2VzIHNoYXJlZFByZWZlcmVuY2VzLCBTdHJpbmcga2V5LCBmbG9hdCB2YWx1ZSwgYm9vbGVhbiBjb21taXRUb0ZpbGUpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIklnbm9yaW5nIHNldHRpbmcgZmxvYXQgdmFsdWUgXCIiICsgdmFsdWUgKyAiXCIgZm9yIHRoZSBcIiIgKyBrZXkgKyAiXCIga2V5IGludG8gbnVsbCBzaGFyZWQgcHJlZmVyZW5jZXMuIik7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CgogICAgICAgIGlmIChjb21taXRUb0ZpbGUpCiAgICAgICAgICAgIHNoYXJlZFByZWZlcmVuY2VzLmVkaXQoKS5wdXRGbG9hdChrZXksIHZhbHVlKS5jb21taXQoKTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHNoYXJlZFByZWZlcmVuY2VzLmVkaXQoKS5wdXRGbG9hdChrZXksIHZhbHVlKS5hcHBseSgpOwogICAgfQoKCgogICAgLyoqCiAgICAgKiBHZXQgYW4ge0Bjb2RlIGludH0gZnJvbSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBzaGFyZWRQcmVmZXJlbmNlcyBUaGUge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSB0byBnZXQgdGhlIHZhbHVlIGZyb20uCiAgICAgKiBAcGFyYW0ga2V5IFRoZSBrZXkgZm9yIHRoZSB2YWx1ZS4KICAgICAqIEBwYXJhbSBkZWYgVGhlIGRlZmF1bHQgdmFsdWUgaWYgZmFpbGVkIHRvIHJlYWQgYSB2YWxpZCB2YWx1ZS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0Bjb2RlIGludH0gdmFsdWUgc3RvcmVkIGluIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30sIG90aGVyd2lzZSByZXR1cm5zCiAgICAgKiBkZWZhdWx0IGlmIGZhaWxlZCB0byByZWFkIGEgdmFsaWQgdmFsdWUsIGxpa2UgaW4gY2FzZSBvZiBhbiBleGNlcHRpb24uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IGdldEludChTaGFyZWRQcmVmZXJlbmNlcyBzaGFyZWRQcmVmZXJlbmNlcywgU3RyaW5nIGtleSwgaW50IGRlZikgewogICAgICAgIGlmIChzaGFyZWRQcmVmZXJlbmNlcyA9PSBudWxsKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dFcnJvcihMT0dfVEFHLCAiRXJyb3IgZ2V0dGluZyBpbnQgdmFsdWUgZm9yIHRoZSBcIiIgKyBrZXkgKyAiXCIga2V5IGZyb20gbnVsbCBzaGFyZWQgcHJlZmVyZW5jZXMuIFJldHVybmluZyBkZWZhdWx0IHZhbHVlIFwiIiArIGRlZiArICJcIi4iKTsKICAgICAgICAgICAgcmV0dXJuIGRlZjsKICAgICAgICB9CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybiBzaGFyZWRQcmVmZXJlbmNlcy5nZXRJbnQoa2V5LCBkZWYpOwogICAgICAgIH0KICAgICAgICBjYXRjaCAoQ2xhc3NDYXN0RXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRXJyb3IgZ2V0dGluZyBpbnQgdmFsdWUgZm9yIHRoZSBcIiIgKyBrZXkgKyAiXCIga2V5IGZyb20gc2hhcmVkIHByZWZlcmVuY2VzLiBSZXR1cm5pbmcgZGVmYXVsdCB2YWx1ZSBcIiIgKyBkZWYgKyAiXCIuIiwgZSk7CiAgICAgICAgICAgIHJldHVybiBkZWY7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogU2V0IGFuIHtAY29kZSBpbnR9IGluIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30uCiAgICAgKgogICAgICogQHBhcmFtIHNoYXJlZFByZWZlcmVuY2VzIFRoZSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IHRvIHNldCB0aGUgdmFsdWUgaW4uCiAgICAgKiBAcGFyYW0ga2V5IFRoZSBrZXkgZm9yIHRoZSB2YWx1ZS4KICAgICAqIEBwYXJhbSB2YWx1ZSBUaGUgdmFsdWUgdG8gc3RvcmUuCiAgICAgKiBAcGFyYW0gY29tbWl0VG9GaWxlIElmIHNldCB0byB7QGNvZGUgdHJ1ZX0sIHRoZW4gdmFsdWUgd2lsbCBiZSBzZXQgdG8gc2hhcmVkIHByZWZlcmVuY2VzCiAgICAgKiAgICAgICAgICAgICAgICAgICAgIGluLW1lbW9yeSBjYWNoZSBhbmQgdGhlIGZpbGUgc3luY2hyb25vdXNseS4gSWRlYWxseSwgb25seSB0byBiZSB1c2VkIGZvcgogICAgICogICAgICAgICAgICAgICAgICAgICBtdWx0aS1wcm9jZXNzIHVzZS1jYXNlcy4KICAgICAqLwogICAgQFN1cHByZXNzTGludCgiQXBwbHlTaGFyZWRQcmVmIikKICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBzZXRJbnQoU2hhcmVkUHJlZmVyZW5jZXMgc2hhcmVkUHJlZmVyZW5jZXMsIFN0cmluZyBrZXksIGludCB2YWx1ZSwgYm9vbGVhbiBjb21taXRUb0ZpbGUpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIklnbm9yaW5nIHNldHRpbmcgaW50IHZhbHVlIFwiIiArIHZhbHVlICsgIlwiIGZvciB0aGUgXCIiICsga2V5ICsgIlwiIGtleSBpbnRvIG51bGwgc2hhcmVkIHByZWZlcmVuY2VzLiIpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQoKICAgICAgICBpZiAoY29tbWl0VG9GaWxlKQogICAgICAgICAgICBzaGFyZWRQcmVmZXJlbmNlcy5lZGl0KCkucHV0SW50KGtleSwgdmFsdWUpLmNvbW1pdCgpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgc2hhcmVkUHJlZmVyZW5jZXMuZWRpdCgpLnB1dEludChrZXksIHZhbHVlKS5hcHBseSgpOwogICAgfQoKICAgIC8qKgogICAgICogU2V0IGFuIHtAY29kZSBpbnR9IGluIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30uCiAgICAgKgogICAgICogQHBhcmFtIHNoYXJlZFByZWZlcmVuY2VzIFRoZSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IHRvIHNldCB0aGUgdmFsdWUgaW4uCiAgICAgKiBAcGFyYW0ga2V5IFRoZSBrZXkgZm9yIHRoZSB2YWx1ZS4KICAgICAqIEBwYXJhbSBkZWYgVGhlIGRlZmF1bHQgdmFsdWUgaWYgZmFpbGVkIHRvIHJlYWQgYSB2YWxpZCB2YWx1ZS4KICAgICAqIEBwYXJhbSBjb21taXRUb0ZpbGUgSWYgc2V0IHRvIHtAY29kZSB0cnVlfSwgdGhlbiB2YWx1ZSB3aWxsIGJlIHNldCB0byBzaGFyZWQgcHJlZmVyZW5jZXMKICAgICAqICAgICAgICAgICAgICAgICAgICAgaW4tbWVtb3J5IGNhY2hlIGFuZCB0aGUgZmlsZSBzeW5jaHJvbm91c2x5LiBJZGVhbGx5LCBvbmx5IHRvIGJlIHVzZWQgZm9yCiAgICAgKiAgICAgICAgICAgICAgICAgICAgIG11bHRpLXByb2Nlc3MgdXNlLWNhc2VzLgogICAgICogQHBhcmFtIHJlc2V0VmFsdWUgVGhlIHZhbHVlIGlmIG5vdCB7QGNvZGUgbnVsbH0gdGhhdCBzaG91bGQgYmUgc2V0IGlmIGN1cnJlbnQgb3IgaW5jcmVtZW50ZWQKICAgICAqICAgICAgICAgICAgICAgICAgIHZhbHVlIGlzIGxlc3MgdGhhbiAwLgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSB7QGNvZGUgaW50fSB2YWx1ZSBzdG9yZWQgaW4ge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSBiZWZvcmUgaW5jcmVtZW50LAogICAgICogb3RoZXJ3aXNlIHJldHVybnMgZGVmYXVsdCBpZiBmYWlsZWQgdG8gcmVhZCBhIHZhbGlkIHZhbHVlLCBsaWtlIGluIGNhc2Ugb2YgYW4gZXhjZXB0aW9uLgogICAgICovCiAgICBAU3VwcHJlc3NMaW50KCJBcHBseVNoYXJlZFByZWYiKQogICAgcHVibGljIHN0YXRpYyBpbnQgZ2V0QW5kSW5jcmVtZW50SW50KFNoYXJlZFByZWZlcmVuY2VzIHNoYXJlZFByZWZlcmVuY2VzLCBTdHJpbmcga2V5LCBpbnQgZGVmLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJvb2xlYW4gY29tbWl0VG9GaWxlLCBJbnRlZ2VyIHJlc2V0VmFsdWUpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIklnbm9yaW5nIGluY3JlbWVudGluZyBpbnQgdmFsdWUgZm9yIHRoZSBcIiIgKyBrZXkgKyAiXCIga2V5IGludG8gbnVsbCBzaGFyZWQgcHJlZmVyZW5jZXMuIik7CiAgICAgICAgICAgIHJldHVybiBkZWY7CiAgICAgICAgfQoKICAgICAgICBpbnQgY3VyVmFsdWUgPSBnZXRJbnQoc2hhcmVkUHJlZmVyZW5jZXMsIGtleSwgZGVmKTsKICAgICAgICBpZiAocmVzZXRWYWx1ZSAhPSBudWxsICYmIChjdXJWYWx1ZSA8IDApKSBjdXJWYWx1ZSA9IHJlc2V0VmFsdWU7CgogICAgICAgIGludCBuZXdWYWx1ZSA9IGN1clZhbHVlICsgMTsKICAgICAgICBpZiAocmVzZXRWYWx1ZSAhPSBudWxsICYmIG5ld1ZhbHVlIDwgMCkgbmV3VmFsdWUgPSByZXNldFZhbHVlOwoKICAgICAgICBzZXRJbnQoc2hhcmVkUHJlZmVyZW5jZXMsIGtleSwgbmV3VmFsdWUsIGNvbW1pdFRvRmlsZSk7CiAgICAgICAgcmV0dXJuIGN1clZhbHVlOwogICAgfQoKCgogICAgLyoqCiAgICAgKiBHZXQgYSB7QGNvZGUgbG9uZ30gZnJvbSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBzaGFyZWRQcmVmZXJlbmNlcyBUaGUge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSB0byBnZXQgdGhlIHZhbHVlIGZyb20uCiAgICAgKiBAcGFyYW0ga2V5IFRoZSBrZXkgZm9yIHRoZSB2YWx1ZS4KICAgICAqIEBwYXJhbSBkZWYgVGhlIGRlZmF1bHQgdmFsdWUgaWYgZmFpbGVkIHRvIHJlYWQgYSB2YWxpZCB2YWx1ZS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0Bjb2RlIGxvbmd9IHZhbHVlIHN0b3JlZCBpbiB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LCBvdGhlcndpc2UgcmV0dXJucwogICAgICogZGVmYXVsdCBpZiBmYWlsZWQgdG8gcmVhZCBhIHZhbGlkIHZhbHVlLCBsaWtlIGluIGNhc2Ugb2YgYW4gZXhjZXB0aW9uLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGxvbmcgZ2V0TG9uZyhTaGFyZWRQcmVmZXJlbmNlcyBzaGFyZWRQcmVmZXJlbmNlcywgU3RyaW5nIGtleSwgbG9uZyBkZWYpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIkVycm9yIGdldHRpbmcgbG9uZyB2YWx1ZSBmb3IgdGhlIFwiIiArIGtleSArICJcIiBrZXkgZnJvbSBudWxsIHNoYXJlZCBwcmVmZXJlbmNlcy4gUmV0dXJuaW5nIGRlZmF1bHQgdmFsdWUgXCIiICsgZGVmICsgIlwiLiIpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmV0dXJuIHNoYXJlZFByZWZlcmVuY2VzLmdldExvbmcoa2V5LCBkZWYpOwogICAgICAgIH0KICAgICAgICBjYXRjaCAoQ2xhc3NDYXN0RXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRXJyb3IgZ2V0dGluZyBsb25nIHZhbHVlIGZvciB0aGUgXCIiICsga2V5ICsgIlwiIGtleSBmcm9tIHNoYXJlZCBwcmVmZXJlbmNlcy4gUmV0dXJuaW5nIGRlZmF1bHQgdmFsdWUgXCIiICsgZGVmICsgIlwiLiIsIGUpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFNldCBhIHtAY29kZSBsb25nfSBpbiB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBzaGFyZWRQcmVmZXJlbmNlcyBUaGUge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSB0byBzZXQgdGhlIHZhbHVlIGluLgogICAgICogQHBhcmFtIGtleSBUaGUga2V5IGZvciB0aGUgdmFsdWUuCiAgICAgKiBAcGFyYW0gdmFsdWUgVGhlIHZhbHVlIHRvIHN0b3JlLgogICAgICogQHBhcmFtIGNvbW1pdFRvRmlsZSBJZiBzZXQgdG8ge0Bjb2RlIHRydWV9LCB0aGVuIHZhbHVlIHdpbGwgYmUgc2V0IHRvIHNoYXJlZCBwcmVmZXJlbmNlcwogICAgICogICAgICAgICAgICAgICAgICAgICBpbi1tZW1vcnkgY2FjaGUgYW5kIHRoZSBmaWxlIHN5bmNocm9ub3VzbHkuIElkZWFsbHksIG9ubHkgdG8gYmUgdXNlZCBmb3IKICAgICAqICAgICAgICAgICAgICAgICAgICAgbXVsdGktcHJvY2VzcyB1c2UtY2FzZXMuCiAgICAgKi8KICAgIEBTdXBwcmVzc0xpbnQoIkFwcGx5U2hhcmVkUHJlZiIpCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2V0TG9uZyhTaGFyZWRQcmVmZXJlbmNlcyBzaGFyZWRQcmVmZXJlbmNlcywgU3RyaW5nIGtleSwgbG9uZyB2YWx1ZSwgYm9vbGVhbiBjb21taXRUb0ZpbGUpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIklnbm9yaW5nIHNldHRpbmcgbG9uZyB2YWx1ZSBcIiIgKyB2YWx1ZSArICJcIiBmb3IgdGhlIFwiIiArIGtleSArICJcIiBrZXkgaW50byBudWxsIHNoYXJlZCBwcmVmZXJlbmNlcy4iKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgaWYgKGNvbW1pdFRvRmlsZSkKICAgICAgICAgICAgc2hhcmVkUHJlZmVyZW5jZXMuZWRpdCgpLnB1dExvbmcoa2V5LCB2YWx1ZSkuY29tbWl0KCk7CiAgICAgICAgZWxzZQogICAgICAgICAgICBzaGFyZWRQcmVmZXJlbmNlcy5lZGl0KCkucHV0TG9uZyhrZXksIHZhbHVlKS5hcHBseSgpOwogICAgfQoKCgogICAgLyoqCiAgICAgKiBHZXQgYSB7QGNvZGUgU3RyaW5nfSBmcm9tIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30uCiAgICAgKgogICAgICogQHBhcmFtIHNoYXJlZFByZWZlcmVuY2VzIFRoZSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IHRvIGdldCB0aGUgdmFsdWUgZnJvbS4KICAgICAqIEBwYXJhbSBrZXkgVGhlIGtleSBmb3IgdGhlIHZhbHVlLgogICAgICogQHBhcmFtIGRlZiBUaGUgZGVmYXVsdCB2YWx1ZSBpZiBmYWlsZWQgdG8gcmVhZCBhIHZhbGlkIHZhbHVlLgogICAgICogQHBhcmFtIGRlZklmRW1wdHkgSWYgc2V0IHRvIHtAY29kZSB0cnVlfSwgdGhlbiB7QGNvZGUgZGVmfSB3aWxsIGJlIHJldHVybmVkIGlmIHZhbHVlIGlzIGVtcHR5LgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSB7QGNvZGUgU3RyaW5nfSB2YWx1ZSBzdG9yZWQgaW4ge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSwgb3RoZXJ3aXNlIHJldHVybnMKICAgICAqIGRlZmF1bHQgaWYgZmFpbGVkIHRvIHJlYWQgYSB2YWxpZCB2YWx1ZSwgbGlrZSBpbiBjYXNlIG9mIGFuIGV4Y2VwdGlvbi4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0U3RyaW5nKFNoYXJlZFByZWZlcmVuY2VzIHNoYXJlZFByZWZlcmVuY2VzLCBTdHJpbmcga2V5LCBTdHJpbmcgZGVmLCBib29sZWFuIGRlZklmRW1wdHkpIHsKICAgICAgICBpZiAoc2hhcmVkUHJlZmVyZW5jZXMgPT0gbnVsbCkgewogICAgICAgICAgICBMb2dnZXIubG9nRXJyb3IoTE9HX1RBRywgIkVycm9yIGdldHRpbmcgU3RyaW5nIHZhbHVlIGZvciB0aGUgXCIiICsga2V5ICsgIlwiIGtleSBmcm9tIG51bGwgc2hhcmVkIHByZWZlcmVuY2VzLiBSZXR1cm5pbmcgZGVmYXVsdCB2YWx1ZSBcIiIgKyBkZWYgKyAiXCIuIik7CiAgICAgICAgICAgIHJldHVybiBkZWY7CiAgICAgICAgfQoKICAgICAgICB0cnkgewogICAgICAgICAgICBTdHJpbmcgdmFsdWUgPSBzaGFyZWRQcmVmZXJlbmNlcy5nZXRTdHJpbmcoa2V5LCBkZWYpOwogICAgICAgICAgICBpZiAoZGVmSWZFbXB0eSAmJiAodmFsdWUgPT0gbnVsbCB8fCB2YWx1ZS5pc0VtcHR5KCkpKQogICAgICAgICAgICAgICAgcmV0dXJuIGRlZjsKICAgICAgICAgICAgZWxzZQogICAgICAgICAgICAgICAgcmV0dXJuIHZhbHVlOwogICAgICAgIH0KICAgICAgICBjYXRjaCAoQ2xhc3NDYXN0RXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRXJyb3IgZ2V0dGluZyBTdHJpbmcgdmFsdWUgZm9yIHRoZSBcIiIgKyBrZXkgKyAiXCIga2V5IGZyb20gc2hhcmVkIHByZWZlcmVuY2VzLiBSZXR1cm5pbmcgZGVmYXVsdCB2YWx1ZSBcIiIgKyBkZWYgKyAiXCIuIiwgZSk7CiAgICAgICAgICAgIHJldHVybiBkZWY7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogU2V0IGEge0Bjb2RlIFN0cmluZ30gaW4ge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfS4KICAgICAqCiAgICAgKiBAcGFyYW0gc2hhcmVkUHJlZmVyZW5jZXMgVGhlIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30gdG8gc2V0IHRoZSB2YWx1ZSBpbi4KICAgICAqIEBwYXJhbSBrZXkgVGhlIGtleSBmb3IgdGhlIHZhbHVlLgogICAgICogQHBhcmFtIHZhbHVlIFRoZSB2YWx1ZSB0byBzdG9yZS4KICAgICAqIEBwYXJhbSBjb21taXRUb0ZpbGUgSWYgc2V0IHRvIHtAY29kZSB0cnVlfSwgdGhlbiB2YWx1ZSB3aWxsIGJlIHNldCB0byBzaGFyZWQgcHJlZmVyZW5jZXMKICAgICAqICAgICAgICAgICAgICAgICAgICAgaW4tbWVtb3J5IGNhY2hlIGFuZCB0aGUgZmlsZSBzeW5jaHJvbm91c2x5LiBJZGVhbGx5LCBvbmx5IHRvIGJlIHVzZWQgZm9yCiAgICAgKiAgICAgICAgICAgICAgICAgICAgIG11bHRpLXByb2Nlc3MgdXNlLWNhc2VzLgogICAgICovCiAgICBAU3VwcHJlc3NMaW50KCJBcHBseVNoYXJlZFByZWYiKQogICAgcHVibGljIHN0YXRpYyB2b2lkIHNldFN0cmluZyhTaGFyZWRQcmVmZXJlbmNlcyBzaGFyZWRQcmVmZXJlbmNlcywgU3RyaW5nIGtleSwgU3RyaW5nIHZhbHVlLCBib29sZWFuIGNvbW1pdFRvRmlsZSkgewogICAgICAgIGlmIChzaGFyZWRQcmVmZXJlbmNlcyA9PSBudWxsKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dFcnJvcihMT0dfVEFHLCAiSWdub3Jpbmcgc2V0dGluZyBTdHJpbmcgdmFsdWUgXCIiICsgdmFsdWUgKyAiXCIgZm9yIHRoZSBcIiIgKyBrZXkgKyAiXCIga2V5IGludG8gbnVsbCBzaGFyZWQgcHJlZmVyZW5jZXMuIik7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CgogICAgICAgIGlmIChjb21taXRUb0ZpbGUpCiAgICAgICAgICAgIHNoYXJlZFByZWZlcmVuY2VzLmVkaXQoKS5wdXRTdHJpbmcoa2V5LCB2YWx1ZSkuY29tbWl0KCk7CiAgICAgICAgZWxzZQogICAgICAgICAgICBzaGFyZWRQcmVmZXJlbmNlcy5lZGl0KCkucHV0U3RyaW5nKGtleSwgdmFsdWUpLmFwcGx5KCk7CiAgICB9CgoKCiAgICAvKioKICAgICAqIEdldCBhIHtAY29kZSBTZXQ8U3RyaW5nPn0gZnJvbSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBzaGFyZWRQcmVmZXJlbmNlcyBUaGUge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSB0byBnZXQgdGhlIHZhbHVlIGZyb20uCiAgICAgKiBAcGFyYW0ga2V5IFRoZSBrZXkgZm9yIHRoZSB2YWx1ZS4KICAgICAqIEBwYXJhbSBkZWYgVGhlIGRlZmF1bHQgdmFsdWUgaWYgZmFpbGVkIHRvIHJlYWQgYSB2YWxpZCB2YWx1ZS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0Bjb2RlIFNldDxTdHJpbmc+fSB2YWx1ZSBzdG9yZWQgaW4ge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfSwgb3RoZXJ3aXNlIHJldHVybnMKICAgICAqIGRlZmF1bHQgaWYgZmFpbGVkIHRvIHJlYWQgYSB2YWxpZCB2YWx1ZSwgbGlrZSBpbiBjYXNlIG9mIGFuIGV4Y2VwdGlvbi4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTZXQ8U3RyaW5nPiBnZXRTdHJpbmdTZXQoU2hhcmVkUHJlZmVyZW5jZXMgc2hhcmVkUHJlZmVyZW5jZXMsIFN0cmluZyBrZXksIFNldDxTdHJpbmc+IGRlZikgewogICAgICAgIGlmIChzaGFyZWRQcmVmZXJlbmNlcyA9PSBudWxsKSB7CiAgICAgICAgICAgIExvZ2dlci5sb2dFcnJvcihMT0dfVEFHLCAiRXJyb3IgZ2V0dGluZyBTZXQ8U3RyaW5nPiB2YWx1ZSBmb3IgdGhlIFwiIiArIGtleSArICJcIiBrZXkgZnJvbSBudWxsIHNoYXJlZCBwcmVmZXJlbmNlcy4gUmV0dXJuaW5nIGRlZmF1bHQgdmFsdWUgXCIiICsgZGVmICsgIlwiLiIpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmV0dXJuIHNoYXJlZFByZWZlcmVuY2VzLmdldFN0cmluZ1NldChrZXksIGRlZik7CiAgICAgICAgfQogICAgICAgIGNhdGNoIChDbGFzc0Nhc3RFeGNlcHRpb24gZSkgewogICAgICAgICAgICBMb2dnZXIubG9nU3RhY2tUcmFjZVdpdGhNZXNzYWdlKExPR19UQUcsICJFcnJvciBnZXR0aW5nIFNldDxTdHJpbmc+IHZhbHVlIGZvciB0aGUgXCIiICsga2V5ICsgIlwiIGtleSBmcm9tIHNoYXJlZCBwcmVmZXJlbmNlcy4gUmV0dXJuaW5nIGRlZmF1bHQgdmFsdWUgXCIiICsgZGVmICsgIlwiLiIsIGUpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFNldCBhIHtAY29kZSBTZXQ8U3RyaW5nPn0gaW4ge0BsaW5rIFNoYXJlZFByZWZlcmVuY2VzfS4KICAgICAqCiAgICAgKiBAcGFyYW0gc2hhcmVkUHJlZmVyZW5jZXMgVGhlIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30gdG8gc2V0IHRoZSB2YWx1ZSBpbi4KICAgICAqIEBwYXJhbSBrZXkgVGhlIGtleSBmb3IgdGhlIHZhbHVlLgogICAgICogQHBhcmFtIHZhbHVlIFRoZSB2YWx1ZSB0byBzdG9yZS4KICAgICAqIEBwYXJhbSBjb21taXRUb0ZpbGUgSWYgc2V0IHRvIHtAY29kZSB0cnVlfSwgdGhlbiB2YWx1ZSB3aWxsIGJlIHNldCB0byBzaGFyZWQgcHJlZmVyZW5jZXMKICAgICAqICAgICAgICAgICAgICAgICAgICAgaW4tbWVtb3J5IGNhY2hlIGFuZCB0aGUgZmlsZSBzeW5jaHJvbm91c2x5LiBJZGVhbGx5LCBvbmx5IHRvIGJlIHVzZWQgZm9yCiAgICAgKiAgICAgICAgICAgICAgICAgICAgIG11bHRpLXByb2Nlc3MgdXNlLWNhc2VzLgogICAgICovCiAgICBAU3VwcHJlc3NMaW50KCJBcHBseVNoYXJlZFByZWYiKQogICAgcHVibGljIHN0YXRpYyB2b2lkIHNldFN0cmluZ1NldChTaGFyZWRQcmVmZXJlbmNlcyBzaGFyZWRQcmVmZXJlbmNlcywgU3RyaW5nIGtleSwgU2V0PFN0cmluZz4gdmFsdWUsIGJvb2xlYW4gY29tbWl0VG9GaWxlKSB7CiAgICAgICAgaWYgKHNoYXJlZFByZWZlcmVuY2VzID09IG51bGwpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKExPR19UQUcsICJJZ25vcmluZyBzZXR0aW5nIFNldDxTdHJpbmc+IHZhbHVlIFwiIiArIHZhbHVlICsgIlwiIGZvciB0aGUgXCIiICsga2V5ICsgIlwiIGtleSBpbnRvIG51bGwgc2hhcmVkIHByZWZlcmVuY2VzLiIpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQoKICAgICAgICBpZiAoY29tbWl0VG9GaWxlKQogICAgICAgICAgICBzaGFyZWRQcmVmZXJlbmNlcy5lZGl0KCkucHV0U3RyaW5nU2V0KGtleSwgdmFsdWUpLmNvbW1pdCgpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgc2hhcmVkUHJlZmVyZW5jZXMuZWRpdCgpLnB1dFN0cmluZ1NldChrZXksIHZhbHVlKS5hcHBseSgpOwogICAgfQoKCgogICAgLyoqCiAgICAgKiBHZXQgYW4ge0Bjb2RlIGludH0gZnJvbSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IHRoYXQgaXMgc3RvcmVkIGFzIGEge0BsaW5rIFN0cmluZ30uCiAgICAgKgogICAgICogQHBhcmFtIHNoYXJlZFByZWZlcmVuY2VzIFRoZSB7QGxpbmsgU2hhcmVkUHJlZmVyZW5jZXN9IHRvIGdldCB0aGUgdmFsdWUgZnJvbS4KICAgICAqIEBwYXJhbSBrZXkgVGhlIGtleSBmb3IgdGhlIHZhbHVlLgogICAgICogQHBhcmFtIGRlZiBUaGUgZGVmYXVsdCB2YWx1ZSBpZiBmYWlsZWQgdG8gcmVhZCBhIHZhbGlkIHZhbHVlLgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSB7QGNvZGUgaW50fSB2YWx1ZSBhZnRlciBwYXJzaW5nIHRoZSB7QGxpbmsgU3RyaW5nfSB2YWx1ZSBzdG9yZWQgaW4KICAgICAqIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30sIG90aGVyd2lzZSByZXR1cm5zIGRlZmF1bHQgaWYgZmFpbGVkIHRvIHJlYWQgYSB2YWxpZCB2YWx1ZSwKICAgICAqIGxpa2UgaW4gY2FzZSBvZiBhbiBleGNlcHRpb24uCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgaW50IGdldEludFN0b3JlZEFzU3RyaW5nKFNoYXJlZFByZWZlcmVuY2VzIHNoYXJlZFByZWZlcmVuY2VzLCBTdHJpbmcga2V5LCBpbnQgZGVmKSB7CiAgICAgICAgaWYgKHNoYXJlZFByZWZlcmVuY2VzID09IG51bGwpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKExPR19UQUcsICJFcnJvciBnZXR0aW5nIGludCB2YWx1ZSBmb3IgdGhlIFwiIiArIGtleSArICJcIiBrZXkgZnJvbSBudWxsIHNoYXJlZCBwcmVmZXJlbmNlcy4gUmV0dXJuaW5nIGRlZmF1bHQgdmFsdWUgXCIiICsgZGVmICsgIlwiLiIpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KCiAgICAgICAgU3RyaW5nIHN0cmluZ1ZhbHVlOwogICAgICAgIGludCBpbnRWYWx1ZTsKCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgc3RyaW5nVmFsdWUgPSBzaGFyZWRQcmVmZXJlbmNlcy5nZXRTdHJpbmcoa2V5LCBJbnRlZ2VyLnRvU3RyaW5nKGRlZikpOwogICAgICAgICAgICBpZiAoc3RyaW5nVmFsdWUgIT0gbnVsbCkKICAgICAgICAgICAgICAgIGludFZhbHVlID0gIEludGVnZXIucGFyc2VJbnQoc3RyaW5nVmFsdWUpOwogICAgICAgICAgICBlbHNlCiAgICAgICAgICAgICAgICBpbnRWYWx1ZSA9IGRlZjsKICAgICAgICB9IGNhdGNoIChOdW1iZXJGb3JtYXRFeGNlcHRpb24gfCBDbGFzc0Nhc3RFeGNlcHRpb24gZSkgewogICAgICAgICAgICBpbnRWYWx1ZSA9IGRlZjsKICAgICAgICB9CgogICAgICAgIHJldHVybiBpbnRWYWx1ZTsKICAgIH0KCiAgICAvKioKICAgICAqIFNldCBhbiB7QGNvZGUgaW50fSBpbnRvIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30gdGhhdCBpcyBzdG9yZWQgYXMgYSB7QGxpbmsgU3RyaW5nfS4KICAgICAqCiAgICAgKiBAcGFyYW0gc2hhcmVkUHJlZmVyZW5jZXMgVGhlIHtAbGluayBTaGFyZWRQcmVmZXJlbmNlc30gdG8gc2V0IHRoZSB2YWx1ZSBpbi4KICAgICAqIEBwYXJhbSBrZXkgVGhlIGtleSBmb3IgdGhlIHZhbHVlLgogICAgICogQHBhcmFtIHZhbHVlIFRoZSB2YWx1ZSB0byBzdG9yZS4KICAgICAqIEBwYXJhbSBjb21taXRUb0ZpbGUgSWYgc2V0IHRvIHtAY29kZSB0cnVlfSwgdGhlbiB2YWx1ZSB3aWxsIGJlIHNldCB0byBzaGFyZWQgcHJlZmVyZW5jZXMKICAgICAqICAgICAgICAgICAgICAgICAgICAgaW4tbWVtb3J5IGNhY2hlIGFuZCB0aGUgZmlsZSBzeW5jaHJvbm91c2x5LiBJZGVhbGx5LCBvbmx5IHRvIGJlIHVzZWQgZm9yCiAgICAgKiAgICAgICAgICAgICAgICAgICAgIG11bHRpLXByb2Nlc3MgdXNlLWNhc2VzLgogICAgICovCiAgICBAU3VwcHJlc3NMaW50KCJBcHBseVNoYXJlZFByZWYiKQogICAgcHVibGljIHN0YXRpYyB2b2lkIHNldEludFN0b3JlZEFzU3RyaW5nKFNoYXJlZFByZWZlcmVuY2VzIHNoYXJlZFByZWZlcmVuY2VzLCBTdHJpbmcga2V5LCBpbnQgdmFsdWUsIGJvb2xlYW4gY29tbWl0VG9GaWxlKSB7CiAgICAgICAgaWYgKHNoYXJlZFByZWZlcmVuY2VzID09IG51bGwpIHsKICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKExPR19UQUcsICJJZ25vcmluZyBzZXR0aW5nIGludCB2YWx1ZSBcIiIgKyB2YWx1ZSArICJcIiBmb3IgdGhlIFwiIiArIGtleSArICJcIiBrZXkgaW50byBudWxsIHNoYXJlZCBwcmVmZXJlbmNlcy4iKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgaWYgKGNvbW1pdFRvRmlsZSkKICAgICAgICAgICAgc2hhcmVkUHJlZmVyZW5jZXMuZWRpdCgpLnB1dFN0cmluZyhrZXksIEludGVnZXIudG9TdHJpbmcodmFsdWUpKS5jb21taXQoKTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHNoYXJlZFByZWZlcmVuY2VzLmVkaXQoKS5wdXRTdHJpbmcoa2V5LCBJbnRlZ2VyLnRvU3RyaW5nKHZhbHVlKSkuYXBwbHkoKTsKICAgIH0KCn0K
+package com.termux.shared.settings.preferences;
+
+import android.annotation.SuppressLint;
+import android.content.Context;
+import android.content.SharedPreferences;
+
+import com.termux.shared.logger.Logger;
+
+import java.util.Set;
+
+public class SharedPreferenceUtils {
+
+    private static final String LOG_TAG = "SharedPreferenceUtils";
+
+    /**
+     * Get {@link SharedPreferences} instance of the preferences file 'name' with the operating mode
+     * {@link Context#MODE_PRIVATE}. This file will be created in the app package's default
+     * shared preferences directory.
+     *
+     * @param context The {@link Context} to get the {@link SharedPreferences} instance.
+     * @param name The preferences file basename without extension.
+     * @return The single {@link SharedPreferences} instance that can be used to retrieve and
+     * modify the preference values.
+     */
+    public static SharedPreferences getPrivateSharedPreferences(Context context, String name) {
+        return context.getSharedPreferences(name, Context.MODE_PRIVATE);
+    }
+
+    /**
+     * Get {@link SharedPreferences} instance of the preferences file 'name' with the operating mode
+     * {@link Context#MODE_PRIVATE} and {@link Context#MODE_MULTI_PROCESS}. This file will be
+     * created in the app package's default shared preferences directory.
+     *
+     * @param context The {@link Context} to get the {@link SharedPreferences} instance.
+     * @param name The preferences file basename without extension.
+     * @return The single {@link SharedPreferences} instance that can be used to retrieve and
+     * modify the preference values.
+     */
+    public static SharedPreferences getPrivateAndMultiProcessSharedPreferences(Context context, String name) {
+        return context.getSharedPreferences(name, Context.MODE_PRIVATE | Context.MODE_MULTI_PROCESS);
+    }
+
+
+
+    /**
+     * Get a {@code boolean} from {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to get the value from.
+     * @param key The key for the value.
+     * @param def The default value if failed to read a valid value.
+     * @return Returns the {@code boolean} value stored in {@link SharedPreferences}, otherwise returns
+     * default if failed to read a valid value, like in case of an exception.
+     */
+    public static boolean getBoolean(SharedPreferences sharedPreferences, String key, boolean def) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Error getting boolean value for the \"" + key + "\" key from null shared preferences. Returning default value \"" + def + "\".");
+            return def;
+        }
+
+        try {
+            return sharedPreferences.getBoolean(key, def);
+        }
+        catch (ClassCastException e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Error getting boolean value for the \"" + key + "\" key from shared preferences. Returning default value \"" + def + "\".", e);
+            return def;
+        }
+    }
+
+    /**
+     * Set a {@code boolean} in {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to set the value in.
+     * @param key The key for the value.
+     * @param value The value to store.
+     * @param commitToFile If set to {@code true}, then value will be set to shared preferences
+     *                     in-memory cache and the file synchronously. Ideally, only to be used for
+     *                     multi-process use-cases.
+     */
+    @SuppressLint("ApplySharedPref")
+    public static void setBoolean(SharedPreferences sharedPreferences, String key, boolean value, boolean commitToFile) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Ignoring setting boolean value \"" + value + "\" for the \"" + key + "\" key into null shared preferences.");
+            return;
+        }
+
+        if (commitToFile)
+            sharedPreferences.edit().putBoolean(key, value).commit();
+        else
+            sharedPreferences.edit().putBoolean(key, value).apply();
+
+    }
+
+
+
+    /**
+     * Get a {@code float} from {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to get the value from.
+     * @param key The key for the value.
+     * @param def The default value if failed to read a valid value.
+     * @return Returns the {@code float} value stored in {@link SharedPreferences}, otherwise returns
+     * default if failed to read a valid value, like in case of an exception.
+     */
+    public static float getFloat(SharedPreferences sharedPreferences, String key, float def) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Error getting float value for the \"" + key + "\" key from null shared preferences. Returning default value \"" + def + "\".");
+            return def;
+        }
+
+        try {
+            return sharedPreferences.getFloat(key, def);
+        }
+        catch (ClassCastException e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Error getting float value for the \"" + key + "\" key from shared preferences. Returning default value \"" + def + "\".", e);
+            return def;
+        }
+    }
+
+    /**
+     * Set a {@code float} in {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to set the value in.
+     * @param key The key for the value.
+     * @param value The value to store.
+     * @param commitToFile If set to {@code true}, then value will be set to shared preferences
+     *                     in-memory cache and the file synchronously. Ideally, only to be used for
+     *                     multi-process use-cases.
+     */
+    @SuppressLint("ApplySharedPref")
+    public static void setFloat(SharedPreferences sharedPreferences, String key, float value, boolean commitToFile) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Ignoring setting float value \"" + value + "\" for the \"" + key + "\" key into null shared preferences.");
+            return;
+        }
+
+        if (commitToFile)
+            sharedPreferences.edit().putFloat(key, value).commit();
+        else
+            sharedPreferences.edit().putFloat(key, value).apply();
+    }
+
+
+
+    /**
+     * Get an {@code int} from {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to get the value from.
+     * @param key The key for the value.
+     * @param def The default value if failed to read a valid value.
+     * @return Returns the {@code int} value stored in {@link SharedPreferences}, otherwise returns
+     * default if failed to read a valid value, like in case of an exception.
+     */
+    public static int getInt(SharedPreferences sharedPreferences, String key, int def) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Error getting int value for the \"" + key + "\" key from null shared preferences. Returning default value \"" + def + "\".");
+            return def;
+        }
+
+        try {
+            return sharedPreferences.getInt(key, def);
+        }
+        catch (ClassCastException e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Error getting int value for the \"" + key + "\" key from shared preferences. Returning default value \"" + def + "\".", e);
+            return def;
+        }
+    }
+
+    /**
+     * Set an {@code int} in {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to set the value in.
+     * @param key The key for the value.
+     * @param value The value to store.
+     * @param commitToFile If set to {@code true}, then value will be set to shared preferences
+     *                     in-memory cache and the file synchronously. Ideally, only to be used for
+     *                     multi-process use-cases.
+     */
+    @SuppressLint("ApplySharedPref")
+    public static void setInt(SharedPreferences sharedPreferences, String key, int value, boolean commitToFile) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Ignoring setting int value \"" + value + "\" for the \"" + key + "\" key into null shared preferences.");
+            return;
+        }
+
+        if (commitToFile)
+            sharedPreferences.edit().putInt(key, value).commit();
+        else
+            sharedPreferences.edit().putInt(key, value).apply();
+    }
+
+    /**
+     * Set an {@code int} in {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to set the value in.
+     * @param key The key for the value.
+     * @param def The default value if failed to read a valid value.
+     * @param commitToFile If set to {@code true}, then value will be set to shared preferences
+     *                     in-memory cache and the file synchronously. Ideally, only to be used for
+     *                     multi-process use-cases.
+     * @param resetValue The value if not {@code null} that should be set if current or incremented
+     *                   value is less than 0.
+     * @return Returns the {@code int} value stored in {@link SharedPreferences} before increment,
+     * otherwise returns default if failed to read a valid value, like in case of an exception.
+     */
+    @SuppressLint("ApplySharedPref")
+    public static int getAndIncrementInt(SharedPreferences sharedPreferences, String key, int def,
+                                         boolean commitToFile, Integer resetValue) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Ignoring incrementing int value for the \"" + key + "\" key into null shared preferences.");
+            return def;
+        }
+
+        int curValue = getInt(sharedPreferences, key, def);
+        if (resetValue != null && (curValue < 0)) curValue = resetValue;
+
+        int newValue = curValue + 1;
+        if (resetValue != null && newValue < 0) newValue = resetValue;
+
+        setInt(sharedPreferences, key, newValue, commitToFile);
+        return curValue;
+    }
+
+
+
+    /**
+     * Get a {@code long} from {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to get the value from.
+     * @param key The key for the value.
+     * @param def The default value if failed to read a valid value.
+     * @return Returns the {@code long} value stored in {@link SharedPreferences}, otherwise returns
+     * default if failed to read a valid value, like in case of an exception.
+     */
+    public static long getLong(SharedPreferences sharedPreferences, String key, long def) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Error getting long value for the \"" + key + "\" key from null shared preferences. Returning default value \"" + def + "\".");
+            return def;
+        }
+
+        try {
+            return sharedPreferences.getLong(key, def);
+        }
+        catch (ClassCastException e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Error getting long value for the \"" + key + "\" key from shared preferences. Returning default value \"" + def + "\".", e);
+            return def;
+        }
+    }
+
+    /**
+     * Set a {@code long} in {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to set the value in.
+     * @param key The key for the value.
+     * @param value The value to store.
+     * @param commitToFile If set to {@code true}, then value will be set to shared preferences
+     *                     in-memory cache and the file synchronously. Ideally, only to be used for
+     *                     multi-process use-cases.
+     */
+    @SuppressLint("ApplySharedPref")
+    public static void setLong(SharedPreferences sharedPreferences, String key, long value, boolean commitToFile) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Ignoring setting long value \"" + value + "\" for the \"" + key + "\" key into null shared preferences.");
+            return;
+        }
+
+        if (commitToFile)
+            sharedPreferences.edit().putLong(key, value).commit();
+        else
+            sharedPreferences.edit().putLong(key, value).apply();
+    }
+
+
+
+    /**
+     * Get a {@code String} from {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to get the value from.
+     * @param key The key for the value.
+     * @param def The default value if failed to read a valid value.
+     * @param defIfEmpty If set to {@code true}, then {@code def} will be returned if value is empty.
+     * @return Returns the {@code String} value stored in {@link SharedPreferences}, otherwise returns
+     * default if failed to read a valid value, like in case of an exception.
+     */
+    public static String getString(SharedPreferences sharedPreferences, String key, String def, boolean defIfEmpty) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Error getting String value for the \"" + key + "\" key from null shared preferences. Returning default value \"" + def + "\".");
+            return def;
+        }
+
+        try {
+            String value = sharedPreferences.getString(key, def);
+            if (defIfEmpty && (value == null || value.isEmpty()))
+                return def;
+            else
+                return value;
+        }
+        catch (ClassCastException e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Error getting String value for the \"" + key + "\" key from shared preferences. Returning default value \"" + def + "\".", e);
+            return def;
+        }
+    }
+
+    /**
+     * Set a {@code String} in {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to set the value in.
+     * @param key The key for the value.
+     * @param value The value to store.
+     * @param commitToFile If set to {@code true}, then value will be set to shared preferences
+     *                     in-memory cache and the file synchronously. Ideally, only to be used for
+     *                     multi-process use-cases.
+     */
+    @SuppressLint("ApplySharedPref")
+    public static void setString(SharedPreferences sharedPreferences, String key, String value, boolean commitToFile) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Ignoring setting String value \"" + value + "\" for the \"" + key + "\" key into null shared preferences.");
+            return;
+        }
+
+        if (commitToFile)
+            sharedPreferences.edit().putString(key, value).commit();
+        else
+            sharedPreferences.edit().putString(key, value).apply();
+    }
+
+
+
+    /**
+     * Get a {@code Set<String>} from {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to get the value from.
+     * @param key The key for the value.
+     * @param def The default value if failed to read a valid value.
+     * @return Returns the {@code Set<String>} value stored in {@link SharedPreferences}, otherwise returns
+     * default if failed to read a valid value, like in case of an exception.
+     */
+    public static Set<String> getStringSet(SharedPreferences sharedPreferences, String key, Set<String> def) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Error getting Set<String> value for the \"" + key + "\" key from null shared preferences. Returning default value \"" + def + "\".");
+            return def;
+        }
+
+        try {
+            return sharedPreferences.getStringSet(key, def);
+        }
+        catch (ClassCastException e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "Error getting Set<String> value for the \"" + key + "\" key from shared preferences. Returning default value \"" + def + "\".", e);
+            return def;
+        }
+    }
+
+    /**
+     * Set a {@code Set<String>} in {@link SharedPreferences}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to set the value in.
+     * @param key The key for the value.
+     * @param value The value to store.
+     * @param commitToFile If set to {@code true}, then value will be set to shared preferences
+     *                     in-memory cache and the file synchronously. Ideally, only to be used for
+     *                     multi-process use-cases.
+     */
+    @SuppressLint("ApplySharedPref")
+    public static void setStringSet(SharedPreferences sharedPreferences, String key, Set<String> value, boolean commitToFile) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Ignoring setting Set<String> value \"" + value + "\" for the \"" + key + "\" key into null shared preferences.");
+            return;
+        }
+
+        if (commitToFile)
+            sharedPreferences.edit().putStringSet(key, value).commit();
+        else
+            sharedPreferences.edit().putStringSet(key, value).apply();
+    }
+
+
+
+    /**
+     * Get an {@code int} from {@link SharedPreferences} that is stored as a {@link String}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to get the value from.
+     * @param key The key for the value.
+     * @param def The default value if failed to read a valid value.
+     * @return Returns the {@code int} value after parsing the {@link String} value stored in
+     * {@link SharedPreferences}, otherwise returns default if failed to read a valid value,
+     * like in case of an exception.
+     */
+    public static int getIntStoredAsString(SharedPreferences sharedPreferences, String key, int def) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Error getting int value for the \"" + key + "\" key from null shared preferences. Returning default value \"" + def + "\".");
+            return def;
+        }
+
+        String stringValue;
+        int intValue;
+
+        try {
+            stringValue = sharedPreferences.getString(key, Integer.toString(def));
+            if (stringValue != null)
+                intValue =  Integer.parseInt(stringValue);
+            else
+                intValue = def;
+        } catch (NumberFormatException | ClassCastException e) {
+            intValue = def;
+        }
+
+        return intValue;
+    }
+
+    /**
+     * Set an {@code int} into {@link SharedPreferences} that is stored as a {@link String}.
+     *
+     * @param sharedPreferences The {@link SharedPreferences} to set the value in.
+     * @param key The key for the value.
+     * @param value The value to store.
+     * @param commitToFile If set to {@code true}, then value will be set to shared preferences
+     *                     in-memory cache and the file synchronously. Ideally, only to be used for
+     *                     multi-process use-cases.
+     */
+    @SuppressLint("ApplySharedPref")
+    public static void setIntStoredAsString(SharedPreferences sharedPreferences, String key, int value, boolean commitToFile) {
+        if (sharedPreferences == null) {
+            Logger.logError(LOG_TAG, "Ignoring setting int value \"" + value + "\" for the \"" + key + "\" key into null shared preferences.");
+            return;
+        }
+
+        if (commitToFile)
+            sharedPreferences.edit().putString(key, Integer.toString(value)).commit();
+        else
+            sharedPreferences.edit().putString(key, Integer.toString(value)).apply();
+    }
+
+}

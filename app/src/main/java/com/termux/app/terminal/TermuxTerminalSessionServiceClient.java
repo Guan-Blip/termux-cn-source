@@ -1,1 +1,31 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC50ZXJtaW5hbDsKCmltcG9ydCBhbmRyb2lkLmFwcC5TZXJ2aWNlOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBjb20udGVybXV4LmFwcC5UZXJtdXhTZXJ2aWNlOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LnNoZWxsLmNvbW1hbmQucnVubmVyLnRlcm1pbmFsLlRlcm11eFNlc3Npb247CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXgudGVybWluYWwuVGVybXV4VGVybWluYWxTZXNzaW9uQ2xpZW50QmFzZTsKaW1wb3J0IGNvbS50ZXJtdXgudGVybWluYWwuVGVybWluYWxTZXNzaW9uOwppbXBvcnQgY29tLnRlcm11eC50ZXJtaW5hbC5UZXJtaW5hbFNlc3Npb25DbGllbnQ7CgovKiogVGhlIHtAbGluayBUZXJtaW5hbFNlc3Npb25DbGllbnR9IGltcGxlbWVudGF0aW9uIHRoYXQgbWF5IHJlcXVpcmUgYSB7QGxpbmsgU2VydmljZX0gZm9yIGl0cyBpbnRlcmZhY2UgbWV0aG9kcy4gKi8KcHVibGljIGNsYXNzIFRlcm11eFRlcm1pbmFsU2Vzc2lvblNlcnZpY2VDbGllbnQgZXh0ZW5kcyBUZXJtdXhUZXJtaW5hbFNlc3Npb25DbGllbnRCYXNlIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgTE9HX1RBRyA9ICJUZXJtdXhUZXJtaW5hbFNlc3Npb25TZXJ2aWNlQ2xpZW50IjsKCiAgICBwcml2YXRlIGZpbmFsIFRlcm11eFNlcnZpY2UgbVNlcnZpY2U7CgogICAgcHVibGljIFRlcm11eFRlcm1pbmFsU2Vzc2lvblNlcnZpY2VDbGllbnQoVGVybXV4U2VydmljZSBzZXJ2aWNlKSB7CiAgICAgICAgdGhpcy5tU2VydmljZSA9IHNlcnZpY2U7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBzZXRUZXJtaW5hbFNoZWxsUGlkKEBOb25OdWxsIFRlcm1pbmFsU2Vzc2lvbiB0ZXJtaW5hbFNlc3Npb24sIGludCBwaWQpIHsKICAgICAgICBUZXJtdXhTZXNzaW9uIHRlcm11eFNlc3Npb24gPSBtU2VydmljZS5nZXRUZXJtdXhTZXNzaW9uRm9yVGVybWluYWxTZXNzaW9uKHRlcm1pbmFsU2Vzc2lvbik7CiAgICAgICAgaWYgKHRlcm11eFNlc3Npb24gIT0gbnVsbCkKICAgICAgICAgICAgdGVybXV4U2Vzc2lvbi5nZXRFeGVjdXRpb25Db21tYW5kKCkubVBpZCA9IHBpZDsKICAgIH0KCn0K
+package com.termux.app.terminal;
+
+import android.app.Service;
+
+import androidx.annotation.NonNull;
+
+import com.termux.app.TermuxService;
+import com.termux.shared.termux.shell.command.runner.terminal.TermuxSession;
+import com.termux.shared.termux.terminal.TermuxTerminalSessionClientBase;
+import com.termux.terminal.TerminalSession;
+import com.termux.terminal.TerminalSessionClient;
+
+/** The {@link TerminalSessionClient} implementation that may require a {@link Service} for its interface methods. */
+public class TermuxTerminalSessionServiceClient extends TermuxTerminalSessionClientBase {
+
+    private static final String LOG_TAG = "TermuxTerminalSessionServiceClient";
+
+    private final TermuxService mService;
+
+    public TermuxTerminalSessionServiceClient(TermuxService service) {
+        this.mService = service;
+    }
+
+    @Override
+    public void setTerminalShellPid(@NonNull TerminalSession terminalSession, int pid) {
+        TermuxSession termuxSession = mService.getTermuxSessionForTerminalSession(terminalSession);
+        if (termuxSession != null)
+            termuxSession.getExecutionCommand().mPid = pid;
+    }
+
+}

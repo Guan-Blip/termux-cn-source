@@ -1,1 +1,32 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5maWxlLmZpbGVzeXN0ZW07CgovKiogVGhlIHtAbGluayBFbnVtfSB0aGF0IGRlZmluZXMgZmlsZSB0eXBlcy4gKi8KcHVibGljIGVudW0gRmlsZVR5cGUgewoKICAgIE5PX0VYSVNUKCJubyBleGlzdCIsIDApLCAgICAvLyAwMDAwMDAwMAogICAgUkVHVUxBUigicmVndWxhciIsIDEpLCAgICAgIC8vIDAwMDAwMDAxCiAgICBESVJFQ1RPUlkoImRpcmVjdG9yeSIsIDIpLCAgLy8gMDAwMDAwMTAKICAgIFNZTUxJTksoInN5bWxpbmsiLCA0KSwgICAgICAvLyAwMDAwMDEwMAogICAgU09DS0VUKCJzb2NrZXQiLCA4KSwgICAgICAgIC8vIDAwMDAxMDAwCiAgICBDSEFSQUNURVIoImNoYXJhY3RlciIsIDE2KSwgLy8gMDAwMTAwMDAKICAgIEZJRk8oImZpZm8iLCAzMiksICAgICAgICAgICAvLyAwMDEwMDAwMAogICAgQkxPQ0soImJsb2NrIiwgNjQpLCAgICAgICAgIC8vIDAxMDAwMDAwCiAgICBVTktOT1dOKCJ1bmtub3duIiwgMTI4KTsgICAgLy8gMTAwMDAwMDAKCiAgICBwcml2YXRlIGZpbmFsIFN0cmluZyBuYW1lOwogICAgcHJpdmF0ZSBmaW5hbCBpbnQgdmFsdWU7CgogICAgRmlsZVR5cGUoZmluYWwgU3RyaW5nIG5hbWUsIGZpbmFsIGludCB2YWx1ZSkgewogICAgICAgIHRoaXMubmFtZSA9IG5hbWU7CiAgICAgICAgdGhpcy52YWx1ZSA9IHZhbHVlOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICByZXR1cm4gbmFtZTsKICAgIH0KCiAgICBwdWJsaWMgaW50IGdldFZhbHVlKCkgewogICAgICAgIHJldHVybiB2YWx1ZTsKICAgIH0KCn0K
+package com.termux.shared.file.filesystem;
+
+/** The {@link Enum} that defines file types. */
+public enum FileType {
+
+    NO_EXIST("no exist", 0),    // 00000000
+    REGULAR("regular", 1),      // 00000001
+    DIRECTORY("directory", 2),  // 00000010
+    SYMLINK("symlink", 4),      // 00000100
+    SOCKET("socket", 8),        // 00001000
+    CHARACTER("character", 16), // 00010000
+    FIFO("fifo", 32),           // 00100000
+    BLOCK("block", 64),         // 01000000
+    UNKNOWN("unknown", 128);    // 10000000
+
+    private final String name;
+    private final int value;
+
+    FileType(final String name, final int value) {
+        this.name = name;
+        this.value = value;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getValue() {
+        return value;
+    }
+
+}

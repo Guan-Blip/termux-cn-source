@@ -1,1 +1,113 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5uZXQudXJsOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuZGF0YS5EYXRhVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwoKaW1wb3J0IGphdmEubmV0Lk1hbGZvcm1lZFVSTEV4Y2VwdGlvbjsKaW1wb3J0IGphdmEubmV0LlVSTDsKCnB1YmxpYyBjbGFzcyBVcmxVdGlscyB7CgogICAgLyoqIFRoZSBwYXJ0cyBvZiBhIHtAbGluayBVUkx9LiAqLwogICAgcHVibGljIGVudW0gVXJsUGFydCB7CiAgICAgICAgQVVUSE9SSVRZLAogICAgICAgIEZJTEUsCiAgICAgICAgSE9TVCwKICAgICAgICBSRUYsCiAgICAgICAgRlJBR01FTlQsCiAgICAgICAgUEFUSCwKICAgICAgICBQT1JULAogICAgICAgIFBST1RPQ09MLAogICAgICAgIFFVRVJZLAogICAgICAgIFVTRVJfSU5GTwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIlVybFV0aWxzIjsKCiAgICAvKioKICAgICAqIEpvaW4gYSB1cmwgYmFzZSBhbmQgZGVzdGluYXRpb24uCiAgICAgKgogICAgICogQHBhcmFtIGJhc2UgVGhlIGJhc2UgdXJsIHRvIG9wZW4uCiAgICAgKiBAcGFyYW0gZGVzdGluYXRpb24gVGhlIGRlc3RpbmF0aW9uIHVybCB0byBvcGVuLgogICAgICogQHBhcmFtIGxvZ0Vycm9yIElmIGFuIGVycm9yIG1lc3NhZ2Ugc2hvdWxkIGJlIGxvZ2dlZC4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUgam9pbmVkIHtAbGluayBTdHJpbmd9IFVybCwgb3RoZXJ3aXNlIHtAY29kZSBudWxsfS4KICAgICAqLwogICAgQE51bGxhYmxlCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBqb2luVXJsKGZpbmFsIFN0cmluZyBiYXNlLCBTdHJpbmcgZGVzdGluYXRpb24sIGJvb2xlYW4gbG9nRXJyb3IpIHsKICAgICAgICBpZiAoRGF0YVV0aWxzLmlzTnVsbE9yRW1wdHkoYmFzZSkpIHJldHVybiBudWxsOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybiBuZXcgVVJMKG5ldyBVUkwoYmFzZSksIGRlc3RpbmF0aW9uKS50b1N0cmluZygpOwogICAgICAgIH0gY2F0Y2ggKE1hbGZvcm1lZFVSTEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIGlmIChsb2dFcnJvcikKICAgICAgICAgICAgICAgIExvZ2dlci5sb2dFcnJvcihMT0dfVEFHLCAiRmFpbGVkIHRvIGpvaW4gdXJsIGJhc2UgXCIiICsgYmFzZSArICJcIiBhbmQgZGVzdGluYXRpb24gXCIiICsgZGVzdGluYXRpb24gKyAiXCI6ICIgKyBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgVVJMfSBmcm9tIHVybCBzdHJpbmcuCiAgICAgKgogICAgICogQHBhcmFtIHVybFN0cmluZyBUaGUgdXJsU3RyaW5nIHN0cmluZy4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFVSTH0gaWYgYSB2YWxpZCB1cmxTdHJpbmcsIG90aGVyd2lzZSB7QGNvZGUgbnVsbH0uCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBVUkwgZ2V0VXJsKFN0cmluZyB1cmxTdHJpbmcpIHsKICAgICAgICBpZiAoRGF0YVV0aWxzLmlzTnVsbE9yRW1wdHkodXJsU3RyaW5nKSkgcmV0dXJuIG51bGw7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmV0dXJuIG5ldyBVUkwodXJsU3RyaW5nKTsKICAgICAgICB9IGNhdGNoIChNYWxmb3JtZWRVUkxFeGNlcHRpb24gZSkgewogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgYSB7QGxpbmsgVVJMfSBwYXJ0IGZyb20gdXJsIHN0cmluZy4KICAgICAqCiAgICAgKiBAcGFyYW0gdXJsU3RyaW5nIFRoZSB1cmxTdHJpbmcgc3RyaW5nLgogICAgICogQHBhcmFtIHVybFBhcnQgVGhlIHBhcnQgdG8gZ2V0LgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSB7QGxpbmsgVVJMfSBwYXJ0IGlmIGEgdmFsaWQgdXJsU3RyaW5nIGFuZCBwYXJ0LCBvdGhlcndpc2Uge0Bjb2RlIG51bGx9LgogICAgICovCiAgICBATnVsbGFibGUKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldFVybFBhcnQoU3RyaW5nIHVybFN0cmluZywgVXJsUGFydCB1cmxQYXJ0KSB7CiAgICAgICAgVVJMIHVybCA9IGdldFVybCh1cmxTdHJpbmcpOwogICAgICAgIGlmICh1cmwgPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgc3dpdGNoICh1cmxQYXJ0KSB7CiAgICAgICAgICAgIGNhc2UgQVVUSE9SSVRZOgogICAgICAgICAgICAgICAgcmV0dXJuIHVybC5nZXRBdXRob3JpdHkoKTsKICAgICAgICAgICAgY2FzZSBGSUxFOgogICAgICAgICAgICAgICAgcmV0dXJuIHVybC5nZXRGaWxlKCk7CiAgICAgICAgICAgIGNhc2UgSE9TVDoKICAgICAgICAgICAgICAgIHJldHVybiB1cmwuZ2V0SG9zdCgpOwogICAgICAgICAgICBjYXNlIFJFRjoKICAgICAgICAgICAgY2FzZSBGUkFHTUVOVDoKICAgICAgICAgICAgICAgIHJldHVybiB1cmwuZ2V0UmVmKCk7CiAgICAgICAgICAgIGNhc2UgUEFUSDoKICAgICAgICAgICAgICAgIHJldHVybiB1cmwuZ2V0UGF0aCgpOwogICAgICAgICAgICBjYXNlIFBPUlQ6CiAgICAgICAgICAgICAgICByZXR1cm4gU3RyaW5nLnZhbHVlT2YodXJsLmdldFBvcnQoKSk7CiAgICAgICAgICAgIGNhc2UgUFJPVE9DT0w6CiAgICAgICAgICAgICAgICByZXR1cm4gdXJsLmdldFByb3RvY29sKCk7CiAgICAgICAgICAgIGNhc2UgUVVFUlk6CiAgICAgICAgICAgICAgICByZXR1cm4gdXJsLmdldFF1ZXJ5KCk7CiAgICAgICAgICAgIGNhc2UgVVNFUl9JTkZPOgogICAgICAgICAgICAgICAgcmV0dXJuIHVybC5nZXRVc2VySW5mbygpOwogICAgICAgICAgICBkZWZhdWx0OgogICAgICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBSZW1vdmUgImh0dHBzOi8vd3d3LiIsICJodHRwczovLyIsICJ3d3cuIiwgZXRjICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyByZW1vdmVQcm90b2NvbChTdHJpbmcgdXJsU3RyaW5nKSB7CiAgICAgICAgaWYgKHVybFN0cmluZyA9PSBudWxsKSByZXR1cm4gbnVsbDsKICAgICAgICByZXR1cm4gdXJsU3RyaW5nLnJlcGxhY2VGaXJzdCgiXihodHRwW3NdPzovL3d3d1xcLnxodHRwW3NdPzovL3x3d3dcXC4pIiwiIik7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGFyZVVybHNFcXVhbChTdHJpbmcgdXJsMSwgU3RyaW5nIHVybDIpIHsKICAgICAgICBpZiAodXJsMSA9PSBudWxsICYmIHVybDIgPT0gbnVsbCkgcmV0dXJuIHRydWU7CiAgICAgICAgaWYgKHVybDEgPT0gbnVsbCB8fCB1cmwyID09IG51bGwpIHJldHVybiBmYWxzZTsKICAgICAgICByZXR1cm4gVXJsVXRpbHMucmVtb3ZlUHJvdG9jb2wodXJsMSkucmVwbGFjZUFsbCgiLyskIiwgIiIpLmVxdWFscyhVcmxVdGlscy5yZW1vdmVQcm90b2NvbCh1cmwyKS5yZXBsYWNlQWxsKCIvKyQiLCAiIikpOwogICAgfQoKfQo=
+package com.termux.shared.net.url;
+
+import androidx.annotation.Nullable;
+
+import com.termux.shared.data.DataUtils;
+import com.termux.shared.logger.Logger;
+
+import java.net.MalformedURLException;
+import java.net.URL;
+
+public class UrlUtils {
+
+    /** The parts of a {@link URL}. */
+    public enum UrlPart {
+        AUTHORITY,
+        FILE,
+        HOST,
+        REF,
+        FRAGMENT,
+        PATH,
+        PORT,
+        PROTOCOL,
+        QUERY,
+        USER_INFO
+    }
+
+    private static final String LOG_TAG = "UrlUtils";
+
+    /**
+     * Join a url base and destination.
+     *
+     * @param base The base url to open.
+     * @param destination The destination url to open.
+     * @param logError If an error message should be logged.
+     * @return Returns the joined {@link String} Url, otherwise {@code null}.
+     */
+    @Nullable
+    public static String joinUrl(final String base, String destination, boolean logError) {
+        if (DataUtils.isNullOrEmpty(base)) return null;
+        try {
+            return new URL(new URL(base), destination).toString();
+        } catch (MalformedURLException e) {
+            if (logError)
+                Logger.logError(LOG_TAG, "Failed to join url base \"" + base + "\" and destination \"" + destination + "\": " + e.getMessage());
+            return null;
+        }
+    }
+
+    /**
+     * Get {@link URL} from url string.
+     *
+     * @param urlString The urlString string.
+     * @return Returns the {@link URL} if a valid urlString, otherwise {@code null}.
+     */
+    @Nullable
+    public static URL getUrl(String urlString) {
+        if (DataUtils.isNullOrEmpty(urlString)) return null;
+        try {
+            return new URL(urlString);
+        } catch (MalformedURLException e) {
+            return null;
+        }
+    }
+
+    /**
+     * Get a {@link URL} part from url string.
+     *
+     * @param urlString The urlString string.
+     * @param urlPart The part to get.
+     * @return Returns the {@link URL} part if a valid urlString and part, otherwise {@code null}.
+     */
+    @Nullable
+    public static String getUrlPart(String urlString, UrlPart urlPart) {
+        URL url = getUrl(urlString);
+        if (url == null) return null;
+        switch (urlPart) {
+            case AUTHORITY:
+                return url.getAuthority();
+            case FILE:
+                return url.getFile();
+            case HOST:
+                return url.getHost();
+            case REF:
+            case FRAGMENT:
+                return url.getRef();
+            case PATH:
+                return url.getPath();
+            case PORT:
+                return String.valueOf(url.getPort());
+            case PROTOCOL:
+                return url.getProtocol();
+            case QUERY:
+                return url.getQuery();
+            case USER_INFO:
+                return url.getUserInfo();
+            default:
+                return null;
+        }
+    }
+
+    /** Remove "https://www.", "https://", "www.", etc */
+    public static String removeProtocol(String urlString) {
+        if (urlString == null) return null;
+        return urlString.replaceFirst("^(http[s]?://www\\.|http[s]?://|www\\.)","");
+    }
+
+    public static boolean areUrlsEqual(String url1, String url2) {
+        if (url1 == null && url2 == null) return true;
+        if (url1 == null || url2 == null) return false;
+        return UrlUtils.removeProtocol(url1).replaceAll("/+$", "").equals(UrlUtils.removeProtocol(url2).replaceAll("/+$", ""));
+    }
+
+}

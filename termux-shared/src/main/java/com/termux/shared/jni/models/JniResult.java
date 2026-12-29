@@ -1,1 +1,109 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5qbmkubW9kZWxzOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcDsKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwoKLyoqCiAqIEEgY2xhc3MgdGhhdCBjYW4gYmUgdXNlZCB0byByZXR1cm4gcmVzdWx0IGZvciBKTkkgY2FsbHMgd2l0aCBzdXBwb3J0IGZvciBtdWx0aXBsZSBmaWVsZHMgdG8gZWFzaWx5CiAqIHJldHVybiBzdWNjZXNzIGFuZCBlcnJvciBzdGF0ZXMuCiAqCiAqIGh0dHBzOi8vZG9jcy5vcmFjbGUuY29tL2phdmFzZS83L2RvY3MvdGVjaG5vdGVzL2d1aWRlcy9qbmkvc3BlYy9mdW5jdGlvbnMuaHRtbAogKiBodHRwczovL2RldmVsb3Blci5hbmRyb2lkLmNvbS90cmFpbmluZy9hcnRpY2xlcy9wZXJmLWpuaQogKi8KQEtlZXAKcHVibGljIGNsYXNzIEpuaVJlc3VsdCB7CgogICAgLyoqCiAgICAgKiBUaGUgcmV0dXJuIHZhbHVlIGZvciB0aGUgSk5JIGNhbGwuCiAgICAgKiBUaGlzIHNob3VsZCBiZSAwIGZvciBzdWNjZXNzLgogICAgICovCiAgICBwdWJsaWMgaW50IHJldHZhbDsKCiAgICAvKioKICAgICAqIFRoZSBlcnJubyB2YWx1ZSBmb3IgYW55IGZhaWxlZCBuYXRpdmUgc3lzdGVtIG9yIGxpYnJhcnkgY2FsbHMgaWYge0BsaW5rICNyZXR2YWx9IGRvZXMgbm90IGVxdWFsIDAuCiAgICAgKiBUaGlzIHNob3VsZCBiZSAwIGlmIG5vIGVycm5vIHdhcyBzZXQuCiAgICAgKgogICAgICogaHR0cHM6Ly9tYW5wYWdlcy5kZWJpYW4ub3JnL3Rlc3RpbmcvbWFucGFnZXMtZGV2L2Vycm5vLjMuZW4uaHRtbAogICAgICovCiAgICBwdWJsaWMgaW50IGVycm5vOwoKICAgIC8qKgogICAgICogVGhlIGVycm9yIG1lc3NhZ2UgZm9yIHRoZSBmYWlsdXJlIGlmIHtAbGluayAjcmV0dmFsfSBkb2VzIG5vdCBlcXVhbCAwLgogICAgICogVGhlIG1lc3NhZ2Ugd2lsbCBjb250YWluIGVycm5vIG1lc3NhZ2UgcmV0dXJuZWQgYnkgc3RyZXJyb3IoKSBpZiBlcnJubyB3YXMgc2V0LgogICAgICoKICAgICAqIGh0dHBzOi8vbWFucGFnZXMuZGViaWFuLm9yZy90ZXN0aW5nL21hbnBhZ2VzLWRldi9zdHJlcnJvci4zLmVuLmh0bWwKICAgICAqLwogICAgcHVibGljIFN0cmluZyBlcnJtc2c7CgogICAgLyoqCiAgICAgKiBPcHRpb25hbCBhZGRpdGlvbmFsIGludCBkYXRhIHRoYXQgbmVlZHMgdG8gYmUgcmV0dXJuZWQgYnkgSk5JIGNhbGwsIGxpa2UgYnl0ZXMgcmVhZCBvbiBzdWNjZXNzLgogICAgICovCiAgICBwdWJsaWMgaW50IGludERhdGE7CgogICAgLyoqCiAgICAgKiBDcmVhdGUgYW4gbmV3IGluc3RhbmNlIG9mIHtAbGluayBKbmlSZXN1bHR9LgogICAgICoKICAgICAqIEBwYXJhbSByZXR2YWwgVGhlIHtAbGluayAjcmV0dmFsfSB2YWx1ZS4KICAgICAqIEBwYXJhbSBlcnJubyBUaGUge0BsaW5rICNlcnJub30gdmFsdWUuCiAgICAgKiBAcGFyYW0gZXJybXNnIFRoZSB7QGxpbmsgI2Vycm1zZ30gdmFsdWUuCiAgICAgKi8KICAgIHB1YmxpYyBKbmlSZXN1bHQoaW50IHJldHZhbCwgaW50IGVycm5vLCBTdHJpbmcgZXJybXNnKSB7CiAgICAgICAgdGhpcy5yZXR2YWwgPSByZXR2YWw7CiAgICAgICAgdGhpcy5lcnJubyA9IGVycm5vOwogICAgICAgIHRoaXMuZXJybXNnID0gZXJybXNnOwogICAgfQoKICAgIC8qKgogICAgICogQ3JlYXRlIGFuIG5ldyBpbnN0YW5jZSBvZiB7QGxpbmsgSm5pUmVzdWx0fS4KICAgICAqCiAgICAgKiBAcGFyYW0gcmV0dmFsIFRoZSB7QGxpbmsgI3JldHZhbH0gdmFsdWUuCiAgICAgKiBAcGFyYW0gZXJybm8gVGhlIHtAbGluayAjZXJybm99IHZhbHVlLgogICAgICogQHBhcmFtIGVycm1zZyBUaGUge0BsaW5rICNlcnJtc2d9IHZhbHVlLgogICAgICogQHBhcmFtIGludERhdGEgVGhlIHtAbGluayAjaW50RGF0YX0gdmFsdWUuCiAgICAgKi8KICAgIHB1YmxpYyBKbmlSZXN1bHQoaW50IHJldHZhbCwgaW50IGVycm5vLCBTdHJpbmcgZXJybXNnLCBpbnQgaW50RGF0YSkgewogICAgICAgIHRoaXMocmV0dmFsLCBlcnJubywgZXJybXNnKTsKICAgICAgICB0aGlzLmludERhdGEgPSBpbnREYXRhOwogICAgfQoKICAgIC8qKgogICAgICogQ3JlYXRlIGFuIG5ldyBpbnN0YW5jZSBvZiB7QGxpbmsgSm5pUmVzdWx0fSBmcm9tIGEge0BsaW5rIFRocm93YWJsZX0gd2l0aCB7QGxpbmsgI3JldHZhbH0gLTEuCiAgICAgKgogICAgICogQHBhcmFtIG1lc3NhZ2UgVGhlIGVycm9yIG1lc3NhZ2UuCiAgICAgKiBAcGFyYW0gdGhyb3dhYmxlIFRoZSB7QGxpbmsgVGhyb3dhYmxlfSB2YWx1ZS4KICAgICAqLwogICAgcHVibGljIEpuaVJlc3VsdChTdHJpbmcgbWVzc2FnZSwgVGhyb3dhYmxlIHRocm93YWJsZSkgewogICAgICAgIHRoaXMoLTEsIDAsIExvZ2dlci5nZXRNZXNzYWdlQW5kU3RhY2tUcmFjZVN0cmluZyhtZXNzYWdlLCB0aHJvd2FibGUpKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCBlcnJvciB7QGxpbmsgU3RyaW5nfSBmb3Ige0BsaW5rIEpuaVJlc3VsdH0uCiAgICAgKgogICAgICogQHBhcmFtIHJlc3VsdCBUaGUge0BsaW5rIEpuaVJlc3VsdH0gdG8gZ2V0IGVycm9yIGZyb20uCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIGVycm9yIHtAbGluayBTdHJpbmd9LgogICAgICovCiAgICBATm9uTnVsbAogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0RXJyb3JTdHJpbmcoZmluYWwgSm5pUmVzdWx0IHJlc3VsdCkgewogICAgICAgIGlmIChyZXN1bHQgPT0gbnVsbCkgcmV0dXJuICJudWxsIjsKICAgICAgICByZXR1cm4gcmVzdWx0LmdldEVycm9yU3RyaW5nKCk7CiAgICB9CgogICAgLyoqIEdldCBlcnJvciB7QGxpbmsgU3RyaW5nfSBmb3Ige0BsaW5rIEpuaVJlc3VsdH0uICovCiAgICBATm9uTnVsbAogICAgcHVibGljIFN0cmluZyBnZXRFcnJvclN0cmluZygpIHsKICAgICAgICBTdHJpbmdCdWlsZGVyIGxvZ1N0cmluZyA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CgogICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoTG9nZ2VyLmdldFNpbmdsZUxpbmVMb2dTdHJpbmdFbnRyeSgiUmV0dmFsIiwgcmV0dmFsLCAiLSIpKTsKCiAgICAgICAgaWYgKGVycm5vICE9IDApCiAgICAgICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKExvZ2dlci5nZXRTaW5nbGVMaW5lTG9nU3RyaW5nRW50cnkoIkVycm5vIiwgZXJybm8sICItIikpOwoKICAgICAgICBpZiAoZXJybXNnICE9IG51bGwgJiYgIWVycm1zZy5pc0VtcHR5KCkpCiAgICAgICAgICAgIGxvZ1N0cmluZy5hcHBlbmQoIlxuIikuYXBwZW5kKExvZ2dlci5nZXRNdWx0aUxpbmVMb2dTdHJpbmdFbnRyeSgiRXJybXNnIiwgZXJybXNnLCAiLSIpKTsKCiAgICAgICAgcmV0dXJuIGxvZ1N0cmluZy50b1N0cmluZygpOwogICAgfQoKfQo=
+package com.termux.shared.jni.models;
+
+import androidx.annotation.Keep;
+import androidx.annotation.NonNull;
+
+import com.termux.shared.logger.Logger;
+
+/**
+ * A class that can be used to return result for JNI calls with support for multiple fields to easily
+ * return success and error states.
+ *
+ * https://docs.oracle.com/javase/7/docs/technotes/guides/jni/spec/functions.html
+ * https://developer.android.com/training/articles/perf-jni
+ */
+@Keep
+public class JniResult {
+
+    /**
+     * The return value for the JNI call.
+     * This should be 0 for success.
+     */
+    public int retval;
+
+    /**
+     * The errno value for any failed native system or library calls if {@link #retval} does not equal 0.
+     * This should be 0 if no errno was set.
+     *
+     * https://manpages.debian.org/testing/manpages-dev/errno.3.en.html
+     */
+    public int errno;
+
+    /**
+     * The error message for the failure if {@link #retval} does not equal 0.
+     * The message will contain errno message returned by strerror() if errno was set.
+     *
+     * https://manpages.debian.org/testing/manpages-dev/strerror.3.en.html
+     */
+    public String errmsg;
+
+    /**
+     * Optional additional int data that needs to be returned by JNI call, like bytes read on success.
+     */
+    public int intData;
+
+    /**
+     * Create an new instance of {@link JniResult}.
+     *
+     * @param retval The {@link #retval} value.
+     * @param errno The {@link #errno} value.
+     * @param errmsg The {@link #errmsg} value.
+     */
+    public JniResult(int retval, int errno, String errmsg) {
+        this.retval = retval;
+        this.errno = errno;
+        this.errmsg = errmsg;
+    }
+
+    /**
+     * Create an new instance of {@link JniResult}.
+     *
+     * @param retval The {@link #retval} value.
+     * @param errno The {@link #errno} value.
+     * @param errmsg The {@link #errmsg} value.
+     * @param intData The {@link #intData} value.
+     */
+    public JniResult(int retval, int errno, String errmsg, int intData) {
+        this(retval, errno, errmsg);
+        this.intData = intData;
+    }
+
+    /**
+     * Create an new instance of {@link JniResult} from a {@link Throwable} with {@link #retval} -1.
+     *
+     * @param message The error message.
+     * @param throwable The {@link Throwable} value.
+     */
+    public JniResult(String message, Throwable throwable) {
+        this(-1, 0, Logger.getMessageAndStackTraceString(message, throwable));
+    }
+
+    /**
+     * Get error {@link String} for {@link JniResult}.
+     *
+     * @param result The {@link JniResult} to get error from.
+     * @return Returns the error {@link String}.
+     */
+    @NonNull
+    public static String getErrorString(final JniResult result) {
+        if (result == null) return "null";
+        return result.getErrorString();
+    }
+
+    /** Get error {@link String} for {@link JniResult}. */
+    @NonNull
+    public String getErrorString() {
+        StringBuilder logString = new StringBuilder();
+
+        logString.append(Logger.getSingleLineLogStringEntry("Retval", retval, "-"));
+
+        if (errno != 0)
+            logString.append("\n").append(Logger.getSingleLineLogStringEntry("Errno", errno, "-"));
+
+        if (errmsg != null && !errmsg.isEmpty())
+            logString.append("\n").append(Logger.getMultiLineLogStringEntry("Errmsg", errmsg, "-"));
+
+        return logString.toString();
+    }
+
+}

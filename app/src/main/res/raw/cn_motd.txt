@@ -1,1 +1,10 @@
-5qyi6L+O5L2/55SoIFRlcm11eCDkuK3mlofniYgKCuW4uOeUqOWRveS7pDoKICBwa2cgc2VhcmNoIDzljIXlkI0+ICAgICAg5pCc57Si6L2v5Lu25YyFCiAgcGtnIGluc3RhbGwgPOWMheWQjT4gICAgIOWuieijhei9r+S7tuWMhQogIHBrZyB1cGdyYWRlICAgICAgICAgICAg5Y2H57qn6L2v5Lu25YyFCiAgdGVybXV4LWNuLXNwZWVkdGVzdCAgICDmtYvpgJ/lubbliIfmjaLliLDmnIDlv6vlm73lhoXmupAKICB0ZXJtdXgtY24tc291cmNlICAgICAgIOafpeeci+W9k+WJjeS9v+eUqOeahOa6kAoK54K55Y+z5L6n5oKs5rWu55CD44CM4omh44CN5omT5byA6I+c5Y2V77ya5b+r5o235oyH5LukIC8g5o2i5rqQIC8g5o6o6I2Q6L2v5Lu25YyFIC8g6K6+572uCg==
+欢迎使用 Termux 中文版
+
+常用命令:
+  pkg search <包名>      搜索软件包
+  pkg install <包名>     安装软件包
+  pkg upgrade            升级软件包
+  termux-cn-speedtest    测速并切换到最快国内源
+  termux-cn-source       查看当前使用的源
+
+点右侧悬浮球「≡」打开菜单：快捷指令 / 换源 / 推荐软件包 / 设置

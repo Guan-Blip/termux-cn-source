@@ -1,1 +1,407 @@
-cGFja2FnZSBjb20udGVybXV4LnZpZXcudGV4dHNlbGVjdGlvbjsKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ2xpcGJvYXJkTWFuYWdlcjsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0OwppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZDsKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0VXRpbHM7CmltcG9ydCBhbmRyb2lkLnZpZXcuQWN0aW9uTW9kZTsKaW1wb3J0IGFuZHJvaWQudmlldy5NZW51OwppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtOwppbXBvcnQgYW5kcm9pZC52aWV3Lk1vdGlvbkV2ZW50OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKCmltcG9ydCBjb20udGVybXV4LnRlcm1pbmFsLlRlcm1pbmFsQnVmZmVyOwppbXBvcnQgY29tLnRlcm11eC50ZXJtaW5hbC5XY1dpZHRoOwppbXBvcnQgY29tLnRlcm11eC52aWV3LlI7CmltcG9ydCBjb20udGVybXV4LnZpZXcuVGVybWluYWxWaWV3OwoKcHVibGljIGNsYXNzIFRleHRTZWxlY3Rpb25DdXJzb3JDb250cm9sbGVyIGltcGxlbWVudHMgQ3Vyc29yQ29udHJvbGxlciB7CgogICAgcHJpdmF0ZSBmaW5hbCBUZXJtaW5hbFZpZXcgdGVybWluYWxWaWV3OwogICAgcHJpdmF0ZSBmaW5hbCBUZXh0U2VsZWN0aW9uSGFuZGxlVmlldyBtU3RhcnRIYW5kbGUsIG1FbmRIYW5kbGU7CiAgICBwcml2YXRlIFN0cmluZyBtU3RvcmVkU2VsZWN0ZWRUZXh0OwogICAgcHJpdmF0ZSBib29sZWFuIG1Jc1NlbGVjdGluZ1RleHQgPSBmYWxzZTsKICAgIHByaXZhdGUgbG9uZyBtU2hvd1N0YXJ0VGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpOwoKICAgIHByaXZhdGUgZmluYWwgaW50IG1IYW5kbGVIZWlnaHQ7CiAgICBwcml2YXRlIGludCBtU2VsWDEgPSAtMSwgbVNlbFgyID0gLTEsIG1TZWxZMSA9IC0xLCBtU2VsWTIgPSAtMTsKCiAgICBwcml2YXRlIEFjdGlvbk1vZGUgbUFjdGlvbk1vZGU7CiAgICBwdWJsaWMgZmluYWwgaW50IEFDVElPTl9DT1BZID0gMTsKICAgIHB1YmxpYyBmaW5hbCBpbnQgQUNUSU9OX1BBU1RFID0gMjsKICAgIHB1YmxpYyBmaW5hbCBpbnQgQUNUSU9OX01PUkUgPSAzOwoKICAgIHB1YmxpYyBUZXh0U2VsZWN0aW9uQ3Vyc29yQ29udHJvbGxlcihUZXJtaW5hbFZpZXcgdGVybWluYWxWaWV3KSB7CiAgICAgICAgdGhpcy50ZXJtaW5hbFZpZXcgPSB0ZXJtaW5hbFZpZXc7CiAgICAgICAgbVN0YXJ0SGFuZGxlID0gbmV3IFRleHRTZWxlY3Rpb25IYW5kbGVWaWV3KHRlcm1pbmFsVmlldywgdGhpcywgVGV4dFNlbGVjdGlvbkhhbmRsZVZpZXcuTEVGVCk7CiAgICAgICAgbUVuZEhhbmRsZSA9IG5ldyBUZXh0U2VsZWN0aW9uSGFuZGxlVmlldyh0ZXJtaW5hbFZpZXcsIHRoaXMsIFRleHRTZWxlY3Rpb25IYW5kbGVWaWV3LlJJR0hUKTsKCiAgICAgICAgbUhhbmRsZUhlaWdodCA9IE1hdGgubWF4KG1TdGFydEhhbmRsZS5nZXRIYW5kbGVIZWlnaHQoKSwgbUVuZEhhbmRsZS5nZXRIYW5kbGVIZWlnaHQoKSk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBzaG93KE1vdGlvbkV2ZW50IGV2ZW50KSB7CiAgICAgICAgc2V0SW5pdGlhbFRleHRTZWxlY3Rpb25Qb3NpdGlvbihldmVudCk7CiAgICAgICAgbVN0YXJ0SGFuZGxlLnBvc2l0aW9uQXRDdXJzb3IobVNlbFgxLCBtU2VsWTEsIHRydWUpOwogICAgICAgIG1FbmRIYW5kbGUucG9zaXRpb25BdEN1cnNvcihtU2VsWDIgKyAxLCBtU2VsWTIsIHRydWUpOwoKICAgICAgICBzZXRBY3Rpb25Nb2RlQ2FsbEJhY2tzKCk7CiAgICAgICAgbVNob3dTdGFydFRpbWUgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKTsKICAgICAgICBtSXNTZWxlY3RpbmdUZXh0ID0gdHJ1ZTsKICAgIH0KCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBib29sZWFuIGhpZGUoKSB7CiAgICAgICAgaWYgKCFpc0FjdGl2ZSgpKSByZXR1cm4gZmFsc2U7CgogICAgICAgIC8vIHByZXZlbnQgaGlkZSBjYWxscyByaWdodCBhZnRlciBhIHNob3cgY2FsbCwgbGlrZSBsb25nIHByZXNzaW5nIHRoZSBkb3duIGtleQogICAgICAgIC8vIDMwMG1zIHNlZW1zIGxvbmcgZW5vdWdoIHRoYXQgaXQgd291bGRuJ3QgY2F1c2UgaGlkZSBwcm9ibGVtcyBpZiBhY3Rpb24gYnV0dG9uCiAgICAgICAgLy8gaXMgcXVpY2tseSBjbGlja2VkIGFmdGVyIHRoZSBzaG93LCBvdGhlcndpc2UgZGVjcmVhc2UgaXQKICAgICAgICBpZiAoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSBtU2hvd1N0YXJ0VGltZSA8IDMwMCkgewogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQoKICAgICAgICBtU3RhcnRIYW5kbGUuaGlkZSgpOwogICAgICAgIG1FbmRIYW5kbGUuaGlkZSgpOwoKICAgICAgICBpZiAobUFjdGlvbk1vZGUgIT0gbnVsbCkgewogICAgICAgICAgICAvLyBUaGlzIHdpbGwgaGlkZSB0aGUgVGV4dFNlbGVjdGlvbkN1cnNvckNvbnRyb2xsZXIKICAgICAgICAgICAgbUFjdGlvbk1vZGUuZmluaXNoKCk7CiAgICAgICAgfQoKICAgICAgICBtU2VsWDEgPSBtU2VsWTEgPSBtU2VsWDIgPSBtU2VsWTIgPSAtMTsKICAgICAgICBtSXNTZWxlY3RpbmdUZXh0ID0gZmFsc2U7CgogICAgICAgIHJldHVybiB0cnVlOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgcmVuZGVyKCkgewogICAgICAgIGlmICghaXNBY3RpdmUoKSkgcmV0dXJuOwoKICAgICAgICBtU3RhcnRIYW5kbGUucG9zaXRpb25BdEN1cnNvcihtU2VsWDEsIG1TZWxZMSwgZmFsc2UpOwogICAgICAgIG1FbmRIYW5kbGUucG9zaXRpb25BdEN1cnNvcihtU2VsWDIgKyAxLCBtU2VsWTIsIGZhbHNlKTsKCiAgICAgICAgaWYgKG1BY3Rpb25Nb2RlICE9IG51bGwpIHsKICAgICAgICAgICAgbUFjdGlvbk1vZGUuaW52YWxpZGF0ZSgpOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRJbml0aWFsVGV4dFNlbGVjdGlvblBvc2l0aW9uKE1vdGlvbkV2ZW50IGV2ZW50KSB7CiAgICAgICAgaW50W10gY29sdW1uQW5kUm93ID0gdGVybWluYWxWaWV3LmdldENvbHVtbkFuZFJvdyhldmVudCwgdHJ1ZSk7CiAgICAgICAgbVNlbFgxID0gbVNlbFgyID0gY29sdW1uQW5kUm93WzBdOwogICAgICAgIG1TZWxZMSA9IG1TZWxZMiA9IGNvbHVtbkFuZFJvd1sxXTsKCiAgICAgICAgVGVybWluYWxCdWZmZXIgc2NyZWVuID0gdGVybWluYWxWaWV3Lm1FbXVsYXRvci5nZXRTY3JlZW4oKTsKICAgICAgICBpZiAoISIgIi5lcXVhbHMoc2NyZWVuLmdldFNlbGVjdGVkVGV4dChtU2VsWDEsIG1TZWxZMSwgbVNlbFgxLCBtU2VsWTEpKSkgewogICAgICAgICAgICAvLyBTZWxlY3Rpbmcgc29tZXRoaW5nIG90aGVyIHRoYW4gd2hpdGVzcGFjZS4gRXhwYW5kIHRvIHdvcmQuCiAgICAgICAgICAgIHdoaWxlIChtU2VsWDEgPiAwICYmICEiIi5lcXVhbHMoc2NyZWVuLmdldFNlbGVjdGVkVGV4dChtU2VsWDEgLSAxLCBtU2VsWTEsIG1TZWxYMSAtIDEsIG1TZWxZMSkpKSB7CiAgICAgICAgICAgICAgICBtU2VsWDEtLTsKICAgICAgICAgICAgfQogICAgICAgICAgICB3aGlsZSAobVNlbFgyIDwgdGVybWluYWxWaWV3Lm1FbXVsYXRvci5tQ29sdW1ucyAtIDEgJiYgISIiLmVxdWFscyhzY3JlZW4uZ2V0U2VsZWN0ZWRUZXh0KG1TZWxYMiArIDEsIG1TZWxZMSwgbVNlbFgyICsgMSwgbVNlbFkxKSkpIHsKICAgICAgICAgICAgICAgIG1TZWxYMisrOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgCiAgICBwdWJsaWMgdm9pZCBzZXRBY3Rpb25Nb2RlQ2FsbEJhY2tzKCkgewogICAgICAgIGZpbmFsIEFjdGlvbk1vZGUuQ2FsbGJhY2sgY2FsbGJhY2sgPSBuZXcgQWN0aW9uTW9kZS5DYWxsYmFjaygpIHsKICAgICAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgICAgIHB1YmxpYyBib29sZWFuIG9uQ3JlYXRlQWN0aW9uTW9kZShBY3Rpb25Nb2RlIG1vZGUsIE1lbnUgbWVudSkgewogICAgICAgICAgICAgICAgaW50IHNob3cgPSBNZW51SXRlbS5TSE9XX0FTX0FDVElPTl9JRl9ST09NIHwgTWVudUl0ZW0uU0hPV19BU19BQ1RJT05fV0lUSF9URVhUOwoKICAgICAgICAgICAgICAgIENsaXBib2FyZE1hbmFnZXIgY2xpcGJvYXJkID0gKENsaXBib2FyZE1hbmFnZXIpIHRlcm1pbmFsVmlldy5nZXRDb250ZXh0KCkuZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LkNMSVBCT0FSRF9TRVJWSUNFKTsKICAgICAgICAgICAgICAgIG1lbnUuYWRkKE1lbnUuTk9ORSwgQUNUSU9OX0NPUFksIE1lbnUuTk9ORSwgUi5zdHJpbmcuY29weV90ZXh0KS5zZXRTaG93QXNBY3Rpb24oc2hvdyk7CiAgICAgICAgICAgICAgICBtZW51LmFkZChNZW51Lk5PTkUsIEFDVElPTl9QQVNURSwgTWVudS5OT05FLCBSLnN0cmluZy5wYXN0ZV90ZXh0KS5zZXRFbmFibGVkKGNsaXBib2FyZCAhPSBudWxsICYmIGNsaXBib2FyZC5oYXNQcmltYXJ5Q2xpcCgpKS5zZXRTaG93QXNBY3Rpb24oc2hvdyk7CiAgICAgICAgICAgICAgICBtZW51LmFkZChNZW51Lk5PTkUsIEFDVElPTl9NT1JFLCBNZW51Lk5PTkUsIFIuc3RyaW5nLnRleHRfc2VsZWN0aW9uX21vcmUpOwogICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBwdWJsaWMgYm9vbGVhbiBvblByZXBhcmVBY3Rpb25Nb2RlKEFjdGlvbk1vZGUgbW9kZSwgTWVudSBtZW51KSB7CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBwdWJsaWMgYm9vbGVhbiBvbkFjdGlvbkl0ZW1DbGlja2VkKEFjdGlvbk1vZGUgbW9kZSwgTWVudUl0ZW0gaXRlbSkgewogICAgICAgICAgICAgICAgaWYgKCFpc0FjdGl2ZSgpKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gRml4IGlzc3VlIHdoZXJlIHRoZSBkaWFsb2cgaXMgcHJlc3NlZCB3aGlsZSBiZWluZyBkaXNtaXNzZWQuCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgc3dpdGNoIChpdGVtLmdldEl0ZW1JZCgpKSB7CiAgICAgICAgICAgICAgICAgICAgY2FzZSBBQ1RJT05fQ09QWToKICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nIHNlbGVjdGVkVGV4dCA9IGdldFNlbGVjdGVkVGV4dCgpOwogICAgICAgICAgICAgICAgICAgICAgICB0ZXJtaW5hbFZpZXcubVRlcm1TZXNzaW9uLm9uQ29weVRleHRUb0NsaXBib2FyZChzZWxlY3RlZFRleHQpOwogICAgICAgICAgICAgICAgICAgICAgICB0ZXJtaW5hbFZpZXcuc3RvcFRleHRTZWxlY3Rpb25Nb2RlKCk7CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgICAgIGNhc2UgQUNUSU9OX1BBU1RFOgogICAgICAgICAgICAgICAgICAgICAgICB0ZXJtaW5hbFZpZXcuc3RvcFRleHRTZWxlY3Rpb25Nb2RlKCk7CiAgICAgICAgICAgICAgICAgICAgICAgIHRlcm1pbmFsVmlldy5tVGVybVNlc3Npb24ub25QYXN0ZVRleHRGcm9tQ2xpcGJvYXJkKCk7CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgICAgIGNhc2UgQUNUSU9OX01PUkU6CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIFdlIGZpcnN0IHN0b3JlIHRoZSBzZWxlY3RlZCB0ZXh0IGluIGNhc2UgVGVybWluYWxWaWV3Q2xpZW50IG5lZWRzIHRoZQogICAgICAgICAgICAgICAgICAgICAgICAvLyBzZWxlY3RlZCB0ZXh0IGJlZm9yZSBNT1JFIGJ1dHRvbiB3YXMgcHJlc3NlZCBzaW5jZSB3ZSBhcmUgZ29pbmcgdG8KICAgICAgICAgICAgICAgICAgICAgICAgLy8gc3RvcCBzZWxlY3Rpb24gbW9kZQogICAgICAgICAgICAgICAgICAgICAgICBtU3RvcmVkU2VsZWN0ZWRUZXh0ID0gZ2V0U2VsZWN0ZWRUZXh0KCk7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIFRoZSB0ZXh0IHNlbGVjdGlvbiBuZWVkcyB0byBiZSBzdG9wcGVkIGJlZm9yZSBzaG93aW5nIGNvbnRleHQgbWVudSwKICAgICAgICAgICAgICAgICAgICAgICAgLy8gb3RoZXJ3aXNlIGhhbmRsZXMgd2lsbCBzaG93IGFib3ZlIHBvcHVwCiAgICAgICAgICAgICAgICAgICAgICAgIHRlcm1pbmFsVmlldy5zdG9wVGV4dFNlbGVjdGlvbk1vZGUoKTsKICAgICAgICAgICAgICAgICAgICAgICAgdGVybWluYWxWaWV3LnNob3dDb250ZXh0TWVudSgpOwogICAgICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgICAgIHB1YmxpYyB2b2lkIG9uRGVzdHJveUFjdGlvbk1vZGUoQWN0aW9uTW9kZSBtb2RlKSB7CiAgICAgICAgICAgIH0KCiAgICAgICAgfTsKCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA8IEJ1aWxkLlZFUlNJT05fQ09ERVMuTSkgewogICAgICAgICAgICBtQWN0aW9uTW9kZSA9IHRlcm1pbmFsVmlldy5zdGFydEFjdGlvbk1vZGUoY2FsbGJhY2spOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQoKICAgICAgICAvL25vaW5zcGVjdGlvbiBOZXdBcGkKICAgICAgICBtQWN0aW9uTW9kZSA9IHRlcm1pbmFsVmlldy5zdGFydEFjdGlvbk1vZGUobmV3IEFjdGlvbk1vZGUuQ2FsbGJhY2syKCkgewogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIGJvb2xlYW4gb25DcmVhdGVBY3Rpb25Nb2RlKEFjdGlvbk1vZGUgbW9kZSwgTWVudSBtZW51KSB7CiAgICAgICAgICAgICAgICByZXR1cm4gY2FsbGJhY2sub25DcmVhdGVBY3Rpb25Nb2RlKG1vZGUsIG1lbnUpOwogICAgICAgICAgICB9CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIGJvb2xlYW4gb25QcmVwYXJlQWN0aW9uTW9kZShBY3Rpb25Nb2RlIG1vZGUsIE1lbnUgbWVudSkgewogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICB9CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIGJvb2xlYW4gb25BY3Rpb25JdGVtQ2xpY2tlZChBY3Rpb25Nb2RlIG1vZGUsIE1lbnVJdGVtIGl0ZW0pIHsKICAgICAgICAgICAgICAgIHJldHVybiBjYWxsYmFjay5vbkFjdGlvbkl0ZW1DbGlja2VkKG1vZGUsIGl0ZW0pOwogICAgICAgICAgICB9CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIHZvaWQgb25EZXN0cm95QWN0aW9uTW9kZShBY3Rpb25Nb2RlIG1vZGUpIHsKICAgICAgICAgICAgICAgIC8vIElnbm9yZS4KICAgICAgICAgICAgfQoKICAgICAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgICAgIHB1YmxpYyB2b2lkIG9uR2V0Q29udGVudFJlY3QoQWN0aW9uTW9kZSBtb2RlLCBWaWV3IHZpZXcsIFJlY3Qgb3V0UmVjdCkgewogICAgICAgICAgICAgICAgaW50IHgxID0gTWF0aC5yb3VuZChtU2VsWDEgKiB0ZXJtaW5hbFZpZXcubVJlbmRlcmVyLmdldEZvbnRXaWR0aCgpKTsKICAgICAgICAgICAgICAgIGludCB4MiA9IE1hdGgucm91bmQobVNlbFgyICogdGVybWluYWxWaWV3Lm1SZW5kZXJlci5nZXRGb250V2lkdGgoKSk7CiAgICAgICAgICAgICAgICBpbnQgeTEgPSBNYXRoLnJvdW5kKChtU2VsWTEgLSAxIC0gdGVybWluYWxWaWV3LmdldFRvcFJvdygpKSAqIHRlcm1pbmFsVmlldy5tUmVuZGVyZXIuZ2V0Rm9udExpbmVTcGFjaW5nKCkpOwogICAgICAgICAgICAgICAgaW50IHkyID0gTWF0aC5yb3VuZCgobVNlbFkyICsgMSAtIHRlcm1pbmFsVmlldy5nZXRUb3BSb3coKSkgKiB0ZXJtaW5hbFZpZXcubVJlbmRlcmVyLmdldEZvbnRMaW5lU3BhY2luZygpKTsKCiAgICAgICAgICAgICAgICBpZiAoeDEgPiB4MikgewogICAgICAgICAgICAgICAgICAgIGludCB0bXAgPSB4MTsKICAgICAgICAgICAgICAgICAgICB4MSA9IHgyOwogICAgICAgICAgICAgICAgICAgIHgyID0gdG1wOwogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGludCB0ZXJtaW5hbEJvdHRvbSA9IHRlcm1pbmFsVmlldy5nZXRCb3R0b20oKTsKICAgICAgICAgICAgICAgIGludCB0b3AgPSB5MSArIG1IYW5kbGVIZWlnaHQ7CiAgICAgICAgICAgICAgICBpbnQgYm90dG9tID0geTIgKyBtSGFuZGxlSGVpZ2h0OwogICAgICAgICAgICAgICAgaWYgKHRvcCA+IHRlcm1pbmFsQm90dG9tKSB0b3AgPSB0ZXJtaW5hbEJvdHRvbTsKICAgICAgICAgICAgICAgIGlmIChib3R0b20gPiB0ZXJtaW5hbEJvdHRvbSkgYm90dG9tID0gdGVybWluYWxCb3R0b207CgogICAgICAgICAgICAgICAgb3V0UmVjdC5zZXQoeDEsIHRvcCwgeDIsIGJvdHRvbSk7CiAgICAgICAgICAgIH0KICAgICAgICB9LCBBY3Rpb25Nb2RlLlRZUEVfRkxPQVRJTkcpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgdXBkYXRlUG9zaXRpb24oVGV4dFNlbGVjdGlvbkhhbmRsZVZpZXcgaGFuZGxlLCBpbnQgeCwgaW50IHkpIHsKICAgICAgICBUZXJtaW5hbEJ1ZmZlciBzY3JlZW4gPSB0ZXJtaW5hbFZpZXcubUVtdWxhdG9yLmdldFNjcmVlbigpOwogICAgICAgIGZpbmFsIGludCBzY3JvbGxSb3dzID0gc2NyZWVuLmdldEFjdGl2ZVJvd3MoKSAtIHRlcm1pbmFsVmlldy5tRW11bGF0b3IubVJvd3M7CiAgICAgICAgaWYgKGhhbmRsZSA9PSBtU3RhcnRIYW5kbGUpIHsKICAgICAgICAgICAgbVNlbFgxID0gdGVybWluYWxWaWV3LmdldEN1cnNvclgoeCk7CiAgICAgICAgICAgIG1TZWxZMSA9IHRlcm1pbmFsVmlldy5nZXRDdXJzb3JZKHkpOwogICAgICAgICAgICBpZiAobVNlbFgxIDwgMCkgewogICAgICAgICAgICAgICAgbVNlbFgxID0gMDsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKG1TZWxZMSA8IC1zY3JvbGxSb3dzKSB7CiAgICAgICAgICAgICAgICBtU2VsWTEgPSAtc2Nyb2xsUm93czsKCiAgICAgICAgICAgIH0gZWxzZSBpZiAobVNlbFkxID4gdGVybWluYWxWaWV3Lm1FbXVsYXRvci5tUm93cyAtIDEpIHsKICAgICAgICAgICAgICAgIG1TZWxZMSA9IHRlcm1pbmFsVmlldy5tRW11bGF0b3IubVJvd3MgLSAxOwoKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKG1TZWxZMSA+IG1TZWxZMikgewogICAgICAgICAgICAgICAgbVNlbFkxID0gbVNlbFkyOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChtU2VsWTEgPT0gbVNlbFkyICYmIG1TZWxYMSA+IG1TZWxYMikgewogICAgICAgICAgICAgICAgbVNlbFgxID0gbVNlbFgyOwogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoIXRlcm1pbmFsVmlldy5tRW11bGF0b3IuaXNBbHRlcm5hdGVCdWZmZXJBY3RpdmUoKSkgewogICAgICAgICAgICAgICAgaW50IHRvcFJvdyA9IHRlcm1pbmFsVmlldy5nZXRUb3BSb3coKTsKCiAgICAgICAgICAgICAgICBpZiAobVNlbFkxIDw9IHRvcFJvdykgewogICAgICAgICAgICAgICAgICAgIHRvcFJvdy0tOwogICAgICAgICAgICAgICAgICAgIGlmICh0b3BSb3cgPCAtc2Nyb2xsUm93cykgewogICAgICAgICAgICAgICAgICAgICAgICB0b3BSb3cgPSAtc2Nyb2xsUm93czsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKG1TZWxZMSA+PSB0b3BSb3cgKyB0ZXJtaW5hbFZpZXcubUVtdWxhdG9yLm1Sb3dzKSB7CiAgICAgICAgICAgICAgICAgICAgdG9wUm93Kys7CiAgICAgICAgICAgICAgICAgICAgaWYgKHRvcFJvdyA+IDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgdG9wUm93ID0gMDsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgdGVybWluYWxWaWV3LnNldFRvcFJvdyh0b3BSb3cpOwogICAgICAgICAgICB9CgogICAgICAgICAgICBtU2VsWDEgPSBnZXRWYWxpZEN1clgoc2NyZWVuLCBtU2VsWTEsIG1TZWxYMSk7CgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG1TZWxYMiA9IHRlcm1pbmFsVmlldy5nZXRDdXJzb3JYKHgpOwogICAgICAgICAgICBtU2VsWTIgPSB0ZXJtaW5hbFZpZXcuZ2V0Q3Vyc29yWSh5KTsKICAgICAgICAgICAgaWYgKG1TZWxYMiA8IDApIHsKICAgICAgICAgICAgICAgIG1TZWxYMiA9IDA7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChtU2VsWTIgPCAtc2Nyb2xsUm93cykgewogICAgICAgICAgICAgICAgbVNlbFkyID0gLXNjcm9sbFJvd3M7CiAgICAgICAgICAgIH0gZWxzZSBpZiAobVNlbFkyID4gdGVybWluYWxWaWV3Lm1FbXVsYXRvci5tUm93cyAtIDEpIHsKICAgICAgICAgICAgICAgIG1TZWxZMiA9IHRlcm1pbmFsVmlldy5tRW11bGF0b3IubVJvd3MgLSAxOwogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAobVNlbFkxID4gbVNlbFkyKSB7CiAgICAgICAgICAgICAgICBtU2VsWTIgPSBtU2VsWTE7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKG1TZWxZMSA9PSBtU2VsWTIgJiYgbVNlbFgxID4gbVNlbFgyKSB7CiAgICAgICAgICAgICAgICBtU2VsWDIgPSBtU2VsWDE7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmICghdGVybWluYWxWaWV3Lm1FbXVsYXRvci5pc0FsdGVybmF0ZUJ1ZmZlckFjdGl2ZSgpKSB7CiAgICAgICAgICAgICAgICBpbnQgdG9wUm93ID0gdGVybWluYWxWaWV3LmdldFRvcFJvdygpOwoKICAgICAgICAgICAgICAgIGlmIChtU2VsWTIgPD0gdG9wUm93KSB7CiAgICAgICAgICAgICAgICAgICAgdG9wUm93LS07CiAgICAgICAgICAgICAgICAgICAgaWYgKHRvcFJvdyA8IC1zY3JvbGxSb3dzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRvcFJvdyA9IC1zY3JvbGxSb3dzOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAobVNlbFkyID49IHRvcFJvdyArIHRlcm1pbmFsVmlldy5tRW11bGF0b3IubVJvd3MpIHsKICAgICAgICAgICAgICAgICAgICB0b3BSb3crKzsKICAgICAgICAgICAgICAgICAgICBpZiAodG9wUm93ID4gMCkgewogICAgICAgICAgICAgICAgICAgICAgICB0b3BSb3cgPSAwOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICB0ZXJtaW5hbFZpZXcuc2V0VG9wUm93KHRvcFJvdyk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG1TZWxYMiA9IGdldFZhbGlkQ3VyWChzY3JlZW4sIG1TZWxZMiwgbVNlbFgyKTsKICAgICAgICB9CgogICAgICAgIHRlcm1pbmFsVmlldy5pbnZhbGlkYXRlKCk7CiAgICB9CgogICAgcHJpdmF0ZSBpbnQgZ2V0VmFsaWRDdXJYKFRlcm1pbmFsQnVmZmVyIHNjcmVlbiwgaW50IGN5LCBpbnQgY3gpIHsKICAgICAgICBTdHJpbmcgbGluZSA9IHNjcmVlbi5nZXRTZWxlY3RlZFRleHQoMCwgY3ksIGN4LCBjeSk7CiAgICAgICAgaWYgKCFUZXh0VXRpbHMuaXNFbXB0eShsaW5lKSkgewogICAgICAgICAgICBpbnQgY29sID0gMDsKICAgICAgICAgICAgZm9yIChpbnQgaSA9IDAsIGxlbiA9IGxpbmUubGVuZ3RoKCk7IGkgPCBsZW47IGkrKykgewogICAgICAgICAgICAgICAgY2hhciBjaDEgPSBsaW5lLmNoYXJBdChpKTsKICAgICAgICAgICAgICAgIGlmIChjaDEgPT0gMCkgewogICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGludCB3YzsKICAgICAgICAgICAgICAgIGlmIChDaGFyYWN0ZXIuaXNIaWdoU3Vycm9nYXRlKGNoMSkgJiYgaSArIDEgPCBsZW4pIHsKICAgICAgICAgICAgICAgICAgICBjaGFyIGNoMiA9IGxpbmUuY2hhckF0KCsraSk7CiAgICAgICAgICAgICAgICAgICAgd2MgPSBXY1dpZHRoLndpZHRoKENoYXJhY3Rlci50b0NvZGVQb2ludChjaDEsIGNoMikpOwogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB3YyA9IFdjV2lkdGgud2lkdGgoY2gxKTsKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBmaW5hbCBpbnQgY2VuZCA9IGNvbCArIHdjOwogICAgICAgICAgICAgICAgaWYgKGN4ID4gY29sICYmIGN4IDwgY2VuZCkgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBjZW5kOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGNlbmQgPT0gY29sKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGNvbDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNvbCA9IGNlbmQ7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGN4OwogICAgfQoKICAgIHB1YmxpYyB2b2lkIGRlY3JlbWVudFlUZXh0U2VsZWN0aW9uQ3Vyc29ycyhpbnQgZGVjcmVtZW50KSB7CiAgICAgICAgbVNlbFkxIC09IGRlY3JlbWVudDsKICAgICAgICBtU2VsWTIgLT0gZGVjcmVtZW50OwogICAgfQoKICAgIHB1YmxpYyBib29sZWFuIG9uVG91Y2hFdmVudChNb3Rpb25FdmVudCBldmVudCkgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBvblRvdWNoTW9kZUNoYW5nZWQoYm9vbGVhbiBpc0luVG91Y2hNb2RlKSB7CiAgICAgICAgaWYgKCFpc0luVG91Y2hNb2RlKSB7CiAgICAgICAgICAgIHRlcm1pbmFsVmlldy5zdG9wVGV4dFNlbGVjdGlvbk1vZGUoKTsKICAgICAgICB9CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBvbkRldGFjaGVkKCkgewogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIGJvb2xlYW4gaXNBY3RpdmUoKSB7CiAgICAgICAgcmV0dXJuIG1Jc1NlbGVjdGluZ1RleHQ7CiAgICB9CgogICAgcHVibGljIHZvaWQgZ2V0U2VsZWN0b3JzKGludFtdIHNlbCkgewogICAgICAgIGlmIChzZWwgPT0gbnVsbCB8fCBzZWwubGVuZ3RoICE9IDQpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgc2VsWzBdID0gbVNlbFkxOwogICAgICAgIHNlbFsxXSA9IG1TZWxZMjsKICAgICAgICBzZWxbMl0gPSBtU2VsWDE7CiAgICAgICAgc2VsWzNdID0gbVNlbFgyOwogICAgfQoKICAgIC8qKiBHZXQgdGhlIGN1cnJlbnRseSBzZWxlY3RlZCB0ZXh0LiAqLwogICAgcHVibGljIFN0cmluZyBnZXRTZWxlY3RlZFRleHQoKSB7CiAgICAgICAgcmV0dXJuIHRlcm1pbmFsVmlldy5tRW11bGF0b3IuZ2V0U2VsZWN0ZWRUZXh0KG1TZWxYMSwgbVNlbFkxLCBtU2VsWDIsIG1TZWxZMik7CiAgICB9CgogICAgLyoqIEdldCB0aGUgc2VsZWN0ZWQgdGV4dCBzdG9yZWQgYmVmb3JlICJNT1JFIiBidXR0b24gd2FzIHByZXNzZWQgb24gdGhlIGNvbnRleHQgbWVudS4gKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIFN0cmluZyBnZXRTdG9yZWRTZWxlY3RlZFRleHQoKSB7CiAgICAgICAgcmV0dXJuIG1TdG9yZWRTZWxlY3RlZFRleHQ7CiAgICB9CgogICAgLyoqIFVuc2V0IHRoZSBzZWxlY3RlZCB0ZXh0IHN0b3JlZCBiZWZvcmUgIk1PUkUiIGJ1dHRvbiB3YXMgcHJlc3NlZCBvbiB0aGUgY29udGV4dCBtZW51LiAqLwogICAgcHVibGljIHZvaWQgdW5zZXRTdG9yZWRTZWxlY3RlZFRleHQoKSB7CiAgICAgICAgbVN0b3JlZFNlbGVjdGVkVGV4dCA9IG51bGw7CiAgICB9CgogICAgcHVibGljIEFjdGlvbk1vZGUgZ2V0QWN0aW9uTW9kZSgpIHsKICAgICAgICByZXR1cm4gbUFjdGlvbk1vZGU7CiAgICB9CgogICAgLyoqCiAgICAgKiBAcmV0dXJuIHRydWUgaWYgdGhpcyBjb250cm9sbGVyIGlzIGN1cnJlbnRseSB1c2VkIHRvIG1vdmUgdGhlIHN0YXJ0IHNlbGVjdGlvbi4KICAgICAqLwogICAgcHVibGljIGJvb2xlYW4gaXNTZWxlY3Rpb25TdGFydERyYWdnZWQoKSB7CiAgICAgICAgcmV0dXJuIG1TdGFydEhhbmRsZS5pc0RyYWdnaW5nKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBAcmV0dXJuIHRydWUgaWYgdGhpcyBjb250cm9sbGVyIGlzIGN1cnJlbnRseSB1c2VkIHRvIG1vdmUgdGhlIGVuZCBzZWxlY3Rpb24uCiAgICAgKi8KICAgIHB1YmxpYyBib29sZWFuIGlzU2VsZWN0aW9uRW5kRHJhZ2dlZCgpIHsKICAgICAgICByZXR1cm4gbUVuZEhhbmRsZS5pc0RyYWdnaW5nKCk7CiAgICB9Cgp9Cg==
+package com.termux.view.textselection;
+
+import android.content.ClipboardManager;
+import android.content.Context;
+import android.graphics.Rect;
+import android.os.Build;
+import android.text.TextUtils;
+import android.view.ActionMode;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.view.MotionEvent;
+import android.view.View;
+
+import androidx.annotation.Nullable;
+
+import com.termux.terminal.TerminalBuffer;
+import com.termux.terminal.WcWidth;
+import com.termux.view.R;
+import com.termux.view.TerminalView;
+
+public class TextSelectionCursorController implements CursorController {
+
+    private final TerminalView terminalView;
+    private final TextSelectionHandleView mStartHandle, mEndHandle;
+    private String mStoredSelectedText;
+    private boolean mIsSelectingText = false;
+    private long mShowStartTime = System.currentTimeMillis();
+
+    private final int mHandleHeight;
+    private int mSelX1 = -1, mSelX2 = -1, mSelY1 = -1, mSelY2 = -1;
+
+    private ActionMode mActionMode;
+    public final int ACTION_COPY = 1;
+    public final int ACTION_PASTE = 2;
+    public final int ACTION_MORE = 3;
+
+    public TextSelectionCursorController(TerminalView terminalView) {
+        this.terminalView = terminalView;
+        mStartHandle = new TextSelectionHandleView(terminalView, this, TextSelectionHandleView.LEFT);
+        mEndHandle = new TextSelectionHandleView(terminalView, this, TextSelectionHandleView.RIGHT);
+
+        mHandleHeight = Math.max(mStartHandle.getHandleHeight(), mEndHandle.getHandleHeight());
+    }
+
+    @Override
+    public void show(MotionEvent event) {
+        setInitialTextSelectionPosition(event);
+        mStartHandle.positionAtCursor(mSelX1, mSelY1, true);
+        mEndHandle.positionAtCursor(mSelX2 + 1, mSelY2, true);
+
+        setActionModeCallBacks();
+        mShowStartTime = System.currentTimeMillis();
+        mIsSelectingText = true;
+    }
+
+    @Override
+    public boolean hide() {
+        if (!isActive()) return false;
+
+        // prevent hide calls right after a show call, like long pressing the down key
+        // 300ms seems long enough that it wouldn't cause hide problems if action button
+        // is quickly clicked after the show, otherwise decrease it
+        if (System.currentTimeMillis() - mShowStartTime < 300) {
+            return false;
+        }
+
+        mStartHandle.hide();
+        mEndHandle.hide();
+
+        if (mActionMode != null) {
+            // This will hide the TextSelectionCursorController
+            mActionMode.finish();
+        }
+
+        mSelX1 = mSelY1 = mSelX2 = mSelY2 = -1;
+        mIsSelectingText = false;
+
+        return true;
+    }
+
+    @Override
+    public void render() {
+        if (!isActive()) return;
+
+        mStartHandle.positionAtCursor(mSelX1, mSelY1, false);
+        mEndHandle.positionAtCursor(mSelX2 + 1, mSelY2, false);
+
+        if (mActionMode != null) {
+            mActionMode.invalidate();
+        }
+    }
+
+    public void setInitialTextSelectionPosition(MotionEvent event) {
+        int[] columnAndRow = terminalView.getColumnAndRow(event, true);
+        mSelX1 = mSelX2 = columnAndRow[0];
+        mSelY1 = mSelY2 = columnAndRow[1];
+
+        TerminalBuffer screen = terminalView.mEmulator.getScreen();
+        if (!" ".equals(screen.getSelectedText(mSelX1, mSelY1, mSelX1, mSelY1))) {
+            // Selecting something other than whitespace. Expand to word.
+            while (mSelX1 > 0 && !"".equals(screen.getSelectedText(mSelX1 - 1, mSelY1, mSelX1 - 1, mSelY1))) {
+                mSelX1--;
+            }
+            while (mSelX2 < terminalView.mEmulator.mColumns - 1 && !"".equals(screen.getSelectedText(mSelX2 + 1, mSelY1, mSelX2 + 1, mSelY1))) {
+                mSelX2++;
+            }
+        }
+    }
+    
+    public void setActionModeCallBacks() {
+        final ActionMode.Callback callback = new ActionMode.Callback() {
+            @Override
+            public boolean onCreateActionMode(ActionMode mode, Menu menu) {
+                int show = MenuItem.SHOW_AS_ACTION_IF_ROOM | MenuItem.SHOW_AS_ACTION_WITH_TEXT;
+
+                ClipboardManager clipboard = (ClipboardManager) terminalView.getContext().getSystemService(Context.CLIPBOARD_SERVICE);
+                menu.add(Menu.NONE, ACTION_COPY, Menu.NONE, R.string.copy_text).setShowAsAction(show);
+                menu.add(Menu.NONE, ACTION_PASTE, Menu.NONE, R.string.paste_text).setEnabled(clipboard != null && clipboard.hasPrimaryClip()).setShowAsAction(show);
+                menu.add(Menu.NONE, ACTION_MORE, Menu.NONE, R.string.text_selection_more);
+                return true;
+            }
+
+            @Override
+            public boolean onPrepareActionMode(ActionMode mode, Menu menu) {
+                return false;
+            }
+
+            @Override
+            public boolean onActionItemClicked(ActionMode mode, MenuItem item) {
+                if (!isActive()) {
+                    // Fix issue where the dialog is pressed while being dismissed.
+                    return true;
+                }
+
+                switch (item.getItemId()) {
+                    case ACTION_COPY:
+                        String selectedText = getSelectedText();
+                        terminalView.mTermSession.onCopyTextToClipboard(selectedText);
+                        terminalView.stopTextSelectionMode();
+                        break;
+                    case ACTION_PASTE:
+                        terminalView.stopTextSelectionMode();
+                        terminalView.mTermSession.onPasteTextFromClipboard();
+                        break;
+                    case ACTION_MORE:
+                        // We first store the selected text in case TerminalViewClient needs the
+                        // selected text before MORE button was pressed since we are going to
+                        // stop selection mode
+                        mStoredSelectedText = getSelectedText();
+                        // The text selection needs to be stopped before showing context menu,
+                        // otherwise handles will show above popup
+                        terminalView.stopTextSelectionMode();
+                        terminalView.showContextMenu();
+                        break;
+                }
+
+                return true;
+            }
+
+            @Override
+            public void onDestroyActionMode(ActionMode mode) {
+            }
+
+        };
+
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
+            mActionMode = terminalView.startActionMode(callback);
+            return;
+        }
+
+        //noinspection NewApi
+        mActionMode = terminalView.startActionMode(new ActionMode.Callback2() {
+            @Override
+            public boolean onCreateActionMode(ActionMode mode, Menu menu) {
+                return callback.onCreateActionMode(mode, menu);
+            }
+
+            @Override
+            public boolean onPrepareActionMode(ActionMode mode, Menu menu) {
+                return false;
+            }
+
+            @Override
+            public boolean onActionItemClicked(ActionMode mode, MenuItem item) {
+                return callback.onActionItemClicked(mode, item);
+            }
+
+            @Override
+            public void onDestroyActionMode(ActionMode mode) {
+                // Ignore.
+            }
+
+            @Override
+            public void onGetContentRect(ActionMode mode, View view, Rect outRect) {
+                int x1 = Math.round(mSelX1 * terminalView.mRenderer.getFontWidth());
+                int x2 = Math.round(mSelX2 * terminalView.mRenderer.getFontWidth());
+                int y1 = Math.round((mSelY1 - 1 - terminalView.getTopRow()) * terminalView.mRenderer.getFontLineSpacing());
+                int y2 = Math.round((mSelY2 + 1 - terminalView.getTopRow()) * terminalView.mRenderer.getFontLineSpacing());
+
+                if (x1 > x2) {
+                    int tmp = x1;
+                    x1 = x2;
+                    x2 = tmp;
+                }
+
+                int terminalBottom = terminalView.getBottom();
+                int top = y1 + mHandleHeight;
+                int bottom = y2 + mHandleHeight;
+                if (top > terminalBottom) top = terminalBottom;
+                if (bottom > terminalBottom) bottom = terminalBottom;
+
+                outRect.set(x1, top, x2, bottom);
+            }
+        }, ActionMode.TYPE_FLOATING);
+    }
+
+    @Override
+    public void updatePosition(TextSelectionHandleView handle, int x, int y) {
+        TerminalBuffer screen = terminalView.mEmulator.getScreen();
+        final int scrollRows = screen.getActiveRows() - terminalView.mEmulator.mRows;
+        if (handle == mStartHandle) {
+            mSelX1 = terminalView.getCursorX(x);
+            mSelY1 = terminalView.getCursorY(y);
+            if (mSelX1 < 0) {
+                mSelX1 = 0;
+            }
+
+            if (mSelY1 < -scrollRows) {
+                mSelY1 = -scrollRows;
+
+            } else if (mSelY1 > terminalView.mEmulator.mRows - 1) {
+                mSelY1 = terminalView.mEmulator.mRows - 1;
+
+            }
+
+            if (mSelY1 > mSelY2) {
+                mSelY1 = mSelY2;
+            }
+            if (mSelY1 == mSelY2 && mSelX1 > mSelX2) {
+                mSelX1 = mSelX2;
+            }
+
+            if (!terminalView.mEmulator.isAlternateBufferActive()) {
+                int topRow = terminalView.getTopRow();
+
+                if (mSelY1 <= topRow) {
+                    topRow--;
+                    if (topRow < -scrollRows) {
+                        topRow = -scrollRows;
+                    }
+                } else if (mSelY1 >= topRow + terminalView.mEmulator.mRows) {
+                    topRow++;
+                    if (topRow > 0) {
+                        topRow = 0;
+                    }
+                }
+
+                terminalView.setTopRow(topRow);
+            }
+
+            mSelX1 = getValidCurX(screen, mSelY1, mSelX1);
+
+        } else {
+            mSelX2 = terminalView.getCursorX(x);
+            mSelY2 = terminalView.getCursorY(y);
+            if (mSelX2 < 0) {
+                mSelX2 = 0;
+            }
+
+            if (mSelY2 < -scrollRows) {
+                mSelY2 = -scrollRows;
+            } else if (mSelY2 > terminalView.mEmulator.mRows - 1) {
+                mSelY2 = terminalView.mEmulator.mRows - 1;
+            }
+
+            if (mSelY1 > mSelY2) {
+                mSelY2 = mSelY1;
+            }
+            if (mSelY1 == mSelY2 && mSelX1 > mSelX2) {
+                mSelX2 = mSelX1;
+            }
+
+            if (!terminalView.mEmulator.isAlternateBufferActive()) {
+                int topRow = terminalView.getTopRow();
+
+                if (mSelY2 <= topRow) {
+                    topRow--;
+                    if (topRow < -scrollRows) {
+                        topRow = -scrollRows;
+                    }
+                } else if (mSelY2 >= topRow + terminalView.mEmulator.mRows) {
+                    topRow++;
+                    if (topRow > 0) {
+                        topRow = 0;
+                    }
+                }
+
+                terminalView.setTopRow(topRow);
+            }
+
+            mSelX2 = getValidCurX(screen, mSelY2, mSelX2);
+        }
+
+        terminalView.invalidate();
+    }
+
+    private int getValidCurX(TerminalBuffer screen, int cy, int cx) {
+        String line = screen.getSelectedText(0, cy, cx, cy);
+        if (!TextUtils.isEmpty(line)) {
+            int col = 0;
+            for (int i = 0, len = line.length(); i < len; i++) {
+                char ch1 = line.charAt(i);
+                if (ch1 == 0) {
+                    break;
+                }
+
+                int wc;
+                if (Character.isHighSurrogate(ch1) && i + 1 < len) {
+                    char ch2 = line.charAt(++i);
+                    wc = WcWidth.width(Character.toCodePoint(ch1, ch2));
+                } else {
+                    wc = WcWidth.width(ch1);
+                }
+
+                final int cend = col + wc;
+                if (cx > col && cx < cend) {
+                    return cend;
+                }
+                if (cend == col) {
+                    return col;
+                }
+                col = cend;
+            }
+        }
+        return cx;
+    }
+
+    public void decrementYTextSelectionCursors(int decrement) {
+        mSelY1 -= decrement;
+        mSelY2 -= decrement;
+    }
+
+    public boolean onTouchEvent(MotionEvent event) {
+        return false;
+    }
+
+    public void onTouchModeChanged(boolean isInTouchMode) {
+        if (!isInTouchMode) {
+            terminalView.stopTextSelectionMode();
+        }
+    }
+
+    @Override
+    public void onDetached() {
+    }
+
+    @Override
+    public boolean isActive() {
+        return mIsSelectingText;
+    }
+
+    public void getSelectors(int[] sel) {
+        if (sel == null || sel.length != 4) {
+            return;
+        }
+
+        sel[0] = mSelY1;
+        sel[1] = mSelY2;
+        sel[2] = mSelX1;
+        sel[3] = mSelX2;
+    }
+
+    /** Get the currently selected text. */
+    public String getSelectedText() {
+        return terminalView.mEmulator.getSelectedText(mSelX1, mSelY1, mSelX2, mSelY2);
+    }
+
+    /** Get the selected text stored before "MORE" button was pressed on the context menu. */
+    @Nullable
+    public String getStoredSelectedText() {
+        return mStoredSelectedText;
+    }
+
+    /** Unset the selected text stored before "MORE" button was pressed on the context menu. */
+    public void unsetStoredSelectedText() {
+        mStoredSelectedText = null;
+    }
+
+    public ActionMode getActionMode() {
+        return mActionMode;
+    }
+
+    /**
+     * @return true if this controller is currently used to move the start selection.
+     */
+    public boolean isSelectionStartDragged() {
+        return mStartHandle.isDragging();
+    }
+
+    /**
+     * @return true if this controller is currently used to move the end selection.
+     */
+    public boolean isSelectionEndDragged() {
+        return mEndHandle.isDragging();
+    }
+
+}

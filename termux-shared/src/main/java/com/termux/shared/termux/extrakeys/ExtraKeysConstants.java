@@ -1,1 +1,212 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguZXh0cmFrZXlzOwoKaW1wb3J0IGFuZHJvaWQudmlldy5LZXlFdmVudDsKCmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOwppbXBvcnQgamF2YS51dGlsLkhhc2hNYXA7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5NYXA7CgpwdWJsaWMgY2xhc3MgRXh0cmFLZXlzQ29uc3RhbnRzIHsKCiAgICAvKiogRGVmaW5lcyB0aGUgcmVwZXRpdGl2ZSBrZXlzIHRoYXQgY2FuIGJlIHBhc3NlZCB0byB7QGxpbmsgRXh0cmFLZXlzVmlldyNzZXRSZXBldGl0aXZlS2V5cyhMaXN0KX0uICovCiAgICBwdWJsaWMgc3RhdGljIExpc3Q8U3RyaW5nPiBQUklNQVJZX1JFUEVUSVRJVkVfS0VZUyA9IEFycmF5cy5hc0xpc3QoCiAgICAgICAgIlVQIiwgIkRPV04iLCAiTEVGVCIsICJSSUdIVCIsCiAgICAgICAgIkJLU1AiLCAiREVMIiwKICAgICAgICAiUEdVUCIsICJQR0ROIik7CgoKCiAgICAvKiogRGVmaW5lcyB0aGUge0BsaW5rIEtleUV2ZW50fSBmb3IgY29tbW9uIGtleXMuICovCiAgICBwdWJsaWMgc3RhdGljIE1hcDxTdHJpbmcsIEludGVnZXI+IFBSSU1BUllfS0VZX0NPREVTX0ZPUl9TVFJJTkdTID0gbmV3IEhhc2hNYXA8U3RyaW5nLCBJbnRlZ2VyPigpIHt7CiAgICAgICAgcHV0KCJTUEFDRSIsIEtleUV2ZW50LktFWUNPREVfU1BBQ0UpOwogICAgICAgIHB1dCgiRVNDIiwgS2V5RXZlbnQuS0VZQ09ERV9FU0NBUEUpOwogICAgICAgIHB1dCgiVEFCIiwgS2V5RXZlbnQuS0VZQ09ERV9UQUIpOwogICAgICAgIHB1dCgiSE9NRSIsIEtleUV2ZW50LktFWUNPREVfTU9WRV9IT01FKTsKICAgICAgICBwdXQoIkVORCIsIEtleUV2ZW50LktFWUNPREVfTU9WRV9FTkQpOwogICAgICAgIHB1dCgiUEdVUCIsIEtleUV2ZW50LktFWUNPREVfUEFHRV9VUCk7CiAgICAgICAgcHV0KCJQR0ROIiwgS2V5RXZlbnQuS0VZQ09ERV9QQUdFX0RPV04pOwogICAgICAgIHB1dCgiSU5TIiwgS2V5RXZlbnQuS0VZQ09ERV9JTlNFUlQpOwogICAgICAgIHB1dCgiREVMIiwgS2V5RXZlbnQuS0VZQ09ERV9GT1JXQVJEX0RFTCk7CiAgICAgICAgcHV0KCJCS1NQIiwgS2V5RXZlbnQuS0VZQ09ERV9ERUwpOwogICAgICAgIHB1dCgiVVAiLCBLZXlFdmVudC5LRVlDT0RFX0RQQURfVVApOwogICAgICAgIHB1dCgiTEVGVCIsIEtleUV2ZW50LktFWUNPREVfRFBBRF9MRUZUKTsKICAgICAgICBwdXQoIlJJR0hUIiwgS2V5RXZlbnQuS0VZQ09ERV9EUEFEX1JJR0hUKTsKICAgICAgICBwdXQoIkRPV04iLCBLZXlFdmVudC5LRVlDT0RFX0RQQURfRE9XTik7CiAgICAgICAgcHV0KCJFTlRFUiIsIEtleUV2ZW50LktFWUNPREVfRU5URVIpOwogICAgICAgIHB1dCgiRjEiLCBLZXlFdmVudC5LRVlDT0RFX0YxKTsKICAgICAgICBwdXQoIkYyIiwgS2V5RXZlbnQuS0VZQ09ERV9GMik7CiAgICAgICAgcHV0KCJGMyIsIEtleUV2ZW50LktFWUNPREVfRjMpOwogICAgICAgIHB1dCgiRjQiLCBLZXlFdmVudC5LRVlDT0RFX0Y0KTsKICAgICAgICBwdXQoIkY1IiwgS2V5RXZlbnQuS0VZQ09ERV9GNSk7CiAgICAgICAgcHV0KCJGNiIsIEtleUV2ZW50LktFWUNPREVfRjYpOwogICAgICAgIHB1dCgiRjciLCBLZXlFdmVudC5LRVlDT0RFX0Y3KTsKICAgICAgICBwdXQoIkY4IiwgS2V5RXZlbnQuS0VZQ09ERV9GOCk7CiAgICAgICAgcHV0KCJGOSIsIEtleUV2ZW50LktFWUNPREVfRjkpOwogICAgICAgIHB1dCgiRjEwIiwgS2V5RXZlbnQuS0VZQ09ERV9GMTApOwogICAgICAgIHB1dCgiRjExIiwgS2V5RXZlbnQuS0VZQ09ERV9GMTEpOwogICAgICAgIHB1dCgiRjEyIiwgS2V5RXZlbnQuS0VZQ09ERV9GMTIpOwogICAgfX07CgoKCiAgICAvKioKICAgICAqIEhhc2hNYXAgdGhhdCBpbXBsZW1lbnRzIFB5dGhvbiBkaWN0LmdldChrZXksIGRlZmF1bHQpIGZ1bmN0aW9uLgogICAgICogRGVmYXVsdCBqYXZhLnV0aWwgLmdldChrZXkpIGlzIHRoZW4gdGhlIHNhbWUgYXMgLmdldChrZXksIG51bGwpOwogICAgICovCiAgICBzdGF0aWMgY2xhc3MgQ2xldmVyTWFwPEssVj4gZXh0ZW5kcyBIYXNoTWFwPEssVj4gewogICAgICAgIFYgZ2V0KEsga2V5LCBWIGRlZmF1bHRWYWx1ZSkgewogICAgICAgICAgICBpZiAoY29udGFpbnNLZXkoa2V5KSkKICAgICAgICAgICAgICAgIHJldHVybiBnZXQoa2V5KTsKICAgICAgICAgICAgZWxzZQogICAgICAgICAgICAgICAgcmV0dXJuIGRlZmF1bHRWYWx1ZTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBjbGFzcyBFeHRyYUtleURpc3BsYXlNYXAgZXh0ZW5kcyBDbGV2ZXJNYXA8U3RyaW5nLCBTdHJpbmc+IHt9CgoKCiAgICAvKgogICAgICogTXVsdGlwbGUgbWFwcyBhcmUgYXZhaWxhYmxlIHRvIHF1aWNrbHkgY2hhbmdlCiAgICAgKiB0aGUgc3R5bGUgb2YgdGhlIGtleXMuCiAgICAgKi8KCiAgICBwdWJsaWMgc3RhdGljIGNsYXNzIEVYVFJBX0tFWV9ESVNQTEFZX01BUFMgewogICAgICAgIC8qKgogICAgICAgICAqIEtleXMgYXJlIGRpc3BsYXllZCBpbiBhIG5hdHVyYWwgbG9va2luZyB3YXksIGxpa2UgIuKGkiIgZm9yICJSSUdIVCIKICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEV4dHJhS2V5RGlzcGxheU1hcCBDTEFTU0lDX0FSUk9XU19ESVNQTEFZID0gbmV3IEV4dHJhS2V5RGlzcGxheU1hcCgpIHt7CiAgICAgICAgICAgIC8vIGNsYXNzaWMgYXJyb3cga2V5cyAoZm9yIOKXgCDilrYg4payIOKWvCBAc2VlIGFycm93VmFyaWF0aW9uRGlzcGxheSkKICAgICAgICAgICAgcHV0KCJMRUZUIiwgIuKGkCIpOyAvLyBVKzIxOTAg4oaQIExFRlRXQVJEUyBBUlJPVwogICAgICAgICAgICBwdXQoIlJJR0hUIiwgIuKGkiIpOyAvLyBVKzIxOTIg4oaSIFJJR0hUV0FSRFMgQVJST1cKICAgICAgICAgICAgcHV0KCJVUCIsICLihpEiKTsgLy8gVSsyMTkxIOKGkSBVUFdBUkRTIEFSUk9XCiAgICAgICAgICAgIHB1dCgiRE9XTiIsICLihpMiKTsgLy8gVSsyMTkzIOKGkyBET1dOV0FSRFMgQVJST1cKICAgICAgICB9fTsKCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBFeHRyYUtleURpc3BsYXlNYXAgV0VMTF9LTk9XTl9DSEFSQUNURVJTX0RJU1BMQVkgPSBuZXcgRXh0cmFLZXlEaXNwbGF5TWFwKCkge3sKICAgICAgICAgICAgLy8gd2VsbCBrbm93biBjaGFyYWN0ZXJzIC8vIGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL3tFbnRlcl9rZXksIFRhYl9rZXksIERlbGV0ZV9rZXl9CiAgICAgICAgICAgIHB1dCgiRU5URVIiLCAi4oayIik7IC8vIFUrMjFCMiDihrIgRE9XTldBUkRTIEFSUk9XIFdJVEggVElQIExFRlRXQVJEUwogICAgICAgICAgICBwdXQoIlRBQiIsICLihrkiKTsgLy8gVSsyMUI5IOKGuSBMRUZUV0FSRFMgQVJST1cgVE8gQkFSIE9WRVIgUklHSFRXQVJEUyBBUlJPVyBUTyBCQVIKICAgICAgICAgICAgcHV0KCJCS1NQIiwgIuKMqyIpOyAvLyBVKzIzMkIg4oyrIEVSQVNFIFRPIFRIRSBMRUZUIHNvbWV0aW1lcyBzZWVuIGFuZCBlYXN5IHRvIHVuZGVyc3RhbmQKICAgICAgICAgICAgcHV0KCJERUwiLCAi4oymIik7IC8vIFUrMjMyNiDijKYgRVJBU0UgVE8gVEhFIFJJR0hUIG5vdCB3ZWxsIGtub3duIGJ1dCBlYXN5IHRvIHVuZGVyc3RhbmQKICAgICAgICAgICAgcHV0KCJEUkFXRVIiLCAi4piwIik7IC8vIFUrMjYzMCDimLAgVFJJR1JBTSBGT1IgSEVBVkVOIG5vdCB3ZWxsIGtub3duIGJ1dCBlYXN5IHRvIHVuZGVyc3RhbmQKICAgICAgICAgICAgcHV0KCJLRVlCT0FSRCIsICLijKgiKTsgLy8gVSsyMzI4IOKMqCBLRVlCT0FSRCBub3Qgd2VsbCBrbm93biBidXQgZWFzeSB0byB1bmRlcnN0YW5kCiAgICAgICAgICAgIHB1dCgiUEFTVEUiLCAi4o6YIik7IC8vIFUrMjM5OAogICAgICAgICAgICBwdXQoIlNDUk9MTCIsICLih7MiKTsgLy8gVSsyMUYzCiAgICAgICAgfX07CgogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXh0cmFLZXlEaXNwbGF5TWFwIExFU1NfS05PV05fQ0hBUkFDVEVSU19ESVNQTEFZID0gbmV3IEV4dHJhS2V5RGlzcGxheU1hcCgpIHt7CiAgICAgICAgICAgIC8vIGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL3tIb21lX2tleSwgRW5kX2tleSwgUGFnZV9VcF9hbmRfUGFnZV9Eb3duX2tleXN9CiAgICAgICAgICAgIC8vIGhvbWUga2V5IGNhbiBtZWFuICJnb3RvIHRoZSBiZWdpbm5pbmcgb2YgbGluZSIgb3IgImdvdG8gZmlyc3QgcGFnZSIgZGVwZW5kaW5nIG9uIGNvbnRleHQsIGhlbmNlIHRoZSBkaWFnb25hbAogICAgICAgICAgICBwdXQoIkhPTUUiLCAi4oexIik7IC8vIGZyb20gSUVDIDk5OTUgLy8gVSsyMUYxIOKHsSBOT1JUSCBXRVNUIEFSUk9XIFRPIENPUk5FUgogICAgICAgICAgICBwdXQoIkVORCIsICLih7IiKTsgLy8gZnJvbSBJRUMgOTk5NSAvLyDih7IgLy8gVSsyMUYyIOKHsiBTT1VUSCBFQVNUIEFSUk9XIFRPIENPUk5FUgogICAgICAgICAgICBwdXQoIlBHVVAiLCAi4oeRIik7IC8vIG5vIElTTyBjaGFyYWN0ZXIgZXhpc3RzLCBVKzIxRDEg4oeRIFVQV0FSRFMgRE9VQkxFIEFSUk9XIHdpbGwgZG8gdGhlIHRyaWNrCiAgICAgICAgICAgIHB1dCgiUEdETiIsICLih5MiKTsgLy8gbm8gSVNPIGNoYXJhY3RlciBleGlzdHMsIFUrMjFEMyDih5MgRE9XTldBUkRTIERPVUJMRSBBUlJPVyB3aWxsIGRvIHRoZSB0cmljawogICAgICAgIH19OwoKICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEV4dHJhS2V5RGlzcGxheU1hcCBBUlJPV19UUklBTkdMRV9WQVJJQVRJT05fRElTUExBWSA9IG5ldyBFeHRyYUtleURpc3BsYXlNYXAoKSB7ewogICAgICAgICAgICAvLyBhbHRlcm5hdGl2ZSB0byBjbGFzc2ljIGFycm93IGtleXMKICAgICAgICAgICAgcHV0KCJMRUZUIiwgIuKXgCIpOyAvLyBVKzI1QzAg4peAIEJMQUNLIExFRlQtUE9JTlRJTkcgVFJJQU5HTEUKICAgICAgICAgICAgcHV0KCJSSUdIVCIsICLilrYiKTsgLy8gVSsyNUI2IOKWtiBCTEFDSyBSSUdIVC1QT0lOVElORyBUUklBTkdMRQogICAgICAgICAgICBwdXQoIlVQIiwgIuKWsiIpOyAvLyBVKzI1QjIg4payIEJMQUNLIFVQLVBPSU5USU5HIFRSSUFOR0xFCiAgICAgICAgICAgIHB1dCgiRE9XTiIsICLilrwiKTsgLy8gVSsyNUJDIOKWvCBCTEFDSyBET1dOLVBPSU5USU5HIFRSSUFOR0xFCiAgICAgICAgfX07CgogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXh0cmFLZXlEaXNwbGF5TWFwIE5PVF9LTk9XTl9JU09fQ0hBUkFDVEVSUyA9IG5ldyBFeHRyYUtleURpc3BsYXlNYXAoKSB7ewogICAgICAgICAgICAvLyBDb250cm9sIGNoYXJzIHRoYXQgYXJlIG1vcmUgY2xlYXIgYXMgdGV4dCAvLyBodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS97RnVuY3Rpb25fa2V5LCBBbHRfa2V5LCBDb250cm9sX2tleSwgRXNjX2tleX0KICAgICAgICAgICAgLy8gcHV0KCJGTiIsICJGTiIpOyAvLyBubyBJU08gY2hhcmFjdGVyIGV4aXN0cwogICAgICAgICAgICBwdXQoIkNUUkwiLCAi4o6IIik7IC8vIElTTyBjaGFyYWN0ZXIgIlUrMjM4OCDijoggSEVMTSBTWU1CT0wiIGlzIHVua25vd24gdG8gcGVvcGxlIGFuZCBuZXZlciBwcmludGVkIG9uIGNvbXB1dGVycywgaG93ZXZlciAiVSsyNUM3IOKXhyBXSElURSBESUFNT05EIiBpcyBhIG5pY2UgcHJlc2VudGF0aW9uLCBhbmQgIl4iIGZvciB0ZXJtaW5hbCBhcHAgYW5kIG1hYyBpcyBvZnRlbiB1c2VkCiAgICAgICAgICAgIHB1dCgiQUxUIiwgIuKOhyIpOyAvLyBJU08gY2hhcmFjdGVyICJVKzIzODcg4o6HIEFMVEVSTkFUSVZFIEtFWSBTWU1CT0wnIiBpcyB1bmtub3duIHRvIHBlb3BsZSBhbmQgb25seSBwcmludGVkIGFzIHRoZSBPcHRpb24ga2V5ICLijKUiIG9uIE1hYyBjb21wdXRlcgogICAgICAgICAgICBwdXQoIkVTQyIsICLijosiKTsgLy8gSVNPIGNoYXJhY3RlciAiVSsyMzhCIOKOiyBCUk9LRU4gQ0lSQ0xFIFdJVEggTk9SVEhXRVNUIEFSUk9XIiBpcyB1bmtub3duIHRvIHBlb3BsZSBhbmQgbm90IG9mdGVuIHByaW50ZWQgb24gY29tcHV0ZXJzCiAgICAgICAgfX07CgogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXh0cmFLZXlEaXNwbGF5TWFwIE5JQ0VSX0xPT0tJTkdfRElTUExBWSA9IG5ldyBFeHRyYUtleURpc3BsYXlNYXAoKSB7ewogICAgICAgICAgICAvLyBuaWNlciBsb29raW5nIGZvciBtb3N0IGNhc2VzCiAgICAgICAgICAgIHB1dCgiLSIsICLigJUiKTsgLy8gVSsyMDE1IOKAlSBIT1JJWk9OVEFMIEJBUgogICAgICAgIH19OwoKICAgICAgICAvKioKICAgICAgICAgKiBGdWxsIElzbwogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXh0cmFLZXlEaXNwbGF5TWFwIEZVTExfSVNPX0NIQVJfRElTUExBWSA9IG5ldyBFeHRyYUtleURpc3BsYXlNYXAoKSB7ewogICAgICAgICAgICBwdXRBbGwoQ0xBU1NJQ19BUlJPV1NfRElTUExBWSk7CiAgICAgICAgICAgIHB1dEFsbChXRUxMX0tOT1dOX0NIQVJBQ1RFUlNfRElTUExBWSk7CiAgICAgICAgICAgIHB1dEFsbChMRVNTX0tOT1dOX0NIQVJBQ1RFUlNfRElTUExBWSk7IC8vIE5FVwogICAgICAgICAgICBwdXRBbGwoTklDRVJfTE9PS0lOR19ESVNQTEFZKTsKICAgICAgICAgICAgcHV0QWxsKE5PVF9LTk9XTl9JU09fQ0hBUkFDVEVSUyk7IC8vIE5FVwogICAgICAgIH19OwoKICAgICAgICAvKioKICAgICAgICAgKiBPbmx5IGFycm93cwogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXh0cmFLZXlEaXNwbGF5TWFwIEFSUk9XU19PTkxZX0NIQVJfRElTUExBWSA9IG5ldyBFeHRyYUtleURpc3BsYXlNYXAoKSB7ewogICAgICAgICAgICBwdXRBbGwoQ0xBU1NJQ19BUlJPV1NfRElTUExBWSk7CiAgICAgICAgICAgIC8vIHB1dEFsbCh3ZWxsS25vd25DaGFyYWN0ZXJzRGlzcGxheSk7IC8vIFJFTU9WRUQKICAgICAgICAgICAgLy8gcHV0QWxsKGxlc3NLbm93bkNoYXJhY3RlcnNEaXNwbGF5KTsgLy8gUkVNT1ZFRAogICAgICAgICAgICBwdXRBbGwoTklDRVJfTE9PS0lOR19ESVNQTEFZKTsKICAgICAgICB9fTsKCiAgICAgICAgLyoqCiAgICAgICAgICogQ2xhc3NpYyBzeW1ib2xzIGFuZCBsZXNzIGtub3duIHN5bWJvbHMKICAgICAgICAgKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEV4dHJhS2V5RGlzcGxheU1hcCBMT1RTX09GX0FSUk9XU19DSEFSX0RJU1BMQVkgPSBuZXcgRXh0cmFLZXlEaXNwbGF5TWFwKCkge3sKICAgICAgICAgICAgcHV0QWxsKENMQVNTSUNfQVJST1dTX0RJU1BMQVkpOwogICAgICAgICAgICBwdXRBbGwoV0VMTF9LTk9XTl9DSEFSQUNURVJTX0RJU1BMQVkpOwogICAgICAgICAgICBwdXRBbGwoTEVTU19LTk9XTl9DSEFSQUNURVJTX0RJU1BMQVkpOyAvLyBORVcKICAgICAgICAgICAgcHV0QWxsKE5JQ0VSX0xPT0tJTkdfRElTUExBWSk7CiAgICAgICAgfX07CgogICAgICAgIC8qKgogICAgICAgICAqIFNvbWUgY2xhc3NpYyBzeW1ib2xzIGV2ZXJ5Ym9keSBrbm93cwogICAgICAgICAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXh0cmFLZXlEaXNwbGF5TWFwIERFRkFVTFRfQ0hBUl9ESVNQTEFZID0gbmV3IEV4dHJhS2V5RGlzcGxheU1hcCgpIHt7CiAgICAgICAgICAgIHB1dEFsbChDTEFTU0lDX0FSUk9XU19ESVNQTEFZKTsKICAgICAgICAgICAgcHV0QWxsKFdFTExfS05PV05fQ0hBUkFDVEVSU19ESVNQTEFZKTsKICAgICAgICAgICAgcHV0QWxsKE5JQ0VSX0xPT0tJTkdfRElTUExBWSk7CiAgICAgICAgICAgIC8vIGFsbCBvdGhlciBjaGFyYWN0ZXJzIGFyZSBkaXNwbGF5ZWQgYXMgdGhlbXNlbHZlcwogICAgICAgIH19OwoKICAgIH0KCgoKICAgIC8qKgogICAgICogQWxpYXNlcyBmb3IgdGhlIGtleXMKICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFeHRyYUtleURpc3BsYXlNYXAgQ09OVFJPTF9DSEFSU19BTElBU0VTID0gbmV3IEV4dHJhS2V5RGlzcGxheU1hcCgpIHt7CiAgICAgICAgcHV0KCJFU0NBUEUiLCAiRVNDIik7CiAgICAgICAgcHV0KCJDT05UUk9MIiwgIkNUUkwiKTsKICAgICAgICBwdXQoIlNIRlQiLCAiU0hJRlQiKTsKICAgICAgICBwdXQoIlJFVFVSTiIsICJFTlRFUiIpOyAvLyBUZWNobmljYWxseSBkaWZmZXJlbnQga2V5cywgYnV0IG1vc3QgYXBwbGljYXRpb25zIHdvbid0IHNlZSB0aGUgZGlmZmVyZW5jZQogICAgICAgIHB1dCgiRlVOQ1RJT04iLCAiRk4iKTsKICAgICAgICAvLyBubyBhbGlhcyBmb3IgQUxUCgogICAgICAgIC8vIERpcmVjdGlvbnMgYXJlIHNvbWV0aW1lcyB3cml0dGVuIGFzIGZpcnN0IGFuZCBsYXN0IGxldHRlciBmb3IgYnJldmV0eQogICAgICAgIHB1dCgiTFQiLCAiTEVGVCIpOwogICAgICAgIHB1dCgiUlQiLCAiUklHSFQiKTsKICAgICAgICBwdXQoIkROIiwgIkRPV04iKTsKICAgICAgICAvLyBwdXQoIlVQIiwgIlVQIik7IHdlbGwsICJVUCIgaXMgYWxyZWFkeSB0d28gbGV0dGVycwoKICAgICAgICBwdXQoIlBBR0VVUCIsICJQR1VQIik7CiAgICAgICAgcHV0KCJQQUdFX1VQIiwgIlBHVVAiKTsKICAgICAgICBwdXQoIlBBR0UgVVAiLCAiUEdVUCIpOwogICAgICAgIHB1dCgiUEFHRS1VUCIsICJQR1VQIik7CgogICAgICAgIC8vIG5vIGFsaWFzIGZvciBIT01FCiAgICAgICAgLy8gbm8gYWxpYXMgZm9yIEVORAoKICAgICAgICBwdXQoIlBBR0VET1dOIiwgIlBHRE4iKTsKICAgICAgICBwdXQoIlBBR0VfRE9XTiIsICJQR0ROIik7CiAgICAgICAgcHV0KCJQQUdFLURPV04iLCAiUEdETiIpOwoKICAgICAgICBwdXQoIkRFTEVURSIsICJERUwiKTsKICAgICAgICBwdXQoIkJBQ0tTUEFDRSIsICJCS1NQIik7CgogICAgICAgIC8vIGVhc2llciBmb3Igd3JpdGluZyBpbiB0ZXJtdXgucHJvcGVydGllcwogICAgICAgIHB1dCgiQkFDS1NMQVNIIiwgIlxcIik7CiAgICAgICAgcHV0KCJRVU9URSIsICJcIiIpOwogICAgICAgIHB1dCgiQVBPU1RST1BIRSIsICInIik7CiAgICB9fTsKCn0K
+package com.termux.shared.termux.extrakeys;
+
+import android.view.KeyEvent;
+
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+public class ExtraKeysConstants {
+
+    /** Defines the repetitive keys that can be passed to {@link ExtraKeysView#setRepetitiveKeys(List)}. */
+    public static List<String> PRIMARY_REPETITIVE_KEYS = Arrays.asList(
+        "UP", "DOWN", "LEFT", "RIGHT",
+        "BKSP", "DEL",
+        "PGUP", "PGDN");
+
+
+
+    /** Defines the {@link KeyEvent} for common keys. */
+    public static Map<String, Integer> PRIMARY_KEY_CODES_FOR_STRINGS = new HashMap<String, Integer>() {{
+        put("SPACE", KeyEvent.KEYCODE_SPACE);
+        put("ESC", KeyEvent.KEYCODE_ESCAPE);
+        put("TAB", KeyEvent.KEYCODE_TAB);
+        put("HOME", KeyEvent.KEYCODE_MOVE_HOME);
+        put("END", KeyEvent.KEYCODE_MOVE_END);
+        put("PGUP", KeyEvent.KEYCODE_PAGE_UP);
+        put("PGDN", KeyEvent.KEYCODE_PAGE_DOWN);
+        put("INS", KeyEvent.KEYCODE_INSERT);
+        put("DEL", KeyEvent.KEYCODE_FORWARD_DEL);
+        put("BKSP", KeyEvent.KEYCODE_DEL);
+        put("UP", KeyEvent.KEYCODE_DPAD_UP);
+        put("LEFT", KeyEvent.KEYCODE_DPAD_LEFT);
+        put("RIGHT", KeyEvent.KEYCODE_DPAD_RIGHT);
+        put("DOWN", KeyEvent.KEYCODE_DPAD_DOWN);
+        put("ENTER", KeyEvent.KEYCODE_ENTER);
+        put("F1", KeyEvent.KEYCODE_F1);
+        put("F2", KeyEvent.KEYCODE_F2);
+        put("F3", KeyEvent.KEYCODE_F3);
+        put("F4", KeyEvent.KEYCODE_F4);
+        put("F5", KeyEvent.KEYCODE_F5);
+        put("F6", KeyEvent.KEYCODE_F6);
+        put("F7", KeyEvent.KEYCODE_F7);
+        put("F8", KeyEvent.KEYCODE_F8);
+        put("F9", KeyEvent.KEYCODE_F9);
+        put("F10", KeyEvent.KEYCODE_F10);
+        put("F11", KeyEvent.KEYCODE_F11);
+        put("F12", KeyEvent.KEYCODE_F12);
+    }};
+
+
+
+    /**
+     * HashMap that implements Python dict.get(key, default) function.
+     * Default java.util .get(key) is then the same as .get(key, null);
+     */
+    static class CleverMap<K,V> extends HashMap<K,V> {
+        V get(K key, V defaultValue) {
+            if (containsKey(key))
+                return get(key);
+            else
+                return defaultValue;
+        }
+    }
+
+    public static class ExtraKeyDisplayMap extends CleverMap<String, String> {}
+
+
+
+    /*
+     * Multiple maps are available to quickly change
+     * the style of the keys.
+     */
+
+    public static class EXTRA_KEY_DISPLAY_MAPS {
+        /**
+         * Keys are displayed in a natural looking way, like "→" for "RIGHT"
+         */
+        public static final ExtraKeyDisplayMap CLASSIC_ARROWS_DISPLAY = new ExtraKeyDisplayMap() {{
+            // classic arrow keys (for ◀ ▶ ▲ ▼ @see arrowVariationDisplay)
+            put("LEFT", "←"); // U+2190 ← LEFTWARDS ARROW
+            put("RIGHT", "→"); // U+2192 → RIGHTWARDS ARROW
+            put("UP", "↑"); // U+2191 ↑ UPWARDS ARROW
+            put("DOWN", "↓"); // U+2193 ↓ DOWNWARDS ARROW
+        }};
+
+        public static final ExtraKeyDisplayMap WELL_KNOWN_CHARACTERS_DISPLAY = new ExtraKeyDisplayMap() {{
+            // well known characters // https://en.wikipedia.org/wiki/{Enter_key, Tab_key, Delete_key}
+            put("ENTER", "↲"); // U+21B2 ↲ DOWNWARDS ARROW WITH TIP LEFTWARDS
+            put("TAB", "↹"); // U+21B9 ↹ LEFTWARDS ARROW TO BAR OVER RIGHTWARDS ARROW TO BAR
+            put("BKSP", "⌫"); // U+232B ⌫ ERASE TO THE LEFT sometimes seen and easy to understand
+            put("DEL", "⌦"); // U+2326 ⌦ ERASE TO THE RIGHT not well known but easy to understand
+            put("DRAWER", "☰"); // U+2630 ☰ TRIGRAM FOR HEAVEN not well known but easy to understand
+            put("KEYBOARD", "⌨"); // U+2328 ⌨ KEYBOARD not well known but easy to understand
+            put("PASTE", "⎘"); // U+2398
+            put("SCROLL", "⇳"); // U+21F3
+        }};
+
+        public static final ExtraKeyDisplayMap LESS_KNOWN_CHARACTERS_DISPLAY = new ExtraKeyDisplayMap() {{
+            // https://en.wikipedia.org/wiki/{Home_key, End_key, Page_Up_and_Page_Down_keys}
+            // home key can mean "goto the beginning of line" or "goto first page" depending on context, hence the diagonal
+            put("HOME", "⇱"); // from IEC 9995 // U+21F1 ⇱ NORTH WEST ARROW TO CORNER
+            put("END", "⇲"); // from IEC 9995 // ⇲ // U+21F2 ⇲ SOUTH EAST ARROW TO CORNER
+            put("PGUP", "⇑"); // no ISO character exists, U+21D1 ⇑ UPWARDS DOUBLE ARROW will do the trick
+            put("PGDN", "⇓"); // no ISO character exists, U+21D3 ⇓ DOWNWARDS DOUBLE ARROW will do the trick
+        }};
+
+        public static final ExtraKeyDisplayMap ARROW_TRIANGLE_VARIATION_DISPLAY = new ExtraKeyDisplayMap() {{
+            // alternative to classic arrow keys
+            put("LEFT", "◀"); // U+25C0 ◀ BLACK LEFT-POINTING TRIANGLE
+            put("RIGHT", "▶"); // U+25B6 ▶ BLACK RIGHT-POINTING TRIANGLE
+            put("UP", "▲"); // U+25B2 ▲ BLACK UP-POINTING TRIANGLE
+            put("DOWN", "▼"); // U+25BC ▼ BLACK DOWN-POINTING TRIANGLE
+        }};
+
+        public static final ExtraKeyDisplayMap NOT_KNOWN_ISO_CHARACTERS = new ExtraKeyDisplayMap() {{
+            // Control chars that are more clear as text // https://en.wikipedia.org/wiki/{Function_key, Alt_key, Control_key, Esc_key}
+            // put("FN", "FN"); // no ISO character exists
+            put("CTRL", "⎈"); // ISO character "U+2388 ⎈ HELM SYMBOL" is unknown to people and never printed on computers, however "U+25C7 ◇ WHITE DIAMOND" is a nice presentation, and "^" for terminal app and mac is often used
+            put("ALT", "⎇"); // ISO character "U+2387 ⎇ ALTERNATIVE KEY SYMBOL'" is unknown to people and only printed as the Option key "⌥" on Mac computer
+            put("ESC", "⎋"); // ISO character "U+238B ⎋ BROKEN CIRCLE WITH NORTHWEST ARROW" is unknown to people and not often printed on computers
+        }};
+
+        public static final ExtraKeyDisplayMap NICER_LOOKING_DISPLAY = new ExtraKeyDisplayMap() {{
+            // nicer looking for most cases
+            put("-", "―"); // U+2015 ― HORIZONTAL BAR
+        }};
+
+        /**
+         * Full Iso
+         */
+        public static final ExtraKeyDisplayMap FULL_ISO_CHAR_DISPLAY = new ExtraKeyDisplayMap() {{
+            putAll(CLASSIC_ARROWS_DISPLAY);
+            putAll(WELL_KNOWN_CHARACTERS_DISPLAY);
+            putAll(LESS_KNOWN_CHARACTERS_DISPLAY); // NEW
+            putAll(NICER_LOOKING_DISPLAY);
+            putAll(NOT_KNOWN_ISO_CHARACTERS); // NEW
+        }};
+
+        /**
+         * Only arrows
+         */
+        public static final ExtraKeyDisplayMap ARROWS_ONLY_CHAR_DISPLAY = new ExtraKeyDisplayMap() {{
+            putAll(CLASSIC_ARROWS_DISPLAY);
+            // putAll(wellKnownCharactersDisplay); // REMOVED
+            // putAll(lessKnownCharactersDisplay); // REMOVED
+            putAll(NICER_LOOKING_DISPLAY);
+        }};
+
+        /**
+         * Classic symbols and less known symbols
+         */
+        public static final ExtraKeyDisplayMap LOTS_OF_ARROWS_CHAR_DISPLAY = new ExtraKeyDisplayMap() {{
+            putAll(CLASSIC_ARROWS_DISPLAY);
+            putAll(WELL_KNOWN_CHARACTERS_DISPLAY);
+            putAll(LESS_KNOWN_CHARACTERS_DISPLAY); // NEW
+            putAll(NICER_LOOKING_DISPLAY);
+        }};
+
+        /**
+         * Some classic symbols everybody knows
+         */
+        public static final ExtraKeyDisplayMap DEFAULT_CHAR_DISPLAY = new ExtraKeyDisplayMap() {{
+            putAll(CLASSIC_ARROWS_DISPLAY);
+            putAll(WELL_KNOWN_CHARACTERS_DISPLAY);
+            putAll(NICER_LOOKING_DISPLAY);
+            // all other characters are displayed as themselves
+        }};
+
+    }
+
+
+
+    /**
+     * Aliases for the keys
+     */
+    public static final ExtraKeyDisplayMap CONTROL_CHARS_ALIASES = new ExtraKeyDisplayMap() {{
+        put("ESCAPE", "ESC");
+        put("CONTROL", "CTRL");
+        put("SHFT", "SHIFT");
+        put("RETURN", "ENTER"); // Technically different keys, but most applications won't see the difference
+        put("FUNCTION", "FN");
+        // no alias for ALT
+
+        // Directions are sometimes written as first and last letter for brevety
+        put("LT", "LEFT");
+        put("RT", "RIGHT");
+        put("DN", "DOWN");
+        // put("UP", "UP"); well, "UP" is already two letters
+
+        put("PAGEUP", "PGUP");
+        put("PAGE_UP", "PGUP");
+        put("PAGE UP", "PGUP");
+        put("PAGE-UP", "PGUP");
+
+        // no alias for HOME
+        // no alias for END
+
+        put("PAGEDOWN", "PGDN");
+        put("PAGE_DOWN", "PGDN");
+        put("PAGE-DOWN", "PGDN");
+
+        put("DELETE", "DEL");
+        put("BACKSPACE", "BKSP");
+
+        // easier for writing in termux.properties
+        put("BACKSLASH", "\\");
+        put("QUOTE", "\"");
+        put("APOSTROPHE", "'");
+    }};
+
+}

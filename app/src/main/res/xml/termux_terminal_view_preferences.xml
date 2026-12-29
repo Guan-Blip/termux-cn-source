@@ -1,1 +1,15 @@
-PFByZWZlcmVuY2VTY3JlZW4geG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iPgoKICAgIDxQcmVmZXJlbmNlQ2F0ZWdvcnkKICAgICAgICBhcHA6a2V5PSJ2aWV3IgogICAgICAgIGFwcDp0aXRsZT0iQHN0cmluZy90ZXJtdXhfdGVybWluYWxfdmlld192aWV3X2hlYWRlciI+CgogICAgICAgIDxTd2l0Y2hQcmVmZXJlbmNlQ29tcGF0CiAgICAgICAgICAgIGFwcDprZXk9InRlcm1pbmFsX21hcmdpbl9hZGp1c3RtZW50IgogICAgICAgICAgICBhcHA6c3VtbWFyeU9mZj0iQHN0cmluZy90ZXJtdXhfdGVybWluYWxfdmlld190ZXJtaW5hbF9tYXJnaW5fYWRqdXN0bWVudF9vZmYiCiAgICAgICAgICAgIGFwcDpzdW1tYXJ5T249IkBzdHJpbmcvdGVybXV4X3Rlcm1pbmFsX3ZpZXdfdGVybWluYWxfbWFyZ2luX2FkanVzdG1lbnRfb24iCiAgICAgICAgICAgIGFwcDp0aXRsZT0iQHN0cmluZy90ZXJtdXhfdGVybWluYWxfdmlld190ZXJtaW5hbF9tYXJnaW5fYWRqdXN0bWVudF90aXRsZSIgLz4KCiAgICA8L1ByZWZlcmVuY2VDYXRlZ29yeT4KCjwvUHJlZmVyZW5jZVNjcmVlbj4K
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        app:key="view"
+        app:title="@string/termux_terminal_view_view_header">
+
+        <SwitchPreferenceCompat
+            app:key="terminal_margin_adjustment"
+            app:summaryOff="@string/termux_terminal_view_terminal_margin_adjustment_off"
+            app:summaryOn="@string/termux_terminal_view_terminal_margin_adjustment_on"
+            app:title="@string/termux_terminal_view_terminal_margin_adjustment_title" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

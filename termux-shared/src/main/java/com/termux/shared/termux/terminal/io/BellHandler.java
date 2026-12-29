@@ -1,1 +1,79 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXgudGVybWluYWwuaW87CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkOwppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyOwppbXBvcnQgYW5kcm9pZC5vcy5Mb29wZXI7CmltcG9ydCBhbmRyb2lkLm9zLlN5c3RlbUNsb2NrOwppbXBvcnQgYW5kcm9pZC5vcy5WaWJyYXRpb25FZmZlY3Q7CmltcG9ydCBhbmRyb2lkLm9zLlZpYnJhdG9yOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmxvZ2dlci5Mb2dnZXI7CgpwdWJsaWMgY2xhc3MgQmVsbEhhbmRsZXIgewogICAgcHJpdmF0ZSBzdGF0aWMgQmVsbEhhbmRsZXIgaW5zdGFuY2UgPSBudWxsOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgT2JqZWN0IGxvY2sgPSBuZXcgT2JqZWN0KCk7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIExPR19UQUcgPSAiQmVsbEhhbmRsZXIiOwoKICAgIHB1YmxpYyBzdGF0aWMgQmVsbEhhbmRsZXIgZ2V0SW5zdGFuY2UoQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgaWYgKGluc3RhbmNlID09IG51bGwpIHsKICAgICAgICAgICAgc3luY2hyb25pemVkIChsb2NrKSB7CiAgICAgICAgICAgICAgICBpZiAoaW5zdGFuY2UgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIGluc3RhbmNlID0gbmV3IEJlbGxIYW5kbGVyKChWaWJyYXRvcikgY29udGV4dC5nZXRBcHBsaWNhdGlvbkNvbnRleHQoKS5nZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuVklCUkFUT1JfU0VSVklDRSkpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gaW5zdGFuY2U7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBEVVJBVElPTiA9IDUwOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBNSU5fUEFVU0UgPSAzICogRFVSQVRJT047CgogICAgcHJpdmF0ZSBmaW5hbCBIYW5kbGVyIGhhbmRsZXIgPSBuZXcgSGFuZGxlcihMb29wZXIuZ2V0TWFpbkxvb3BlcigpKTsKICAgIHByaXZhdGUgbG9uZyBsYXN0QmVsbCA9IDA7CiAgICBwcml2YXRlIGZpbmFsIFJ1bm5hYmxlIGJlbGxSdW5uYWJsZTsKCiAgICBwcml2YXRlIEJlbGxIYW5kbGVyKGZpbmFsIFZpYnJhdG9yIHZpYnJhdG9yKSB7CiAgICAgICAgYmVsbFJ1bm5hYmxlID0gbmV3IFJ1bm5hYmxlKCkgewogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIHZvaWQgcnVuKCkgewogICAgICAgICAgICAgICAgaWYgKHZpYnJhdG9yICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlicmF0b3IudmlicmF0ZShWaWJyYXRpb25FZmZlY3QuY3JlYXRlT25lU2hvdChEVVJBVElPTiwgVmlicmF0aW9uRWZmZWN0LkRFRkFVTFRfQU1QTElUVURFKSk7CiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWJyYXRvci52aWJyYXRlKERVUkFUSU9OKTsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIElzc3VlIG9uIHNhbXN1bmcgZGV2aWNlcyBvbiBhbmRyb2lkIDgKICAgICAgICAgICAgICAgICAgICAgICAgLy8gamF2YS5sYW5nLk51bGxQb2ludGVyRXhjZXB0aW9uOiBBdHRlbXB0IHRvIHJlYWQgZnJvbSBmaWVsZCAnYW5kcm9pZC5vcy5WaWJyYXRpb25FZmZlY3QgY29tLmFuZHJvaWQuc2VydmVyLlZpYnJhdG9yU2VydmljZSRWaWJyYXRpb24ubUVmZmVjdCcgb24gYSBudWxsIG9iamVjdCByZWZlcmVuY2UKICAgICAgICAgICAgICAgICAgICAgICAgTG9nZ2VyLmxvZ1N0YWNrVHJhY2VXaXRoTWVzc2FnZShMT0dfVEFHLCAiRmFpbGVkIHRvIHJ1biB2aWJyYXRvciIsIGUpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH07CiAgICB9CgogICAgcHVibGljIHN5bmNocm9uaXplZCB2b2lkIGRvQmVsbCgpIHsKICAgICAgICBsb25nIG5vdyA9IG5vdygpOwogICAgICAgIGxvbmcgdGltZVNpbmNlTGFzdEJlbGwgPSBub3cgLSBsYXN0QmVsbDsKCiAgICAgICAgaWYgKHRpbWVTaW5jZUxhc3RCZWxsIDwgMCkgewogICAgICAgICAgICAvLyB0aGVyZSBpcyBhIG5leHQgYmVsbCBwZW5kaW5nOyBkb24ndCBzY2hlZHVsZSBhbm90aGVyIG9uZQogICAgICAgIH0gZWxzZSBpZiAodGltZVNpbmNlTGFzdEJlbGwgPCBNSU5fUEFVU0UpIHsKICAgICAgICAgICAgLy8gdGhlcmUgd2FzIGEgYmVsbCByZWNlbnRseSwgc2NoZWR1bGUgdGhlIG5leHQgb25lCiAgICAgICAgICAgIGhhbmRsZXIucG9zdERlbGF5ZWQoYmVsbFJ1bm5hYmxlLCBNSU5fUEFVU0UgLSB0aW1lU2luY2VMYXN0QmVsbCk7CiAgICAgICAgICAgIGxhc3RCZWxsID0gbGFzdEJlbGwgKyBNSU5fUEFVU0U7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgLy8gdGhlIGxhc3QgYmVsbCB3YXMgbG9uZyBhZ28sIGRvIGl0IG5vdwogICAgICAgICAgICBiZWxsUnVubmFibGUucnVuKCk7CiAgICAgICAgICAgIGxhc3RCZWxsID0gbm93OwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGxvbmcgbm93KCkgewogICAgICAgIHJldHVybiBTeXN0ZW1DbG9jay51cHRpbWVNaWxsaXMoKTsKICAgIH0KfQo=
+package com.termux.shared.termux.terminal.io;
+
+import android.content.Context;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.SystemClock;
+import android.os.VibrationEffect;
+import android.os.Vibrator;
+
+import com.termux.shared.logger.Logger;
+
+public class BellHandler {
+    private static BellHandler instance = null;
+    private static final Object lock = new Object();
+
+    private static final String LOG_TAG = "BellHandler";
+
+    public static BellHandler getInstance(Context context) {
+        if (instance == null) {
+            synchronized (lock) {
+                if (instance == null) {
+                    instance = new BellHandler((Vibrator) context.getApplicationContext().getSystemService(Context.VIBRATOR_SERVICE));
+                }
+            }
+        }
+
+        return instance;
+    }
+
+    private static final long DURATION = 50;
+    private static final long MIN_PAUSE = 3 * DURATION;
+
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private long lastBell = 0;
+    private final Runnable bellRunnable;
+
+    private BellHandler(final Vibrator vibrator) {
+        bellRunnable = new Runnable() {
+            @Override
+            public void run() {
+                if (vibrator != null) {
+                    try {
+                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                            vibrator.vibrate(VibrationEffect.createOneShot(DURATION, VibrationEffect.DEFAULT_AMPLITUDE));
+                        } else {
+                            vibrator.vibrate(DURATION);
+                        }
+                    } catch (Exception e) {
+                        // Issue on samsung devices on android 8
+                        // java.lang.NullPointerException: Attempt to read from field 'android.os.VibrationEffect com.android.server.VibratorService$Vibration.mEffect' on a null object reference
+                        Logger.logStackTraceWithMessage(LOG_TAG, "Failed to run vibrator", e);
+                    }
+                }
+            }
+        };
+    }
+
+    public synchronized void doBell() {
+        long now = now();
+        long timeSinceLastBell = now - lastBell;
+
+        if (timeSinceLastBell < 0) {
+            // there is a next bell pending; don't schedule another one
+        } else if (timeSinceLastBell < MIN_PAUSE) {
+            // there was a bell recently, schedule the next one
+            handler.postDelayed(bellRunnable, MIN_PAUSE - timeSinceLastBell);
+            lastBell = lastBell + MIN_PAUSE;
+        } else {
+            // the last bell was long ago, do it now
+            bellRunnable.run();
+            lastBell = now;
+        }
+    }
+
+    private long now() {
+        return SystemClock.uptimeMillis();
+    }
+}

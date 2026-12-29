@@ -1,1 +1,303 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5uZXQuc29ja2V0LmxvY2FsOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5lcnJvcnMuRXJyb3I7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5maWxlLkZpbGVVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmpuaS5tb2RlbHMuSm5pUmVzdWx0OwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubG9nZ2VyLkxvZ2dlcjsKCmltcG9ydCBqYXZhLmlvLkNsb3NlYWJsZTsKaW1wb3J0IGphdmEuaW8uRmlsZTsKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LlN0YW5kYXJkQ2hhcnNldHM7CgovKiogVGhlIHNlcnZlciBzb2NrZXQgZm9yIHtAbGluayBMb2NhbFNvY2tldE1hbmFnZXJ9LiAqLwpwdWJsaWMgY2xhc3MgTG9jYWxTZXJ2ZXJTb2NrZXQgaW1wbGVtZW50cyBDbG9zZWFibGUgewoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIExPR19UQUcgPSAiTG9jYWxTZXJ2ZXJTb2NrZXQiOwoKICAgIC8qKiBUaGUge0BsaW5rIExvY2FsU29ja2V0TWFuYWdlcn0gaW5zdGFuY2UgZm9yIHRoZSBsb2NhbCBzb2NrZXQuICovCiAgICBATm9uTnVsbCBwcm90ZWN0ZWQgZmluYWwgTG9jYWxTb2NrZXRNYW5hZ2VyIG1Mb2NhbFNvY2tldE1hbmFnZXI7CgogICAgLyoqIFRoZSB7QGxpbmsgTG9jYWxTb2NrZXRSdW5Db25maWd9IGNvbnRhaW5pbmcgcnVuIGNvbmZpZyBmb3IgdGhlIHtAbGluayBMb2NhbFNlcnZlclNvY2tldH0uICovCiAgICBATm9uTnVsbCBwcm90ZWN0ZWQgZmluYWwgTG9jYWxTb2NrZXRSdW5Db25maWcgbUxvY2FsU29ja2V0UnVuQ29uZmlnOwoKICAgIC8qKiBUaGUge0BsaW5rIElMb2NhbFNvY2tldE1hbmFnZXJ9IGNsaWVudCBmb3IgdGhlIHtAbGluayBMb2NhbFNvY2tldE1hbmFnZXJ9LiAqLwogICAgQE5vbk51bGwgcHJvdGVjdGVkIGZpbmFsIElMb2NhbFNvY2tldE1hbmFnZXIgbUxvY2FsU29ja2V0TWFuYWdlckNsaWVudDsKCiAgICAvKiogVGhlIHtAbGluayBDbGllbnRTb2NrZXRMaXN0ZW5lcn0ge0BsaW5rIFRocmVhZH0gZm9yIHRoZSB7QGxpbmsgTG9jYWxTZXJ2ZXJTb2NrZXR9LiAqLwogICAgQE5vbk51bGwgcHJvdGVjdGVkIGZpbmFsIFRocmVhZCBtQ2xpZW50U29ja2V0TGlzdGVuZXI7CgogICAgLyoqCiAgICAgKiBUaGUgcmVxdWlyZWQgcGVybWlzc2lvbnMgZm9yIHNlcnZlciBzb2NrZXQgZmlsZSBwYXJlbnQgZGlyZWN0b3J5LgogICAgICogQ3JlYXRpb24gb2YgYSBuZXcgc29ja2V0IHdpbGwgZmFpbCBpZiB0aGUgc2VydmVyIHN0YXJ0ZXIgYXBwIHByb2Nlc3MgZG9lcyBub3QgaGF2ZQogICAgICogd3JpdGUgYW5kIHNlYXJjaCAoZXhlY3V0ZSkgcGVybWlzc2lvbiBvbiB0aGUgZGlyZWN0b3J5IGluIHdoaWNoIHRoZSBzb2NrZXQgaXMgY3JlYXRlZC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgU0VSVkVSX1NPQ0tFVF9QQVJFTlRfRElSRUNUT1JZX1BFUk1JU1NJT05TID0gInJ3eCI7IC8vIERlZmF1bHQ6ICJyd3giCgogICAgLyoqCiAgICAgKiBDcmVhdGUgYW4gbmV3IGluc3RhbmNlIG9mIHtAbGluayBMb2NhbFNlcnZlclNvY2tldH0uCiAgICAgKgogICAgICogQHBhcmFtIGxvY2FsU29ja2V0TWFuYWdlciBUaGUge0BsaW5rICNtTG9jYWxTb2NrZXRNYW5hZ2VyfSB2YWx1ZS4KICAgICAqLwogICAgcHJvdGVjdGVkIExvY2FsU2VydmVyU29ja2V0KEBOb25OdWxsIExvY2FsU29ja2V0TWFuYWdlciBsb2NhbFNvY2tldE1hbmFnZXIpIHsKICAgICAgICBtTG9jYWxTb2NrZXRNYW5hZ2VyID0gbG9jYWxTb2NrZXRNYW5hZ2VyOwogICAgICAgIG1Mb2NhbFNvY2tldFJ1bkNvbmZpZyA9IGxvY2FsU29ja2V0TWFuYWdlci5nZXRMb2NhbFNvY2tldFJ1bkNvbmZpZygpOwogICAgICAgIG1Mb2NhbFNvY2tldE1hbmFnZXJDbGllbnQgPSBtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0TG9jYWxTb2NrZXRNYW5hZ2VyQ2xpZW50KCk7CiAgICAgICAgbUNsaWVudFNvY2tldExpc3RlbmVyID0gbmV3IFRocmVhZChuZXcgQ2xpZW50U29ja2V0TGlzdGVuZXIoKSk7CiAgICB9CgogICAgLyoqIFN0YXJ0IHNlcnZlciBieSBjcmVhdGluZyBzZXJ2ZXIgc29ja2V0LiAqLwogICAgcHVibGljIHN5bmNocm9uaXplZCBFcnJvciBzdGFydCgpIHsKICAgICAgICBMb2dnZXIubG9nRGVidWcoTE9HX1RBRywgInN0YXJ0Iik7CgogICAgICAgIFN0cmluZyBwYXRoID0gbUxvY2FsU29ja2V0UnVuQ29uZmlnLmdldFBhdGgoKTsKICAgICAgICBpZiAocGF0aCA9PSBudWxsIHx8IHBhdGguaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHJldHVybiBMb2NhbFNvY2tldEVycm5vLkVSUk5PX1NFUlZFUl9TT0NLRVRfUEFUSF9OVUxMX09SX0VNUFRZLmdldEVycm9yKG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRUaXRsZSgpKTsKICAgICAgICB9CiAgICAgICAgaWYgKCFtTG9jYWxTb2NrZXRSdW5Db25maWcuaXNBYnN0cmFjdE5hbWVzcGFjZVNvY2tldCgpKSB7CiAgICAgICAgICAgIHBhdGggPSBGaWxlVXRpbHMuZ2V0Q2Fub25pY2FsUGF0aChwYXRoLCBudWxsKTsKICAgICAgICB9CgogICAgICAgIC8vIE9uIExpbnV4LCBzdW5fcGF0aCBpcyAxMDggYnl0ZXMgKFVOSVhfUEFUSF9NQVgpIGluIHNpemUsIHNvIGRvIGFuIGVhcmx5IGNoZWNrIGhlcmUgdG8KICAgICAgICAvLyBwcmV2ZW50IHVzZWxlc3MgcGFyZW50IGRpcmVjdG9yeSBjcmVhdGlvbiBzaW5jZSBjcmVhdGVTZXJ2ZXJTb2NrZXQoKSBjYWxsIHdpbGwgZmFpbCBzaW5jZQogICAgICAgIC8vIHRoZXJlIGlzIGEgbmF0aXZlIGNoZWNrIGFzIHdlbGwuCiAgICAgICAgaWYgKHBhdGguZ2V0Qnl0ZXMoU3RhbmRhcmRDaGFyc2V0cy5VVEZfOCkubGVuZ3RoID4gMTA4KSB7CiAgICAgICAgICAgIHJldHVybiBMb2NhbFNvY2tldEVycm5vLkVSUk5PX1NFUlZFUl9TT0NLRVRfUEFUSF9UT09fTE9ORy5nZXRFcnJvcihtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0VGl0bGUoKSwgcGF0aCk7CiAgICAgICAgfQoKICAgICAgICBpbnQgYmFja2xvZyA9IG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRCYWNrbG9nKCk7CiAgICAgICAgaWYgKGJhY2tsb2cgPD0gMCkgewogICAgICAgICAgICByZXR1cm4gTG9jYWxTb2NrZXRFcnJuby5FUlJOT19TRVJWRVJfU09DS0VUX0JBQ0tMT0dfSU5WQUxJRC5nZXRFcnJvcihtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0VGl0bGUoKSwgYmFja2xvZyk7CiAgICAgICAgfQoKICAgICAgICBFcnJvciBlcnJvcjsKCiAgICAgICAgLy8gSWYgc2VydmVyIHNvY2tldCBpcyBub3QgaW4gYWJzdHJhY3QgbmFtZXNwYWNlCiAgICAgICAgaWYgKCFtTG9jYWxTb2NrZXRSdW5Db25maWcuaXNBYnN0cmFjdE5hbWVzcGFjZVNvY2tldCgpKSB7CiAgICAgICAgICAgIGlmICghcGF0aC5zdGFydHNXaXRoKCIvIikpCiAgICAgICAgICAgICAgICByZXR1cm4gTG9jYWxTb2NrZXRFcnJuby5FUlJOT19TRVJWRVJfU09DS0VUX1BBVEhfTk9UX0FCU09MVVRFLmdldEVycm9yKG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRUaXRsZSgpLCBwYXRoKTsKCiAgICAgICAgICAgIC8vIENyZWF0ZSB0aGUgc2VydmVyIHNvY2tldCBmaWxlIHBhcmVudCBkaXJlY3RvcnkgYW5kIHNldCBTRVJWRVJfU09DS0VUX1BBUkVOVF9ESVJFQ1RPUllfUEVSTUlTU0lPTlMgaWYgbWlzc2luZwogICAgICAgICAgICBTdHJpbmcgc29ja2V0UGFyZW50UGF0aCA9IG5ldyBGaWxlKHBhdGgpLmdldFBhcmVudCgpOwogICAgICAgICAgICBlcnJvciA9IEZpbGVVdGlscy52YWxpZGF0ZURpcmVjdG9yeUZpbGVFeGlzdGVuY2VBbmRQZXJtaXNzaW9ucyhtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0VGl0bGUoKSArICIgc2VydmVyIHNvY2tldCBmaWxlIHBhcmVudCIsCiAgICAgICAgICAgICAgICBzb2NrZXRQYXJlbnRQYXRoLAogICAgICAgICAgICAgICAgbnVsbCwgdHJ1ZSwKICAgICAgICAgICAgICAgIFNFUlZFUl9TT0NLRVRfUEFSRU5UX0RJUkVDVE9SWV9QRVJNSVNTSU9OUywgdHJ1ZSwgdHJ1ZSwKICAgICAgICAgICAgICAgIGZhbHNlLCBmYWxzZSk7CiAgICAgICAgICAgIGlmIChlcnJvciAhPSBudWxsKQogICAgICAgICAgICAgICAgcmV0dXJuIGVycm9yOwoKCiAgICAgICAgICAgIC8vIERlbGV0ZSB0aGUgc2VydmVyIHNvY2tldCBmaWxlIHRvIHN0b3AgYW55IGV4aXN0aW5nIHNlcnZlcnMgYW5kIGZvciBiaW5kKCkgdG8gc3VjY2VlZAogICAgICAgICAgICBlcnJvciA9IGRlbGV0ZVNlcnZlclNvY2tldEZpbGUoKTsKICAgICAgICAgICAgaWYgKGVycm9yICE9IG51bGwpCiAgICAgICAgICAgICAgICByZXR1cm4gZXJyb3I7CiAgICAgICAgfQoKICAgICAgICAvLyBDcmVhdGUgdGhlIHNlcnZlciBzb2NrZXQKICAgICAgICBKbmlSZXN1bHQgcmVzdWx0ID0gTG9jYWxTb2NrZXRNYW5hZ2VyLmNyZWF0ZVNlcnZlclNvY2tldChtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0TG9nVGl0bGUoKSArICIgKHNlcnZlcikiLAogICAgICAgICAgICBwYXRoLmdldEJ5dGVzKFN0YW5kYXJkQ2hhcnNldHMuVVRGXzgpLCBiYWNrbG9nKTsKICAgICAgICBpZiAocmVzdWx0ID09IG51bGwgfHwgcmVzdWx0LnJldHZhbCAhPSAwKSB7CiAgICAgICAgICAgIHJldHVybiBMb2NhbFNvY2tldEVycm5vLkVSUk5PX0NSRUFURV9TRVJWRVJfU09DS0VUX0ZBSUxFRC5nZXRFcnJvcihtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0VGl0bGUoKSwgSm5pUmVzdWx0LmdldEVycm9yU3RyaW5nKHJlc3VsdCkpOwogICAgICAgIH0KCiAgICAgICAgaW50IGZkID0gcmVzdWx0LmludERhdGE7CiAgICAgICAgaWYgKGZkIDwgMCkgewogICAgICAgICAgICByZXR1cm4gTG9jYWxTb2NrZXRFcnJuby5FUlJOT19TRVJWRVJfU09DS0VUX0ZEX0lOVkFMSUQuZ2V0RXJyb3IoZmQsIG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRUaXRsZSgpKTsKICAgICAgICB9CgogICAgICAgIC8vIFVwZGF0ZSBmZCB0byBzaWduaWZ5IHRoYXQgc2VydmVyIHNvY2tldCBoYXMgYmVlbiBjcmVhdGVkIHN1Y2Nlc3NmdWxseQogICAgICAgIG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5zZXRGRChmZCk7CgogICAgICAgIG1DbGllbnRTb2NrZXRMaXN0ZW5lci5zZXRVbmNhdWdodEV4Y2VwdGlvbkhhbmRsZXIobUxvY2FsU29ja2V0TWFuYWdlci5nZXRMb2NhbFNvY2tldE1hbmFnZXJDbGllbnRUaHJlYWRVRUgoKSk7CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIC8vIFN0YXJ0IGxpc3RlbmluZyB0byBzZXJ2ZXIgY2xpZW50cwogICAgICAgICAgICBtQ2xpZW50U29ja2V0TGlzdGVuZXIuc3RhcnQoKTsKICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gZSkgewogICAgICAgICAgICBMb2dnZXIubG9nU3RhY2tUcmFjZVdpdGhNZXNzYWdlKExPR19UQUcsICJtQ2xpZW50U29ja2V0TGlzdGVuZXIgc3RhcnQgZmFpbGVkIiwgZSk7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KCiAgICAvKiogU3RvcCBzZXJ2ZXIuICovCiAgICBwdWJsaWMgc3luY2hyb25pemVkIEVycm9yIHN0b3AoKSB7CiAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJzdG9wIik7CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIC8vIFN0b3AgdGhlIExvY2FsQ2xpZW50U29ja2V0IGxpc3RlbmVyLgogICAgICAgICAgICBtQ2xpZW50U29ja2V0TGlzdGVuZXIuaW50ZXJydXB0KCk7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGlnbm9yZWQpIHt9CgogICAgICAgIEVycm9yIGVycm9yID0gY2xvc2VTZXJ2ZXJTb2NrZXQoZmFsc2UpOwogICAgICAgIGlmIChlcnJvciAhPSBudWxsKQogICAgICAgICAgICByZXR1cm4gZXJyb3I7CgogICAgICAgIHJldHVybiBkZWxldGVTZXJ2ZXJTb2NrZXRGaWxlKCk7CiAgICB9CgogICAgLyoqIENsb3NlIHNlcnZlciBzb2NrZXQuICovCiAgICBwdWJsaWMgc3luY2hyb25pemVkIEVycm9yIGNsb3NlU2VydmVyU29ja2V0KGJvb2xlYW4gbG9nRXJyb3JNZXNzYWdlKSB7CiAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJjbG9zZVNlcnZlclNvY2tldCIpOwoKICAgICAgICB0cnkgewogICAgICAgICAgICBjbG9zZSgpOwogICAgICAgIH0gY2F0Y2ggKElPRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgRXJyb3IgZXJyb3IgPSBMb2NhbFNvY2tldEVycm5vLkVSUk5PX0NMT1NFX1NFUlZFUl9TT0NLRVRfRkFJTEVEX1dJVEhfRVhDRVBUSU9OLmdldEVycm9yKGUsIG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRUaXRsZSgpLCBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgICAgIGlmIChsb2dFcnJvck1lc3NhZ2UpCiAgICAgICAgICAgICAgICBMb2dnZXIubG9nRXJyb3JFeHRlbmRlZChMT0dfVEFHLCBlcnJvci5nZXRFcnJvckxvZ1N0cmluZygpKTsKICAgICAgICAgICAgcmV0dXJuIGVycm9yOwogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgLyoqIEltcGxlbWVudGF0aW9uIGZvciB7QGxpbmsgQ2xvc2VhYmxlI2Nsb3NlKCl9IHRvIGNsb3NlIHNlcnZlciBzb2NrZXQuICovCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBzeW5jaHJvbml6ZWQgdm9pZCBjbG9zZSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgTG9nZ2VyLmxvZ0RlYnVnKExPR19UQUcsICJjbG9zZSIpOwoKICAgICAgICBpbnQgZmQgPSBtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0RkQoKTsKCiAgICAgICAgaWYgKGZkID49IDApIHsKICAgICAgICAgICAgSm5pUmVzdWx0IHJlc3VsdCA9IExvY2FsU29ja2V0TWFuYWdlci5jbG9zZVNvY2tldChtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0TG9nVGl0bGUoKSArICIgKHNlcnZlcikiLCBmZCk7CiAgICAgICAgICAgIGlmIChyZXN1bHQgPT0gbnVsbCB8fCByZXN1bHQucmV0dmFsICE9IDApIHsKICAgICAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbihKbmlSZXN1bHQuZ2V0RXJyb3JTdHJpbmcocmVzdWx0KSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gVXBkYXRlIGZkIHRvIHNpZ25pZnkgdGhhdCBzZXJ2ZXIgc29ja2V0IGhhcyBiZWVuIGNsb3NlZAogICAgICAgICAgICBtTG9jYWxTb2NrZXRSdW5Db25maWcuc2V0RkQoLTEpOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIERlbGV0ZSBzZXJ2ZXIgc29ja2V0IGZpbGUgaWYgbm90IGFuIGFic3RyYWN0IG5hbWVzcGFjZSBzb2NrZXQuIFRoaXMgd2lsbCBjYXVzZSBhbnkgZXhpc3RpbmcKICAgICAqIHJ1bm5pbmcgc2VydmVyIHRvIHN0b3AuCiAgICAgKi8KICAgIHByaXZhdGUgRXJyb3IgZGVsZXRlU2VydmVyU29ja2V0RmlsZSgpIHsKICAgICAgICBpZiAoIW1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5pc0Fic3RyYWN0TmFtZXNwYWNlU29ja2V0KCkpCiAgICAgICAgICAgIHJldHVybiBGaWxlVXRpbHMuZGVsZXRlU29ja2V0RmlsZShtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0VGl0bGUoKSArICIgc2VydmVyIHNvY2tldCBmaWxlIiwgbUxvY2FsU29ja2V0UnVuQ29uZmlnLmdldFBhdGgoKSwgdHJ1ZSk7CiAgICAgICAgZWxzZQogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KCiAgICAvKiogTGlzdGVuIGFuZCBhY2NlcHQgbmV3IHtAbGluayBMb2NhbENsaWVudFNvY2tldH0uICovCiAgICBwdWJsaWMgTG9jYWxDbGllbnRTb2NrZXQgYWNjZXB0KCkgewogICAgICAgIExvZ2dlci5sb2dWZXJib3NlKExPR19UQUcsICJhY2NlcHQiKTsKCiAgICAgICAgaW50IGNsaWVudEZEOwogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIC8vIElmIHNlcnZlciBzb2NrZXQgY2xvc2VkCiAgICAgICAgICAgIGludCBmZCA9IG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRGRCgpOwogICAgICAgICAgICBpZiAoZmQgPCAwKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgSm5pUmVzdWx0IHJlc3VsdCA9IExvY2FsU29ja2V0TWFuYWdlci5hY2NlcHQobUxvY2FsU29ja2V0UnVuQ29uZmlnLmdldExvZ1RpdGxlKCkgKyAiIChjbGllbnQpIiwgZmQpOwogICAgICAgICAgICBpZiAocmVzdWx0ID09IG51bGwgfHwgcmVzdWx0LnJldHZhbCAhPSAwKSB7CiAgICAgICAgICAgICAgICBtTG9jYWxTb2NrZXRNYW5hZ2VyLm9uRXJyb3IoCiAgICAgICAgICAgICAgICAgICAgTG9jYWxTb2NrZXRFcnJuby5FUlJOT19BQ0NFUFRfQ0xJRU5UX1NPQ0tFVF9GQUlMRUQuZ2V0RXJyb3IobUxvY2FsU29ja2V0UnVuQ29uZmlnLmdldFRpdGxlKCksIEpuaVJlc3VsdC5nZXRFcnJvclN0cmluZyhyZXN1bHQpKSk7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgY2xpZW50RkQgPSByZXN1bHQuaW50RGF0YTsKICAgICAgICAgICAgaWYgKGNsaWVudEZEIDwgMCkgewogICAgICAgICAgICAgICAgbUxvY2FsU29ja2V0TWFuYWdlci5vbkVycm9yKAogICAgICAgICAgICAgICAgICAgIExvY2FsU29ja2V0RXJybm8uRVJSTk9fQ0xJRU5UX1NPQ0tFVF9GRF9JTlZBTElELmdldEVycm9yKGNsaWVudEZELCBtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0VGl0bGUoKSkpOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFBlZXJDcmVkIHBlZXJDcmVkID0gbmV3IFBlZXJDcmVkKCk7CiAgICAgICAgICAgIHJlc3VsdCA9IExvY2FsU29ja2V0TWFuYWdlci5nZXRQZWVyQ3JlZChtTG9jYWxTb2NrZXRSdW5Db25maWcuZ2V0TG9nVGl0bGUoKSArICIgKGNsaWVudCkiLCBjbGllbnRGRCwgcGVlckNyZWQpOwogICAgICAgICAgICBpZiAocmVzdWx0ID09IG51bGwgfHwgcmVzdWx0LnJldHZhbCAhPSAwKSB7CiAgICAgICAgICAgICAgICBtTG9jYWxTb2NrZXRNYW5hZ2VyLm9uRXJyb3IoCiAgICAgICAgICAgICAgICAgICAgTG9jYWxTb2NrZXRFcnJuby5FUlJOT19HRVRfQ0xJRU5UX1NPQ0tFVF9QRUVSX1VJRF9GQUlMRUQuZ2V0RXJyb3IobUxvY2FsU29ja2V0UnVuQ29uZmlnLmdldFRpdGxlKCksIEpuaVJlc3VsdC5nZXRFcnJvclN0cmluZyhyZXN1bHQpKSk7CiAgICAgICAgICAgICAgICBMb2NhbENsaWVudFNvY2tldC5jbG9zZUNsaWVudFNvY2tldChtTG9jYWxTb2NrZXRNYW5hZ2VyLCBjbGllbnRGRCk7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaW50IHBlZXJVaWQgPSBwZWVyQ3JlZC51aWQ7CiAgICAgICAgICAgIGlmIChwZWVyVWlkIDwgMCkgewogICAgICAgICAgICAgICAgbUxvY2FsU29ja2V0TWFuYWdlci5vbkVycm9yKAogICAgICAgICAgICAgICAgICAgIExvY2FsU29ja2V0RXJybm8uRVJSTk9fQ0xJRU5UX1NPQ0tFVF9QRUVSX1VJRF9JTlZBTElELmdldEVycm9yKHBlZXJVaWQsIG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRUaXRsZSgpKSk7CiAgICAgICAgICAgICAgICBMb2NhbENsaWVudFNvY2tldC5jbG9zZUNsaWVudFNvY2tldChtTG9jYWxTb2NrZXRNYW5hZ2VyLCBjbGllbnRGRCk7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgTG9jYWxDbGllbnRTb2NrZXQgY2xpZW50U29ja2V0ID0gIG5ldyBMb2NhbENsaWVudFNvY2tldChtTG9jYWxTb2NrZXRNYW5hZ2VyLCBjbGllbnRGRCwgcGVlckNyZWQpOwogICAgICAgICAgICBMb2dnZXIubG9nVmVyYm9zZShMT0dfVEFHLCAiQ2xpZW50IHNvY2tldCBhY2NlcHQgZm9yIFwiIiArIG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRUaXRsZSgpICsgIlwiIHNlcnZlclxuIiArIGNsaWVudFNvY2tldC5nZXRMb2dTdHJpbmcoKSk7CgogICAgICAgICAgICAvLyBPbmx5IGFsbG93IGNvbm5lY3Rpb24gaWYgdGhlIHBlZXIgaGFzIHRoZSBzYW1lIHVpZCBhcyBzZXJ2ZXIgYXBwJ3MgdXNlciBpZCBvciByb290IHVzZXIgaWQKICAgICAgICAgICAgaWYgKHBlZXJVaWQgIT0gbUxvY2FsU29ja2V0TWFuYWdlci5nZXRDb250ZXh0KCkuZ2V0QXBwbGljYXRpb25JbmZvKCkudWlkICYmIHBlZXJVaWQgIT0gMCkgewogICAgICAgICAgICAgICAgbUxvY2FsU29ja2V0TWFuYWdlci5vbkRpc2FsbG93ZWRDbGllbnRDb25uZWN0ZWQoY2xpZW50U29ja2V0LAogICAgICAgICAgICAgICAgICAgIExvY2FsU29ja2V0RXJybm8uRVJSTk9fQ0xJRU5UX1NPQ0tFVF9QRUVSX1VJRF9ESVNBTExPV0VELmdldEVycm9yKGNsaWVudFNvY2tldC5nZXRQZWVyQ3JlZCgpLmdldE1pbmltYWxTdHJpbmcoKSwKICAgICAgICAgICAgICAgICAgICAgICAgbUxvY2FsU29ja2V0TWFuYWdlci5nZXRMb2NhbFNvY2tldFJ1bkNvbmZpZygpLmdldFRpdGxlKCkpKTsKICAgICAgICAgICAgICAgIGNsaWVudFNvY2tldC5jbG9zZUNsaWVudFNvY2tldCh0cnVlKTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CgogICAgICAgICAgICByZXR1cm4gY2xpZW50U29ja2V0OwogICAgICAgIH0KICAgIH0KCgoKCiAgICAvKiogVGhlIHtAbGluayBMb2NhbENsaWVudFNvY2tldH0gbGlzdGVuZXIge0BsaW5rIGphdmEubGFuZy5SdW5uYWJsZX0gZm9yIHtAbGluayBMb2NhbFNlcnZlclNvY2tldH0uICovCiAgICBwcm90ZWN0ZWQgY2xhc3MgQ2xpZW50U29ja2V0TGlzdGVuZXIgaW1wbGVtZW50cyBSdW5uYWJsZSB7CgogICAgICAgIEBPdmVycmlkZQogICAgICAgIHB1YmxpYyB2b2lkIHJ1bigpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIExvZ2dlci5sb2dWZXJib3NlKExPR19UQUcsICJDbGllbnRTb2NrZXRMaXN0ZW5lciBzdGFydCIpOwoKICAgICAgICAgICAgICAgIHdoaWxlICghVGhyZWFkLmN1cnJlbnRUaHJlYWQoKS5pc0ludGVycnVwdGVkKCkpIHsKICAgICAgICAgICAgICAgICAgICBMb2NhbENsaWVudFNvY2tldCBjbGllbnRTb2NrZXQgPSBudWxsOwogICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIExpc3RlbiBmb3IgbmV3IGNsaWVudCBzb2NrZXQgY29ubmVjdGlvbnMKICAgICAgICAgICAgICAgICAgICAgICAgY2xpZW50U29ja2V0ID0gbnVsbDsKICAgICAgICAgICAgICAgICAgICAgICAgY2xpZW50U29ja2V0ID0gYWNjZXB0KCk7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIElmIHNlcnZlciBzb2NrZXQgaXMgY2xvc2VkLCB0aGVuIHN0b3AgbGlzdGVuZXIgdGhyZWFkLgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoY2xpZW50U29ja2V0ID09IG51bGwpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVhazsKCiAgICAgICAgICAgICAgICAgICAgICAgIEVycm9yIGVycm9yOwoKICAgICAgICAgICAgICAgICAgICAgICAgZXJyb3IgPSBjbGllbnRTb2NrZXQuc2V0UmVhZFRpbWVvdXQoKTsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGVycm9yICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1Mb2NhbFNvY2tldE1hbmFnZXIub25FcnJvcihjbGllbnRTb2NrZXQsIGVycm9yKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNsaWVudFNvY2tldC5jbG9zZUNsaWVudFNvY2tldCh0cnVlKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICBlcnJvciA9IGNsaWVudFNvY2tldC5zZXRXcml0ZVRpbWVvdXQoKTsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGVycm9yICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1Mb2NhbFNvY2tldE1hbmFnZXIub25FcnJvcihjbGllbnRTb2NrZXQsIGVycm9yKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNsaWVudFNvY2tldC5jbG9zZUNsaWVudFNvY2tldCh0cnVlKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICAvLyBTdGFydCBuZXcgdGhyZWFkIGZvciBjbGllbnQgbG9naWMgYW5kIHBhc3MgY29udHJvbCB0byBJTG9jYWxTb2NrZXRNYW5hZ2VyIGltcGxlbWVudGF0aW9uCiAgICAgICAgICAgICAgICAgICAgICAgIG1Mb2NhbFNvY2tldE1hbmFnZXIub25DbGllbnRBY2NlcHRlZChjbGllbnRTb2NrZXQpOwogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSB0KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG1Mb2NhbFNvY2tldE1hbmFnZXIub25FcnJvcihjbGllbnRTb2NrZXQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMb2NhbFNvY2tldEVycm5vLkVSUk5PX0NMSUVOVF9TT0NLRVRfTElTVEVORVJfRkFJTEVEX1dJVEhfRVhDRVBUSU9OLmdldEVycm9yKHQsIG1Mb2NhbFNvY2tldFJ1bkNvbmZpZy5nZXRUaXRsZSgpLCB0LmdldE1lc3NhZ2UoKSkpOwogICAgICAgICAgICAgICAgICAgICAgICBpZiAoY2xpZW50U29ja2V0ICE9IG51bGwpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjbGllbnRTb2NrZXQuY2xvc2VDbGllbnRTb2NrZXQodHJ1ZSk7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGNhdGNoIChFeGNlcHRpb24gaWdub3JlZCkgewogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBjbG9zZSgpOwogICAgICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGlnbm9yZWQpIHt9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIExvZ2dlci5sb2dWZXJib3NlKExPR19UQUcsICJDbGllbnRTb2NrZXRMaXN0ZW5lciBlbmQiKTsKICAgICAgICB9CgogICAgfQoKfQo=
+package com.termux.shared.net.socket.local;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.errors.Error;
+import com.termux.shared.file.FileUtils;
+import com.termux.shared.jni.models.JniResult;
+import com.termux.shared.logger.Logger;
+
+import java.io.Closeable;
+import java.io.File;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+
+/** The server socket for {@link LocalSocketManager}. */
+public class LocalServerSocket implements Closeable {
+
+    public static final String LOG_TAG = "LocalServerSocket";
+
+    /** The {@link LocalSocketManager} instance for the local socket. */
+    @NonNull protected final LocalSocketManager mLocalSocketManager;
+
+    /** The {@link LocalSocketRunConfig} containing run config for the {@link LocalServerSocket}. */
+    @NonNull protected final LocalSocketRunConfig mLocalSocketRunConfig;
+
+    /** The {@link ILocalSocketManager} client for the {@link LocalSocketManager}. */
+    @NonNull protected final ILocalSocketManager mLocalSocketManagerClient;
+
+    /** The {@link ClientSocketListener} {@link Thread} for the {@link LocalServerSocket}. */
+    @NonNull protected final Thread mClientSocketListener;
+
+    /**
+     * The required permissions for server socket file parent directory.
+     * Creation of a new socket will fail if the server starter app process does not have
+     * write and search (execute) permission on the directory in which the socket is created.
+     */
+    public static final String SERVER_SOCKET_PARENT_DIRECTORY_PERMISSIONS = "rwx"; // Default: "rwx"
+
+    /**
+     * Create an new instance of {@link LocalServerSocket}.
+     *
+     * @param localSocketManager The {@link #mLocalSocketManager} value.
+     */
+    protected LocalServerSocket(@NonNull LocalSocketManager localSocketManager) {
+        mLocalSocketManager = localSocketManager;
+        mLocalSocketRunConfig = localSocketManager.getLocalSocketRunConfig();
+        mLocalSocketManagerClient = mLocalSocketRunConfig.getLocalSocketManagerClient();
+        mClientSocketListener = new Thread(new ClientSocketListener());
+    }
+
+    /** Start server by creating server socket. */
+    public synchronized Error start() {
+        Logger.logDebug(LOG_TAG, "start");
+
+        String path = mLocalSocketRunConfig.getPath();
+        if (path == null || path.isEmpty()) {
+            return LocalSocketErrno.ERRNO_SERVER_SOCKET_PATH_NULL_OR_EMPTY.getError(mLocalSocketRunConfig.getTitle());
+        }
+        if (!mLocalSocketRunConfig.isAbstractNamespaceSocket()) {
+            path = FileUtils.getCanonicalPath(path, null);
+        }
+
+        // On Linux, sun_path is 108 bytes (UNIX_PATH_MAX) in size, so do an early check here to
+        // prevent useless parent directory creation since createServerSocket() call will fail since
+        // there is a native check as well.
+        if (path.getBytes(StandardCharsets.UTF_8).length > 108) {
+            return LocalSocketErrno.ERRNO_SERVER_SOCKET_PATH_TOO_LONG.getError(mLocalSocketRunConfig.getTitle(), path);
+        }
+
+        int backlog = mLocalSocketRunConfig.getBacklog();
+        if (backlog <= 0) {
+            return LocalSocketErrno.ERRNO_SERVER_SOCKET_BACKLOG_INVALID.getError(mLocalSocketRunConfig.getTitle(), backlog);
+        }
+
+        Error error;
+
+        // If server socket is not in abstract namespace
+        if (!mLocalSocketRunConfig.isAbstractNamespaceSocket()) {
+            if (!path.startsWith("/"))
+                return LocalSocketErrno.ERRNO_SERVER_SOCKET_PATH_NOT_ABSOLUTE.getError(mLocalSocketRunConfig.getTitle(), path);
+
+            // Create the server socket file parent directory and set SERVER_SOCKET_PARENT_DIRECTORY_PERMISSIONS if missing
+            String socketParentPath = new File(path).getParent();
+            error = FileUtils.validateDirectoryFileExistenceAndPermissions(mLocalSocketRunConfig.getTitle() + " server socket file parent",
+                socketParentPath,
+                null, true,
+                SERVER_SOCKET_PARENT_DIRECTORY_PERMISSIONS, true, true,
+                false, false);
+            if (error != null)
+                return error;
+
+
+            // Delete the server socket file to stop any existing servers and for bind() to succeed
+            error = deleteServerSocketFile();
+            if (error != null)
+                return error;
+        }
+
+        // Create the server socket
+        JniResult result = LocalSocketManager.createServerSocket(mLocalSocketRunConfig.getLogTitle() + " (server)",
+            path.getBytes(StandardCharsets.UTF_8), backlog);
+        if (result == null || result.retval != 0) {
+            return LocalSocketErrno.ERRNO_CREATE_SERVER_SOCKET_FAILED.getError(mLocalSocketRunConfig.getTitle(), JniResult.getErrorString(result));
+        }
+
+        int fd = result.intData;
+        if (fd < 0) {
+            return LocalSocketErrno.ERRNO_SERVER_SOCKET_FD_INVALID.getError(fd, mLocalSocketRunConfig.getTitle());
+        }
+
+        // Update fd to signify that server socket has been created successfully
+        mLocalSocketRunConfig.setFD(fd);
+
+        mClientSocketListener.setUncaughtExceptionHandler(mLocalSocketManager.getLocalSocketManagerClientThreadUEH());
+
+        try {
+            // Start listening to server clients
+            mClientSocketListener.start();
+        } catch (Exception e) {
+            Logger.logStackTraceWithMessage(LOG_TAG, "mClientSocketListener start failed", e);
+        }
+
+        return null;
+    }
+
+    /** Stop server. */
+    public synchronized Error stop() {
+        Logger.logDebug(LOG_TAG, "stop");
+
+        try {
+            // Stop the LocalClientSocket listener.
+            mClientSocketListener.interrupt();
+        } catch (Exception ignored) {}
+
+        Error error = closeServerSocket(false);
+        if (error != null)
+            return error;
+
+        return deleteServerSocketFile();
+    }
+
+    /** Close server socket. */
+    public synchronized Error closeServerSocket(boolean logErrorMessage) {
+        Logger.logDebug(LOG_TAG, "closeServerSocket");
+
+        try {
+            close();
+        } catch (IOException e) {
+            Error error = LocalSocketErrno.ERRNO_CLOSE_SERVER_SOCKET_FAILED_WITH_EXCEPTION.getError(e, mLocalSocketRunConfig.getTitle(), e.getMessage());
+            if (logErrorMessage)
+                Logger.logErrorExtended(LOG_TAG, error.getErrorLogString());
+            return error;
+        }
+
+        return null;
+    }
+
+    /** Implementation for {@link Closeable#close()} to close server socket. */
+    @Override
+    public synchronized void close() throws IOException {
+        Logger.logDebug(LOG_TAG, "close");
+
+        int fd = mLocalSocketRunConfig.getFD();
+
+        if (fd >= 0) {
+            JniResult result = LocalSocketManager.closeSocket(mLocalSocketRunConfig.getLogTitle() + " (server)", fd);
+            if (result == null || result.retval != 0) {
+                throw new IOException(JniResult.getErrorString(result));
+            }
+            // Update fd to signify that server socket has been closed
+            mLocalSocketRunConfig.setFD(-1);
+        }
+    }
+
+    /**
+     * Delete server socket file if not an abstract namespace socket. This will cause any existing
+     * running server to stop.
+     */
+    private Error deleteServerSocketFile() {
+        if (!mLocalSocketRunConfig.isAbstractNamespaceSocket())
+            return FileUtils.deleteSocketFile(mLocalSocketRunConfig.getTitle() + " server socket file", mLocalSocketRunConfig.getPath(), true);
+        else
+            return null;
+    }
+
+    /** Listen and accept new {@link LocalClientSocket}. */
+    public LocalClientSocket accept() {
+        Logger.logVerbose(LOG_TAG, "accept");
+
+        int clientFD;
+        while (true) {
+            // If server socket closed
+            int fd = mLocalSocketRunConfig.getFD();
+            if (fd < 0) {
+                return null;
+            }
+
+            JniResult result = LocalSocketManager.accept(mLocalSocketRunConfig.getLogTitle() + " (client)", fd);
+            if (result == null || result.retval != 0) {
+                mLocalSocketManager.onError(
+                    LocalSocketErrno.ERRNO_ACCEPT_CLIENT_SOCKET_FAILED.getError(mLocalSocketRunConfig.getTitle(), JniResult.getErrorString(result)));
+                continue;
+            }
+
+            clientFD = result.intData;
+            if (clientFD < 0) {
+                mLocalSocketManager.onError(
+                    LocalSocketErrno.ERRNO_CLIENT_SOCKET_FD_INVALID.getError(clientFD, mLocalSocketRunConfig.getTitle()));
+                continue;
+            }
+
+            PeerCred peerCred = new PeerCred();
+            result = LocalSocketManager.getPeerCred(mLocalSocketRunConfig.getLogTitle() + " (client)", clientFD, peerCred);
+            if (result == null || result.retval != 0) {
+                mLocalSocketManager.onError(
+                    LocalSocketErrno.ERRNO_GET_CLIENT_SOCKET_PEER_UID_FAILED.getError(mLocalSocketRunConfig.getTitle(), JniResult.getErrorString(result)));
+                LocalClientSocket.closeClientSocket(mLocalSocketManager, clientFD);
+                continue;
+            }
+
+            int peerUid = peerCred.uid;
+            if (peerUid < 0) {
+                mLocalSocketManager.onError(
+                    LocalSocketErrno.ERRNO_CLIENT_SOCKET_PEER_UID_INVALID.getError(peerUid, mLocalSocketRunConfig.getTitle()));
+                LocalClientSocket.closeClientSocket(mLocalSocketManager, clientFD);
+                continue;
+            }
+
+            LocalClientSocket clientSocket =  new LocalClientSocket(mLocalSocketManager, clientFD, peerCred);
+            Logger.logVerbose(LOG_TAG, "Client socket accept for \"" + mLocalSocketRunConfig.getTitle() + "\" server\n" + clientSocket.getLogString());
+
+            // Only allow connection if the peer has the same uid as server app's user id or root user id
+            if (peerUid != mLocalSocketManager.getContext().getApplicationInfo().uid && peerUid != 0) {
+                mLocalSocketManager.onDisallowedClientConnected(clientSocket,
+                    LocalSocketErrno.ERRNO_CLIENT_SOCKET_PEER_UID_DISALLOWED.getError(clientSocket.getPeerCred().getMinimalString(),
+                        mLocalSocketManager.getLocalSocketRunConfig().getTitle()));
+                clientSocket.closeClientSocket(true);
+                continue;
+            }
+
+            return clientSocket;
+        }
+    }
+
+
+
+
+    /** The {@link LocalClientSocket} listener {@link java.lang.Runnable} for {@link LocalServerSocket}. */
+    protected class ClientSocketListener implements Runnable {
+
+        @Override
+        public void run() {
+            try {
+                Logger.logVerbose(LOG_TAG, "ClientSocketListener start");
+
+                while (!Thread.currentThread().isInterrupted()) {
+                    LocalClientSocket clientSocket = null;
+                    try {
+                        // Listen for new client socket connections
+                        clientSocket = null;
+                        clientSocket = accept();
+                        // If server socket is closed, then stop listener thread.
+                        if (clientSocket == null)
+                            break;
+
+                        Error error;
+
+                        error = clientSocket.setReadTimeout();
+                        if (error != null) {
+                            mLocalSocketManager.onError(clientSocket, error);
+                            clientSocket.closeClientSocket(true);
+                            continue;
+                        }
+
+                        error = clientSocket.setWriteTimeout();
+                        if (error != null) {
+                            mLocalSocketManager.onError(clientSocket, error);
+                            clientSocket.closeClientSocket(true);
+                            continue;
+                        }
+
+                        // Start new thread for client logic and pass control to ILocalSocketManager implementation
+                        mLocalSocketManager.onClientAccepted(clientSocket);
+                    } catch (Throwable t) {
+                        mLocalSocketManager.onError(clientSocket,
+                            LocalSocketErrno.ERRNO_CLIENT_SOCKET_LISTENER_FAILED_WITH_EXCEPTION.getError(t, mLocalSocketRunConfig.getTitle(), t.getMessage()));
+                        if (clientSocket != null)
+                            clientSocket.closeClientSocket(true);
+                    }
+                }
+            } catch (Exception ignored) {
+            } finally {
+                try {
+                    close();
+                } catch (Exception ignored) {}
+            }
+
+            Logger.logVerbose(LOG_TAG, "ClientSocketListener end");
+        }
+
+    }
+
+}

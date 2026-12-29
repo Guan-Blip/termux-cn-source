@@ -1,1 +1,36 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC5hcGkuZmlsZTsKCmltcG9ydCBjb20udGVybXV4LmFwcC5hcGkuZmlsZS5GaWxlUmVjZWl2ZXJBY3Rpdml0eTsKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0OwppbXBvcnQgb3JnLmp1bml0LlRlc3Q7CmltcG9ydCBvcmcuanVuaXQucnVubmVyLlJ1bldpdGg7CmltcG9ydCBvcmcucm9ib2xlY3RyaWMuUm9ib2xlY3RyaWNUZXN0UnVubmVyOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKCkBSdW5XaXRoKFJvYm9sZWN0cmljVGVzdFJ1bm5lci5jbGFzcykKcHVibGljIGNsYXNzIEZpbGVSZWNlaXZlckFjdGl2aXR5VGVzdCB7CgogICAgQFRlc3QKICAgIHB1YmxpYyB2b2lkIHRlc3RJc1NoYXJlZFRleHRBblVybCgpIHsKICAgICAgICBMaXN0PFN0cmluZz4gdmFsaWRVcmxzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgdmFsaWRVcmxzLmFkZCgiaHR0cDovL2V4YW1wbGUuY29tIik7CiAgICAgICAgdmFsaWRVcmxzLmFkZCgiaHR0cHM6Ly9leGFtcGxlLmNvbSIpOwogICAgICAgIHZhbGlkVXJscy5hZGQoImh0dHBzOi8vZXhhbXBsZS5jb20vcGF0aC9wYXJhbWV0ZXI9Zm9vIik7CiAgICAgICAgdmFsaWRVcmxzLmFkZCgibWFnbmV0Oj94dD11cm46YnRpaDpkNTQwZmM0OGViMTJmMjgzMzE2M2VlZDY0MjFkNDQ5ZGQ4ZjFjZTFmJmRuPVVidW50dStkZXNrdG9wKzE5LjA0KyUyODY0Yml0JTI5JnRyPXVkcCUzQSUyRiUyRnRyYWNrZXIub3BlbmJpdHRvcnJlbnQuY29tJTNBODAmdHI9dWRwJTNBJTJGJTJGdHJhY2tlci5wdWJsaWNidC5jb20lM0E4MCZ0cj11ZHAlM0ElMkYlMkZ0cmFja2VyLmNjYy5kZSUzQTgwIik7CiAgICAgICAgZm9yIChTdHJpbmcgdXJsIDogdmFsaWRVcmxzKSB7CiAgICAgICAgICAgIEFzc2VydC5hc3NlcnRUcnVlKEZpbGVSZWNlaXZlckFjdGl2aXR5LmlzU2hhcmVkVGV4dEFuVXJsKHVybCkpOwogICAgICAgIH0KCiAgICAgICAgTGlzdDxTdHJpbmc+IGludmFsaWRVcmxzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgaW52YWxpZFVybHMuYWRkKCJhIHRlc3Qgd2l0aCBleGFtcGxlLmNvbSIpOwogICAgICAgIGludmFsaWRVcmxzLmFkZCgiIik7CiAgICAgICAgaW52YWxpZFVybHMuYWRkKG51bGwpOwogICAgICAgIGZvciAoU3RyaW5nIHVybCA6IGludmFsaWRVcmxzKSB7CiAgICAgICAgICAgIEFzc2VydC5hc3NlcnRGYWxzZShGaWxlUmVjZWl2ZXJBY3Rpdml0eS5pc1NoYXJlZFRleHRBblVybCh1cmwpKTsKICAgICAgICB9CiAgICB9Cgp9Cg==
+package com.termux.app.api.file;
+
+import com.termux.app.api.file.FileReceiverActivity;
+
+import org.junit.Assert;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.robolectric.RobolectricTestRunner;
+
+import java.util.ArrayList;
+import java.util.List;
+
+@RunWith(RobolectricTestRunner.class)
+public class FileReceiverActivityTest {
+
+    @Test
+    public void testIsSharedTextAnUrl() {
+        List<String> validUrls = new ArrayList<>();
+        validUrls.add("http://example.com");
+        validUrls.add("https://example.com");
+        validUrls.add("https://example.com/path/parameter=foo");
+        validUrls.add("magnet:?xt=urn:btih:d540fc48eb12f2833163eed6421d449dd8f1ce1f&dn=Ubuntu+desktop+19.04+%2864bit%29&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80");
+        for (String url : validUrls) {
+            Assert.assertTrue(FileReceiverActivity.isSharedTextAnUrl(url));
+        }
+
+        List<String> invalidUrls = new ArrayList<>();
+        invalidUrls.add("a test with example.com");
+        invalidUrls.add("");
+        invalidUrls.add(null);
+        for (String url : invalidUrls) {
+            Assert.assertFalse(FileReceiverActivity.isSharedTextAnUrl(url));
+        }
+    }
+
+}

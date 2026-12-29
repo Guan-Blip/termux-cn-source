@@ -1,1 +1,26 @@
-dGVybXV4LXNoYXJlZCBMaWNlbnNlIC8gdGVybXV4LXNoYXJlZCDmqKHlnZforrjlj6/or4EKPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KU291cmNlIC8g5Y6f5paHOiB0ZXJtdXgtc2hhcmVkL0xJQ0VOU0UubWQKClRoZSBgdGVybXV4LXNoYXJlZGAgbGlicmFyeSBpcyByZWxlYXNlZCB1bmRlciBbTUlUXShodHRwczovL29wZW5zb3VyY2Uub3JnL2xpY2Vuc2VzL01JVCkgbGljZW5zZS4KCiMjIyBFeGNlcHRpb25zCgojIyMjIFtHUEx2MyBvbmx5XShodHRwczovL3d3dy5nbnUub3JnL2xpY2Vuc2VzL2dwbC0zLjAuaHRtbCkKCi0gW2BzcmMvbWFpbi9qYXZhL2NvbS90ZXJtdXgvc2hhcmVkL3Rlcm11eC8qYF0oc3JjL21haW4vamF2YS9jb20vdGVybXV4L3NoYXJlZC90ZXJtdXgpLgoKVGhlIGBHUEx2MyBvbmx5YCBsaWNlbnNlIGFwcGxpZXMgdG8gYWxsIGZpbGVzIHVubGVzcyBzcGVjaWZpY2FsbHkgc3BlY2lmaWVkIGJ5IGEgZmlsZS9kaXJlY3RvcnksIGxpa2UgdGhlIFtgc3JjL21haW4vamF2YS9jb20vdGVybXV4L3NoYXJlZC90ZXJtdXgvVGVybXV4Q29uc3RhbnRzLmphdmFgXShzcmMvbWFpbi9qYXZhL2NvbS90ZXJtdXgvc2hhcmVkL3Rlcm11eC9UZXJtdXhDb25zdGFudHMuamF2YSkgYW5kIFtgc3JjL21haW4vamF2YS9jb20vdGVybXV4L3NoYXJlZC90ZXJtdXgvc2V0dGluZ3MvcHJvcGVydGllcy9UZXJtdXhQcm9wZXJ0eUNvbnN0YW50cy5qYXZhYF0oc3JjL21haW4vamF2YS9jb20vdGVybXV4L3NoYXJlZC90ZXJtdXgvc2V0dGluZ3MvcHJvcGVydGllcy9UZXJtdXhQcm9wZXJ0eUNvbnN0YW50cy5qYXZhKSBmaWxlcyBhcmUgcmVsZWFzZWQgdW5kZXIgdGhlIGBNSVRgIGxpY2Vuc2UuCiMjCgoKIyMjIyBbR1BMdjIgb25seSB3aXRoICJDbGFzc3BhdGgiIGV4Y2VwdGlvbl0oaHR0cHM6Ly9vcGVuamRrLmphdmEubmV0L2xlZ2FsL2dwbHYyK2NlLmh0bWwpCgotIFtgc3JjL21haW4vamF2YS9jb20vdGVybXV4L3NoYXJlZC9maWxlL2ZpbGVzeXN0ZW0vKmBdKHNyYy9tYWluL2phdmEvY29tL3Rlcm11eC9zaGFyZWQvZmlsZS9maWxlc3lzdGVtKSBmaWxlcyB0aGF0IHVzZSBjb2RlIGZyb20gW2xpYmNvcmUvb2psdW5pXShodHRwczovL2NzLmFuZHJvaWQuY29tL2FuZHJvaWQvcGxhdGZvcm0vc3VwZXJwcm9qZWN0LysvYW5kcm9pZC0xMS4wLjBfcjM6bGliY29yZS9vamx1bmkvKS4KIyMKCgojIyMjIFtBcGFjaGUgMi4wXShodHRwczovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wKQoKLSBbYHNyYy9tYWluL2phdmEvY29tL3Rlcm11eC9zaGFyZWQvc2hlbGwvU3RyZWFtR29iYmxlci5qYXZhYF0oc3JjL21haW4vamF2YS9jb20vdGVybXV4L3NoYXJlZC9zaGVsbC9TdHJlYW1Hb2JibGVyLmphdmEpIHVzZXMgY29kZSBmcm9tIFtsaWJzdXBlcnVzZXIgXShodHRwczovL2dpdGh1Yi5jb20vQ2hhaW5maXJlL2xpYnN1cGVydXNlcikuCiMjCg==
+termux-shared License / termux-shared 模块许可证
+=====================================================
+Source / 原文: termux-shared/LICENSE.md
+
+The `termux-shared` library is released under [MIT](https://opensource.org/licenses/MIT) license.
+
+### Exceptions
+
+#### [GPLv3 only](https://www.gnu.org/licenses/gpl-3.0.html)
+
+- [`src/main/java/com/termux/shared/termux/*`](src/main/java/com/termux/shared/termux).
+
+The `GPLv3 only` license applies to all files unless specifically specified by a file/directory, like the [`src/main/java/com/termux/shared/termux/TermuxConstants.java`](src/main/java/com/termux/shared/termux/TermuxConstants.java) and [`src/main/java/com/termux/shared/termux/settings/properties/TermuxPropertyConstants.java`](src/main/java/com/termux/shared/termux/settings/properties/TermuxPropertyConstants.java) files are released under the `MIT` license.
+##
+
+
+#### [GPLv2 only with "Classpath" exception](https://openjdk.java.net/legal/gplv2+ce.html)
+
+- [`src/main/java/com/termux/shared/file/filesystem/*`](src/main/java/com/termux/shared/file/filesystem) files that use code from [libcore/ojluni](https://cs.android.com/android/platform/superproject/+/android-11.0.0_r3:libcore/ojluni/).
+##
+
+
+#### [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+
+- [`src/main/java/com/termux/shared/shell/StreamGobbler.java`](src/main/java/com/termux/shared/shell/StreamGobbler.java) uses code from [libsuperuser ](https://github.com/Chainfire/libsuperuser).
+##

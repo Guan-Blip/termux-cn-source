@@ -1,1 +1,352 @@
-cGFja2FnZSBjb20udGVybXV4LnZpZXcudGV4dHNlbGVjdGlvbjsKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXM7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3Q7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlOwppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZDsKaW1wb3J0IGFuZHJvaWQub3MuU3lzdGVtQ2xvY2s7CmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQ7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldzsKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXA7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld1BhcmVudDsKaW1wb3J0IGFuZHJvaWQudmlldy5XaW5kb3dNYW5hZ2VyOwppbXBvcnQgYW5kcm9pZC53aWRnZXQuUG9wdXBXaW5kb3c7CgppbXBvcnQgY29tLnRlcm11eC52aWV3LlI7CmltcG9ydCBjb20udGVybXV4LnZpZXcuVGVybWluYWxWaWV3OwppbXBvcnQgY29tLnRlcm11eC52aWV3LnN1cHBvcnQuUG9wdXBXaW5kb3dDb21wYXRHaW5nZXJicmVhZDsKCkBTdXBwcmVzc0xpbnQoIlZpZXdDb25zdHJ1Y3RvciIpCnB1YmxpYyBjbGFzcyBUZXh0U2VsZWN0aW9uSGFuZGxlVmlldyBleHRlbmRzIFZpZXcgewogICAgcHJpdmF0ZSBmaW5hbCBUZXJtaW5hbFZpZXcgdGVybWluYWxWaWV3OwogICAgcHJpdmF0ZSBQb3B1cFdpbmRvdyBtSGFuZGxlOwogICAgcHJpdmF0ZSBmaW5hbCBDdXJzb3JDb250cm9sbGVyIG1DdXJzb3JDb250cm9sbGVyOwoKICAgIHByaXZhdGUgZmluYWwgRHJhd2FibGUgbUhhbmRsZUxlZnREcmF3YWJsZTsKICAgIHByaXZhdGUgZmluYWwgRHJhd2FibGUgbUhhbmRsZVJpZ2h0RHJhd2FibGU7CiAgICBwcml2YXRlIERyYXdhYmxlIG1IYW5kbGVEcmF3YWJsZTsKCiAgICBwcml2YXRlIGJvb2xlYW4gbUlzRHJhZ2dpbmc7CgogICAgZmluYWwgaW50W10gbVRlbXBDb29yZHMgPSBuZXcgaW50WzJdOwogICAgUmVjdCBtVGVtcFJlY3Q7CgogICAgcHJpdmF0ZSBpbnQgbVBvaW50WDsKICAgIHByaXZhdGUgaW50IG1Qb2ludFk7CiAgICBwcml2YXRlIGZsb2F0IG1Ub3VjaFRvV2luZG93T2Zmc2V0WDsKICAgIHByaXZhdGUgZmxvYXQgbVRvdWNoVG9XaW5kb3dPZmZzZXRZOwogICAgcHJpdmF0ZSBmbG9hdCBtSG90c3BvdFg7CiAgICBwcml2YXRlIGZsb2F0IG1Ib3RzcG90WTsKICAgIHByaXZhdGUgZmxvYXQgbVRvdWNoT2Zmc2V0WTsKICAgIHByaXZhdGUgaW50IG1MYXN0UGFyZW50WDsKICAgIHByaXZhdGUgaW50IG1MYXN0UGFyZW50WTsKCiAgICBwcml2YXRlIGludCBtSGFuZGxlSGVpZ2h0OwogICAgcHJpdmF0ZSBpbnQgbUhhbmRsZVdpZHRoOwoKICAgIHByaXZhdGUgZmluYWwgaW50IG1Jbml0aWFsT3JpZW50YXRpb247CiAgICBwcml2YXRlIGludCBtT3JpZW50YXRpb247CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTEVGVCA9IDA7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBSSUdIVCA9IDI7CgogICAgcHJpdmF0ZSBsb25nIG1MYXN0VGltZTsKCiAgICBwdWJsaWMgVGV4dFNlbGVjdGlvbkhhbmRsZVZpZXcoVGVybWluYWxWaWV3IHRlcm1pbmFsVmlldywgQ3Vyc29yQ29udHJvbGxlciBjdXJzb3JDb250cm9sbGVyLCBpbnQgaW5pdGlhbE9yaWVudGF0aW9uKSB7CiAgICAgICAgc3VwZXIodGVybWluYWxWaWV3LmdldENvbnRleHQoKSk7CiAgICAgICAgdGhpcy50ZXJtaW5hbFZpZXcgPSB0ZXJtaW5hbFZpZXc7CiAgICAgICAgbUN1cnNvckNvbnRyb2xsZXIgPSBjdXJzb3JDb250cm9sbGVyOwogICAgICAgIG1Jbml0aWFsT3JpZW50YXRpb24gPSBpbml0aWFsT3JpZW50YXRpb247CgogICAgICAgIG1IYW5kbGVMZWZ0RHJhd2FibGUgPSBnZXRDb250ZXh0KCkuZ2V0RHJhd2FibGUoUi5kcmF3YWJsZS50ZXh0X3NlbGVjdF9oYW5kbGVfbGVmdF9tYXRlcmlhbCk7CiAgICAgICAgbUhhbmRsZVJpZ2h0RHJhd2FibGUgPSBnZXRDb250ZXh0KCkuZ2V0RHJhd2FibGUoUi5kcmF3YWJsZS50ZXh0X3NlbGVjdF9oYW5kbGVfcmlnaHRfbWF0ZXJpYWwpOwoKICAgICAgICBzZXRPcmllbnRhdGlvbihtSW5pdGlhbE9yaWVudGF0aW9uKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgaW5pdEhhbmRsZSgpIHsKICAgICAgICBtSGFuZGxlID0gbmV3IFBvcHVwV2luZG93KHRlcm1pbmFsVmlldy5nZXRDb250ZXh0KCksIG51bGwsCiAgICAgICAgICAgIGFuZHJvaWQuUi5hdHRyLnRleHRTZWxlY3RIYW5kbGVXaW5kb3dTdHlsZSk7CiAgICAgICAgbUhhbmRsZS5zZXRTcGxpdFRvdWNoRW5hYmxlZCh0cnVlKTsKICAgICAgICBtSGFuZGxlLnNldENsaXBwaW5nRW5hYmxlZChmYWxzZSk7CiAgICAgICAgbUhhbmRsZS5zZXRXaWR0aChWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCk7CiAgICAgICAgbUhhbmRsZS5zZXRIZWlnaHQoVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQpOwogICAgICAgIG1IYW5kbGUuc2V0QmFja2dyb3VuZERyYXdhYmxlKG51bGwpOwogICAgICAgIG1IYW5kbGUuc2V0QW5pbWF0aW9uU3R5bGUoMCk7CgogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5NKSB7CiAgICAgICAgICAgIG1IYW5kbGUuc2V0V2luZG93TGF5b3V0VHlwZShXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5UWVBFX0FQUExJQ0FUSU9OX1NVQl9QQU5FTCk7CiAgICAgICAgICAgIG1IYW5kbGUuc2V0RW50ZXJUcmFuc2l0aW9uKG51bGwpOwogICAgICAgICAgICBtSGFuZGxlLnNldEV4aXRUcmFuc2l0aW9uKG51bGwpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFBvcHVwV2luZG93Q29tcGF0R2luZ2VyYnJlYWQuc2V0V2luZG93TGF5b3V0VHlwZShtSGFuZGxlLCBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5UWVBFX0FQUExJQ0FUSU9OX1NVQl9QQU5FTCk7CiAgICAgICAgfQogICAgICAgIG1IYW5kbGUuc2V0Q29udGVudFZpZXcodGhpcyk7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0T3JpZW50YXRpb24oaW50IG9yaWVudGF0aW9uKSB7CiAgICAgICAgbU9yaWVudGF0aW9uID0gb3JpZW50YXRpb247CiAgICAgICAgaW50IGhhbmRsZVdpZHRoID0gMDsKICAgICAgICBzd2l0Y2ggKG9yaWVudGF0aW9uKSB7CiAgICAgICAgICAgIGNhc2UgTEVGVDogewogICAgICAgICAgICAgICAgbUhhbmRsZURyYXdhYmxlID0gbUhhbmRsZUxlZnREcmF3YWJsZTsKICAgICAgICAgICAgICAgIGhhbmRsZVdpZHRoID0gbUhhbmRsZURyYXdhYmxlLmdldEludHJpbnNpY1dpZHRoKCk7CiAgICAgICAgICAgICAgICBtSG90c3BvdFggPSAoaGFuZGxlV2lkdGggKiAzKSAvIChmbG9hdCkgNDsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICB9CgogICAgICAgICAgICBjYXNlIFJJR0hUOiB7CiAgICAgICAgICAgICAgICBtSGFuZGxlRHJhd2FibGUgPSBtSGFuZGxlUmlnaHREcmF3YWJsZTsKICAgICAgICAgICAgICAgIGhhbmRsZVdpZHRoID0gbUhhbmRsZURyYXdhYmxlLmdldEludHJpbnNpY1dpZHRoKCk7CiAgICAgICAgICAgICAgICBtSG90c3BvdFggPSBoYW5kbGVXaWR0aCAvIChmbG9hdCkgNDsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBtSGFuZGxlSGVpZ2h0ID0gbUhhbmRsZURyYXdhYmxlLmdldEludHJpbnNpY0hlaWdodCgpOwoKICAgICAgICBtSGFuZGxlV2lkdGggPSBoYW5kbGVXaWR0aDsKICAgICAgICBtVG91Y2hPZmZzZXRZID0gLW1IYW5kbGVIZWlnaHQgKiAwLjNmOwogICAgICAgIG1Ib3RzcG90WSA9IDA7CiAgICAgICAgaW52YWxpZGF0ZSgpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNob3coKSB7CiAgICAgICAgaWYgKCFpc1Bvc2l0aW9uVmlzaWJsZSgpKSB7CiAgICAgICAgICAgIGhpZGUoKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgLy8gV2UgcmVtb3ZlIGhhbmRsZSBmcm9tIGl0cyBwYXJlbnQgZmlyc3Qgb3RoZXJ3aXNlIHRoZSBmb2xsb3dpbmcgZXhjZXB0aW9uIG1heSBiZSB0aHJvd24KICAgICAgICAvLyBqYXZhLmxhbmcuSWxsZWdhbFN0YXRlRXhjZXB0aW9uOiBUaGUgc3BlY2lmaWVkIGNoaWxkIGFscmVhZHkgaGFzIGEgcGFyZW50LiBZb3UgbXVzdCBjYWxsIHJlbW92ZVZpZXcoKSBvbiB0aGUgY2hpbGQncyBwYXJlbnQgZmlyc3QuCiAgICAgICAgcmVtb3ZlRnJvbVBhcmVudCgpOwoKICAgICAgICBpbml0SGFuZGxlKCk7IC8vIGluaXQgdGhlIGhhbmRsZQogICAgICAgIGludmFsaWRhdGUoKTsgLy8gaW52YWxpZGF0ZSB0byBtYWtlIHN1cmUgb25EcmF3IGlzIGNhbGxlZAoKICAgICAgICBmaW5hbCBpbnRbXSBjb29yZHMgPSBtVGVtcENvb3JkczsKICAgICAgICB0ZXJtaW5hbFZpZXcuZ2V0TG9jYXRpb25JbldpbmRvdyhjb29yZHMpOwogICAgICAgIGNvb3Jkc1swXSArPSBtUG9pbnRYOwogICAgICAgIGNvb3Jkc1sxXSArPSBtUG9pbnRZOwoKICAgICAgICBpZiAobUhhbmRsZSAhPSBudWxsKQogICAgICAgICAgICBtSGFuZGxlLnNob3dBdExvY2F0aW9uKHRlcm1pbmFsVmlldywgMCwgY29vcmRzWzBdLCBjb29yZHNbMV0pOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIGhpZGUoKSB7CiAgICAgICAgbUlzRHJhZ2dpbmcgPSBmYWxzZTsKCiAgICAgICAgaWYgKG1IYW5kbGUgIT0gbnVsbCkgewogICAgICAgICAgICBtSGFuZGxlLmRpc21pc3MoKTsKCiAgICAgICAgICAgIC8vIFdlIHJlbW92ZSBoYW5kbGUgZnJvbSBpdHMgcGFyZW50LCBvdGhlcndpc2UgaXQgbWF5IHN0aWxsIGJlIHNob3duIGluIHNvbWUgY2FzZXMgZXZlbiBhZnRlciB0aGUgZGlzbWlzcyBjYWxsCiAgICAgICAgICAgIHJlbW92ZUZyb21QYXJlbnQoKTsKICAgICAgICAgICAgbUhhbmRsZSA9IG51bGw7ICAvLyBnYXJiYWdlIGNvbGxlY3QgdGhlIGhhbmRsZQogICAgICAgIH0KICAgICAgICBpbnZhbGlkYXRlKCk7CiAgICB9CgogICAgcHVibGljIHZvaWQgcmVtb3ZlRnJvbVBhcmVudCgpIHsKICAgICAgICBpZiAoIWlzUGFyZW50TnVsbCgpKSB7CiAgICAgICAgICAgICgoVmlld0dyb3VwKXRoaXMuZ2V0UGFyZW50KCkpLnJlbW92ZVZpZXcodGhpcyk7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyB2b2lkIHBvc2l0aW9uQXRDdXJzb3IoZmluYWwgaW50IGN4LCBmaW5hbCBpbnQgY3ksIGJvb2xlYW4gZm9yY2VPcmllbnRhdGlvbkNoZWNrKSB7CiAgICAgICAgaW50IHggPSB0ZXJtaW5hbFZpZXcuZ2V0UG9pbnRYKGN4KTsKICAgICAgICBpbnQgeSA9IHRlcm1pbmFsVmlldy5nZXRQb2ludFkoY3kgKyAxKTsKICAgICAgICBtb3ZlVG8oeCwgeSwgZm9yY2VPcmllbnRhdGlvbkNoZWNrKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgbW92ZVRvKGludCB4LCBpbnQgeSwgYm9vbGVhbiBmb3JjZU9yaWVudGF0aW9uQ2hlY2spIHsKICAgICAgICBmbG9hdCBvbGRIb3RzcG90WCA9IG1Ib3RzcG90WDsKICAgICAgICBjaGVja0NoYW5nZWRPcmllbnRhdGlvbih4LCBmb3JjZU9yaWVudGF0aW9uQ2hlY2spOwogICAgICAgIG1Qb2ludFggPSAoaW50KSAoeCAtIChpc1Nob3dpbmcoKSA/IG9sZEhvdHNwb3RYIDogbUhvdHNwb3RYKSk7CiAgICAgICAgbVBvaW50WSA9IHk7CgogICAgICAgIGlmIChpc1Bvc2l0aW9uVmlzaWJsZSgpKSB7CiAgICAgICAgICAgIGludFtdIGNvb3JkcyA9IG51bGw7CgogICAgICAgICAgICBpZiAoaXNTaG93aW5nKCkpIHsKICAgICAgICAgICAgICAgIGNvb3JkcyA9IG1UZW1wQ29vcmRzOwogICAgICAgICAgICAgICAgdGVybWluYWxWaWV3LmdldExvY2F0aW9uSW5XaW5kb3coY29vcmRzKTsKICAgICAgICAgICAgICAgIGludCB4MSA9IGNvb3Jkc1swXSArIG1Qb2ludFg7CiAgICAgICAgICAgICAgICBpbnQgeTEgPSBjb29yZHNbMV0gKyBtUG9pbnRZOwogICAgICAgICAgICAgICAgaWYgKG1IYW5kbGUgIT0gbnVsbCkKICAgICAgICAgICAgICAgICAgICBtSGFuZGxlLnVwZGF0ZSh4MSwgeTEsIGdldFdpZHRoKCksIGdldEhlaWdodCgpKTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHNob3coKTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKG1Jc0RyYWdnaW5nKSB7CiAgICAgICAgICAgICAgICBpZiAoY29vcmRzID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBjb29yZHMgPSBtVGVtcENvb3JkczsKICAgICAgICAgICAgICAgICAgICB0ZXJtaW5hbFZpZXcuZ2V0TG9jYXRpb25JbldpbmRvdyhjb29yZHMpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGNvb3Jkc1swXSAhPSBtTGFzdFBhcmVudFggfHwgY29vcmRzWzFdICE9IG1MYXN0UGFyZW50WSkgewogICAgICAgICAgICAgICAgICAgIG1Ub3VjaFRvV2luZG93T2Zmc2V0WCArPSBjb29yZHNbMF0gLSBtTGFzdFBhcmVudFg7CiAgICAgICAgICAgICAgICAgICAgbVRvdWNoVG9XaW5kb3dPZmZzZXRZICs9IGNvb3Jkc1sxXSAtIG1MYXN0UGFyZW50WTsKICAgICAgICAgICAgICAgICAgICBtTGFzdFBhcmVudFggPSBjb29yZHNbMF07CiAgICAgICAgICAgICAgICAgICAgbUxhc3RQYXJlbnRZID0gY29vcmRzWzFdOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaGlkZSgpOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgdm9pZCBjaGFuZ2VPcmllbnRhdGlvbihpbnQgb3JpZW50YXRpb24pIHsKICAgICAgICBpZiAobU9yaWVudGF0aW9uICE9IG9yaWVudGF0aW9uKSB7CiAgICAgICAgICAgIHNldE9yaWVudGF0aW9uKG9yaWVudGF0aW9uKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGNoZWNrQ2hhbmdlZE9yaWVudGF0aW9uKGludCBwb3NYLCBib29sZWFuIGZvcmNlKSB7CiAgICAgICAgaWYgKCFtSXNEcmFnZ2luZyAmJiAhZm9yY2UpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBsb25nIG1pbGxpcyA9IFN5c3RlbUNsb2NrLmN1cnJlbnRUaHJlYWRUaW1lTWlsbGlzKCk7CiAgICAgICAgaWYgKG1pbGxpcyAtIG1MYXN0VGltZSA8IDUwICYmICFmb3JjZSkgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIG1MYXN0VGltZSA9IG1pbGxpczsKCiAgICAgICAgZmluYWwgVGVybWluYWxWaWV3IGhvc3RWaWV3ID0gdGVybWluYWxWaWV3OwogICAgICAgIGZpbmFsIGludCBsZWZ0ID0gaG9zdFZpZXcuZ2V0TGVmdCgpOwogICAgICAgIGZpbmFsIGludCByaWdodCA9IGhvc3RWaWV3LmdldFdpZHRoKCk7CiAgICAgICAgZmluYWwgaW50IHRvcCA9IGhvc3RWaWV3LmdldFRvcCgpOwogICAgICAgIGZpbmFsIGludCBib3R0b20gPSBob3N0Vmlldy5nZXRIZWlnaHQoKTsKCiAgICAgICAgaWYgKG1UZW1wUmVjdCA9PSBudWxsKSB7CiAgICAgICAgICAgIG1UZW1wUmVjdCA9IG5ldyBSZWN0KCk7CiAgICAgICAgfQogICAgICAgIGZpbmFsIFJlY3QgY2xpcCA9IG1UZW1wUmVjdDsKICAgICAgICBjbGlwLmxlZnQgPSBsZWZ0ICsgdGVybWluYWxWaWV3LmdldFBhZGRpbmdMZWZ0KCk7CiAgICAgICAgY2xpcC50b3AgPSB0b3AgKyB0ZXJtaW5hbFZpZXcuZ2V0UGFkZGluZ1RvcCgpOwogICAgICAgIGNsaXAucmlnaHQgPSByaWdodCAtIHRlcm1pbmFsVmlldy5nZXRQYWRkaW5nUmlnaHQoKTsKICAgICAgICBjbGlwLmJvdHRvbSA9IGJvdHRvbSAtIHRlcm1pbmFsVmlldy5nZXRQYWRkaW5nQm90dG9tKCk7CgogICAgICAgIGZpbmFsIFZpZXdQYXJlbnQgcGFyZW50ID0gaG9zdFZpZXcuZ2V0UGFyZW50KCk7CiAgICAgICAgaWYgKHBhcmVudCA9PSBudWxsIHx8ICFwYXJlbnQuZ2V0Q2hpbGRWaXNpYmxlUmVjdChob3N0VmlldywgY2xpcCwgbnVsbCkpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgaWYgKHBvc1ggLSBtSGFuZGxlV2lkdGggPCBjbGlwLmxlZnQpIHsKICAgICAgICAgICAgY2hhbmdlT3JpZW50YXRpb24oUklHSFQpOwogICAgICAgIH0gZWxzZSBpZiAocG9zWCArIG1IYW5kbGVXaWR0aCA+IGNsaXAucmlnaHQpIHsKICAgICAgICAgICAgY2hhbmdlT3JpZW50YXRpb24oTEVGVCk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgY2hhbmdlT3JpZW50YXRpb24obUluaXRpYWxPcmllbnRhdGlvbik7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgYm9vbGVhbiBpc1Bvc2l0aW9uVmlzaWJsZSgpIHsKICAgICAgICAvLyBBbHdheXMgc2hvdyBhIGRyYWdnaW5nIGhhbmRsZS4KICAgICAgICBpZiAobUlzRHJhZ2dpbmcpIHsKICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQoKICAgICAgICBmaW5hbCBUZXJtaW5hbFZpZXcgaG9zdFZpZXcgPSB0ZXJtaW5hbFZpZXc7CiAgICAgICAgZmluYWwgaW50IGxlZnQgPSAwOwogICAgICAgIGZpbmFsIGludCByaWdodCA9IGhvc3RWaWV3LmdldFdpZHRoKCk7CiAgICAgICAgZmluYWwgaW50IHRvcCA9IDA7CiAgICAgICAgZmluYWwgaW50IGJvdHRvbSA9IGhvc3RWaWV3LmdldEhlaWdodCgpOwoKICAgICAgICBpZiAobVRlbXBSZWN0ID09IG51bGwpIHsKICAgICAgICAgICAgbVRlbXBSZWN0ID0gbmV3IFJlY3QoKTsKICAgICAgICB9CiAgICAgICAgZmluYWwgUmVjdCBjbGlwID0gbVRlbXBSZWN0OwogICAgICAgIGNsaXAubGVmdCA9IGxlZnQgKyB0ZXJtaW5hbFZpZXcuZ2V0UGFkZGluZ0xlZnQoKTsKICAgICAgICBjbGlwLnRvcCA9IHRvcCArIHRlcm1pbmFsVmlldy5nZXRQYWRkaW5nVG9wKCk7CiAgICAgICAgY2xpcC5yaWdodCA9IHJpZ2h0IC0gdGVybWluYWxWaWV3LmdldFBhZGRpbmdSaWdodCgpOwogICAgICAgIGNsaXAuYm90dG9tID0gYm90dG9tIC0gdGVybWluYWxWaWV3LmdldFBhZGRpbmdCb3R0b20oKTsKCiAgICAgICAgZmluYWwgVmlld1BhcmVudCBwYXJlbnQgPSBob3N0Vmlldy5nZXRQYXJlbnQoKTsKICAgICAgICBpZiAocGFyZW50ID09IG51bGwgfHwgIXBhcmVudC5nZXRDaGlsZFZpc2libGVSZWN0KGhvc3RWaWV3LCBjbGlwLCBudWxsKSkgewogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQoKICAgICAgICBmaW5hbCBpbnRbXSBjb29yZHMgPSBtVGVtcENvb3JkczsKICAgICAgICBob3N0Vmlldy5nZXRMb2NhdGlvbkluV2luZG93KGNvb3Jkcyk7CiAgICAgICAgZmluYWwgaW50IHBvc1ggPSBjb29yZHNbMF0gKyBtUG9pbnRYICsgKGludCkgbUhvdHNwb3RYOwogICAgICAgIGZpbmFsIGludCBwb3NZID0gY29vcmRzWzFdICsgbVBvaW50WSArIChpbnQpIG1Ib3RzcG90WTsKCiAgICAgICAgcmV0dXJuIHBvc1ggPj0gY2xpcC5sZWZ0ICYmIHBvc1ggPD0gY2xpcC5yaWdodCAmJgogICAgICAgICAgICBwb3NZID49IGNsaXAudG9wICYmIHBvc1kgPD0gY2xpcC5ib3R0b207CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBvbkRyYXcoQ2FudmFzIGMpIHsKICAgICAgICBmaW5hbCBpbnQgd2lkdGggPSBtSGFuZGxlRHJhd2FibGUuZ2V0SW50cmluc2ljV2lkdGgoKTsKICAgICAgICBpbnQgaGVpZ2h0ID0gbUhhbmRsZURyYXdhYmxlLmdldEludHJpbnNpY0hlaWdodCgpOwogICAgICAgIG1IYW5kbGVEcmF3YWJsZS5zZXRCb3VuZHMoMCwgMCwgd2lkdGgsIGhlaWdodCk7CiAgICAgICAgbUhhbmRsZURyYXdhYmxlLmRyYXcoYyk7CiAgICB9CgogICAgQFN1cHByZXNzTGludCgiQ2xpY2thYmxlVmlld0FjY2Vzc2liaWxpdHkiKQogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiBvblRvdWNoRXZlbnQoTW90aW9uRXZlbnQgZXZlbnQpIHsKICAgICAgICB0ZXJtaW5hbFZpZXcudXBkYXRlRmxvYXRpbmdUb29sYmFyVmlzaWJpbGl0eShldmVudCk7CiAgICAgICAgc3dpdGNoIChldmVudC5nZXRBY3Rpb25NYXNrZWQoKSkgewogICAgICAgICAgICBjYXNlIE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOOiB7CiAgICAgICAgICAgICAgICBmaW5hbCBmbG9hdCByYXdYID0gZXZlbnQuZ2V0UmF3WCgpOwogICAgICAgICAgICAgICAgZmluYWwgZmxvYXQgcmF3WSA9IGV2ZW50LmdldFJhd1koKTsKICAgICAgICAgICAgICAgIG1Ub3VjaFRvV2luZG93T2Zmc2V0WCA9IHJhd1ggLSBtUG9pbnRYOwogICAgICAgICAgICAgICAgbVRvdWNoVG9XaW5kb3dPZmZzZXRZID0gcmF3WSAtIG1Qb2ludFk7CiAgICAgICAgICAgICAgICBmaW5hbCBpbnRbXSBjb29yZHMgPSBtVGVtcENvb3JkczsKICAgICAgICAgICAgICAgIHRlcm1pbmFsVmlldy5nZXRMb2NhdGlvbkluV2luZG93KGNvb3Jkcyk7CiAgICAgICAgICAgICAgICBtTGFzdFBhcmVudFggPSBjb29yZHNbMF07CiAgICAgICAgICAgICAgICBtTGFzdFBhcmVudFkgPSBjb29yZHNbMV07CiAgICAgICAgICAgICAgICBtSXNEcmFnZ2luZyA9IHRydWU7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgY2FzZSBNb3Rpb25FdmVudC5BQ1RJT05fTU9WRTogewogICAgICAgICAgICAgICAgZmluYWwgZmxvYXQgcmF3WCA9IGV2ZW50LmdldFJhd1goKTsKICAgICAgICAgICAgICAgIGZpbmFsIGZsb2F0IHJhd1kgPSBldmVudC5nZXRSYXdZKCk7CgogICAgICAgICAgICAgICAgZmluYWwgZmxvYXQgbmV3UG9zWCA9IHJhd1ggLSBtVG91Y2hUb1dpbmRvd09mZnNldFggKyBtSG90c3BvdFg7CiAgICAgICAgICAgICAgICBmaW5hbCBmbG9hdCBuZXdQb3NZID0gcmF3WSAtIG1Ub3VjaFRvV2luZG93T2Zmc2V0WSArIG1Ib3RzcG90WSArIG1Ub3VjaE9mZnNldFk7CgogICAgICAgICAgICAgICAgbUN1cnNvckNvbnRyb2xsZXIudXBkYXRlUG9zaXRpb24odGhpcywgTWF0aC5yb3VuZChuZXdQb3NYKSwgTWF0aC5yb3VuZChuZXdQb3NZKSk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgY2FzZSBNb3Rpb25FdmVudC5BQ1RJT05fVVA6CiAgICAgICAgICAgIGNhc2UgTW90aW9uRXZlbnQuQUNUSU9OX0NBTkNFTDoKICAgICAgICAgICAgICAgIG1Jc0RyYWdnaW5nID0gZmFsc2U7CiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgb25NZWFzdXJlKGludCB3aWR0aE1lYXN1cmVTcGVjLCBpbnQgaGVpZ2h0TWVhc3VyZVNwZWMpIHsKICAgICAgICBzZXRNZWFzdXJlZERpbWVuc2lvbihtSGFuZGxlRHJhd2FibGUuZ2V0SW50cmluc2ljV2lkdGgoKSwKICAgICAgICAgICAgbUhhbmRsZURyYXdhYmxlLmdldEludHJpbnNpY0hlaWdodCgpKTsKICAgIH0KCiAgICBwdWJsaWMgaW50IGdldEhhbmRsZUhlaWdodCgpIHsKICAgICAgICByZXR1cm4gbUhhbmRsZUhlaWdodDsKICAgIH0KCiAgICBwdWJsaWMgaW50IGdldEhhbmRsZVdpZHRoKCkgewogICAgICAgIHJldHVybiBtSGFuZGxlV2lkdGg7CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gaXNTaG93aW5nKCkgewogICAgICAgIGlmIChtSGFuZGxlICE9IG51bGwpCiAgICAgICAgICAgIHJldHVybiBtSGFuZGxlLmlzU2hvd2luZygpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQoKICAgIHB1YmxpYyBib29sZWFuIGlzUGFyZW50TnVsbCgpIHsKICAgICAgICByZXR1cm4gdGhpcy5nZXRQYXJlbnQoKSA9PSBudWxsOwogICAgfQoKICAgIHB1YmxpYyBib29sZWFuIGlzRHJhZ2dpbmcoKSB7CiAgICAgICAgcmV0dXJuIG1Jc0RyYWdnaW5nOwogICAgfQoKfQo=
+package com.termux.view.textselection;
+
+import android.annotation.SuppressLint;
+import android.graphics.Canvas;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import android.os.Build;
+import android.os.SystemClock;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.ViewParent;
+import android.view.WindowManager;
+import android.widget.PopupWindow;
+
+import com.termux.view.R;
+import com.termux.view.TerminalView;
+import com.termux.view.support.PopupWindowCompatGingerbread;
+
+@SuppressLint("ViewConstructor")
+public class TextSelectionHandleView extends View {
+    private final TerminalView terminalView;
+    private PopupWindow mHandle;
+    private final CursorController mCursorController;
+
+    private final Drawable mHandleLeftDrawable;
+    private final Drawable mHandleRightDrawable;
+    private Drawable mHandleDrawable;
+
+    private boolean mIsDragging;
+
+    final int[] mTempCoords = new int[2];
+    Rect mTempRect;
+
+    private int mPointX;
+    private int mPointY;
+    private float mTouchToWindowOffsetX;
+    private float mTouchToWindowOffsetY;
+    private float mHotspotX;
+    private float mHotspotY;
+    private float mTouchOffsetY;
+    private int mLastParentX;
+    private int mLastParentY;
+
+    private int mHandleHeight;
+    private int mHandleWidth;
+
+    private final int mInitialOrientation;
+    private int mOrientation;
+
+    public static final int LEFT = 0;
+    public static final int RIGHT = 2;
+
+    private long mLastTime;
+
+    public TextSelectionHandleView(TerminalView terminalView, CursorController cursorController, int initialOrientation) {
+        super(terminalView.getContext());
+        this.terminalView = terminalView;
+        mCursorController = cursorController;
+        mInitialOrientation = initialOrientation;
+
+        mHandleLeftDrawable = getContext().getDrawable(R.drawable.text_select_handle_left_material);
+        mHandleRightDrawable = getContext().getDrawable(R.drawable.text_select_handle_right_material);
+
+        setOrientation(mInitialOrientation);
+    }
+
+    private void initHandle() {
+        mHandle = new PopupWindow(terminalView.getContext(), null,
+            android.R.attr.textSelectHandleWindowStyle);
+        mHandle.setSplitTouchEnabled(true);
+        mHandle.setClippingEnabled(false);
+        mHandle.setWidth(ViewGroup.LayoutParams.WRAP_CONTENT);
+        mHandle.setHeight(ViewGroup.LayoutParams.WRAP_CONTENT);
+        mHandle.setBackgroundDrawable(null);
+        mHandle.setAnimationStyle(0);
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            mHandle.setWindowLayoutType(WindowManager.LayoutParams.TYPE_APPLICATION_SUB_PANEL);
+            mHandle.setEnterTransition(null);
+            mHandle.setExitTransition(null);
+        } else {
+            PopupWindowCompatGingerbread.setWindowLayoutType(mHandle, WindowManager.LayoutParams.TYPE_APPLICATION_SUB_PANEL);
+        }
+        mHandle.setContentView(this);
+    }
+
+    public void setOrientation(int orientation) {
+        mOrientation = orientation;
+        int handleWidth = 0;
+        switch (orientation) {
+            case LEFT: {
+                mHandleDrawable = mHandleLeftDrawable;
+                handleWidth = mHandleDrawable.getIntrinsicWidth();
+                mHotspotX = (handleWidth * 3) / (float) 4;
+                break;
+            }
+
+            case RIGHT: {
+                mHandleDrawable = mHandleRightDrawable;
+                handleWidth = mHandleDrawable.getIntrinsicWidth();
+                mHotspotX = handleWidth / (float) 4;
+                break;
+            }
+        }
+
+        mHandleHeight = mHandleDrawable.getIntrinsicHeight();
+
+        mHandleWidth = handleWidth;
+        mTouchOffsetY = -mHandleHeight * 0.3f;
+        mHotspotY = 0;
+        invalidate();
+    }
+
+    public void show() {
+        if (!isPositionVisible()) {
+            hide();
+            return;
+        }
+
+        // We remove handle from its parent first otherwise the following exception may be thrown
+        // java.lang.IllegalStateException: The specified child already has a parent. You must call removeView() on the child's parent first.
+        removeFromParent();
+
+        initHandle(); // init the handle
+        invalidate(); // invalidate to make sure onDraw is called
+
+        final int[] coords = mTempCoords;
+        terminalView.getLocationInWindow(coords);
+        coords[0] += mPointX;
+        coords[1] += mPointY;
+
+        if (mHandle != null)
+            mHandle.showAtLocation(terminalView, 0, coords[0], coords[1]);
+    }
+
+    public void hide() {
+        mIsDragging = false;
+
+        if (mHandle != null) {
+            mHandle.dismiss();
+
+            // We remove handle from its parent, otherwise it may still be shown in some cases even after the dismiss call
+            removeFromParent();
+            mHandle = null;  // garbage collect the handle
+        }
+        invalidate();
+    }
+
+    public void removeFromParent() {
+        if (!isParentNull()) {
+            ((ViewGroup)this.getParent()).removeView(this);
+        }
+    }
+
+    public void positionAtCursor(final int cx, final int cy, boolean forceOrientationCheck) {
+        int x = terminalView.getPointX(cx);
+        int y = terminalView.getPointY(cy + 1);
+        moveTo(x, y, forceOrientationCheck);
+    }
+
+    private void moveTo(int x, int y, boolean forceOrientationCheck) {
+        float oldHotspotX = mHotspotX;
+        checkChangedOrientation(x, forceOrientationCheck);
+        mPointX = (int) (x - (isShowing() ? oldHotspotX : mHotspotX));
+        mPointY = y;
+
+        if (isPositionVisible()) {
+            int[] coords = null;
+
+            if (isShowing()) {
+                coords = mTempCoords;
+                terminalView.getLocationInWindow(coords);
+                int x1 = coords[0] + mPointX;
+                int y1 = coords[1] + mPointY;
+                if (mHandle != null)
+                    mHandle.update(x1, y1, getWidth(), getHeight());
+            } else {
+                show();
+            }
+
+            if (mIsDragging) {
+                if (coords == null) {
+                    coords = mTempCoords;
+                    terminalView.getLocationInWindow(coords);
+                }
+                if (coords[0] != mLastParentX || coords[1] != mLastParentY) {
+                    mTouchToWindowOffsetX += coords[0] - mLastParentX;
+                    mTouchToWindowOffsetY += coords[1] - mLastParentY;
+                    mLastParentX = coords[0];
+                    mLastParentY = coords[1];
+                }
+            }
+        } else {
+            hide();
+        }
+    }
+
+    public void changeOrientation(int orientation) {
+        if (mOrientation != orientation) {
+            setOrientation(orientation);
+        }
+    }
+
+    private void checkChangedOrientation(int posX, boolean force) {
+        if (!mIsDragging && !force) {
+            return;
+        }
+        long millis = SystemClock.currentThreadTimeMillis();
+        if (millis - mLastTime < 50 && !force) {
+            return;
+        }
+        mLastTime = millis;
+
+        final TerminalView hostView = terminalView;
+        final int left = hostView.getLeft();
+        final int right = hostView.getWidth();
+        final int top = hostView.getTop();
+        final int bottom = hostView.getHeight();
+
+        if (mTempRect == null) {
+            mTempRect = new Rect();
+        }
+        final Rect clip = mTempRect;
+        clip.left = left + terminalView.getPaddingLeft();
+        clip.top = top + terminalView.getPaddingTop();
+        clip.right = right - terminalView.getPaddingRight();
+        clip.bottom = bottom - terminalView.getPaddingBottom();
+
+        final ViewParent parent = hostView.getParent();
+        if (parent == null || !parent.getChildVisibleRect(hostView, clip, null)) {
+            return;
+        }
+
+        if (posX - mHandleWidth < clip.left) {
+            changeOrientation(RIGHT);
+        } else if (posX + mHandleWidth > clip.right) {
+            changeOrientation(LEFT);
+        } else {
+            changeOrientation(mInitialOrientation);
+        }
+    }
+
+    private boolean isPositionVisible() {
+        // Always show a dragging handle.
+        if (mIsDragging) {
+            return true;
+        }
+
+        final TerminalView hostView = terminalView;
+        final int left = 0;
+        final int right = hostView.getWidth();
+        final int top = 0;
+        final int bottom = hostView.getHeight();
+
+        if (mTempRect == null) {
+            mTempRect = new Rect();
+        }
+        final Rect clip = mTempRect;
+        clip.left = left + terminalView.getPaddingLeft();
+        clip.top = top + terminalView.getPaddingTop();
+        clip.right = right - terminalView.getPaddingRight();
+        clip.bottom = bottom - terminalView.getPaddingBottom();
+
+        final ViewParent parent = hostView.getParent();
+        if (parent == null || !parent.getChildVisibleRect(hostView, clip, null)) {
+            return false;
+        }
+
+        final int[] coords = mTempCoords;
+        hostView.getLocationInWindow(coords);
+        final int posX = coords[0] + mPointX + (int) mHotspotX;
+        final int posY = coords[1] + mPointY + (int) mHotspotY;
+
+        return posX >= clip.left && posX <= clip.right &&
+            posY >= clip.top && posY <= clip.bottom;
+    }
+
+    @Override
+    public void onDraw(Canvas c) {
+        final int width = mHandleDrawable.getIntrinsicWidth();
+        int height = mHandleDrawable.getIntrinsicHeight();
+        mHandleDrawable.setBounds(0, 0, width, height);
+        mHandleDrawable.draw(c);
+    }
+
+    @SuppressLint("ClickableViewAccessibility")
+    @Override
+    public boolean onTouchEvent(MotionEvent event) {
+        terminalView.updateFloatingToolbarVisibility(event);
+        switch (event.getActionMasked()) {
+            case MotionEvent.ACTION_DOWN: {
+                final float rawX = event.getRawX();
+                final float rawY = event.getRawY();
+                mTouchToWindowOffsetX = rawX - mPointX;
+                mTouchToWindowOffsetY = rawY - mPointY;
+                final int[] coords = mTempCoords;
+                terminalView.getLocationInWindow(coords);
+                mLastParentX = coords[0];
+                mLastParentY = coords[1];
+                mIsDragging = true;
+                break;
+            }
+
+            case MotionEvent.ACTION_MOVE: {
+                final float rawX = event.getRawX();
+                final float rawY = event.getRawY();
+
+                final float newPosX = rawX - mTouchToWindowOffsetX + mHotspotX;
+                final float newPosY = rawY - mTouchToWindowOffsetY + mHotspotY + mTouchOffsetY;
+
+                mCursorController.updatePosition(this, Math.round(newPosX), Math.round(newPosY));
+                break;
+            }
+
+            case MotionEvent.ACTION_UP:
+            case MotionEvent.ACTION_CANCEL:
+                mIsDragging = false;
+        }
+        return true;
+    }
+
+    @Override
+    public void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
+        setMeasuredDimension(mHandleDrawable.getIntrinsicWidth(),
+            mHandleDrawable.getIntrinsicHeight());
+    }
+
+    public int getHandleHeight() {
+        return mHandleHeight;
+    }
+
+    public int getHandleWidth() {
+        return mHandleWidth;
+    }
+
+    public boolean isShowing() {
+        if (mHandle != null)
+            return mHandle.isShowing();
+        else
+            return false;
+    }
+
+    public boolean isParentNull() {
+        return this.getParent() == null;
+    }
+
+    public boolean isDragging() {
+        return mIsDragging;
+    }
+
+}

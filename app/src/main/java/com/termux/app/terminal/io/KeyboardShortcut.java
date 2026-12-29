@@ -1,1 +1,13 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC50ZXJtaW5hbC5pbzsKCnB1YmxpYyBjbGFzcyBLZXlib2FyZFNob3J0Y3V0IHsKCiAgICBwdWJsaWMgZmluYWwgaW50IGNvZGVQb2ludDsKICAgIHB1YmxpYyBmaW5hbCBpbnQgc2hvcnRjdXRBY3Rpb247CgogICAgcHVibGljIEtleWJvYXJkU2hvcnRjdXQoaW50IGNvZGVQb2ludCwgaW50IHNob3J0Y3V0QWN0aW9uKSB7CiAgICAgICAgdGhpcy5jb2RlUG9pbnQgPSBjb2RlUG9pbnQ7CiAgICAgICAgdGhpcy5zaG9ydGN1dEFjdGlvbiA9IHNob3J0Y3V0QWN0aW9uOwogICAgfQoKfQo=
+package com.termux.app.terminal.io;
+
+public class KeyboardShortcut {
+
+    public final int codePoint;
+    public final int shortcutAction;
+
+    public KeyboardShortcut(int codePoint, int shortcutAction) {
+        this.codePoint = codePoint;
+        this.shortcutAction = shortcutAction;
+    }
+
+}

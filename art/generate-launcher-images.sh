@@ -1,1 +1,20 @@
-IyEvYmluL3NoCgpmb3IgREVOU0lUWSBpbiBtZHBpIGhkcGkgeGhkcGkgeHhoZHBpIHh4eGhkcGk7IGRvCgljYXNlICRERU5TSVRZIGluCgkJbWRwaSkgU0laRT00ODs7CgkJaGRwaSkgU0laRT03Mjs7CgkJeGhkcGkpIFNJWkU9OTY7OwoJCXh4aGRwaSkgU0laRT0xNDQ7OwoJCXh4eGhkcGkpIFNJWkU9MTkyOzsKCWVzYWMKCglGT0xERVI9Li4vYXBwL3NyYy9tYWluL3Jlcy9taXBtYXAtJERFTlNJVFkKCW1rZGlyIC1wICRGT0xERVIKCglmb3IgRklMRSBpbiBpY19sYXVuY2hlciBpY19sYXVuY2hlcl9yb3VuZDsgZG8KCQlQTkc9JEZPTERFUi8kRklMRS5wbmcKCQlyc3ZnLWNvbnZlcnQgLXcgJFNJWkUgLWggJFNJWkUgJEZJTEUuc3ZnID4gJFBORwoJCXpvcGZsaXBuZyAteSAkUE5HICRQTkcKCWRvbmUKZG9uZQo=
+#!/bin/sh
+
+for DENSITY in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
+	case $DENSITY in
+		mdpi) SIZE=48;;
+		hdpi) SIZE=72;;
+		xhdpi) SIZE=96;;
+		xxhdpi) SIZE=144;;
+		xxxhdpi) SIZE=192;;
+	esac
+
+	FOLDER=../app/src/main/res/mipmap-$DENSITY
+	mkdir -p $FOLDER
+
+	for FILE in ic_launcher ic_launcher_round; do
+		PNG=$FOLDER/$FILE.png
+		rsvg-convert -w $SIZE -h $SIZE $FILE.svg > $PNG
+		zopflipng -y $PNG $PNG
+	done
+done

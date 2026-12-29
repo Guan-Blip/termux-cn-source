@@ -1,1 +1,23 @@
-IyEvYmluL3NoCnNldCAtZSAtdQoKZWNobyAiR2VuZXJhdGluZyB+L3Rlcm11eC1pY29ucy9pY19sYXVuY2hlci5wbmcuLi4iCm1rZGlyIC1wIH4vdGVybXV4LWljb25zLwoKdmVjdG9yMnN2ZyAuLi9hcHAvc3JjL21haW4vcmVzL2RyYXdhYmxlL2ljX2xhdW5jaGVyLnhtbCB+L3Rlcm11eC1pY29ucy9pY19sYXVuY2hlci5zdmcKCnNlZCAtaSAiIiAncy92aWV3Qm94PSIwIDAgMTA4IDEwOCIvdmlld0JveD0iMTggMTggNzIgNzIiLycgfi90ZXJtdXgtaWNvbnMvaWNfbGF1bmNoZXIuc3ZnCgpTSVpFPTUxMgpyc3ZnLWNvbnZlcnQgXAoJLXcgJFNJWkUgXAoJLWggJFNJWkUgXAoJLW8gfi90ZXJtdXgtaWNvbnMvaWNfbGF1bmNoZXJfJFNJWkUucG5nIFwKCX4vdGVybXV4LWljb25zL2ljX2xhdW5jaGVyLnN2ZwoKcnN2Zy1jb252ZXJ0IFwKCS1iIGJsYWNrIFwKCS13ICRTSVpFIFwKCS1oICRTSVpFIFwKCS1vIH4vdGVybXV4LWljb25zL2ljX2xhdW5jaGVyX3NxdWFyZV8kU0laRS5wbmcgXAoJfi90ZXJtdXgtaWNvbnMvaWNfbGF1bmNoZXIuc3ZnCg==
+#!/bin/sh
+set -e -u
+
+echo "Generating ~/termux-icons/ic_launcher.png..."
+mkdir -p ~/termux-icons/
+
+vector2svg ../app/src/main/res/drawable/ic_launcher.xml ~/termux-icons/ic_launcher.svg
+
+sed -i "" 's/viewBox="0 0 108 108"/viewBox="18 18 72 72"/' ~/termux-icons/ic_launcher.svg
+
+SIZE=512
+rsvg-convert \
+	-w $SIZE \
+	-h $SIZE \
+	-o ~/termux-icons/ic_launcher_$SIZE.png \
+	~/termux-icons/ic_launcher.svg
+
+rsvg-convert \
+	-b black \
+	-w $SIZE \
+	-h $SIZE \
+	-o ~/termux-icons/ic_launcher_square_$SIZE.png \
+	~/termux-icons/ic_launcher.svg

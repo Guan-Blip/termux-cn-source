@@ -1,1 +1,138 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KCjwhRE9DVFlQRSByZXNvdXJjZXMgWwogICAgPCFFTlRJVFkgVEVSTVVYX1BBQ0tBR0VfTkFNRSAiY29tLnZpb2xldCI+CiAgICA8IUVOVElUWSBURVJNVVhfQVBQX05BTUUgIlRlcm11eCI+CiAgICA8IUVOVElUWSBURVJNVVhfQVBJX0FQUF9OQU1FICJUZXJtdXg6QVBJIj4KICAgIDwhRU5USVRZIFRFUk1VWF9CT09UX0FQUF9OQU1FICJUZXJtdXg6Qm9vdCI+CiAgICA8IUVOVElUWSBURVJNVVhfRkxPQVRfQVBQX05BTUUgIlRlcm11eDpGbG9hdCI+CiAgICA8IUVOVElUWSBURVJNVVhfU1RZTElOR19BUFBfTkFNRSAiVGVybXV4OlN0eWxpbmciPgogICAgPCFFTlRJVFkgVEVSTVVYX1RBU0tFUl9BUFBfTkFNRSAiVGVybXV4OlRhc2tlciI+CiAgICA8IUVOVElUWSBURVJNVVhfV0lER0VUX0FQUF9OQU1FICJUZXJtdXg6V2lkZ2V0Ij4KICAgIDwhRU5USVRZIFRFUk1VWF9QUkVGSVhfRElSX1BBVEggIi9kYXRhL2RhdGEvY29tLnZpb2xldC9maWxlcy91c3IiPgogICAgXT4KCjxyZXNvdXJjZXM+CgogICAgPHN0cmluZyBuYW1lPSJtc2dfZGlyZWN0b3J5X2Fic29sdXRlX3BhdGgiPiUxJHMgRGlyZWN0b3J5IEFic29sdXRlIFBhdGg6IFwiJTIkc1wiPC9zdHJpbmc+CgoKCiAgICA8IS0tIFBhY2thZ2VVdGlscyAtLT4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfYXBwX25vdF9pbnN0YWxsZWRfb3JfZGlzYWJsZWRfd2FybmluZyI+VGhlICUxJHMgKCUyJHMpIGFwcCBpcyBub3QgaW5zdGFsbGVkIG9yIGlzIGRpc2FibGVkLjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9nZXRfcGFja2FnZV9jb250ZXh0X2ZhaWxlZF90aXRsZSI+RmFpbGVkIFRvIEdldCBQYWNrYWdlIENvbnRleHQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZ2V0X3BhY2thZ2VfY29udGV4dF9mYWlsZWRfbWVzc2FnZSI+RmFpbGVkIHRvIGdldCBwYWNrYWdlIGNvbnRleHQgZm9yIHRoZSBcIiUxJHNcIiBwYWNrYWdlLgogICAgICAgIFRoaXMgbWF5IGJlIGJlY2F1c2UgdGhlIGFwcCBwYWNrYWdlIGlzIG5vdCBpbnN0YWxsZWQgb3IgaXQgaGFzIGRpZmZlcmVudCBBUEsgc2lnbmF0dXJlIGZyb20gdGhlIGN1cnJlbnQgYXBwLjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9nZXRfcGFja2FnZV9jb250ZXh0X2ZhaWxlZF9oZWxwX3VybF9tZXNzYWdlIj5DaGVjayAlMSRzIGZvciBtb3JlIGRldGFpbHMuPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVycm9yX2dldF9jb21wb25lbnRfc3RhdGVfZmFpbGVkIj5GYWlsZWQgdG8gZ2V0ICUxJHMvJTIkcyBjb21wb25lbnQgc3RhdGU8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZW5hYmxlX2NvbXBvbmVudF9mYWlsZWQiPkZhaWxlZCB0byBlbmFibGUgJTEkcy8lMiRzIGNvbXBvbmVudDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9kaXNhYmxlX2NvbXBvbmVudF9mYWlsZWQiPkZhaWxlZCB0byBlbmFibGUgJTEkcy8lMiRzIGNvbXBvbmVudDwvc3RyaW5nPgoKCgogICAgPCEtLSBQZXJtaXNzaW9uVXRpbHMgLS0+CiAgICA8c3RyaW5nIG5hbWU9Im1lc3NhZ2Vfc3Vkb19wbGVhc2VfZ3JhbnRfcGVybWlzc2lvbnMiPlBsZWFzZSBncmFudCByZXF1ZXN0ZWQgcGVybWlzc2lvbihzKTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9mYWlsZWRfdG9fcmVxdWVzdF9wZXJtaXNzaW9ucyI+RmFpbGVkIHRvIHJlcXVlc3QgcGVybWlzc2lvbnMgd2l0aCByZXF1ZXN0IGNvZGUgJTEkZDogJTIkczwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9hdHRlbXB0ZWRfdG9fY2hlY2tfZm9yX3Blcm1pc3Npb25zX25vdF9yZXF1ZXN0ZWQiPkF0dGVtcHRlZCB0byBjaGVjayBmb3IgcGVybWlzc2lvbnMgdGhhdCBoYXZlIG5vdCBiZWVuIHJlcXVlc3RlZCBpbiBhcHAgbWFuaWZlc3Q6ICUxJHM8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfYXR0ZW1wdGVkX3RvX2Fza19mb3JfcGVybWlzc2lvbnNfbm90X3JlcXVlc3RlZCI+QXR0ZW1wdGVkIHRvIGFzayBmb3IgcGVybWlzc2lvbnMgdGhhdCBoYXZlIG5vdCBiZWVuIHJlcXVlc3RlZCBpbiBhcHAgbWFuaWZlc3Q6ICUxJHM8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfaGFzX25vdF9yZXF1ZXN0ZWRfbGVnYWN5X2V4dGVybmFsX3N0b3JhZ2UiPlRoZSBcIiUxJHNcIiBwYWNrYWdlIGlzIHRhcmdldGluZyB0YXJnZXRTZGtWZXJzaW9uICUyJGQgYW5kIGlzIHJ1bm5pbmcgb24gYW5kcm9pZCBzZGsgJTMkZCBidXQgaGFzIG5vdCBzZXQgcmVxdWVzdExlZ2FjeUV4dGVybmFsU3RvcmFnZSB0byB0cnVlIGluIGFwcCBtYW5pZmVzdDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfcmVxdWlyZXNfZHVtcF9hbmRfcGFja2FnZV91c2FnZV9zdGF0c19wZXJtaXNzaW9ucyI+UmVxdWlyZXMgYERVTVBgIGFuZCBgUEFDS0FHRV9VU0FHRV9TVEFUU2AgcGVybWlzc2lvbjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9kaXNwbGF5X292ZXJfb3RoZXJfYXBwc19wZXJtaXNzaW9uX25vdF9ncmFudGVkIj4lMSRzIHJlcXVpcmVzCiAgICAgICAgXCJEaXNwbGF5IG92ZXIgb3RoZXIgYXBwc1wiIHBlcm1pc3Npb24gdG8gc3RhcnQgYWN0aXZpdGllcyBhbmQgc2VydmljZXMgZnJvbSBiYWNrZ3JvdW5kIG9uIEFuZHJvaWQgPj0gMTAuCiAgICAgICAgR3JhbnRzIGl0IGZyb20gQW5kcm9pZCBTZXR0aW5ncyAtPiBBcHBzIC0+ICUxJHMgLT4gQWR2YW5jZWQgLT4gRHJhdyBvdmVyIG90aGVyIGFwcHMuCiAgICAgICAgVGhlIHBlcm1pc3Npb24gbmFtZSBtYXkgYmUgZGlmZmVyZW50IG9uIGRpZmZlcmVudCBkZXZpY2VzLCBsaWtlIG9uIFhpYW9taSwgaXRzIGNhbGxlZAogICAgICAgIFwiRGlzcGxheSBwb3AtdXAgd2luZG93cyB3aGlsZSBydW5uaW5nIGluIHRoZSBiYWNrZ3JvdW5kXCIsIGNoZWNrIGh0dHBzOi8vZG9udGtpbGxteWFwcC5jb20KICAgICAgICBmb3IgZGV2aWNlIHNwZWNpZmljIGlzc3Vlcy48L3N0cmluZz4KCgoKICAgIDwhLS0gVGVybXV4UGx1Z2luVXRpbHMgLS0+CiAgICA8c3RyaW5nIG5hbWU9ImVycm9yX2FsbG93X2V4dGVybmFsX2FwcHNfdW5ncmFudGVkIj4lMSRzIHJlcXVpcmVzIGBhbGxvdy1leHRlcm5hbC1hcHBzYAogICAgICAgIHByb3BlcnR5IHRvIGJlIHNldCB0byBgdHJ1ZWAgaW4gYCUyJHNgIGZpbGUuPC9zdHJpbmc+CgoKCiAgICA8IS0tIFJlcG9ydEFjdGl2aXR5IC0tPgogICAgPHN0cmluZyBuYW1lPSJ0aXRsZV9yZXBvcnRfdGV4dCI+UmVwb3J0IFRleHQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibXNnX3JlcG9ydF90cnVuY2F0ZWQiPioqUmVwb3J0IFRydW5jYXRlZCoqXG5cblJlcG9ydCBpcyB0b28gbGFyZ2UgdG8gdmlldyBoZXJlLgogICAgICAgIFVzZSBgU2F2ZSBUbyBGaWxlYCBvcHRpb24gZnJvbSBvcHRpb25zIG1lbnUgKDMtZG90cyBvbiB0b3AgcmlnaHQpIGFuZCB2aWV3IGl0IGluIGFuIGV4dGVybmFsIHRleHQgZWRpdG9yIGFwcC5cblxuIyNcblxuPC9zdHJpbmc+CgoKCiAgICA8IS0tIFNoYXJlVXRpbHMgLS0+CiAgICA8c3RyaW5nIG5hbWU9InRpdGxlX3NoYXJlX3dpdGgiPlNoYXJlIFdpdGg8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0idGl0bGVfb3Blbl91cmxfd2l0aCI+T3BlbiBVUkwgV2l0aDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfc3RvcmFnZV9wZXJtaXNzaW9uX25vdF9ncmFudGVkIj5UaGUgc3RvcmFnZSBwZXJtaXNzaW9uIG5vdCBncmFudGVkLjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfZmlsZV9zYXZlZF9zdWNjZXNzZnVsbHkiPlRoZSAlMSRzIGZpbGUgc2F2ZWQgc3VjY2Vzc2Z1bGx5IGF0IFwiJTIkc1wiPC9zdHJpbmc+CgoKCiAgICA8IS0tIFNoZWxsIC0tPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9zZW5kaW5nX3NpZ2tpbGxfdG9fcHJvY2VzcyI+U2VuZGluZyBTSUdLSUxMIHRvIHByb2Nlc3Mgb24gdXNlciByZXF1ZXN0IG9yIGJlY2F1c2UgYW5kcm9pZCBpcyBraWxsaW5nIHRoZSBleGVjdXRpb24gc2VydmljZTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9leGVjdXRhYmxlX3Vuc2V0Ij5FeGVjdXRhYmxlIG5vdCBzZXQgXCIlMSRzXCIgZm9yIHNoZWxsIGNvbW1hbmQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZXhlY3V0aW9uX2NhbmNlbGxlZCI+RXhlY3V0aW9uIGhhcyBiZWVuIGNhbmNlbGxlZCBzaW5jZSBleGVjdXRpb24gc2VydmljZSBpcyBiZWluZyBraWxsZWQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZmFpbGVkX3RvX2V4ZWN1dGVfdGVybXV4X3Nlc3Npb25fY29tbWFuZCI+RmFpbGVkIHRvIGV4ZWN1dGUgXCIlMSRzXCIgdGVybXV4IHNlc3Npb24gY29tbWFuZDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcnJvcl9mYWlsZWRfdG9fZXhlY3V0ZV9hcHBfc2hlbGxfY29tbWFuZCI+RmFpbGVkIHRvIGV4ZWN1dGUgXCIlMSRzXCIgYXBwIHNoZWxsIGNvbW1hbmQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZXhjZXB0aW9uX3JlY2VpdmVkX3doaWxlX2V4ZWN1dGluZ190ZXJtdXhfc2Vzc2lvbl9jb21tYW5kIj5FeGNlcHRpb24gcmVjZWl2ZWQgd2hpbGUgdG8gZXhlY3V0aW5nIFwiJTEkc1wiIHRlcm11eCBzZXNzaW9uIGNvbW1hbmQuXG5FeGNlcHRpb246ICUyJHM8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfZXhjZXB0aW9uX3JlY2VpdmVkX3doaWxlX2V4ZWN1dGluZ19hcHBfc2hlbGxfY29tbWFuZCI+RXhjZXB0aW9uIHJlY2VpdmVkIHdoaWxlIHRvIGV4ZWN1dGluZyBcIiUxJHNcIiBhcHAgc2hlbGwgY29tbWFuZC5cbkV4Y2VwdGlvbjogJTIkczwvc3RyaW5nPgoKCgogICAgPCEtLSBUZXJtdXhVdGlscyAtLT4KICAgIDxzdHJpbmcgbmFtZT0ibXNnX3JlcG9ydF9pc3N1ZSI+CiAgICAgICAgSWYgeW91IHdhbnQgdG8gcmVwb3J0IHRoaXMgaXNzdWUsIHRoZW4gY29weSBpdHMgdGV4dCBmcm9tIHRoZSBvcHRpb25zIG1lbnUgKDMtZG90cyBvbiB0b3AgcmlnaHQpIGFuZCBwb3N0CiAgICAgICAgYW4gaXNzdWUgb24gb25lIG9mIHRoZSBmb2xsb3dpbmcgbGlua3MuCiAgICAgICAgXG5cbklmIHlvdSBhcmUgcG9zdGluZyBhIFRlcm11eCBhcHAgY3Jhc2ggcmVwb3J0LCB0aGVuIHBsZWFzZSBwcm92aWRlIGRldGFpbHMgb24gd2hhdCB5b3Ugd2VyZSBkb2luZyB0aGF0CiAgICAgICAgY2F1c2VkIHRoZSBjcmFzaCBhbmQgaG93IHRvIHJlcHJvZHVjZSBpdCwgaWYgcG9zc2libGUuCiAgICAgICAgXG5cbklmIHlvdSBhcmUgcG9zdGluZyBhbiBpc3N1ZSBvbiBHaXRIdWIsIHRoZW4gcG9zdCBpdCBpbiB0aGUgcmVwb3NpdG9yeSBhdCB3aGljaCB0aGUgcmVwb3J0IGJlbG9uZ3MgYXQuCiAgICAgICAgSXNzdWVzIG9wZW5lZCBvciBlbWFpbHMgc2VudCB3aXRoICoqKHBhcnRpYWwpIHNjcmVlbnNob3RzKiogaW5zdGVhZCBvZiBjb3BpZWQgdGV4dCBvciBhIGZpbGUgb2YgdGhpcyByZXBvcnQKICAgICAgICAqKndpbGwgbGlrZWx5IGJlIGF1dG9tYXRpY2FsbHkgY2xvc2VkL2RlbGV0ZWQqKi4gWW91IG1heSBvcHRpb25hbGx5IHJlbW92ZSBhbnkgZGV2aWNlIHNwZWNpZmljIGluZm8gdGhhdAogICAgICAgIHlvdSBjb25zaWRlciBwcml2YXRlIG9yIGRvblwndCB3YW50IHRvIHNoYXJlIG9yIHRoYXQgaXMgbm90IHJlbGV2YW50IHRvIHRoZSBpc3N1ZS4KICAgICAgICBcblxuV2UgZG8gbm90IHByb3ZpZGUgc3VwcG9ydCBmb3IgYW55IGhhY2tpbmcgcmVsYXRlZCB0b29scy9zY3JpcHRzLiBBbnkgcXVlc3Rpb25zIGFza2VkIGFib3V0IHRoZW0gb3ZlciBlbWFpbCwKICAgICAgICBvbiBHaXRIdWIgb3Igb3RoZXIgb2ZmaWNpYWwgdGVybXV4IGNvbW11bml0eSBmb3J1bXMgKip3aWxsIGxpa2VseSBiZSBhdXRvbWF0aWNhbGx5IGNsb3NlZC9kZWxldGVkKiogYW5kIG1heQogICAgICAgIGV2ZW4gcmVzdWx0IGluICoqdGVtcG9yYXJ5IG9yIHBlcm1hbmVudCoqIGJhbi4gQ2hlY2sgJTEkcy93aWtpL0hhY2tpbmcgZm9yIGRldGFpbHMuPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJtc2dfdGVybXV4X2FwcF9yZXF1aXJlZF9ieV9hcHAiPlRoZSAmVEVSTVVYX0FQUF9OQU1FOyBpcyByZXF1aXJlZCBieSB0aGUgJTEkcyBhcHAgdG8gcnVuIHRlcm11eCBjb21tYW5kcy48L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXJyb3JfdGVybXV4X2FwcF9wYWNrYWdlX2NvbnRleHRfbm90X2FjY2Vzc2libGUiPlRoZSAmVEVSTVVYX0FQUF9OQU1FOyBhcHAgKHBhY2thZ2UgY29udGV4dCkgaXMgbm90IGFjY2Vzc2libGUuPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVycm9yX3Rlcm11eF9wcmVmaXhfZGlyX3BhdGhfbm90X2FjY2Vzc2libGUiPlRoZSAmVEVSTVVYX0FQUF9OQU1FOyBhcHAgJFBSRUZJWCBkaXJlY3RvcnkgaXMgbm90IGFjY2Vzc2libGUgYnkgdGhlICUxJHMgYXBwLgogICAgICAgIFRoaXMgbWF5IGJlIGJlY2F1c2UgeW91IGhhdmUgbm90IGluc3RhbGxlZCBvciBzZXR1cCAmVEVSTVVYX0FQUF9OQU1FOyBhcHAgb3IKICAgICAgICAmVEVSTVVYX0FQUF9OQU1FOyBhcHAgYW5kICUxJHMgYXBwIGJvdGggaGF2ZSBkaWZmZXJlbnQgQVBLIHNpZ25hdHVyZXMgYmVjYXVzZSB5b3UgaGF2ZSBtYW5hZ2VkIHRvIGluc3RhbGwgYm90aCBhcHBzIGZyb20gZGlmZmVyZW50IHNvdXJjZXMuCiAgICAgICAgSXQgbWF5IGFsc28gYmUgYmVjYXVzZSAmVEVSTVVYX0FQUF9OQU1FOyAkUFJFRklYIGRpcmVjdG9yeSBcIiZURVJNVVhfUFJFRklYX0RJUl9QQVRIO1wiIGRvZXMgbm90IGV4aXN0IG9yIGRvZXMgbm90IGhhdmUgcmVhZCwKICAgICAgICB3cml0ZSBhbmQgZXhlY3V0ZSBwZXJtaXNzaW9ucy48L3N0cmluZz4KCgoKICAgIDwhLS0gTWlzY2VsbGFuZW91cyAtLT4KICAgIDxzdHJpbmcgbmFtZT0iYWN0aW9uX3llcyI+WWVzPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImFjdGlvbl9ubyI+Tm88L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iYWN0aW9uX2NvcHkiPkNvcHk8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iYWN0aW9uX3NoYXJlIj5TaGFyZTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJhY3Rpb25fY2FuY2VsIj5DYW5jZWw8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iYWN0aW9uX3NhdmVfdG9fZmlsZSI+U2F2ZSBUbyBGaWxlPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJtc2dfc3RvcmFnZV9wZXJtaXNzaW9uX2dyYW50ZWRfb25fcmVxdWVzdCI+VGhlIHN0b3JhZ2UgcGVybWlzc2lvbiBncmFudGVkIGJ5IHVzZXIgb24gcmVxdWVzdDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfc3RvcmFnZV9wZXJtaXNzaW9uX25vdF9ncmFudGVkX29uX3JlcXVlc3QiPlRoZSBzdG9yYWdlIHBlcm1pc3Npb24gbm90IGdyYW50ZWQgYnkgdXNlciBvbiByZXF1ZXN0PC9zdHJpbmc+CgoKCiAgICA8IS0tIExhdW5jaGVyIEljb25zIC0tPgogICAgPHN0cmluZyBuYW1lPSJhY3Rpb25fZW5hYmxlX2xhdW5jaGVyX2ljb24iPkVuYWJsZSBMYXVuY2hlciBJY29uPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImFjdGlvbl9kaXNhYmxlX2xhdW5jaGVyX2ljb24iPkRpc2FibGUgTGF1bmNoZXIgSWNvbjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfZW5hYmxpbmdfbGF1bmNoZXJfaWNvbiI+RW5hYmxpbmcgJTEkcyBhcHAgbGF1bmNoZXIgaWNvbjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtc2dfZGlzYWJsaW5nX2xhdW5jaGVyX2ljb24iPkRpc2FibGluZyAlMSRzIGFwcCBsYXVuY2hlciBpY29uPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdfbGF1bmNoZXJfaWNvbl90aXRsZSI+TGF1bmNoZXIgSWNvbiBFbmFibGVkPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdfbGF1bmNoZXJfaWNvbl9lbmFibGVkX29mZiI+TGF1bmNoZXIgSWNvbiB3aWxsIGJlIGRpc2FibGVkLjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzZXR0aW5nX2xhdW5jaGVyX2ljb25fZW5hYmxlZF9vbiI+TGF1bmNoZXIgSWNvbiB3aWxsIGJlIGVuYWJsZWQuIChEZWZhdWx0KTwvc3RyaW5nPgoKCgogICAgPCEtLSBMb2cgTGV2ZWwgLS0+CiAgICA8c3RyaW5nIG5hbWU9ImxvZ19sZXZlbF90aXRsZSI+TG9nIExldmVsPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImxvZ19sZXZlbF9vZmYiPk9mZjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJsb2dfbGV2ZWxfbm9ybWFsIj5Ob3JtYWw8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibG9nX2xldmVsX2RlYnVnIj5EZWJ1Zzwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJsb2dfbGV2ZWxfdmVyYm9zZSI+VmVyYm9zZTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJsb2dfbGV2ZWxfdW5rbm93biI+KlVua25vd24qPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImxvZ19sZXZlbF92YWx1ZSI+TG9nY2F0IGxvZyBsZXZlbCBzZXQgdG8gXCIlMSRzXCI8L3N0cmluZz4KCjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.violet">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_API_APP_NAME "Termux:API">
+    <!ENTITY TERMUX_BOOT_APP_NAME "Termux:Boot">
+    <!ENTITY TERMUX_FLOAT_APP_NAME "Termux:Float">
+    <!ENTITY TERMUX_STYLING_APP_NAME "Termux:Styling">
+    <!ENTITY TERMUX_TASKER_APP_NAME "Termux:Tasker">
+    <!ENTITY TERMUX_WIDGET_APP_NAME "Termux:Widget">
+    <!ENTITY TERMUX_PREFIX_DIR_PATH "/data/data/com.violet/files/usr">
+    ]>
+
+<resources>
+
+    <string name="msg_directory_absolute_path">%1$s Directory Absolute Path: \"%2$s\"</string>
+
+
+
+    <!-- PackageUtils -->
+    <string name="error_app_not_installed_or_disabled_warning">The %1$s (%2$s) app is not installed or is disabled.</string>
+    <string name="error_get_package_context_failed_title">Failed To Get Package Context</string>
+    <string name="error_get_package_context_failed_message">Failed to get package context for the \"%1$s\" package.
+        This may be because the app package is not installed or it has different APK signature from the current app.</string>
+    <string name="error_get_package_context_failed_help_url_message">Check %1$s for more details.</string>
+    <string name="error_get_component_state_failed">Failed to get %1$s/%2$s component state</string>
+    <string name="error_enable_component_failed">Failed to enable %1$s/%2$s component</string>
+    <string name="error_disable_component_failed">Failed to enable %1$s/%2$s component</string>
+
+
+
+    <!-- PermissionUtils -->
+    <string name="message_sudo_please_grant_permissions">Please grant requested permission(s)</string>
+    <string name="error_failed_to_request_permissions">Failed to request permissions with request code %1$d: %2$s</string>
+    <string name="error_attempted_to_check_for_permissions_not_requested">Attempted to check for permissions that have not been requested in app manifest: %1$s</string>
+    <string name="error_attempted_to_ask_for_permissions_not_requested">Attempted to ask for permissions that have not been requested in app manifest: %1$s</string>
+    <string name="error_has_not_requested_legacy_external_storage">The \"%1$s\" package is targeting targetSdkVersion %2$d and is running on android sdk %3$d but has not set requestLegacyExternalStorage to true in app manifest</string>
+    <string name="msg_requires_dump_and_package_usage_stats_permissions">Requires `DUMP` and `PACKAGE_USAGE_STATS` permission</string>
+    <string name="error_display_over_other_apps_permission_not_granted">%1$s requires
+        \"Display over other apps\" permission to start activities and services from background on Android >= 10.
+        Grants it from Android Settings -> Apps -> %1$s -> Advanced -> Draw over other apps.
+        The permission name may be different on different devices, like on Xiaomi, its called
+        \"Display pop-up windows while running in the background\", check https://dontkillmyapp.com
+        for device specific issues.</string>
+
+
+
+    <!-- TermuxPluginUtils -->
+    <string name="error_allow_external_apps_ungranted">%1$s requires `allow-external-apps`
+        property to be set to `true` in `%2$s` file.</string>
+
+
+
+    <!-- ReportActivity -->
+    <string name="title_report_text">Report Text</string>
+    <string name="msg_report_truncated">**Report Truncated**\n\nReport is too large to view here.
+        Use `Save To File` option from options menu (3-dots on top right) and view it in an external text editor app.\n\n##\n\n</string>
+
+
+
+    <!-- ShareUtils -->
+    <string name="title_share_with">Share With</string>
+    <string name="title_open_url_with">Open URL With</string>
+    <string name="msg_storage_permission_not_granted">The storage permission not granted.</string>
+    <string name="msg_file_saved_successfully">The %1$s file saved successfully at \"%2$s\"</string>
+
+
+
+    <!-- Shell -->
+    <string name="error_sending_sigkill_to_process">Sending SIGKILL to process on user request or because android is killing the execution service</string>
+    <string name="error_executable_unset">Executable not set \"%1$s\" for shell command</string>
+    <string name="error_execution_cancelled">Execution has been cancelled since execution service is being killed</string>
+    <string name="error_failed_to_execute_termux_session_command">Failed to execute \"%1$s\" termux session command</string>
+    <string name="error_failed_to_execute_app_shell_command">Failed to execute \"%1$s\" app shell command</string>
+    <string name="error_exception_received_while_executing_termux_session_command">Exception received while to executing \"%1$s\" termux session command.\nException: %2$s</string>
+    <string name="error_exception_received_while_executing_app_shell_command">Exception received while to executing \"%1$s\" app shell command.\nException: %2$s</string>
+
+
+
+    <!-- TermuxUtils -->
+    <string name="msg_report_issue">
+        If you want to report this issue, then copy its text from the options menu (3-dots on top right) and post
+        an issue on one of the following links.
+        \n\nIf you are posting a Termux app crash report, then please provide details on what you were doing that
+        caused the crash and how to reproduce it, if possible.
+        \n\nIf you are posting an issue on GitHub, then post it in the repository at which the report belongs at.
+        Issues opened or emails sent with **(partial) screenshots** instead of copied text or a file of this report
+        **will likely be automatically closed/deleted**. You may optionally remove any device specific info that
+        you consider private or don\'t want to share or that is not relevant to the issue.
+        \n\nWe do not provide support for any hacking related tools/scripts. Any questions asked about them over email,
+        on GitHub or other official termux community forums **will likely be automatically closed/deleted** and may
+        even result in **temporary or permanent** ban. Check %1$s/wiki/Hacking for details.</string>
+
+    <string name="msg_termux_app_required_by_app">The &TERMUX_APP_NAME; is required by the %1$s app to run termux commands.</string>
+    <string name="error_termux_app_package_context_not_accessible">The &TERMUX_APP_NAME; app (package context) is not accessible.</string>
+    <string name="error_termux_prefix_dir_path_not_accessible">The &TERMUX_APP_NAME; app $PREFIX directory is not accessible by the %1$s app.
+        This may be because you have not installed or setup &TERMUX_APP_NAME; app or
+        &TERMUX_APP_NAME; app and %1$s app both have different APK signatures because you have managed to install both apps from different sources.
+        It may also be because &TERMUX_APP_NAME; $PREFIX directory \"&TERMUX_PREFIX_DIR_PATH;\" does not exist or does not have read,
+        write and execute permissions.</string>
+
+
+
+    <!-- Miscellaneous -->
+    <string name="action_yes">Yes</string>
+    <string name="action_no">No</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save_to_file">Save To File</string>
+
+    <string name="msg_storage_permission_granted_on_request">The storage permission granted by user on request</string>
+    <string name="msg_storage_permission_not_granted_on_request">The storage permission not granted by user on request</string>
+
+
+
+    <!-- Launcher Icons -->
+    <string name="action_enable_launcher_icon">Enable Launcher Icon</string>
+    <string name="action_disable_launcher_icon">Disable Launcher Icon</string>
+    <string name="msg_enabling_launcher_icon">Enabling %1$s app launcher icon</string>
+    <string name="msg_disabling_launcher_icon">Disabling %1$s app launcher icon</string>
+    <string name="setting_launcher_icon_title">Launcher Icon Enabled</string>
+    <string name="setting_launcher_icon_enabled_off">Launcher Icon will be disabled.</string>
+    <string name="setting_launcher_icon_enabled_on">Launcher Icon will be enabled. (Default)</string>
+
+
+
+    <!-- Log Level -->
+    <string name="log_level_title">Log Level</string>
+    <string name="log_level_off">Off</string>
+    <string name="log_level_normal">Normal</string>
+    <string name="log_level_debug">Debug</string>
+    <string name="log_level_verbose">Verbose</string>
+    <string name="log_level_unknown">*Unknown*</string>
+    <string name="log_level_value">Logcat log level set to \"%1$s\"</string>
+
+</resources>

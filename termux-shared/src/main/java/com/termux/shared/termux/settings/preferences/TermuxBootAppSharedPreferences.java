@@ -1,1 +1,75 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJlZmVyZW5jZXM7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuYW5kcm9pZC5QYWNrYWdlVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5zZXR0aW5ncy5wcmVmZXJlbmNlcy5BcHBTaGFyZWRQcmVmZXJlbmNlczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNldHRpbmdzLnByZWZlcmVuY2VzLlNoYXJlZFByZWZlcmVuY2VVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5UZXJtdXhVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5zZXR0aW5ncy5wcmVmZXJlbmNlcy5UZXJtdXhQcmVmZXJlbmNlQ29uc3RhbnRzLlRFUk1VWF9CT09UX0FQUDsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5UZXJtdXhDb25zdGFudHM7CgpwdWJsaWMgY2xhc3MgVGVybXV4Qm9vdEFwcFNoYXJlZFByZWZlcmVuY2VzIGV4dGVuZHMgQXBwU2hhcmVkUHJlZmVyZW5jZXMgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBMT0dfVEFHID0gIlRlcm11eEJvb3RBcHBTaGFyZWRQcmVmZXJlbmNlcyI7CgogICAgcHJpdmF0ZSBUZXJtdXhCb290QXBwU2hhcmVkUHJlZmVyZW5jZXMoQE5vbk51bGwgQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgc3VwZXIoY29udGV4dCwKICAgICAgICAgICAgU2hhcmVkUHJlZmVyZW5jZVV0aWxzLmdldFByaXZhdGVTaGFyZWRQcmVmZXJlbmNlcyhjb250ZXh0LAogICAgICAgICAgICAgICAgVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9CT09UX0RFRkFVTFRfUFJFRkVSRU5DRVNfRklMRV9CQVNFTkFNRV9XSVRIT1VUX0VYVEVOU0lPTiksCiAgICAgICAgICAgIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRQcml2YXRlQW5kTXVsdGlQcm9jZXNzU2hhcmVkUHJlZmVyZW5jZXMoY29udGV4dCwKICAgICAgICAgICAgICAgIFRlcm11eENvbnN0YW50cy5URVJNVVhfQk9PVF9ERUZBVUxUX1BSRUZFUkVOQ0VTX0ZJTEVfQkFTRU5BTUVfV0lUSE9VVF9FWFRFTlNJT04pKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgVGVybXV4Qm9vdEFwcFNoYXJlZFByZWZlcmVuY2VzfS4KICAgICAqCiAgICAgKiBAcGFyYW0gY29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IHRvIHVzZSB0byBnZXQgdGhlIHtAbGluayBDb250ZXh0fSBvZiB0aGUKICAgICAqICAgICAgICAgICAgICAgIHtAbGluayBUZXJtdXhDb25zdGFudHMjVEVSTVVYX0JPT1RfUEFDS0FHRV9OQU1FfS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFRlcm11eEJvb3RBcHBTaGFyZWRQcmVmZXJlbmNlc30uIFRoaXMgd2lsbCB7QGNvZGUgbnVsbH0gaWYgYW4gZXhjZXB0aW9uIGlzIHJhaXNlZC4KICAgICAqLwogICAgQE51bGxhYmxlCiAgICBwdWJsaWMgc3RhdGljIFRlcm11eEJvb3RBcHBTaGFyZWRQcmVmZXJlbmNlcyBidWlsZChATm9uTnVsbCBmaW5hbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBDb250ZXh0IHRlcm11eEJvb3RQYWNrYWdlQ29udGV4dCA9IFBhY2thZ2VVdGlscy5nZXRDb250ZXh0Rm9yUGFja2FnZShjb250ZXh0LCBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0JPT1RfUEFDS0FHRV9OQU1FKTsKICAgICAgICBpZiAodGVybXV4Qm9vdFBhY2thZ2VDb250ZXh0ID09IG51bGwpCiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIGVsc2UKICAgICAgICAgICAgcmV0dXJuIG5ldyBUZXJtdXhCb290QXBwU2hhcmVkUHJlZmVyZW5jZXModGVybXV4Qm9vdFBhY2thZ2VDb250ZXh0KTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgVGVybXV4Qm9vdEFwcFNoYXJlZFByZWZlcmVuY2VzfS4KICAgICAqCiAgICAgKiBAcGFyYW0gY29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IHRvIHVzZSB0byBnZXQgdGhlIHtAbGluayBDb250ZXh0fSBvZiB0aGUKICAgICAqICAgICAgICAgICAgICAgIHtAbGluayBUZXJtdXhDb25zdGFudHMjVEVSTVVYX0JPT1RfUEFDS0FHRV9OQU1FfS4KICAgICAqIEBwYXJhbSBleGl0QXBwT25FcnJvciBJZiB7QGNvZGUgdHJ1ZX0gYW5kIGZhaWxlZCB0byBnZXQgcGFja2FnZSBjb250ZXh0LCB0aGVuIGEgZGlhbG9nIHdpbGwKICAgICAqICAgICAgICAgICAgICAgICAgICAgICBiZSBzaG93biB3aGljaCB3aGVuIGRpc21pc3NlZCB3aWxsIGV4aXQgdGhlIGFwcC4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIFRlcm11eEJvb3RBcHBTaGFyZWRQcmVmZXJlbmNlc30uIFRoaXMgd2lsbCB7QGNvZGUgbnVsbH0gaWYgYW4gZXhjZXB0aW9uIGlzIHJhaXNlZC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBUZXJtdXhCb290QXBwU2hhcmVkUHJlZmVyZW5jZXMgYnVpbGQoQE5vbk51bGwgZmluYWwgQ29udGV4dCBjb250ZXh0LCBmaW5hbCBib29sZWFuIGV4aXRBcHBPbkVycm9yKSB7CiAgICAgICAgQ29udGV4dCB0ZXJtdXhCb290UGFja2FnZUNvbnRleHQgPSBUZXJtdXhVdGlscy5nZXRDb250ZXh0Rm9yUGFja2FnZU9yRXhpdEFwcChjb250ZXh0LCBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0JPT1RfUEFDS0FHRV9OQU1FLCBleGl0QXBwT25FcnJvcik7CiAgICAgICAgaWYgKHRlcm11eEJvb3RQYWNrYWdlQ29udGV4dCA9PSBudWxsKQogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHJldHVybiBuZXcgVGVybXV4Qm9vdEFwcFNoYXJlZFByZWZlcmVuY2VzKHRlcm11eEJvb3RQYWNrYWdlQ29udGV4dCk7CiAgICB9CgoKCiAgICBwdWJsaWMgaW50IGdldExvZ0xldmVsKGJvb2xlYW4gcmVhZEZyb21GaWxlKSB7CiAgICAgICAgaWYgKHJlYWRGcm9tRmlsZSkKICAgICAgICAgICAgcmV0dXJuIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRJbnQobU11bHRpUHJvY2Vzc1NoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfQk9PVF9BUFAuS0VZX0xPR19MRVZFTCwgTG9nZ2VyLkRFRkFVTFRfTE9HX0xFVkVMKTsKICAgICAgICBlbHNlCiAgICAgICAgICAgIHJldHVybiBTaGFyZWRQcmVmZXJlbmNlVXRpbHMuZ2V0SW50KG1TaGFyZWRQcmVmZXJlbmNlcywgVEVSTVVYX0JPT1RfQVBQLktFWV9MT0dfTEVWRUwsIExvZ2dlci5ERUZBVUxUX0xPR19MRVZFTCk7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0TG9nTGV2ZWwoQ29udGV4dCBjb250ZXh0LCBpbnQgbG9nTGV2ZWwsIGJvb2xlYW4gY29tbWl0VG9GaWxlKSB7CiAgICAgICAgbG9nTGV2ZWwgPSBMb2dnZXIuc2V0TG9nTGV2ZWwoY29udGV4dCwgbG9nTGV2ZWwpOwogICAgICAgIFNoYXJlZFByZWZlcmVuY2VVdGlscy5zZXRJbnQobVNoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfQk9PVF9BUFAuS0VZX0xPR19MRVZFTCwgbG9nTGV2ZWwsIGNvbW1pdFRvRmlsZSk7CiAgICB9Cgp9Cg==
+package com.termux.shared.termux.settings.preferences;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.logger.Logger;
+import com.termux.shared.android.PackageUtils;
+import com.termux.shared.settings.preferences.AppSharedPreferences;
+import com.termux.shared.settings.preferences.SharedPreferenceUtils;
+import com.termux.shared.termux.TermuxUtils;
+import com.termux.shared.termux.settings.preferences.TermuxPreferenceConstants.TERMUX_BOOT_APP;
+import com.termux.shared.termux.TermuxConstants;
+
+public class TermuxBootAppSharedPreferences extends AppSharedPreferences {
+
+    private static final String LOG_TAG = "TermuxBootAppSharedPreferences";
+
+    private TermuxBootAppSharedPreferences(@NonNull Context context) {
+        super(context,
+            SharedPreferenceUtils.getPrivateSharedPreferences(context,
+                TermuxConstants.TERMUX_BOOT_DEFAULT_PREFERENCES_FILE_BASENAME_WITHOUT_EXTENSION),
+            SharedPreferenceUtils.getPrivateAndMultiProcessSharedPreferences(context,
+                TermuxConstants.TERMUX_BOOT_DEFAULT_PREFERENCES_FILE_BASENAME_WITHOUT_EXTENSION));
+    }
+
+    /**
+     * Get {@link TermuxBootAppSharedPreferences}.
+     *
+     * @param context The {@link Context} to use to get the {@link Context} of the
+     *                {@link TermuxConstants#TERMUX_BOOT_PACKAGE_NAME}.
+     * @return Returns the {@link TermuxBootAppSharedPreferences}. This will {@code null} if an exception is raised.
+     */
+    @Nullable
+    public static TermuxBootAppSharedPreferences build(@NonNull final Context context) {
+        Context termuxBootPackageContext = PackageUtils.getContextForPackage(context, TermuxConstants.TERMUX_BOOT_PACKAGE_NAME);
+        if (termuxBootPackageContext == null)
+            return null;
+        else
+            return new TermuxBootAppSharedPreferences(termuxBootPackageContext);
+    }
+
+    /**
+     * Get {@link TermuxBootAppSharedPreferences}.
+     *
+     * @param context The {@link Context} to use to get the {@link Context} of the
+     *                {@link TermuxConstants#TERMUX_BOOT_PACKAGE_NAME}.
+     * @param exitAppOnError If {@code true} and failed to get package context, then a dialog will
+     *                       be shown which when dismissed will exit the app.
+     * @return Returns the {@link TermuxBootAppSharedPreferences}. This will {@code null} if an exception is raised.
+     */
+    public static TermuxBootAppSharedPreferences build(@NonNull final Context context, final boolean exitAppOnError) {
+        Context termuxBootPackageContext = TermuxUtils.getContextForPackageOrExitApp(context, TermuxConstants.TERMUX_BOOT_PACKAGE_NAME, exitAppOnError);
+        if (termuxBootPackageContext == null)
+            return null;
+        else
+            return new TermuxBootAppSharedPreferences(termuxBootPackageContext);
+    }
+
+
+
+    public int getLogLevel(boolean readFromFile) {
+        if (readFromFile)
+            return SharedPreferenceUtils.getInt(mMultiProcessSharedPreferences, TERMUX_BOOT_APP.KEY_LOG_LEVEL, Logger.DEFAULT_LOG_LEVEL);
+        else
+            return SharedPreferenceUtils.getInt(mSharedPreferences, TERMUX_BOOT_APP.KEY_LOG_LEVEL, Logger.DEFAULT_LOG_LEVEL);
+    }
+
+    public void setLogLevel(Context context, int logLevel, boolean commitToFile) {
+        logLevel = Logger.setLogLevel(context, logLevel);
+        SharedPreferenceUtils.setInt(mSharedPreferences, TERMUX_BOOT_APP.KEY_LOG_LEVEL, logLevel, commitToFile);
+    }
+
+}

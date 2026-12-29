@@ -1,1 +1,111 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5maWxlOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmVycm9ycy5FcnJubzsKCmltcG9ydCBqYXZhLnV0aWwuSGFzaE1hcDsKaW1wb3J0IGphdmEudXRpbC5NYXA7CgovKiogVGhlIHtAbGluayBDbGFzc30gdGhhdCBkZWZpbmVzIEZpbGVVdGlscyBlcnJvciBtZXNzYWdlcyBhbmQgY29kZXMuICovCnB1YmxpYyBjbGFzcyBGaWxlVXRpbHNFcnJubyBleHRlbmRzIEVycm5vIHsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBUWVBFID0gIkZpbGVVdGlscyBFcnJvciI7CgoKICAgIC8qIEVycm9ycyBmb3IgbnVsbCBvciBlbXB0eSBwYXRocyAoMTAwLTE1MCkgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fRVhFQ1VUQUJMRV9SRVFVSVJFRCA9IG5ldyBFcnJubyhUWVBFLCAxMDAsICJFeGVjdXRhYmxlIHJlcXVpcmVkLiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19OVUxMX09SX0VNUFRZX1JFR1VMQVJfRklMRV9QQVRIID0gbmV3IEVycm5vKFRZUEUsIDEwMSwgIlRoZSByZWd1bGFyIGZpbGUgcGF0aCBpcyBudWxsIG9yIGVtcHR5LiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19OVUxMX09SX0VNUFRZX1JFR1VMQVJfRklMRSA9IG5ldyBFcnJubyhUWVBFLCAxMDIsICJUaGUgcmVndWxhciBmaWxlIGlzIG51bGwgb3IgZW1wdHkuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX05VTExfT1JfRU1QVFlfRVhFQ1VUQUJMRV9GSUxFX1BBVEggPSBuZXcgRXJybm8oVFlQRSwgMTAzLCAiVGhlIGV4ZWN1dGFibGUgZmlsZSBwYXRoIGlzIG51bGwgb3IgZW1wdHkuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX05VTExfT1JfRU1QVFlfRVhFQ1VUQUJMRV9GSUxFID0gbmV3IEVycm5vKFRZUEUsIDEwNCwgIlRoZSBleGVjdXRhYmxlIGZpbGUgaXMgbnVsbCBvciBlbXB0eS4iKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fTlVMTF9PUl9FTVBUWV9ESVJFQ1RPUllfRklMRV9QQVRIID0gbmV3IEVycm5vKFRZUEUsIDEwNSwgIlRoZSBkaXJlY3RvcnkgZmlsZSBwYXRoIGlzIG51bGwgb3IgZW1wdHkuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX05VTExfT1JfRU1QVFlfRElSRUNUT1JZX0ZJTEUgPSBuZXcgRXJybm8oVFlQRSwgMTA2LCAiVGhlIGRpcmVjdG9yeSBmaWxlIGlzIG51bGwgb3IgZW1wdHkuIik7CgoKCiAgICAvKiBFcnJvcnMgZm9yIGludmFsaWQgb3Igbm90IGZvdW5kIGZpbGVzIGF0IHBhdGggKDE1MC0yMDApICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0ZJTEVfTk9UX0ZPVU5EX0FUX1BBVEggPSBuZXcgRXJybm8oVFlQRSwgMTUwLCAiVGhlICUxJHMgbm90IGZvdW5kIGF0IHBhdGggXCIlMiRzXCIuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0ZJTEVfTk9UX0ZPVU5EX0FUX1BBVEhfU0hPUlQgPSBuZXcgRXJybm8oVFlQRSwgMTUxLCAiVGhlICUxJHMgbm90IGZvdW5kIGF0IHBhdGguIik7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19OT05fUkVHVUxBUl9GSUxFX0ZPVU5EID0gbmV3IEVycm5vKFRZUEUsIDE1MiwgIk5vbi1yZWd1bGFyIGZpbGUgZm91bmQgYXQgJTEkcyBwYXRoIFwiJTIkc1wiLiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19OT05fUkVHVUxBUl9GSUxFX0ZPVU5EX1NIT1JUID0gbmV3IEVycm5vKFRZUEUsIDE1MywgIk5vbi1yZWd1bGFyIGZpbGUgZm91bmQgYXQgJTEkcyBwYXRoLiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19OT05fRElSRUNUT1JZX0ZJTEVfRk9VTkQgPSBuZXcgRXJybm8oVFlQRSwgMTU0LCAiTm9uLWRpcmVjdG9yeSBmaWxlIGZvdW5kIGF0ICUxJHMgcGF0aCBcIiUyJHNcIi4iKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fTk9OX0RJUkVDVE9SWV9GSUxFX0ZPVU5EX1NIT1JUID0gbmV3IEVycm5vKFRZUEUsIDE1NSwgIk5vbi1kaXJlY3RvcnkgZmlsZSBmb3VuZCBhdCAlMSRzIHBhdGguIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX05PTl9TWU1MSU5LX0ZJTEVfRk9VTkQgPSBuZXcgRXJybm8oVFlQRSwgMTU2LCAiTm9uLXN5bWxpbmsgZmlsZSBmb3VuZCBhdCAlMSRzIHBhdGggXCIlMiRzXCIuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX05PTl9TWU1MSU5LX0ZJTEVfRk9VTkRfU0hPUlQgPSBuZXcgRXJybm8oVFlQRSwgMTU3LCAiTm9uLXN5bWxpbmsgZmlsZSBmb3VuZCBhdCAlMSRzIHBhdGguIik7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19GSUxFX05PVF9BTl9BTExPV0VEX0ZJTEVfVFlQRSA9IG5ldyBFcnJubyhUWVBFLCAxNTgsICJUaGUgJTEkcyBmb3VuZCBhdCBwYXRoIFwiJTIkc1wiIG9mIHR5cGUgXCIlMyRzXCIgaXMgbm90IG9uZSBvZiBhbGxvd2VkIGZpbGUgdHlwZXMgXCIlNCRzXCIuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX05PTl9FTVBUWV9ESVJFQ1RPUllfRklMRSA9IG5ldyBFcnJubyhUWVBFLCAxNTksICJUaGUgJTEkcyBkaXJlY3RvcnkgYXQgcGF0aCBcIiUyJHNcIiBpcyBub3QgZW1wdHkuIik7CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19WQUxJREFURV9GSUxFX0VYSVNURU5DRV9BTkRfUEVSTUlTU0lPTlNfRkFJTEVEX1dJVEhfRVhDRVBUSU9OID0gbmV3IEVycm5vKFRZUEUsIDE2MCwgIlZhbGlkYXRpbmcgZmlsZSBleGlzdGVuY2UgYW5kIHBlcm1pc3Npb25zIG9mICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBmYWlsZWQuXG5FeGNlcHRpb246ICUzJHMiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fVkFMSURBVEVfRElSRUNUT1JZX0VYSVNURU5DRV9BTkRfUEVSTUlTU0lPTlNfRkFJTEVEX1dJVEhfRVhDRVBUSU9OID0gbmV3IEVycm5vKFRZUEUsIDE2MSwgIlZhbGlkYXRpbmcgZGlyZWN0b3J5IGV4aXN0ZW5jZSBhbmQgcGVybWlzc2lvbnMgb2YgJTEkcyBhdCBwYXRoIFwiJTIkc1wiIGZhaWxlZC5cbkV4Y2VwdGlvbjogJTMkcyIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19WQUxJREFURV9ESVJFQ1RPUllfRU1QVFlfT1JfT05MWV9DT05UQUlOU19TUEVDSUZJQ19GSUxFU19GQUlMRURfV0lUSF9FWENFUFRJT04gPSBuZXcgRXJybm8oVFlQRSwgMTYyLCAiVmFsaWRhdGluZyBkaXJlY3RvcnkgaXMgZW1wdHkgb3Igb25seSBjb250YWlucyBzcGVjaWZpYyBmaWxlcyBvZiAlMSRzIGF0IHBhdGggXCIlMiRzXCIgZmFpbGVkLlxuRXhjZXB0aW9uOiAlMyRzIik7CgoKCiAgICAvKiBFcnJvcnMgZm9yIGZpbGUgY3JlYXRpb24gKDIwMC0yNTApICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0NSRUFUSU5HX0ZJTEVfRkFJTEVEID0gbmV3IEVycm5vKFRZUEUsIDIwMCwgIkNyZWF0aW5nICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBmYWlsZWQuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0NSRUFUSU5HX0ZJTEVfRkFJTEVEX1dJVEhfRVhDRVBUSU9OID0gbmV3IEVycm5vKFRZUEUsIDIwMSwgIkNyZWF0aW5nICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBmYWlsZWQuXG5FeGNlcHRpb246ICUzJHMiKTsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0NBTk5PVF9PVkVSV1JJVEVfQV9OT05fU1lNTElOS19GSUxFX1RZUEUgPSBuZXcgRXJybm8oVFlQRSwgMjAyLCAiQ2Fubm90IG92ZXJ3cml0ZSAlMSRzIHdoaWxlIGNyZWF0aW5nIHN5bWxpbmsgYXQgXCIlMiRzXCIgdG8gXCIlMyRzXCIgc2luY2UgZGVzdGluYXRpb24gZmlsZSB0eXBlIFwiJTQkc1wiIGlzIG5vdCBhIHN5bWxpbmsuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0NSRUFUSU5HX1NZTUxJTktfRklMRV9GQUlMRURfV0lUSF9FWENFUFRJT04gPSBuZXcgRXJybm8oVFlQRSwgMjAzLCAiQ3JlYXRpbmcgJTEkcyBhdCBwYXRoIFwiJTIkc1wiIHRvIFwiJTMkc1wiIGZhaWxlZC5cbkV4Y2VwdGlvbjogJTQkcyIpOwoKCgogICAgLyogRXJyb3JzIGZvciBmaWxlIGNvcHlpbmcgYW5kIG1vdmluZyAoMjUwLTMwMCkgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fQ09QWUlOR19PUl9NT1ZJTkdfRklMRV9GQUlMRURfV0lUSF9FWENFUFRJT04gPSBuZXcgRXJybm8oVFlQRSwgMjUwLCAiJTEkcyBmcm9tIFwiJTIkc1wiIHRvIFwiJTMkc1wiIGZhaWxlZC5cbkV4Y2VwdGlvbjogJTQkcyIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19DT1BZSU5HX09SX01PVklOR19GSUxFX1RPX1NBTUVfUEFUSCA9IG5ldyBFcnJubyhUWVBFLCAyNTEsICIlMSRzIGZyb20gXCIlMiRzXCIgdG8gXCIlMyRzXCIgY2Fubm90IGJlIGRvbmUgc2luY2UgdGhleSBwb2ludCB0byB0aGUgc2FtZSBwYXRoLiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19DQU5OT1RfT1ZFUldSSVRFX0FfRElGRkVSRU5UX0ZJTEVfVFlQRSA9IG5ldyBFcnJubyhUWVBFLCAyNTIsICJDYW5ub3Qgb3ZlcndyaXRlICUxJHMgd2hpbGUgJTIkcyBpdCBmcm9tIFwiJTMkc1wiIHRvIFwiJTQkc1wiIHNpbmNlIGRlc3RpbmF0aW9uIGZpbGUgdHlwZSBcIiU1JHNcIiBpcyBkaWZmZXJlbnQgZnJvbSBzb3VyY2UgZmlsZSB0eXBlIFwiJTYkc1wiLiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19DQU5OT1RfTU9WRV9ESVJFQ1RPUllfVE9fU1VCX0RJUkVDVE9SWV9PRl9JVFNFTEYgPSBuZXcgRXJybm8oVFlQRSwgMjUzLCAiQ2Fubm90IG1vdmUgJTEkcyBmcm9tIFwiJTIkc1wiIHRvIFwiJTMkc1wiIHNpbmNlIGRlc3RpbmF0aW9uIGlzIGEgc3ViZGlyZWN0b3J5IG9mIHRoZSBzb3VyY2UuIik7CgoKCiAgICAvKiBFcnJvcnMgZm9yIGZpbGUgZGVsZXRpb24gKDMwMC0zNTApICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0RFTEVUSU5HX0ZJTEVfRkFJTEVEID0gbmV3IEVycm5vKFRZUEUsIDMwMCwgIkRlbGV0aW5nICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBmYWlsZWQuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0RFTEVUSU5HX0ZJTEVfRkFJTEVEX1dJVEhfRVhDRVBUSU9OID0gbmV3IEVycm5vKFRZUEUsIDMwMSwgIkRlbGV0aW5nICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBmYWlsZWQuXG5FeGNlcHRpb246ICUzJHMiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fQ0xFQVJJTkdfRElSRUNUT1JZX0ZBSUxFRF9XSVRIX0VYQ0VQVElPTiA9IG5ldyBFcnJubyhUWVBFLCAzMDIsICJDbGVhcmluZyAlMSRzIGF0IHBhdGggXCIlMiRzXCIgZmFpbGVkLlxuRXhjZXB0aW9uOiAlMyRzIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0ZJTEVfU1RJTExfRVhJU1RTX0FGVEVSX0RFTEVUSU5HID0gbmV3IEVycm5vKFRZUEUsIDMwMywgIlRoZSAlMSRzIHN0aWxsIGV4aXN0cyBhZnRlciBkZWxldGluZyBpdCBmcm9tIFwiJTIkc1wiLiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19ERUxFVElOR19GSUxFU19PTERFUl9USEFOX1hfREFZU19GQUlMRURfV0lUSF9FWENFUFRJT04gPSBuZXcgRXJybm8oVFlQRSwgMzA0LCAiRGVsZXRpbmcgJTEkcyB1bmRlciBkaXJlY3RvcnkgYXQgcGF0aCBcIiUyJHNcIiBvbGQgdGhhbiAlMyRzIGRheXMgZmFpbGVkLlxuRXhjZXB0aW9uOiAlNCRzIik7CgoKCiAgICAvKiBFcnJvcnMgZm9yIGZpbGUgcmVhZGluZyBhbmQgd3JpdGluZyAoMzUwLTQwMCkgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fUkVBRElOR19URVhUX0ZST01fRklMRV9GQUlMRURfV0lUSF9FWENFUFRJT04gPSBuZXcgRXJybm8oVFlQRSwgMzUwLCAiUmVhZGluZyB0ZXh0IGZyb20gJTEkcyBhdCBwYXRoIFwiJTIkc1wiIGZhaWxlZC5cbkV4Y2VwdGlvbjogJTMkcyIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19XUklUSU5HX1RFWFRfVE9fRklMRV9GQUlMRURfV0lUSF9FWENFUFRJT04gPSBuZXcgRXJybm8oVFlQRSwgMzUxLCAiV3JpdGluZyB0ZXh0IHRvICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBmYWlsZWQuXG5FeGNlcHRpb246ICUzJHMiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fVU5TVVBQT1JURURfQ0hBUlNFVCA9IG5ldyBFcnJubyhUWVBFLCAzNTIsICJVbnN1cHBvcnRlZCBjaGFyc2V0IFwiJTEkc1wiIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0NIRUNLSU5HX0lGX0NIQVJTRVRfU1VQUE9SVEVEX0ZBSUxFRCA9IG5ldyBFcnJubyhUWVBFLCAzNTMsICJDaGVja2luZyBpZiBjaGFyc2V0IFwiJTEkc1wiIGlzIHN1cHBvcnRlZCBmYWlsZWQuXG5FeGNlcHRpb246ICUyJHMiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fR0VUX0NIQVJTRVRfRk9SX05BTUVfRkFJTEVEID0gbmV3IEVycm5vKFRZUEUsIDM1NCwgIlRoZSBcIiUxJHNcIiBjaGFyc2V0IGlzIG5vdCBzdXBwb3J0ZWQuXG5FeGNlcHRpb246ICUyJHMiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fUkVBRElOR19TRVJJQUxJWkFCTEVfT0JKRUNUX1RPX0ZJTEVfRkFJTEVEX1dJVEhfRVhDRVBUSU9OID0gbmV3IEVycm5vKFRZUEUsIDM1NSwgIlJlYWRpbmcgc2VyaWFsaXphYmxlIG9iamVjdCBmcm9tICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBmYWlsZWQuXG5FeGNlcHRpb246ICUzJHMiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fV1JJVElOR19TRVJJQUxJWkFCTEVfT0JKRUNUX1RPX0ZJTEVfRkFJTEVEX1dJVEhfRVhDRVBUSU9OID0gbmV3IEVycm5vKFRZUEUsIDM1NiwgIldyaXRpbmcgc2VyaWFsaXphYmxlIG9iamVjdCB0byAlMSRzIGF0IHBhdGggXCIlMiRzXCIgZmFpbGVkLlxuRXhjZXB0aW9uOiAlMyRzIik7CgoKCiAgICAvKiBFcnJvcnMgZm9yIGludmFsaWQgZmlsZSBwZXJtaXNzaW9ucyAoNDAwLTQ1MCkgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fSU5WQUxJRF9GSUxFX1BFUk1JU1NJT05TX1NUUklOR19UT19DSEVDSyA9IG5ldyBFcnJubyhUWVBFLCA0MDAsICJUaGUgZmlsZSBwZXJtaXNzaW9uIHN0cmluZyB0byBjaGVjayBpcyBpbnZhbGlkLiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19GSUxFX05PVF9SRUFEQUJMRSA9IG5ldyBFcnJubyhUWVBFLCA0MDEsICJUaGUgJTEkcyBhdCBwYXRoIFwiJTIkc1wiIGlzIG5vdCByZWFkYWJsZS4gUGVybWlzc2lvbiBEZW5pZWQuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0ZJTEVfTk9UX1JFQURBQkxFX1NIT1JUID0gbmV3IEVycm5vKFRZUEUsIDQwMiwgIlRoZSAlMSRzIGF0IHBhdGggaXMgbm90IHJlYWRhYmxlLiBQZXJtaXNzaW9uIERlbmllZC4iKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgRXJybm8gRVJSTk9fRklMRV9OT1RfV1JJVEFCTEUgPSBuZXcgRXJybm8oVFlQRSwgNDAzLCAiVGhlICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBpcyBub3Qgd3JpdGFibGUuIFBlcm1pc3Npb24gRGVuaWVkLiIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBFcnJubyBFUlJOT19GSUxFX05PVF9XUklUQUJMRV9TSE9SVCA9IG5ldyBFcnJubyhUWVBFLCA0MDQsICJUaGUgJTEkcyBhdCBwYXRoIGlzIG5vdCB3cml0YWJsZS4gUGVybWlzc2lvbiBEZW5pZWQuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0ZJTEVfTk9UX0VYRUNVVEFCTEUgPSBuZXcgRXJybm8oVFlQRSwgNDA1LCAiVGhlICUxJHMgYXQgcGF0aCBcIiUyJHNcIiBpcyBub3QgZXhlY3V0YWJsZS4gUGVybWlzc2lvbiBEZW5pZWQuIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEVycm5vIEVSUk5PX0ZJTEVfTk9UX0VYRUNVVEFCTEVfU0hPUlQgPSBuZXcgRXJybm8oVFlQRSwgNDA2LCAiVGhlICUxJHMgYXQgcGF0aCBpcyBub3QgZXhlY3V0YWJsZS4gUGVybWlzc2lvbiBEZW5pZWQuIik7CgoKICAgIEZpbGVVdGlsc0Vycm5vKGZpbmFsIFN0cmluZyB0eXBlLCBmaW5hbCBpbnQgY29kZSwgZmluYWwgU3RyaW5nIG1lc3NhZ2UpIHsKICAgICAgICBzdXBlcih0eXBlLCBjb2RlLCBtZXNzYWdlKTsKICAgIH0KCgoKICAgIC8qKiBEZWZpbmVzIHRoZSB7QGxpbmsgRXJybm99IG1hcHBpbmcgdG8gZ2V0IGEgc2hvcnRlciB2ZXJzaW9uIG9mIHtAbGluayBGaWxlVXRpbHNFcnJub30uICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1hcDxFcnJubywgRXJybm8+IEVSUk5PX1NIT1JUX01BUFBJTkcgPSBuZXcgSGFzaE1hcDxFcnJubywgRXJybm8+KCkge3sKICAgICAgICBwdXQoRVJSTk9fRklMRV9OT1RfRk9VTkRfQVRfUEFUSCwgRVJSTk9fRklMRV9OT1RfRk9VTkRfQVRfUEFUSF9TSE9SVCk7CgogICAgICAgIHB1dChFUlJOT19OT05fUkVHVUxBUl9GSUxFX0ZPVU5ELCBFUlJOT19OT05fUkVHVUxBUl9GSUxFX0ZPVU5EX1NIT1JUKTsKICAgICAgICBwdXQoRVJSTk9fTk9OX0RJUkVDVE9SWV9GSUxFX0ZPVU5ELCBFUlJOT19OT05fRElSRUNUT1JZX0ZJTEVfRk9VTkRfU0hPUlQpOwogICAgICAgIHB1dChFUlJOT19OT05fU1lNTElOS19GSUxFX0ZPVU5ELCBFUlJOT19OT05fU1lNTElOS19GSUxFX0ZPVU5EX1NIT1JUKTsKCiAgICAgICAgcHV0KEVSUk5PX0ZJTEVfTk9UX1JFQURBQkxFLCBFUlJOT19GSUxFX05PVF9SRUFEQUJMRV9TSE9SVCk7CiAgICAgICAgcHV0KEVSUk5PX0ZJTEVfTk9UX1dSSVRBQkxFLCBFUlJOT19GSUxFX05PVF9XUklUQUJMRV9TSE9SVCk7CiAgICAgICAgcHV0KEVSUk5PX0ZJTEVfTk9UX0VYRUNVVEFCTEUsIEVSUk5PX0ZJTEVfTk9UX0VYRUNVVEFCTEVfU0hPUlQpOwogICAgfX07Cgp9Cg==
+package com.termux.shared.file;
+
+import com.termux.shared.errors.Errno;
+
+import java.util.HashMap;
+import java.util.Map;
+
+/** The {@link Class} that defines FileUtils error messages and codes. */
+public class FileUtilsErrno extends Errno {
+
+    public static final String TYPE = "FileUtils Error";
+
+
+    /* Errors for null or empty paths (100-150) */
+    public static final Errno ERRNO_EXECUTABLE_REQUIRED = new Errno(TYPE, 100, "Executable required.");
+    public static final Errno ERRNO_NULL_OR_EMPTY_REGULAR_FILE_PATH = new Errno(TYPE, 101, "The regular file path is null or empty.");
+    public static final Errno ERRNO_NULL_OR_EMPTY_REGULAR_FILE = new Errno(TYPE, 102, "The regular file is null or empty.");
+    public static final Errno ERRNO_NULL_OR_EMPTY_EXECUTABLE_FILE_PATH = new Errno(TYPE, 103, "The executable file path is null or empty.");
+    public static final Errno ERRNO_NULL_OR_EMPTY_EXECUTABLE_FILE = new Errno(TYPE, 104, "The executable file is null or empty.");
+    public static final Errno ERRNO_NULL_OR_EMPTY_DIRECTORY_FILE_PATH = new Errno(TYPE, 105, "The directory file path is null or empty.");
+    public static final Errno ERRNO_NULL_OR_EMPTY_DIRECTORY_FILE = new Errno(TYPE, 106, "The directory file is null or empty.");
+
+
+
+    /* Errors for invalid or not found files at path (150-200) */
+    public static final Errno ERRNO_FILE_NOT_FOUND_AT_PATH = new Errno(TYPE, 150, "The %1$s not found at path \"%2$s\".");
+    public static final Errno ERRNO_FILE_NOT_FOUND_AT_PATH_SHORT = new Errno(TYPE, 151, "The %1$s not found at path.");
+
+    public static final Errno ERRNO_NON_REGULAR_FILE_FOUND = new Errno(TYPE, 152, "Non-regular file found at %1$s path \"%2$s\".");
+    public static final Errno ERRNO_NON_REGULAR_FILE_FOUND_SHORT = new Errno(TYPE, 153, "Non-regular file found at %1$s path.");
+    public static final Errno ERRNO_NON_DIRECTORY_FILE_FOUND = new Errno(TYPE, 154, "Non-directory file found at %1$s path \"%2$s\".");
+    public static final Errno ERRNO_NON_DIRECTORY_FILE_FOUND_SHORT = new Errno(TYPE, 155, "Non-directory file found at %1$s path.");
+    public static final Errno ERRNO_NON_SYMLINK_FILE_FOUND = new Errno(TYPE, 156, "Non-symlink file found at %1$s path \"%2$s\".");
+    public static final Errno ERRNO_NON_SYMLINK_FILE_FOUND_SHORT = new Errno(TYPE, 157, "Non-symlink file found at %1$s path.");
+
+    public static final Errno ERRNO_FILE_NOT_AN_ALLOWED_FILE_TYPE = new Errno(TYPE, 158, "The %1$s found at path \"%2$s\" of type \"%3$s\" is not one of allowed file types \"%4$s\".");
+    public static final Errno ERRNO_NON_EMPTY_DIRECTORY_FILE = new Errno(TYPE, 159, "The %1$s directory at path \"%2$s\" is not empty.");
+
+    public static final Errno ERRNO_VALIDATE_FILE_EXISTENCE_AND_PERMISSIONS_FAILED_WITH_EXCEPTION = new Errno(TYPE, 160, "Validating file existence and permissions of %1$s at path \"%2$s\" failed.\nException: %3$s");
+    public static final Errno ERRNO_VALIDATE_DIRECTORY_EXISTENCE_AND_PERMISSIONS_FAILED_WITH_EXCEPTION = new Errno(TYPE, 161, "Validating directory existence and permissions of %1$s at path \"%2$s\" failed.\nException: %3$s");
+    public static final Errno ERRNO_VALIDATE_DIRECTORY_EMPTY_OR_ONLY_CONTAINS_SPECIFIC_FILES_FAILED_WITH_EXCEPTION = new Errno(TYPE, 162, "Validating directory is empty or only contains specific files of %1$s at path \"%2$s\" failed.\nException: %3$s");
+
+
+
+    /* Errors for file creation (200-250) */
+    public static final Errno ERRNO_CREATING_FILE_FAILED = new Errno(TYPE, 200, "Creating %1$s at path \"%2$s\" failed.");
+    public static final Errno ERRNO_CREATING_FILE_FAILED_WITH_EXCEPTION = new Errno(TYPE, 201, "Creating %1$s at path \"%2$s\" failed.\nException: %3$s");
+
+    public static final Errno ERRNO_CANNOT_OVERWRITE_A_NON_SYMLINK_FILE_TYPE = new Errno(TYPE, 202, "Cannot overwrite %1$s while creating symlink at \"%2$s\" to \"%3$s\" since destination file type \"%4$s\" is not a symlink.");
+    public static final Errno ERRNO_CREATING_SYMLINK_FILE_FAILED_WITH_EXCEPTION = new Errno(TYPE, 203, "Creating %1$s at path \"%2$s\" to \"%3$s\" failed.\nException: %4$s");
+
+
+
+    /* Errors for file copying and moving (250-300) */
+    public static final Errno ERRNO_COPYING_OR_MOVING_FILE_FAILED_WITH_EXCEPTION = new Errno(TYPE, 250, "%1$s from \"%2$s\" to \"%3$s\" failed.\nException: %4$s");
+    public static final Errno ERRNO_COPYING_OR_MOVING_FILE_TO_SAME_PATH = new Errno(TYPE, 251, "%1$s from \"%2$s\" to \"%3$s\" cannot be done since they point to the same path.");
+    public static final Errno ERRNO_CANNOT_OVERWRITE_A_DIFFERENT_FILE_TYPE = new Errno(TYPE, 252, "Cannot overwrite %1$s while %2$s it from \"%3$s\" to \"%4$s\" since destination file type \"%5$s\" is different from source file type \"%6$s\".");
+    public static final Errno ERRNO_CANNOT_MOVE_DIRECTORY_TO_SUB_DIRECTORY_OF_ITSELF = new Errno(TYPE, 253, "Cannot move %1$s from \"%2$s\" to \"%3$s\" since destination is a subdirectory of the source.");
+
+
+
+    /* Errors for file deletion (300-350) */
+    public static final Errno ERRNO_DELETING_FILE_FAILED = new Errno(TYPE, 300, "Deleting %1$s at path \"%2$s\" failed.");
+    public static final Errno ERRNO_DELETING_FILE_FAILED_WITH_EXCEPTION = new Errno(TYPE, 301, "Deleting %1$s at path \"%2$s\" failed.\nException: %3$s");
+    public static final Errno ERRNO_CLEARING_DIRECTORY_FAILED_WITH_EXCEPTION = new Errno(TYPE, 302, "Clearing %1$s at path \"%2$s\" failed.\nException: %3$s");
+    public static final Errno ERRNO_FILE_STILL_EXISTS_AFTER_DELETING = new Errno(TYPE, 303, "The %1$s still exists after deleting it from \"%2$s\".");
+    public static final Errno ERRNO_DELETING_FILES_OLDER_THAN_X_DAYS_FAILED_WITH_EXCEPTION = new Errno(TYPE, 304, "Deleting %1$s under directory at path \"%2$s\" old than %3$s days failed.\nException: %4$s");
+
+
+
+    /* Errors for file reading and writing (350-400) */
+    public static final Errno ERRNO_READING_TEXT_FROM_FILE_FAILED_WITH_EXCEPTION = new Errno(TYPE, 350, "Reading text from %1$s at path \"%2$s\" failed.\nException: %3$s");
+    public static final Errno ERRNO_WRITING_TEXT_TO_FILE_FAILED_WITH_EXCEPTION = new Errno(TYPE, 351, "Writing text to %1$s at path \"%2$s\" failed.\nException: %3$s");
+    public static final Errno ERRNO_UNSUPPORTED_CHARSET = new Errno(TYPE, 352, "Unsupported charset \"%1$s\"");
+    public static final Errno ERRNO_CHECKING_IF_CHARSET_SUPPORTED_FAILED = new Errno(TYPE, 353, "Checking if charset \"%1$s\" is supported failed.\nException: %2$s");
+    public static final Errno ERRNO_GET_CHARSET_FOR_NAME_FAILED = new Errno(TYPE, 354, "The \"%1$s\" charset is not supported.\nException: %2$s");
+    public static final Errno ERRNO_READING_SERIALIZABLE_OBJECT_TO_FILE_FAILED_WITH_EXCEPTION = new Errno(TYPE, 355, "Reading serializable object from %1$s at path \"%2$s\" failed.\nException: %3$s");
+    public static final Errno ERRNO_WRITING_SERIALIZABLE_OBJECT_TO_FILE_FAILED_WITH_EXCEPTION = new Errno(TYPE, 356, "Writing serializable object to %1$s at path \"%2$s\" failed.\nException: %3$s");
+
+
+
+    /* Errors for invalid file permissions (400-450) */
+    public static final Errno ERRNO_INVALID_FILE_PERMISSIONS_STRING_TO_CHECK = new Errno(TYPE, 400, "The file permission string to check is invalid.");
+    public static final Errno ERRNO_FILE_NOT_READABLE = new Errno(TYPE, 401, "The %1$s at path \"%2$s\" is not readable. Permission Denied.");
+    public static final Errno ERRNO_FILE_NOT_READABLE_SHORT = new Errno(TYPE, 402, "The %1$s at path is not readable. Permission Denied.");
+    public static final Errno ERRNO_FILE_NOT_WRITABLE = new Errno(TYPE, 403, "The %1$s at path \"%2$s\" is not writable. Permission Denied.");
+    public static final Errno ERRNO_FILE_NOT_WRITABLE_SHORT = new Errno(TYPE, 404, "The %1$s at path is not writable. Permission Denied.");
+    public static final Errno ERRNO_FILE_NOT_EXECUTABLE = new Errno(TYPE, 405, "The %1$s at path \"%2$s\" is not executable. Permission Denied.");
+    public static final Errno ERRNO_FILE_NOT_EXECUTABLE_SHORT = new Errno(TYPE, 406, "The %1$s at path is not executable. Permission Denied.");
+
+
+    FileUtilsErrno(final String type, final int code, final String message) {
+        super(type, code, message);
+    }
+
+
+
+    /** Defines the {@link Errno} mapping to get a shorter version of {@link FileUtilsErrno}. */
+    public static final Map<Errno, Errno> ERRNO_SHORT_MAPPING = new HashMap<Errno, Errno>() {{
+        put(ERRNO_FILE_NOT_FOUND_AT_PATH, ERRNO_FILE_NOT_FOUND_AT_PATH_SHORT);
+
+        put(ERRNO_NON_REGULAR_FILE_FOUND, ERRNO_NON_REGULAR_FILE_FOUND_SHORT);
+        put(ERRNO_NON_DIRECTORY_FILE_FOUND, ERRNO_NON_DIRECTORY_FILE_FOUND_SHORT);
+        put(ERRNO_NON_SYMLINK_FILE_FOUND, ERRNO_NON_SYMLINK_FILE_FOUND_SHORT);
+
+        put(ERRNO_FILE_NOT_READABLE, ERRNO_FILE_NOT_READABLE_SHORT);
+        put(ERRNO_FILE_NOT_WRITABLE, ERRNO_FILE_NOT_WRITABLE_SHORT);
+        put(ERRNO_FILE_NOT_EXECUTABLE, ERRNO_FILE_NOT_EXECUTABLE_SHORT);
+    }};
+
+}

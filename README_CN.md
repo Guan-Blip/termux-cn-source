@@ -1,1 +1,76 @@
-IyBUZXJtdXgg5Lit5paH54mICgrln7rkuo4gW3Rlcm11eC90ZXJtdXgtYXBwXShodHRwczovL2dpdGh1Yi5jb20vdGVybXV4L3Rlcm11eC1hcHApIOa6kOeggei/m+ihjOS4reaWh+WMluOAgeeVjOmdouS4juS9k+mqjOS8mOWMlueahOS4quS6uueJiOacrO+8jOmdouWQkeS4reaWh+eUqOaIt++8jOS/neeVmeWOn+eJiOWFqOmDqOaguOW/g+iDveWKm+S4juW8gOa6kOe9suWQjeOAggoKLSAqKuS4reaWh+eJiOS9nOiAhSoq77ya5LiA5qCq57Sr572X5YWwCi0gKirljp/pobnnm64qKu+8mlRlcm11eO+8iHRlcm11eC90ZXJtdXgtYXBw77yJCi0gKirljp/kvZzogIUqKu+8mkZyZWRyaWsgRm9ybndhbGwg5Y+KIFRlcm11eCDotKHnjK7ogIUKLSAqKuW8gOa6kOWNj+iurioq77yaR1BMdjPvvIjkuI7kuIrmuLjkuIDoh7TvvIzku4UgR1BMdjPvvIkKCj4g5pys54mI5pys5pivIFRlcm11eCDnmoTooY3nlJ/kvZzlk4HjgILmjInnhacgR1BMdjMg6KaB5rGC77yM6KGN55Sf5L2c5ZOB6aG75Lul55u45ZCM5Y2P6K6u77yIR1BMdjPvvInlvIDmupDjgIHkv53nlZnljp/kvZzogIXniYjmnYPkuI7nvbLlkI3jgIHmoIfms6jkv67mlLnogIXvvIzlubbmj5Dkvpvlr7nlupTmupDnoIHjgILmnKzku5PlupPljbPkuLrlhbblrozmlbTmupDnoIHjgIIKCj4gKirlhbHlrZjor7TmmI4qKu+8muacrCBBUEsg55qE5YyF5ZCN77yIYXBwbGljYXRpb25JZO+8ieS4uiBgY29tLnZpb2xldGDvvIzlubbkvb/nlKjoh6rnrb7lkI3or4HkuabvvIhgYXBwL2tleXN0b3JlX3Zpb2xldC5qa3Ng77yM6Z2e5a6Y5pa5562+5ZCN77yJ77yM5LiO5a6Y5pa5IFRlcm11eO+8iGBjb20udGVybXV4YO+8ieS6kuS4jeWGsueqgeOAgeWPr+WQjOaXtuWuieijheOAgueUseS6juaVsOaNruebruW9leeLrOeri++8iGAvZGF0YS9kYXRhL2NvbS52aW9sZXRg77yJ77yM5pen54mIIGBjb20udGVybXV4YCDkuK3nmoTphY3nva7kuI7lt7Loo4Xova/ku7bljIXkuI3kvJroh6rliqjov4Hnp7vvvIzpppbmrKHlkK/liqjkvJrph43mlrDliJ3lp4vljJblubboh6rliqjphY3nva7lm73lhoXmupDjgILmoYzpnaLlkI3np7DmmL7npLrkuLrjgIxUZXJtdXgg5Lit5paH54mI44CN77yI6Iux5paH546v5aKD5Li644CMVGVybXV4IENO44CN77yJ5Lul5L6/5Yy65YiG44CCCgojIyDkuLvopoHkvJjljJYKCi0gKirkuK3mlofljJbkvYbkuI3nlJ/noawqKu+8mueVjOmdouS4juaPkOekuuS4reaWh+WMlu+8jOaKgOacr+acr+ivre+8iHBrZ+OAgWFwdOOAgXNlc3Npb24g562J77yJ5L+d55WZ6Iux5paH77yb5YaF572u566A5L2T5Lit5paH6LWE5rqQIGB2YWx1ZXMtemgtckNOYOOAggotICoqMTIg5Liq5Zu95YaF6ZWc5YOP5rqQKirvvJrmuIXljY7jgIHkuK3np5HlpKfjgIHljJflpJbjgIHkuIrkuqTjgIHljZflpKfjgIHljJflpKfjgIHmtZnlpKfjgIHohb7orq/kupHjgIHljY7kuK3np5HlpKfjgIHljZfnp5HlpKfjgIHlk4jlt6XlpKfjgIHlsbHlpKfvvJvmiZPlvIDmupDpnaLmnb/ljbPlubblj5HnnJ/lrp7kuIvovb3mtYvpgJ/vvIjmmL7npLogTUIvcyAvIEtCL3PvvInvvIzmlK/mjIHkuIDplK7oh6rliqjpgInmnIDlv6vjgIHngrnlh7vljbPliIfmjaLjgILmtYvpgJ/luKbpopHnjofkv53miqTvvJozIOWIhumSn+WGheacgOWkmuWQkemVnOWDj+ermeWPkeWHuiAyMCDmrKHlrp7mtYvor7fmsYLvvIzotoXlh7rlkI7kuI3lho3or7fmsYLjgIHpnZnpu5jlpI3nlKjor6XmupDkuIrmrKHlrp7mtYvnu5PmnpzvvIjlupTnlKjnlYzpnaLkuI3mmL7npLrpmZDpgJ/mj5DnpLrvvIzop4TliJnku6XmnKzor7TmmI7kuLrlh4bvvInjgIIKLSAqKuWIneWni+WMluiHquWKqOS/ruWkjSoq77ya6aaW5qyh5a6J6KOF5oiW6YeN6KOF6Ieq5Yqo6YWN572u5Zu95YaF5rqQ44CB5riF55CG5pen6YWN572u77yM5bm25qOA5rWL5L+u5aSNIGZmbXBlZyAvIGxpYmdsc2xhbmcg56ym5Y+357y65aSx5LiOIGRwa2cg5Y2h5L2P562J5bi46KeB6L2v5Lu25YyF6Zeu6aKY44CCCi0gKiroh6rnu5jnlYzpnaIqKu+8mui0tOi+ueaCrOa1ruWwj+WNoeeJh+iPnOWNle+8iOS4jemBruaMoee7iOerr++8ieOAgeWPr+iHqueUseaLluWKqOW5tuiusOW/huS9jee9rueahOaCrOa1rueQg+OAgeWkmuS8muivneS+p+agj+OAgeebruW9leW/q+aNt+WIh+aNou+8iGB+YCDkuI4gYC9zdG9yYWdlL2VtdWxhdGVkLzBg77yJ44CCCi0gKirphY3oibLkuI7og4zmma8qKu+8mjgg5aWX57qv6ImyICsgOCDlpZfmt7fmkK3muJDlj5jphY3oibLvvIzpu5jorqTog4zmma/nm7TmjqXot5/pmo/miYDpgInphY3oibLvvIjpgInphY3oibLljbPop4HmlYjvvIzkuI3lho3kuI7lnLrmma/og4zmma/miZPmnrbvvInvvJvjgIzlnLrmma/og4zmma/jgI3kvZzkuLrmrKHnuqflhaXlj6PvvIzlj6blkKsgMTAg5aWX6Ieq57uY5YaZ5a6e5Zy65pmv77yI5ZCr5aSV6Ziz44CB6Zuq5bKt5pmo5YWJ44CB6Zuo5aSc562J77yJ77yM5YiH5o2i5pe26Ieq5Yqo6YWN5aWX57uI56uv5YmN5pmv6Imy5LiOIDE2IOiJsiBBTlNJ44CCCi0gKirmmL7npLrpo47moLzkuInmoaMqKu+8muS4reaWh+eJiO+8iOm7mOiupO+8ieOAgeS8mOWMlueJiOOAgeWOn+eUnyBUZXJtdXjvvJvmj5DnpLrnrKblj6/lnKjorr7nva7kuK3liIfmjaLjgIIKLSAqKuWQr+WKqOasoui/jioq77ya5Lit5paH54mI5LiO5LyY5YyW54mI5ZCE5pyJ54us56uL5o6S54mI77yI6Zeu5YCZ44CB5pel5pyf5pe26Ze044CB5b2T5YmN5rqQ44CB5bel5L2c55uu5b2V5LiO5bi455So5ZG95Luk6YCf5p+l77yJ77yM5Y+v5Zyo6K6+572u5Lit5byA5ZCv5oiW5YWz6Zet77yM5YiH5o2i5ZCO5Y2z5pe26aKE6KeI44CB5paw5Lya6K+d5ZCM5qC355Sf5pWI44CCCi0gKirlkb3ku6TorqHml7YqKu+8muWPr+aYvuekuuavj+adoeWRveS7pOaIluS7heaFouWRveS7pO+8iOKJpTFz77yJ55qE6L+Q6KGM5pe26ZW/44CCCi0gKirmjqjojZDova/ku7bljIUqKu+8mjEzOCDkuKrluLjnlKjljIXliIYgNiDnu4TvvIzmlK/mjIHmkJzntKLvvJvjgIzlr7zlhaXljIXlkI3jgI3mlK/mjIHmiYvliqjovpPlhaXjgIFUWFQg5paH5Lu244CBSlNPTiDmlofku7bvvIzlubblj6/lr7zlh7ogVFhUIC8gSlNPTiDmuIXljZXkvr/kuo7liIbkuqvjgIIKLSAqKuS4juWumOaWueWFseWtmCoq77ya54us56uL5YyF5ZCNIGBjb20udmlvbGV0YCArIOiHquetvuWQjeivgeS5pu+8jOWPr+S4juWumOaWuSBUZXJtdXgg5ZCM5pe25a6J6KOF77yb6aaW5qyh5ZCv5Yqo6Ieq5Yqo5Yid5aeL5YyW77yM5pys54mI5pys5ZCO57ut5Y2H57qn5Y+q6KaB5rK/55So5ZCM5LiA5a+G6ZKl5Y2z5Y+v55u05o6l6KaG55uW5a6J6KOF44CCCi0gKirkv53nlZnnvbLlkI3kuI7ljY/orq4qKu+8muWOn+S9nOiAhSBGcmVkcmlrIEZvcm53YWxsIOS4jiBHUEx2MyDljY/orq7lhajmloflnKjjgIzorr7nva4g4oaSIOWFs+S6juOAjeS4reWujOaVtOWxleekuu+8m+WQjOmhtei/mOWPr+afpeeciyB0ZXJtdXgtc2hhcmVkIOiuuOWPr+ivge+8iE1JVCArIOS+i+Wklu+8ieS4jiBBcGFjaGUgMi4wIOWjsOaYju+8iHRlcm1pbmFsLXZpZXcgLyB0ZXJtaW5hbC1lbXVsYXRvciDkuK3mupDoh6ogQW5kcm9pZC1UZXJtaW5hbC1FbXVsYXRvciDnmoTku6PnoIHvvInjgIIKCiMjIOW8gOWPkeivtOaYjgoKLSAqKumcgOaxguS4juiuvuiuoSoq77ya5LiA5qCq57Sr572X5YWwCi0gKirku6PnoIHlrp7njrAqKu+8mueUsSBBSSDnvJbnqIvliqnmiYvljY/liqnlrozmiJDvvIhBSSDovoXliqnlvIDlj5HvvIkKLSAqKua1i+ivleS4jumqjOaUtioq77ya5LiA5qCq57Sr572X5YWwCi0g5LiK5ri4IFRlcm11eCDmupDnoIHniYjmnYPlvZLljp/kvZzogIUgRnJlZHJpayBGb3Jud2FsbCDlj4rotKHnjK7ogIXmiYDmnInvvJvmnKzniYjmnKzkvp0gR1BMdjMg5L+d55WZ572y5ZCN5LiO5Y2P6K6u77yM5bm25aaC5a6e5qCH5rOo5L+u5pS56ICF5LiO5byA5Y+R5pa55byP44CCCgojIyDku47mupDnoIHmnoTlu7oKCumcgOimgSBKREsgMTfjgIFBbmRyb2lkIFNES++8iGNvbXBpbGVTZGsgMzbjgIFidWlsZC10b29scyAzNi4wLjDvvInkuI4gTkRLIDI577yM5bm26YWN572uIGBBTkRST0lEX0hPTUVg44CCCgoqKmJvb3RzdHJhcCDooaXkuIHvvIjph43opoHvvIkqKu+8muWumOaWueS7k+W6k+S7pSBgLmdpdGlnbm9yZWAg5o6S6Zmk5LqGIGBhcHAvc3JjL21haW4vY3BwL2Jvb3RzdHJhcC0qLnppcGDvvIzmnKzku5PlupPkuqbkuI3pmo/pmYTjgILor7flhYjku47lrpjmlrkgVGVybXV4IDAuMTE4IOa6kOeggeS4reWPluW+l+i/mSA0IOS4qiBib290c3RyYXAg5Y6L57yp5YyF5pS+5YWlIGBhcHAvc3JjL21haW4vY3BwL2DvvIzlho3lnKjku5PlupPmoLnnm67lvZXmiafooYzvvJoKCmBgYGJhc2gKYmFzaCBwYXRjaC1ib290c3RyYXAuc2gKYGBgCgrohJrmnKzkvJrlsIYgYm9vdHN0cmFwIOWGheehrOe8lueggeeahOWMheWQjei3r+W+hCBgY29tLnRlcm11eGAg562J6ZW/5pu/5o2i5Li6IGBjb20udmlvbGV0YO+8iOS6jOiAheWdh+S4uiAxMCDkuKrlrZfnrKbvvIznrYnplb/lrZfoioLmm7/mjaLkuI3noLTlnY/kuozov5vliLbnu5PmnoTvvInvvIzov5nmoLfmlrDljIXlkI3kuIvnmoQgYCRQUkVGSVhg77yIYC9kYXRhL2RhdGEvY29tLnZpb2xldC9maWxlcy91c3Jg77yJ5omN6IO95q2j56Gu6L+Q6KGM44CCCgoqKuaehOW7uiByZWxlYXNlIEFQSyoq77yI5L2/55So5LuT5bqT5YaF572u55qE6Ieq562+5ZCN5a+G6ZKlIGBhcHAva2V5c3RvcmVfdmlvbGV0Lmprc2DvvIxgbWluaWZ5RW5hYmxlZCBmYWxzZWDvvInvvJoKCmBgYGJhc2gKZXhwb3J0IEFORFJPSURfSE9NRT0vb3B0L2FuZHJvaWQtc2RrClRFUk1VWF9TUExJVF9BUEtTX0ZPUl9SRUxFQVNFX0JVSUxEUz0xIFwKVEVSTVVYX0FQUF9WRVJTSU9OX05BTUU9IjAuMTE4LjAtY24iIFRFUk1VWF9BUEtfVkVSU0lPTl9UQUc9ImNuIiBcCiAgLi9ncmFkbGV3IGFzc2VtYmxlUmVsZWFzZSAtLW5vLWRhZW1vbgpgYGAKCuS6p+eJqeS9jeS6jiBgYXBwL2J1aWxkL291dHB1dHMvYXBrL3JlbGVhc2UvYO+8iOWmgiBgdGVybXV4LWFwcF9jbl9hcm02NC12OGEuYXBrYO+8ieOAguekuuS+i+eJiOacrOWQjeWPr+iHquihjOaUueS4uiBgMC4xMTguMC1jbk5g44CCYGFwcC9rZXlzdG9yZV92aW9sZXQuamtzYCDkuLrlhazlvIDnmoToh6rnrb7lkI3mtYvor5Xlr4bpkqXvvIjliKvlkI0gYHZpb2xldGDvvIzlj6Pku6QgYHZpb2xldHRlcm11eGDvvInvvIzku4XnlKjkuo7mnKzpobnnm67liIblj5HvvJvlpoLpnIDoh6rooYzlj5HluIPvvIzlu7rorq7mm7/mjaLkuLrkvaDoh6rlt7HnmoTlr4bpkqXlubblkIzmraXkv67mlLkgYGFwcC9idWlsZC5ncmFkbGVgIOS4reeahOetvuWQjemFjee9ruOAggoKIyMg5Lit5paH5LyY5YyW55u45YWz5paH5Lu2Cgp8IOi3r+W+hCB8IOivtOaYjiB8CnwgLS0tIHwgLS0tIHwKfCBgYXBwL3NyYy9tYWluL2phdmEvY29tL3Rlcm11eC9hcHAvQ24qLmphdmFgIHwg5Li76aKY44CB6IOM5pmv44CB5pi+56S66aOO5qC844CB6Z2i5p2/44CB5Yid5aeL5YyW562J6Ieq56CU5qih5Z2XIHwKfCBgYXBwL3NyYy9tYWluL3Jlcy9yYXcvY25fKi5zaGDjgIFgY25fbW90ZCoudHh0YCB8IOWIneWni+WMluiEmuacrOOAgeasoui/jumhtSAvIOaPkOekuuespiAvIOWRveS7pOiuoeaXtuiEmuacrCB8CnwgYGFwcC9zcmMvbWFpbi9hc3NldHMvQ05fTElDRU5TRS50eHRgIHwgR1BMdjMg5Y2P6K6u5YWo5paH77yI5bqU55So5YaF5p+l55yL77yJIHwKfCBgYXBwL3NyYy9tYWluL2Fzc2V0cy9DTl9URVJNVVhfU0hBUkVEX0xJQ0VOU0UudHh0YCB8IHRlcm11eC1zaGFyZWQg5qih5Z2X6K645Y+v6K+B77yITUlUICsg5L6L5aSW5aOw5piO77yJIHwKfCBgYXBwL3NyYy9tYWluL2Fzc2V0cy9DTl9BUEFDSEVfTElDRU5TRS50eHRgIHwgQXBhY2hlIDIuMCDlo7DmmI7kuI7ljY/orq7lhajmlofvvIhBbmRyb2lkLVRlcm1pbmFsLUVtdWxhdG9yIOebuOWFs+S7o+egge+8iSB8CnwgYHBhdGNoLWJvb3RzdHJhcC5zaGAgfCDlsIblrpjmlrkgYm9vdHN0cmFwIOWGheeahOWMheWQjei3r+W+hOabv+aNouS4uiBgY29tLnZpb2xldGAg55qE6ISa5pysIHwKfCBgYXBwL2tleXN0b3JlX3Zpb2xldC5qa3NgIHwg6Ieq562+5ZCN5a+G6ZKl77yI5LiO5a6Y5pa55YWx5a2Y44CB5Y+v6KaG55uW5Y2H57qn77yJIHwKfCBgYXBwL3NyYy9tYWluL3Jlcy92YWx1ZXMtemgtckNOL2AgfCDnroDkvZPkuK3mloflrZfnrKbkuLIgfAp8IGBhcHAvc3JjL21haW4vcmVzL2RyYXdhYmxlL2NuXyoueG1sYCB8IOiHque7mOWNoeeJh+OAgei+k+WFpeahhuOAgeaMiemSruagt+W8jyB8CgojIyDljY/orq7kuI7nvbLlkI0KCi0g5LiK5ri4IGB0ZXJtdXgvdGVybXV4LWFwcGAg6YeH55SoICoqR1BMdjMgb25seSoq77ybYHRlcm1pbmFsLXZpZXdg44CBYHRlcm1pbmFsLWVtdWxhdG9yYCDkuK3mnaXoh6ogQW5kcm9pZC1UZXJtaW5hbC1FbXVsYXRvciDnmoTpg6jliIbph4fnlKggQXBhY2hlIDIuMO+8iOingSBgdGVybWluYWwtdmlldy9MSUNFTlNFLm1kYOOAgWB0ZXJtaW5hbC1lbXVsYXRvci9MSUNFTlNFLm1kYO+8ie+8jGB0ZXJtdXgtc2hhcmVkYCDph4fnlKggTUlUIOW5tuW4puS+i+WkluWjsOaYju+8iOingSBgdGVybXV4LXNoYXJlZC9MSUNFTlNFLm1kYO+8ieOAggotIOS7peS4iuWNj+iuruWFqOaWh+Wdh+maj+a6kOeggeaPkOS+m++8iGBhcHAvc3JjL21haW4vYXNzZXRzL0NOXyoudHh0YO+8ie+8jOWPr+WcqOW6lOeUqOWGheOAjOiuvue9riDihpIg5YWz5LqO44CN55u05o6l5omT5byA5p+l55yL44CCCi0g5YaN5YiG5Y+R5pe26K+35L+d55WZ5Y6f5L2c6ICFIEZyZWRyaWsgRm9ybndhbGwg5Y+K6LSh54yu6ICF572y5ZCN44CBR1BMdjMg5aOw5piO5LiO5YWo5paH77yb57un57ut5L+u5pS56K+35qCH5rOo5L2g55qE5L+u5pS55LiO572y5ZCN77yM5bm25LulIEdQTHYzIOW8gOa6kOWvueW6lOa6kOeggeOAguivpuingSBbTElDRU5TRS5tZF0oTElDRU5TRS5tZCnjgIIK
+# Termux 中文版
+
+基于 [termux/termux-app](https://github.com/termux/termux-app) 源码进行中文化、界面与体验优化的个人版本，面向中文用户，保留原版全部核心能力与开源署名。
+
+- **中文版作者**：一株紫罗兰
+- **原项目**：Termux（termux/termux-app）
+- **原作者**：Fredrik Fornwall 及 Termux 贡献者
+- **开源协议**：GPLv3（与上游一致，仅 GPLv3）
+
+> 本版本是 Termux 的衍生作品。按照 GPLv3 要求，衍生作品须以相同协议（GPLv3）开源、保留原作者版权与署名、标注修改者，并提供对应源码。本仓库即为其完整源码。
+
+> **共存说明**：本 APK 的包名（applicationId）为 `com.violet`，并使用自签名证书（`app/keystore_violet.jks`，非官方签名），与官方 Termux（`com.termux`）互不冲突、可同时安装。由于数据目录独立（`/data/data/com.violet`），旧版 `com.termux` 中的配置与已装软件包不会自动迁移，首次启动会重新初始化并自动配置国内源。桌面名称显示为「Termux 中文版」（英文环境为「Termux CN」）以便区分。
+
+## 主要优化
+
+- **中文化但不生硬**：界面与提示中文化，技术术语（pkg、apt、session 等）保留英文；内置简体中文资源 `values-zh-rCN`。
+- **12 个国内镜像源**：清华、中科大、北外、上交、南大、北大、浙大、腾讯云、华中科大、南科大、哈工大、山大；打开源面板即并发真实下载测速（显示 MB/s / KB/s），支持一键自动选最快、点击即切换。测速带频率保护：3 分钟内最多向镜像站发出 20 次实测请求，超出后不再请求、静默复用该源上次实测结果（应用界面不显示限速提示，规则以本说明为准）。
+- **初始化自动修复**：首次安装或重装自动配置国内源、清理旧配置，并检测修复 ffmpeg / libglslang 符号缺失与 dpkg 卡住等常见软件包问题。
+- **自绘界面**：贴边悬浮小卡片菜单（不遮挡终端）、可自由拖动并记忆位置的悬浮球、多会话侧栏、目录快捷切换（`~` 与 `/storage/emulated/0`）。
+- **配色与背景**：8 套纯色 + 8 套混搭渐变配色，默认背景直接跟随所选配色（选配色即见效，不再与场景背景打架）；「场景背景」作为次级入口，另含 10 套自绘写实场景（含夕阳、雪岭晨光、雨夜等），切换时自动配套终端前景色与 16 色 ANSI。
+- **显示风格三档**：中文版（默认）、优化版、原生 Termux；提示符可在设置中切换。
+- **启动欢迎**：中文版与优化版各有独立排版（问候、日期时间、当前源、工作目录与常用命令速查），可在设置中开启或关闭，切换后即时预览、新会话同样生效。
+- **命令计时**：可显示每条命令或仅慢命令（≥1s）的运行时长。
+- **推荐软件包**：138 个常用包分 6 组，支持搜索；「导入包名」支持手动输入、TXT 文件、JSON 文件，并可导出 TXT / JSON 清单便于分享。
+- **与官方共存**：独立包名 `com.violet` + 自签名证书，可与官方 Termux 同时安装；首次启动自动初始化，本版本后续升级只要沿用同一密钥即可直接覆盖安装。
+- **保留署名与协议**：原作者 Fredrik Fornwall 与 GPLv3 协议全文在「设置 → 关于」中完整展示；同页还可查看 termux-shared 许可证（MIT + 例外）与 Apache 2.0 声明（terminal-view / terminal-emulator 中源自 Android-Terminal-Emulator 的代码）。
+
+## 开发说明
+
+- **需求与设计**：一株紫罗兰
+- **代码实现**：由 AI 编程助手协助完成（AI 辅助开发）
+- **测试与验收**：一株紫罗兰
+- 上游 Termux 源码版权归原作者 Fredrik Fornwall 及贡献者所有；本版本依 GPLv3 保留署名与协议，并如实标注修改者与开发方式。
+
+## 从源码构建
+
+需要 JDK 17、Android SDK（compileSdk 36、build-tools 36.0.0）与 NDK 29，并配置 `ANDROID_HOME`。
+
+**bootstrap 补丁（重要）**：官方仓库以 `.gitignore` 排除了 `app/src/main/cpp/bootstrap-*.zip`，本仓库亦不随附。请先从官方 Termux 0.118 源码中取得这 4 个 bootstrap 压缩包放入 `app/src/main/cpp/`，再在仓库根目录执行：
+
+```bash
+bash patch-bootstrap.sh
+```
+
+脚本会将 bootstrap 内硬编码的包名路径 `com.termux` 等长替换为 `com.violet`（二者均为 10 个字符，等长字节替换不破坏二进制结构），这样新包名下的 `$PREFIX`（`/data/data/com.violet/files/usr`）才能正确运行。
+
+**构建 release APK**（使用仓库内置的自签名密钥 `app/keystore_violet.jks`，`minifyEnabled false`）：
+
+```bash
+export ANDROID_HOME=/opt/android-sdk
+TERMUX_SPLIT_APKS_FOR_RELEASE_BUILDS=1 \
+TERMUX_APP_VERSION_NAME="0.118.0-cn" TERMUX_APK_VERSION_TAG="cn" \
+  ./gradlew assembleRelease --no-daemon
+```
+
+产物位于 `app/build/outputs/apk/release/`（如 `termux-app_cn_arm64-v8a.apk`）。示例版本名可自行改为 `0.118.0-cnN`。`app/keystore_violet.jks` 为公开的自签名测试密钥（别名 `violet`，口令 `violettermux`），仅用于本项目分发；如需自行发布，建议替换为你自己的密钥并同步修改 `app/build.gradle` 中的签名配置。
+
+## 中文优化相关文件
+
+| 路径 | 说明 |
+| --- | --- |
+| `app/src/main/java/com/termux/app/Cn*.java` | 主题、背景、显示风格、面板、初始化等自研模块 |
+| `app/src/main/res/raw/cn_*.sh`、`cn_motd*.txt` | 初始化脚本、欢迎页 / 提示符 / 命令计时脚本 |
+| `app/src/main/assets/CN_LICENSE.txt` | GPLv3 协议全文（应用内查看） |
+| `app/src/main/assets/CN_TERMUX_SHARED_LICENSE.txt` | termux-shared 模块许可证（MIT + 例外声明） |
+| `app/src/main/assets/CN_APACHE_LICENSE.txt` | Apache 2.0 声明与协议全文（Android-Terminal-Emulator 相关代码） |
+| `patch-bootstrap.sh` | 将官方 bootstrap 内的包名路径替换为 `com.violet` 的脚本 |
+| `app/keystore_violet.jks` | 自签名密钥（与官方共存、可覆盖升级） |
+| `app/src/main/res/values-zh-rCN/` | 简体中文字符串 |
+| `app/src/main/res/drawable/cn_*.xml` | 自绘卡片、输入框、按钮样式 |
+
+## 协议与署名
+
+- 上游 `termux/termux-app` 采用 **GPLv3 only**；`terminal-view`、`terminal-emulator` 中来自 Android-Terminal-Emulator 的部分采用 Apache 2.0（见 `terminal-view/LICENSE.md`、`terminal-emulator/LICENSE.md`），`termux-shared` 采用 MIT 并带例外声明（见 `termux-shared/LICENSE.md`）。
+- 以上协议全文均随源码提供（`app/src/main/assets/CN_*.txt`），可在应用内「设置 → 关于」直接打开查看。
+- 再分发时请保留原作者 Fredrik Fornwall 及贡献者署名、GPLv3 声明与全文；继续修改请标注你的修改与署名，并以 GPLv3 开源对应源码。详见 [LICENSE.md](LICENSE.md)。

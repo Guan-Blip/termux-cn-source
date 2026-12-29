@@ -1,1 +1,10 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJpcHBsZSB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOmNvbG9yPSIjMjZGRkZGRkYiPgogICAgPGl0ZW0gYW5kcm9pZDppZD0iQGFuZHJvaWQ6aWQvbWFzayI+CiAgICAgICAgPHNoYXBlIGFuZHJvaWQ6c2hhcGU9InJlY3RhbmdsZSI+CiAgICAgICAgICAgIDxjb3JuZXJzIGFuZHJvaWQ6cmFkaXVzPSIxNGRwIiAvPgogICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iI0ZGRkZGRkZGIiAvPgogICAgICAgIDwvc2hhcGU+CiAgICA8L2l0ZW0+CjwvcmlwcGxlPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#26FFFFFF">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <corners android:radius="14dp" />
+            <solid android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+</ripple>

@@ -1,1 +1,62 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kLmVudmlyb25tZW50OwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kLkV4ZWN1dGlvbkNvbW1hbmQ7CgppbXBvcnQgamF2YS51dGlsLkhhc2hNYXA7CgovKioKICogRW52aXJvbm1lbnQgZm9yIHtAbGluayBFeGVjdXRpb25Db21tYW5kfS4KICovCnB1YmxpYyBjbGFzcyBTaGVsbENvbW1hbmRTaGVsbEVudmlyb25tZW50IHsKCiAgICAvKiogRW52aXJvbm1lbnQgdmFyaWFibGUgcHJlZml4IGZvciB0aGUge0BsaW5rIEV4ZWN1dGlvbkNvbW1hbmR9LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgU0hFTExfQ01EX0VOVl9QUkVGSVggPSAiU0hFTExfQ01EX18iOwoKICAgIC8qKiBFbnZpcm9ubWVudCB2YXJpYWJsZSBmb3IgdGhlIHtAbGluayBFeGVjdXRpb25Db21tYW5kLlJ1bm5lcn0gbmFtZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEVOVl9TSEVMTF9DTURfX1JVTk5FUl9OQU1FID0gU0hFTExfQ01EX0VOVl9QUkVGSVggKyAiUlVOTkVSX05BTUUiOwoKICAgIC8qKiBFbnZpcm9ubWVudCB2YXJpYWJsZSBmb3IgdGhlIHBhY2thZ2UgbmFtZSBydW5uaW5nIHRoZSB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZH0uICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBFTlZfU0hFTExfQ01EX19QQUNLQUdFX05BTUUgPSBTSEVMTF9DTURfRU5WX1BSRUZJWCArICJQQUNLQUdFX05BTUUiOwoKICAgIC8qKiBFbnZpcm9ubWVudCB2YXJpYWJsZSBmb3IgdGhlIHtAbGluayBFeGVjdXRpb25Db21tYW5kI2lkfS9UZXJtdXhTaGVsbE1hbmFnZXIuU0hFTExfSUQgbmFtZS4KICAgICAqIFRoaXMgd2lsbCBiZSBjb21tb24gZm9yIGFsbCBydW5uZXJzLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRU5WX1NIRUxMX0NNRF9fU0hFTExfSUQgPSBTSEVMTF9DTURfRU5WX1BSRUZJWCArICJTSEVMTF9JRCI7CgogICAgLyoqIEVudmlyb25tZW50IHZhcmlhYmxlIGZvciB0aGUge0BsaW5rIEV4ZWN1dGlvbkNvbW1hbmQjc2hlbGxOYW1lfSBuYW1lLiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRU5WX1NIRUxMX0NNRF9fU0hFTExfTkFNRSA9IFNIRUxMX0NNRF9FTlZfUFJFRklYICsgIlNIRUxMX05BTUUiOwogICAgCiAgICAvKiogRW52aXJvbm1lbnQgdmFyaWFibGUgZm9yIHRoZSB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZC5SdW5uZXIjQVBQX1NIRUxMfSBudW1iZXIgc2luY2UgYm9vdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEVOVl9TSEVMTF9DTURfX0FQUF9TSEVMTF9OVU1CRVJfU0lOQ0VfQk9PVCA9IFNIRUxMX0NNRF9FTlZfUFJFRklYICsgIkFQUF9TSEVMTF9OVU1CRVJfU0lOQ0VfQk9PVCI7CgogICAgLyoqIEVudmlyb25tZW50IHZhcmlhYmxlIGZvciB0aGUge3tAbGluayBFeGVjdXRpb25Db21tYW5kLlJ1bm5lciNURVJNSU5BTF9TRVNTSU9OfSBudW1iZXIgc2luY2UgYm9vdC4gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEVOVl9TSEVMTF9DTURfX1RFUk1JTkFMX1NFU1NJT05fTlVNQkVSX1NJTkNFX0JPT1QgPSBTSEVMTF9DTURfRU5WX1BSRUZJWCArICJURVJNSU5BTF9TRVNTSU9OX05VTUJFUl9TSU5DRV9CT09UIjsKCiAgICAvKiogRW52aXJvbm1lbnQgdmFyaWFibGUgZm9yIHRoZSB7QGxpbmsgRXhlY3V0aW9uQ29tbWFuZC5SdW5uZXIjQVBQX1NIRUxMfSBudW1iZXIgc2luY2UgYXBwIHN0YXJ0LiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRU5WX1NIRUxMX0NNRF9fQVBQX1NIRUxMX05VTUJFUl9TSU5DRV9BUFBfU1RBUlQgPSBTSEVMTF9DTURfRU5WX1BSRUZJWCArICJBUFBfU0hFTExfTlVNQkVSX1NJTkNFX0FQUF9TVEFSVCI7CgogICAgLyoqIEVudmlyb25tZW50IHZhcmlhYmxlIGZvciB0aGUge0BsaW5rIEV4ZWN1dGlvbkNvbW1hbmQuUnVubmVyI1RFUk1JTkFMX1NFU1NJT059IG51bWJlciBzaW5jZSBhcHAgc3RhcnQuICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBFTlZfU0hFTExfQ01EX19URVJNSU5BTF9TRVNTSU9OX05VTUJFUl9TSU5DRV9BUFBfU1RBUlQgPSBTSEVMTF9DTURfRU5WX1BSRUZJWCArICJURVJNSU5BTF9TRVNTSU9OX05VTUJFUl9TSU5DRV9BUFBfU1RBUlQiOwoKCiAgICAvKiogR2V0IHNoZWxsIGVudmlyb25tZW50IGNvbnRhaW5pbmcgaW5mbyBmb3Ige0BsaW5rIEV4ZWN1dGlvbkNvbW1hbmR9LiAqLwogICAgQE5vbk51bGwKICAgIHB1YmxpYyBIYXNoTWFwPFN0cmluZywgU3RyaW5nPiBnZXRFbnZpcm9ubWVudChATm9uTnVsbCBDb250ZXh0IGN1cnJlbnRQYWNrYWdlQ29udGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATm9uTnVsbCBFeGVjdXRpb25Db21tYW5kIGV4ZWN1dGlvbkNvbW1hbmQpIHsKICAgICAgICBIYXNoTWFwPFN0cmluZywgU3RyaW5nPiBlbnZpcm9ubWVudCA9IG5ldyBIYXNoTWFwPD4oKTsKCiAgICAgICAgRXhlY3V0aW9uQ29tbWFuZC5SdW5uZXIgcnVubmVyID0gRXhlY3V0aW9uQ29tbWFuZC5SdW5uZXIucnVubmVyT2YoZXhlY3V0aW9uQ29tbWFuZC5ydW5uZXIpOwogICAgICAgIGlmIChydW5uZXIgPT0gbnVsbCkgcmV0dXJuIGVudmlyb25tZW50OwoKICAgICAgICBTaGVsbEVudmlyb25tZW50VXRpbHMucHV0VG9FbnZJZlNldChlbnZpcm9ubWVudCwgRU5WX1NIRUxMX0NNRF9fUlVOTkVSX05BTUUsIHJ1bm5lci5nZXROYW1lKCkpOwogICAgICAgIFNoZWxsRW52aXJvbm1lbnRVdGlscy5wdXRUb0VudklmU2V0KGVudmlyb25tZW50LCBFTlZfU0hFTExfQ01EX19QQUNLQUdFX05BTUUsIGN1cnJlbnRQYWNrYWdlQ29udGV4dC5nZXRQYWNrYWdlTmFtZSgpKTsKICAgICAgICBTaGVsbEVudmlyb25tZW50VXRpbHMucHV0VG9FbnZJZlNldChlbnZpcm9ubWVudCwgRU5WX1NIRUxMX0NNRF9fU0hFTExfSUQsIFN0cmluZy52YWx1ZU9mKGV4ZWN1dGlvbkNvbW1hbmQuaWQpKTsKICAgICAgICBTaGVsbEVudmlyb25tZW50VXRpbHMucHV0VG9FbnZJZlNldChlbnZpcm9ubWVudCwgRU5WX1NIRUxMX0NNRF9fU0hFTExfTkFNRSwgZXhlY3V0aW9uQ29tbWFuZC5zaGVsbE5hbWUpOwoKICAgICAgICByZXR1cm4gZW52aXJvbm1lbnQ7CiAgICB9Cgp9Cg==
+package com.termux.shared.shell.command.environment;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+
+import com.termux.shared.shell.command.ExecutionCommand;
+
+import java.util.HashMap;
+
+/**
+ * Environment for {@link ExecutionCommand}.
+ */
+public class ShellCommandShellEnvironment {
+
+    /** Environment variable prefix for the {@link ExecutionCommand}. */
+    public static final String SHELL_CMD_ENV_PREFIX = "SHELL_CMD__";
+
+    /** Environment variable for the {@link ExecutionCommand.Runner} name. */
+    public static final String ENV_SHELL_CMD__RUNNER_NAME = SHELL_CMD_ENV_PREFIX + "RUNNER_NAME";
+
+    /** Environment variable for the package name running the {@link ExecutionCommand}. */
+    public static final String ENV_SHELL_CMD__PACKAGE_NAME = SHELL_CMD_ENV_PREFIX + "PACKAGE_NAME";
+
+    /** Environment variable for the {@link ExecutionCommand#id}/TermuxShellManager.SHELL_ID name.
+     * This will be common for all runners. */
+    public static final String ENV_SHELL_CMD__SHELL_ID = SHELL_CMD_ENV_PREFIX + "SHELL_ID";
+
+    /** Environment variable for the {@link ExecutionCommand#shellName} name. */
+    public static final String ENV_SHELL_CMD__SHELL_NAME = SHELL_CMD_ENV_PREFIX + "SHELL_NAME";
+    
+    /** Environment variable for the {@link ExecutionCommand.Runner#APP_SHELL} number since boot. */
+    public static final String ENV_SHELL_CMD__APP_SHELL_NUMBER_SINCE_BOOT = SHELL_CMD_ENV_PREFIX + "APP_SHELL_NUMBER_SINCE_BOOT";
+
+    /** Environment variable for the {{@link ExecutionCommand.Runner#TERMINAL_SESSION} number since boot. */
+    public static final String ENV_SHELL_CMD__TERMINAL_SESSION_NUMBER_SINCE_BOOT = SHELL_CMD_ENV_PREFIX + "TERMINAL_SESSION_NUMBER_SINCE_BOOT";
+
+    /** Environment variable for the {@link ExecutionCommand.Runner#APP_SHELL} number since app start. */
+    public static final String ENV_SHELL_CMD__APP_SHELL_NUMBER_SINCE_APP_START = SHELL_CMD_ENV_PREFIX + "APP_SHELL_NUMBER_SINCE_APP_START";
+
+    /** Environment variable for the {@link ExecutionCommand.Runner#TERMINAL_SESSION} number since app start. */
+    public static final String ENV_SHELL_CMD__TERMINAL_SESSION_NUMBER_SINCE_APP_START = SHELL_CMD_ENV_PREFIX + "TERMINAL_SESSION_NUMBER_SINCE_APP_START";
+
+
+    /** Get shell environment containing info for {@link ExecutionCommand}. */
+    @NonNull
+    public HashMap<String, String> getEnvironment(@NonNull Context currentPackageContext,
+                                                  @NonNull ExecutionCommand executionCommand) {
+        HashMap<String, String> environment = new HashMap<>();
+
+        ExecutionCommand.Runner runner = ExecutionCommand.Runner.runnerOf(executionCommand.runner);
+        if (runner == null) return environment;
+
+        ShellEnvironmentUtils.putToEnvIfSet(environment, ENV_SHELL_CMD__RUNNER_NAME, runner.getName());
+        ShellEnvironmentUtils.putToEnvIfSet(environment, ENV_SHELL_CMD__PACKAGE_NAME, currentPackageContext.getPackageName());
+        ShellEnvironmentUtils.putToEnvIfSet(environment, ENV_SHELL_CMD__SHELL_ID, String.valueOf(executionCommand.id));
+        ShellEnvironmentUtils.putToEnvIfSet(environment, ENV_SHELL_CMD__SHELL_NAME, executionCommand.shellName);
+
+        return environment;
+    }
+
+}

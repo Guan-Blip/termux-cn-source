@@ -1,1 +1,68 @@
-cGFja2FnZSBjb20udGVybXV4LmFwcC50ZXJtaW5hbC5pbzsKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3Q7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldzsKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXA7CgppbXBvcnQgY29tLnRlcm11eC5hcHAuVGVybXV4QWN0aXZpdHk7CgovKioKICogV29yayBhcm91bmQgZm9yIGZ1bGxzY3JlZW4gbW9kZSBpbiBUZXJtdXggdG8gZml4IEV4dHJhS2V5c1ZpZXcgbm90IGJlaW5nIHZpc2libGUuCiAqIFRoaXMgY2xhc3MgaXMgZGVyaXZlZCBmcm9tOgogKiBodHRwczovL3N0YWNrb3ZlcmZsb3cuY29tL3F1ZXN0aW9ucy83NDE3MTIzL2FuZHJvaWQtaG93LXRvLWFkanVzdC1sYXlvdXQtaW4tZnVsbC1zY3JlZW4tbW9kZS13aGVuLXNvZnRrZXlib2FyZC1pcy12aXNpYmxlCiAqIGFuZCBoYXMgc29tZSBhZGRpdGlvbmFsIHR3ZWFrcwogKiAtLS0KICogRm9yIG1vcmUgaW5mb3JtYXRpb24sIHNlZSBodHRwczovL2lzc3VldHJhY2tlci5nb29nbGUuY29tL2lzc3Vlcy8zNjkxMTUyOAogKi8KcHVibGljIGNsYXNzIEZ1bGxTY3JlZW5Xb3JrQXJvdW5kIHsKICAgIHByaXZhdGUgZmluYWwgVmlldyBtQ2hpbGRPZkNvbnRlbnQ7CiAgICBwcml2YXRlIGludCBtVXNhYmxlSGVpZ2h0UHJldmlvdXM7CiAgICBwcml2YXRlIGZpbmFsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMgbVZpZXdHcm91cExheW91dFBhcmFtczsKCiAgICBwcml2YXRlIGZpbmFsIGludCBtTmF2QmFySGVpZ2h0OwoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgYXBwbHkoVGVybXV4QWN0aXZpdHkgYWN0aXZpdHkpIHsKICAgICAgICBuZXcgRnVsbFNjcmVlbldvcmtBcm91bmQoYWN0aXZpdHkpOwogICAgfQoKICAgIHByaXZhdGUgRnVsbFNjcmVlbldvcmtBcm91bmQoVGVybXV4QWN0aXZpdHkgYWN0aXZpdHkpIHsKICAgICAgICBWaWV3R3JvdXAgY29udGVudCA9IGFjdGl2aXR5LmZpbmRWaWV3QnlJZChhbmRyb2lkLlIuaWQuY29udGVudCk7CiAgICAgICAgbUNoaWxkT2ZDb250ZW50ID0gY29udGVudC5nZXRDaGlsZEF0KDApOwogICAgICAgIG1WaWV3R3JvdXBMYXlvdXRQYXJhbXMgPSBtQ2hpbGRPZkNvbnRlbnQuZ2V0TGF5b3V0UGFyYW1zKCk7CiAgICAgICAgbU5hdkJhckhlaWdodCA9IGFjdGl2aXR5LmdldE5hdkJhckhlaWdodCgpOwogICAgICAgIG1DaGlsZE9mQ29udGVudC5nZXRWaWV3VHJlZU9ic2VydmVyKCkuYWRkT25HbG9iYWxMYXlvdXRMaXN0ZW5lcih0aGlzOjpwb3NzaWJseVJlc2l6ZUNoaWxkT2ZDb250ZW50KTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgcG9zc2libHlSZXNpemVDaGlsZE9mQ29udGVudCgpIHsKICAgICAgICBpbnQgdXNhYmxlSGVpZ2h0Tm93ID0gY29tcHV0ZVVzYWJsZUhlaWdodCgpOwogICAgICAgIGlmICh1c2FibGVIZWlnaHROb3cgIT0gbVVzYWJsZUhlaWdodFByZXZpb3VzKSB7CiAgICAgICAgICAgIGludCB1c2FibGVIZWlnaHRTYW5zS2V5Ym9hcmQgPSBtQ2hpbGRPZkNvbnRlbnQuZ2V0Um9vdFZpZXcoKS5nZXRIZWlnaHQoKTsKICAgICAgICAgICAgaW50IGhlaWdodERpZmZlcmVuY2UgPSB1c2FibGVIZWlnaHRTYW5zS2V5Ym9hcmQgLSB1c2FibGVIZWlnaHROb3c7CiAgICAgICAgICAgIGlmIChoZWlnaHREaWZmZXJlbmNlID4gKHVzYWJsZUhlaWdodFNhbnNLZXlib2FyZCAvIDQpKSB7CiAgICAgICAgICAgICAgICAvLyBrZXlib2FyZCBwcm9iYWJseSBqdXN0IGJlY2FtZSB2aXNpYmxlCgogICAgICAgICAgICAgICAgLy8gZW5zdXJlcyB0aGF0IHVzYWJsZSBsYXlvdXQgc3BhY2UgZG9lcyBub3QgZXh0ZW5kIGJlaGluZCB0aGUKICAgICAgICAgICAgICAgIC8vIHNvZnQga2V5Ym9hcmQsIGNhdXNpbmcgdGhlIGV4dHJhIGtleXMgdG8gbm90IGJlIHZpc2libGUKICAgICAgICAgICAgICAgIG1WaWV3R3JvdXBMYXlvdXRQYXJhbXMuaGVpZ2h0ID0gKHVzYWJsZUhlaWdodFNhbnNLZXlib2FyZCAtIGhlaWdodERpZmZlcmVuY2UpICsgZ2V0TmF2QmFySGVpZ2h0KCk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAvLyBrZXlib2FyZCBwcm9iYWJseSBqdXN0IGJlY2FtZSBoaWRkZW4KICAgICAgICAgICAgICAgIG1WaWV3R3JvdXBMYXlvdXRQYXJhbXMuaGVpZ2h0ID0gdXNhYmxlSGVpZ2h0U2Fuc0tleWJvYXJkOwogICAgICAgICAgICB9CiAgICAgICAgICAgIG1DaGlsZE9mQ29udGVudC5yZXF1ZXN0TGF5b3V0KCk7CiAgICAgICAgICAgIG1Vc2FibGVIZWlnaHRQcmV2aW91cyA9IHVzYWJsZUhlaWdodE5vdzsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBpbnQgZ2V0TmF2QmFySGVpZ2h0KCkgewogICAgICAgIHJldHVybiBtTmF2QmFySGVpZ2h0OwogICAgfQoKICAgIHByaXZhdGUgaW50IGNvbXB1dGVVc2FibGVIZWlnaHQoKSB7CiAgICAgICAgUmVjdCByID0gbmV3IFJlY3QoKTsKICAgICAgICBtQ2hpbGRPZkNvbnRlbnQuZ2V0V2luZG93VmlzaWJsZURpc3BsYXlGcmFtZShyKTsKICAgICAgICByZXR1cm4gKHIuYm90dG9tIC0gci50b3ApOwogICAgfQoKfQoK
+package com.termux.app.terminal.io;
+
+import android.graphics.Rect;
+import android.view.View;
+import android.view.ViewGroup;
+
+import com.termux.app.TermuxActivity;
+
+/**
+ * Work around for fullscreen mode in Termux to fix ExtraKeysView not being visible.
+ * This class is derived from:
+ * https://stackoverflow.com/questions/7417123/android-how-to-adjust-layout-in-full-screen-mode-when-softkeyboard-is-visible
+ * and has some additional tweaks
+ * ---
+ * For more information, see https://issuetracker.google.com/issues/36911528
+ */
+public class FullScreenWorkAround {
+    private final View mChildOfContent;
+    private int mUsableHeightPrevious;
+    private final ViewGroup.LayoutParams mViewGroupLayoutParams;
+
+    private final int mNavBarHeight;
+
+
+    public static void apply(TermuxActivity activity) {
+        new FullScreenWorkAround(activity);
+    }
+
+    private FullScreenWorkAround(TermuxActivity activity) {
+        ViewGroup content = activity.findViewById(android.R.id.content);
+        mChildOfContent = content.getChildAt(0);
+        mViewGroupLayoutParams = mChildOfContent.getLayoutParams();
+        mNavBarHeight = activity.getNavBarHeight();
+        mChildOfContent.getViewTreeObserver().addOnGlobalLayoutListener(this::possiblyResizeChildOfContent);
+    }
+
+    private void possiblyResizeChildOfContent() {
+        int usableHeightNow = computeUsableHeight();
+        if (usableHeightNow != mUsableHeightPrevious) {
+            int usableHeightSansKeyboard = mChildOfContent.getRootView().getHeight();
+            int heightDifference = usableHeightSansKeyboard - usableHeightNow;
+            if (heightDifference > (usableHeightSansKeyboard / 4)) {
+                // keyboard probably just became visible
+
+                // ensures that usable layout space does not extend behind the
+                // soft keyboard, causing the extra keys to not be visible
+                mViewGroupLayoutParams.height = (usableHeightSansKeyboard - heightDifference) + getNavBarHeight();
+            } else {
+                // keyboard probably just became hidden
+                mViewGroupLayoutParams.height = usableHeightSansKeyboard;
+            }
+            mChildOfContent.requestLayout();
+            mUsableHeightPrevious = usableHeightNow;
+        }
+    }
+
+    private int getNavBarHeight() {
+        return mNavBarHeight;
+    }
+
+    private int computeUsableHeight() {
+        Rect r = new Rect();
+        mChildOfContent.getWindowVisibleDisplayFrame(r);
+        return (r.bottom - r.top);
+    }
+
+}
+

@@ -1,1 +1,65 @@
-PHJlc291cmNlcyB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiPgogICAgPCEtLQogICAgIGh0dHBzOi8vbWF0ZXJpYWwuaW8vZGV2ZWxvcC9hbmRyb2lkL3RoZW1pbmcvZGFyawogICAgLS0+CgogICAgPCEtLQogICAgIEJhc2VBY3Rpdml0eSBEYXlOaWdodCBEYXJrQWN0aW9uQmFyIHRoZW1lLgogICAgIGh0dHBzOi8vZ2l0aHViLmNvbS9tYXRlcmlhbC1jb21wb25lbnRzL21hdGVyaWFsLWNvbXBvbmVudHMtYW5kcm9pZC9ibG9iLzEuNC4wL2xpYi9qYXZhL2NvbS9nb29nbGUvYW5kcm9pZC9tYXRlcmlhbC90aGVtZS9yZXMvdmFsdWVzL3RoZW1lcy54bWwjTDI3CiAgICAtLT4KICAgIDxzdHlsZSBuYW1lPSJUaGVtZS5CYXNlQWN0aXZpdHkuRGF5TmlnaHQuRGFya0FjdGlvbkJhciIgcGFyZW50PSJUaGVtZS5NYXRlcmlhbENvbXBvbmVudHMiPgogICAgICAgIDwhLS0gUHJpbWFyeSBicmFuZCBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JQcmltYXJ5Ij5AY29sb3IvcmVkXzQwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclByaW1hcnlWYXJpYW50Ij5AY29sb3IvcmVkXzgwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvck9uUHJpbWFyeSI+QGNvbG9yL2JsYWNrPC9pdGVtPgoKICAgICAgICA8IS0tIFNlY29uZGFyeSBicmFuZCBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JTZWNvbmRhcnkiPkBjb2xvci9ncmV5XzQwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclNlY29uZGFyeVZhcmlhbnQiPkBjb2xvci9ncmV5XzUwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvck9uU2Vjb25kYXJ5Ij5AY29sb3IvYmxhY2s8L2l0ZW0+CgogICAgICAgIDwhLS0gU3RhdHVzIGJhciBjb2xvci4gLS0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpzdGF0dXNCYXJDb2xvciIgdG9vbHM6dGFyZ2V0QXBpPSJsIj4/YXR0ci9jb2xvclByaW1hcnlWYXJpYW50PC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yUHJpbWFyeURhcmsiIHRvb2xzOnRhcmdldEFwaT0ibCI+P2F0dHIvY29sb3JQcmltYXJ5PC9pdGVtPgoKICAgICAgICA8IS0tIFRleHQgY29sb3IuIC0tPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6dGV4dENvbG9yTGluayI+QGNvbG9yL2JsdWVfbGlua19kYXJrPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8IS0tIEJhc2VBY3Rpdml0eSBEYXlOaWdodCBOb0FjdGlvbkJhciB0aGVtZS4gLS0+CiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuQmFzZUFjdGl2aXR5LkRheU5pZ2h0Lk5vQWN0aW9uQmFyIiBwYXJlbnQ9IlRoZW1lLkJhc2VBY3Rpdml0eS5EYXlOaWdodC5EYXJrQWN0aW9uQmFyIj4KICAgICAgICA8aXRlbSBuYW1lPSJ3aW5kb3dBY3Rpb25CYXIiPmZhbHNlPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9IndpbmRvd05vVGl0bGUiPnRydWU8L2l0ZW0+CiAgICA8L3N0eWxlPgoKCgoKCiAgICA8IS0tCiAgICAgIEJhc2VEaWFsb2cgRGF5TmlnaHQgdGhlbWUuCiAgICAgIGh0dHBzOi8vZ2l0aHViLmNvbS9tYXRlcmlhbC1jb21wb25lbnRzL21hdGVyaWFsLWNvbXBvbmVudHMtYW5kcm9pZC9ibG9iLzEuNC4wL2xpYi9qYXZhL2NvbS9nb29nbGUvYW5kcm9pZC9tYXRlcmlhbC9kaWFsb2cvcmVzL3ZhbHVlcy90aGVtZXMueG1sI0w3MAogICAgIC0tPgogICAgPHN0eWxlIG5hbWU9IlRoZW1lT3ZlcmxheS5CYXNlRGlhbG9nLkRheU5pZ2h0IiBwYXJlbnQ9IlRoZW1lT3ZlcmxheS5NYXRlcmlhbENvbXBvbmVudHMuTWF0ZXJpYWxBbGVydERpYWxvZyI+CiAgICAgICAgPCEtLSBQcmltYXJ5IGJyYW5kIGNvbG9yLiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclByaW1hcnkiPkBjb2xvci9yZWRfNDAwPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yUHJpbWFyeVZhcmlhbnQiPkBjb2xvci9yZWRfODAwPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yT25QcmltYXJ5Ij5AY29sb3IvYmxhY2s8L2l0ZW0+CgogICAgICAgIDwhLS0gU2Vjb25kYXJ5IGJyYW5kIGNvbG9yLiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclNlY29uZGFyeSI+QGNvbG9yL2dyZXlfNDAwPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yU2Vjb25kYXJ5VmFyaWFudCI+QGNvbG9yL2dyZXlfNTAwPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yT25TZWNvbmRhcnkiPkBjb2xvci9ibGFjazwvaXRlbT4KCiAgICAgICAgPCEtLSBTdXJmYWNlIGNvbG9yLiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclN1cmZhY2UiPkBjb2xvci9kZXNpZ25fZGFya19kZWZhdWx0X2NvbG9yX3N1cmZhY2U8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JPblN1cmZhY2UiPkBjb2xvci9kZXNpZ25fZGFya19kZWZhdWx0X2NvbG9yX29uX3N1cmZhY2U8L2l0ZW0+CgogICAgICAgIDwhLS0gRGlhbG9nIHRpdGxlIHBhbmVsIHN0eWxlLiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJtYXRlcmlhbEFsZXJ0RGlhbG9nVGl0bGVQYW5lbFN0eWxlIj5Ac3R5bGUvQmFzZURpYWxvZy5UaXRsZS5QYW5lbDwvaXRlbT4KCiAgICAgICAgPCEtLSBEaWFsb2cgbWVzc2FnZSB0ZXh0IHN0eWxlLiAtLT4KICAgICAgICA8aXRlbSBuYW1lPSJtYXRlcmlhbEFsZXJ0RGlhbG9nQm9keVRleHRTdHlsZSI+QHN0eWxlL0Jhc2VEaWFsb2cuTWVzc2FnZS5UZXh0LkRhcms8L2l0ZW0+CiAgICA8L3N0eWxlPgoKPC9yZXNvdXJjZXM+Cg==
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+     https://material.io/develop/android/theming/dark
+    -->
+
+    <!--
+     BaseActivity DayNight DarkActionBar theme.
+     https://github.com/material-components/material-components-android/blob/1.4.0/lib/java/com/google/android/material/theme/res/values/themes.xml#L27
+    -->
+    <style name="Theme.BaseActivity.DayNight.DarkActionBar" parent="Theme.MaterialComponents">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/red_400</item>
+        <item name="colorPrimaryVariant">@color/red_800</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/grey_400</item>
+        <item name="colorSecondaryVariant">@color/grey_500</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <item name="colorPrimaryDark" tools:targetApi="l">?attr/colorPrimary</item>
+
+        <!-- Text color. -->
+        <item name="android:textColorLink">@color/blue_link_dark</item>
+    </style>
+
+    <!-- BaseActivity DayNight NoActionBar theme. -->
+    <style name="Theme.BaseActivity.DayNight.NoActionBar" parent="Theme.BaseActivity.DayNight.DarkActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+
+
+
+
+    <!--
+      BaseDialog DayNight theme.
+      https://github.com/material-components/material-components-android/blob/1.4.0/lib/java/com/google/android/material/dialog/res/values/themes.xml#L70
+     -->
+    <style name="ThemeOverlay.BaseDialog.DayNight" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/red_400</item>
+        <item name="colorPrimaryVariant">@color/red_800</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/grey_400</item>
+        <item name="colorSecondaryVariant">@color/grey_500</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Surface color. -->
+        <item name="colorSurface">@color/design_dark_default_color_surface</item>
+        <item name="colorOnSurface">@color/design_dark_default_color_on_surface</item>
+
+        <!-- Dialog title panel style. -->
+        <item name="materialAlertDialogTitlePanelStyle">@style/BaseDialog.Title.Panel</item>
+
+        <!-- Dialog message text style. -->
+        <item name="materialAlertDialogBodyTextStyle">@style/BaseDialog.Message.Text.Dark</item>
+    </style>
+
+</resources>

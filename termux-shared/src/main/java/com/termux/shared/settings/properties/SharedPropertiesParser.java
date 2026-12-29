@@ -1,1 +1,37 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zZXR0aW5ncy5wcm9wZXJ0aWVzOwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBqYXZhLnV0aWwuSGFzaE1hcDsKaW1wb3J0IGphdmEudXRpbC5Qcm9wZXJ0aWVzOwoKLyoqCiAqIEFuIGludGVyZmFjZSB0aGF0IG11c3QgYmUgZGVmaW5lZCBieSB0aGUgY2FsbGVyIG9mIHRoZSB7QGxpbmsgU2hhcmVkUHJvcGVydGllc30gY2xhc3MuCiAqLwpwdWJsaWMgaW50ZXJmYWNlIFNoYXJlZFByb3BlcnRpZXNQYXJzZXIgewoKICAgIC8qKgogICAgICogQ2FsbGVkIHdoZW4gcHJvcGVydGllcyBhcmUgbG9hZGVkIGZyb20gZmlsZSB0byBhbGxvdyBjbGllbnQgdG8gdXBkYXRlIHRoZSB7QGxpbmsgUHJvcGVydGllc30KICAgICAqIGxvYWRlZCBmcm9tIHByb3BlcnRpZXMgZmlsZSBiZWZvcmUga2V5L3ZhbHVlIHBhaXJzIGFyZSBzdG9yZWQgaW4gdGhlIHtAbGluayBIYXNoTWFwIDw+fSBpbi1tZW1vcnkKICAgICAqIGNhY2hlLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSBjb250ZXh0IGZvciBvcGVyYXRpb25zLgogICAgICogQHBhcmFtIHByb3BlcnRpZXMgVGhlIGtleSBmb3Igd2hpY2ggdGhlIGludGVybmFsIG9iamVjdCBpcyByZXF1aXJlZC4KICAgICAqLwogICAgQE5vbk51bGwKICAgIFByb3BlcnRpZXMgcHJlUHJvY2Vzc1Byb3BlcnRpZXNPblJlYWRGcm9tRGlzayhATm9uTnVsbCBDb250ZXh0IGNvbnRleHQsIEBOb25OdWxsIFByb3BlcnRpZXMgcHJvcGVydGllcyk7CgogICAgLyoqCiAgICAgKiBBIGZ1bmN0aW9uIHRoYXQgc2hvdWxkIHJldHVybiB0aGUgaW50ZXJuYWwge0BsaW5rIE9iamVjdH0gdG8gYmUgc3RvcmVkIGZvciBhIGtleS92YWx1ZSBwYWlyCiAgICAgKiByZWFkIGZyb20gcHJvcGVydGllcyBmaWxlIGluIHRoZSB7QGxpbmsgSGFzaE1hcCA8Pn0gaW4tbWVtb3J5IGNhY2hlLgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSBjb250ZXh0IGZvciBvcGVyYXRpb25zLgogICAgICogQHBhcmFtIGtleSBUaGUga2V5IGZvciB3aGljaCB0aGUgaW50ZXJuYWwgb2JqZWN0IGlzIHJlcXVpcmVkLgogICAgICogQHBhcmFtIHZhbHVlIFRoZSBsaXRlcmFsIHZhbHVlIGZvciB0aGUgcHJvcGVydHkgZm91bmQgaXMgdGhlIHByb3BlcnRpZXMgZmlsZS4KICAgICAqIEByZXR1cm4gUmV0dXJucyB0aGUge0BsaW5rIE9iamVjdH0gb2JqZWN0IHRvIHN0b3JlIGluIHRoZSB7QGxpbmsgSGFzaE1hcCA8Pn0gaW4tbWVtb3J5IGNhY2hlLgogICAgICovCiAgICBPYmplY3QgZ2V0SW50ZXJuYWxQcm9wZXJ0eVZhbHVlRnJvbVZhbHVlKEBOb25OdWxsIENvbnRleHQgY29udGV4dCwgU3RyaW5nIGtleSwgU3RyaW5nIHZhbHVlKTsKCn0K
+package com.termux.shared.settings.properties;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+
+import java.util.HashMap;
+import java.util.Properties;
+
+/**
+ * An interface that must be defined by the caller of the {@link SharedProperties} class.
+ */
+public interface SharedPropertiesParser {
+
+    /**
+     * Called when properties are loaded from file to allow client to update the {@link Properties}
+     * loaded from properties file before key/value pairs are stored in the {@link HashMap <>} in-memory
+     * cache.
+     *
+     * @param context The context for operations.
+     * @param properties The key for which the internal object is required.
+     */
+    @NonNull
+    Properties preProcessPropertiesOnReadFromDisk(@NonNull Context context, @NonNull Properties properties);
+
+    /**
+     * A function that should return the internal {@link Object} to be stored for a key/value pair
+     * read from properties file in the {@link HashMap <>} in-memory cache.
+     *
+     * @param context The context for operations.
+     * @param key The key for which the internal object is required.
+     * @param value The literal value for the property found is the properties file.
+     * @return Returns the {@link Object} object to store in the {@link HashMap <>} in-memory cache.
+     */
+    Object getInternalPropertyValueFromValue(@NonNull Context context, String key, String value);
+
+}

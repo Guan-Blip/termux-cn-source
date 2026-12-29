@@ -1,1 +1,350 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKaW1wb3J0IGphdmEuaW8uVW5zdXBwb3J0ZWRFbmNvZGluZ0V4Y2VwdGlvbjsKCnB1YmxpYyBjbGFzcyBUZXJtaW5hbFRlc3QgZXh0ZW5kcyBUZXJtaW5hbFRlc3RDYXNlIHsKCglwdWJsaWMgdm9pZCB0ZXN0Q3Vyc29yUG9zaXRpb25pbmcoKSB0aHJvd3MgRXhjZXB0aW9uIHsKCQl3aXRoVGVybWluYWxTaXplZCgxMCwgMTApLnBsYWNlQ3Vyc29yQW5kQXNzZXJ0KDEsIDIpLnBsYWNlQ3Vyc29yQW5kQXNzZXJ0KDMsIDUpLnBsYWNlQ3Vyc29yQW5kQXNzZXJ0KDIsIDIpLmVudGVyU3RyaW5nKCJBIikKCQkJCS5hc3NlcnRDdXJzb3JBdCgyLCAzKTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0U2NyZWVuKCkgdGhyb3dzIFVuc3VwcG9ydGVkRW5jb2RpbmdFeGNlcHRpb24gewoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpOwoJCWFzc2VydExpbmVzQXJlKCIgICAiLCAiICAgIiwgIiAgICIpOwoKCQlhc3NlcnRFcXVhbHMoIiIsIG1UZXJtaW5hbC5nZXRTY3JlZW4oKS5nZXRUcmFuc2NyaXB0VGV4dCgpKTsKCQllbnRlclN0cmluZygiaGkiKS5hc3NlcnRMaW5lc0FyZSgiaGkgIiwgIiAgICIsICIgICAiKTsKCQlhc3NlcnRFcXVhbHMoImhpIiwgbVRlcm1pbmFsLmdldFNjcmVlbigpLmdldFRyYW5zY3JpcHRUZXh0KCkpOwoJCWVudGVyU3RyaW5nKCJcclxudSIpOwoJCWFzc2VydEVxdWFscygiaGlcbnUiLCBtVGVybWluYWwuZ2V0U2NyZWVuKCkuZ2V0VHJhbnNjcmlwdFRleHQoKSk7CgkJbVRlcm1pbmFsLnJlc2V0KCk7CgkJYXNzZXJ0RXF1YWxzKCJoaVxudSIsIG1UZXJtaW5hbC5nZXRTY3JlZW4oKS5nZXRUcmFuc2NyaXB0VGV4dCgpKTsKCgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoImhlbGxvIik7CgkJYXNzZXJ0RXF1YWxzKCJoZWxsbyIsIG1UZXJtaW5hbC5nZXRTY3JlZW4oKS5nZXRUcmFuc2NyaXB0VGV4dCgpKTsKCQllbnRlclN0cmluZygiXHJcbndvcmxkIik7CgkJYXNzZXJ0RXF1YWxzKCJoZWxsb1xud29ybGQiLCBtVGVybWluYWwuZ2V0U2NyZWVuKCkuZ2V0VHJhbnNjcmlwdFRleHQoKSk7Cgl9CgoJcHVibGljIHZvaWQgdGVzdFNjcm9sbERvd25JbkFsdEJ1ZmZlcigpIHsKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiXDAzM1s/MTA0OWgiKTsKCQllbnRlclN0cmluZygiXDAzM1szODs1OzExMW0xXHJcbiIpOwoJCWVudGVyU3RyaW5nKCJcMDMzWzM4OzU7MTEybTJcclxuIik7CgkJZW50ZXJTdHJpbmcoIlwwMzNbMzg7NTsxMTNtM1xyXG4iKTsKCQllbnRlclN0cmluZygiXDAzM1szODs1OzExNG00XHJcbiIpOwoJCWVudGVyU3RyaW5nKCJcMDMzWzM4OzU7MTE1bTUiKTsKCQlhc3NlcnRMaW5lc0FyZSgiMyAgIiwgIjQgICIsICI1ICAiKTsKCQlhc3NlcnRGb3JlZ3JvdW5kQ29sb3JBdCgwLCAwLCAxMTMpOwoJCWFzc2VydEZvcmVncm91bmRDb2xvckF0KDEsIDAsIDExNCk7CgkJYXNzZXJ0Rm9yZWdyb3VuZENvbG9yQXQoMiwgMCwgMTE1KTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0TW91c2VDbGljaygpIHRocm93cyBFeGNlcHRpb24gewoJCXdpdGhUZXJtaW5hbFNpemVkKDEwLCAxMCk7CgkJYXNzZXJ0RmFsc2UobVRlcm1pbmFsLmlzTW91c2VUcmFja2luZ0FjdGl2ZSgpKTsKCQllbnRlclN0cmluZygiXDAzM1s/MTAwMGgiKTsKCQlhc3NlcnRUcnVlKG1UZXJtaW5hbC5pc01vdXNlVHJhY2tpbmdBY3RpdmUoKSk7CgkJZW50ZXJTdHJpbmcoIlwwMzNbPzEwMDBsIik7CgkJYXNzZXJ0RmFsc2UobVRlcm1pbmFsLmlzTW91c2VUcmFja2luZ0FjdGl2ZSgpKTsKCQllbnRlclN0cmluZygiXDAzM1s/MTAwMGgiKTsKCQlhc3NlcnRUcnVlKG1UZXJtaW5hbC5pc01vdXNlVHJhY2tpbmdBY3RpdmUoKSk7CgoJCWVudGVyU3RyaW5nKCJcMDMzWz8xMDA2aCIpOwoJCW1UZXJtaW5hbC5zZW5kTW91c2VFdmVudChUZXJtaW5hbEVtdWxhdG9yLk1PVVNFX0xFRlRfQlVUVE9OLCAzLCA0LCB0cnVlKTsKCQlhc3NlcnRFcXVhbHMoIlwwMzNbPDA7Mzs0TSIsIG1PdXRwdXQuZ2V0T3V0cHV0QW5kQ2xlYXIoKSk7CgkJbVRlcm1pbmFsLnNlbmRNb3VzZUV2ZW50KFRlcm1pbmFsRW11bGF0b3IuTU9VU0VfTEVGVF9CVVRUT04sIDMsIDQsIGZhbHNlKTsKCQlhc3NlcnRFcXVhbHMoIlwwMzNbPDA7Mzs0bSIsIG1PdXRwdXQuZ2V0T3V0cHV0QW5kQ2xlYXIoKSk7CgoJCS8vIFdoZW4gdGhlIGNsaWVudCBzYXlzIHRoYXQgYSBjbGljayBpcyBvdXRzaWRlICh3aGljaCBjb3VsZCBoYXBwZW4gd2hlbiBwaXhlbHMgYXJlIG91dHNpZGUKCQkvLyB0aGUgdGVybWluYWwgYXJlYSwgc2VlIGh0dHBzOi8vZ2l0aHViLmNvbS90ZXJtdXgvdGVybXV4LWFwcC9pc3N1ZXMvNTAxKSB0aGUgdGVybWluYWwKCQkvLyBzZW5kcyBhIGNsaWNrIGF0IHRoZSBlZGdlLgoJCW1UZXJtaW5hbC5zZW5kTW91c2VFdmVudChUZXJtaW5hbEVtdWxhdG9yLk1PVVNFX0xFRlRfQlVUVE9OLCAwLCAwLCB0cnVlKTsKCQlhc3NlcnRFcXVhbHMoIlwwMzNbPDA7MTsxTSIsIG1PdXRwdXQuZ2V0T3V0cHV0QW5kQ2xlYXIoKSk7CgkJbVRlcm1pbmFsLnNlbmRNb3VzZUV2ZW50KFRlcm1pbmFsRW11bGF0b3IuTU9VU0VfTEVGVF9CVVRUT04sIDExLCAxMSwgZmFsc2UpOwoJCWFzc2VydEVxdWFscygiXDAzM1s8MDsxMDsxMG0iLCBtT3V0cHV0LmdldE91dHB1dEFuZENsZWFyKCkpOwoJfQoKCXB1YmxpYyB2b2lkIHRlc3ROb3JtYWxpemF0aW9uKCkgdGhyb3dzIFVuc3VwcG9ydGVkRW5jb2RpbmdFeGNlcHRpb24gewoJCS8vIGludCBsb3dlckNhc2VOID0gMHgwMDZFOwoJCS8vIGludCBjb21iaW5pbmdUaWxkZSA9IDB4MDMwMzsKCQkvLyBpbnQgY29tYmluZWQgPSAweDAwRjE7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuYXNzZXJ0TGluZXNBcmUoIiAgICIsICIgICAiLCAiICAgIik7CgkJZW50ZXJTdHJpbmcoIlx1MDA2RVx1MDMwMyIpOwoJCWFzc2VydEVxdWFscygxLCBXY1dpZHRoLndpZHRoKCJcdTAwNkVcdTAzMDMiLnRvQ2hhckFycmF5KCksIDApKTsKCQkvLyBhc3NlcnRFcXVhbHMoIlx1MDBGMSAgIiwgbmV3IFN0cmluZyhtVGVybWluYWwuZ2V0U2NyZWVuKCkuZ2V0TGluZSgwKSkpOwoJCWFzc2VydExpbmVzQXJlKCJcdTAwNkVcdTAzMDMgICIsICIgICAiLCAiICAgIik7Cgl9CgoJLyoqIE9uICJcZVsxOHQiIHh0ZXJtIHJlcGxpZXMgd2l0aCAiXGVbODske0hFSUdIVH07JHtXSURUSH10IiAqLwoJcHVibGljIHZvaWQgdGVzdFJlcG9ydFRlcm1pbmFsU2l6ZSgpIHRocm93cyBFeGNlcHRpb24gewoJCXdpdGhUZXJtaW5hbFNpemVkKDUsIDUpOwoJCWFzc2VydEVudGVyaW5nU3RyaW5nR2l2ZXNSZXNwb25zZSgiXDAzM1sxOHQiLCAiXDAzM1s4OzU7NXQiKTsKCQlmb3IgKGludCB3aWR0aCA9IDM7IHdpZHRoIDwgMTI7IHdpZHRoKyspIHsKCQkJZm9yIChpbnQgaGVpZ2h0ID0gMzsgaGVpZ2h0IDwgMTI7IGhlaWdodCsrKSB7CgkJCQlyZXNpemUod2lkdGgsIGhlaWdodCk7CgkJCQlhc3NlcnRFbnRlcmluZ1N0cmluZ0dpdmVzUmVzcG9uc2UoIlwwMzNbMTh0IiwgIlwwMzNbODsiICsgaGVpZ2h0ICsgIjsiICsgd2lkdGggKyAidCIpOwoJCQl9CgkJfQoJfQoKCS8qKiBEZXZpY2UgU3RhdHVzIFJlcG9ydCAoRFNSKSBhbmQgUmVwb3J0IEN1cnNvciBQb3NpdGlvbiAoQ1BSKS4gKi8KCXB1YmxpYyB2b2lkIHRlc3REZXZpY2VTdGF0dXNSZXBvcnQoKSB0aHJvd3MgRXhjZXB0aW9uIHsKCQl3aXRoVGVybWluYWxTaXplZCg1LCA1KTsKCQlhc3NlcnRFbnRlcmluZ1N0cmluZ0dpdmVzUmVzcG9uc2UoIlwwMzNbNW4iLCAiXDAzM1swbiIpOwoKCQlhc3NlcnRFbnRlcmluZ1N0cmluZ0dpdmVzUmVzcG9uc2UoIlwwMzNbNm4iLCAiXDAzM1sxOzFSIik7CgkJZW50ZXJTdHJpbmcoIkFCIik7CgkJYXNzZXJ0RW50ZXJpbmdTdHJpbmdHaXZlc1Jlc3BvbnNlKCJcMDMzWzZuIiwgIlwwMzNbMTszUiIpOwoJCWVudGVyU3RyaW5nKCJcclxuIik7CgkJYXNzZXJ0RW50ZXJpbmdTdHJpbmdHaXZlc1Jlc3BvbnNlKCJcMDMzWzZuIiwgIlwwMzNbMjsxUiIpOwoJfQoKCS8qKiBUZXN0IHRoZSBjdXJzb3Igc2hhcGUgY2hhbmdlcyB1c2luZyBERUNTQ1VTUi4gKi8KCXB1YmxpYyB2b2lkIHRlc3RTZXRDdXJzb3JTdHlsZSgpIHRocm93cyBFeGNlcHRpb24gewoJCXdpdGhUZXJtaW5hbFNpemVkKDUsIDUpOwoJCWFzc2VydEVxdWFscyhUZXJtaW5hbEVtdWxhdG9yLlRFUk1JTkFMX0NVUlNPUl9TVFlMRV9CTE9DSywgbVRlcm1pbmFsLmdldEN1cnNvclN0eWxlKCkpOwoJCWVudGVyU3RyaW5nKCJcMDMzWzMgcSIpOwoJCWFzc2VydEVxdWFscyhUZXJtaW5hbEVtdWxhdG9yLlRFUk1JTkFMX0NVUlNPUl9TVFlMRV9VTkRFUkxJTkUsIG1UZXJtaW5hbC5nZXRDdXJzb3JTdHlsZSgpKTsKCQllbnRlclN0cmluZygiXDAzM1s1IHEiKTsKCQlhc3NlcnRFcXVhbHMoVGVybWluYWxFbXVsYXRvci5URVJNSU5BTF9DVVJTT1JfU1RZTEVfQkFSLCBtVGVybWluYWwuZ2V0Q3Vyc29yU3R5bGUoKSk7CgkJZW50ZXJTdHJpbmcoIlwwMzNbMCBxIik7CgkJYXNzZXJ0RXF1YWxzKFRlcm1pbmFsRW11bGF0b3IuVEVSTUlOQUxfQ1VSU09SX1NUWUxFX0JMT0NLLCBtVGVybWluYWwuZ2V0Q3Vyc29yU3R5bGUoKSk7CgkJZW50ZXJTdHJpbmcoIlwwMzNbNiBxIik7CgkJYXNzZXJ0RXF1YWxzKFRlcm1pbmFsRW11bGF0b3IuVEVSTUlOQUxfQ1VSU09SX1NUWUxFX0JBUiwgbVRlcm1pbmFsLmdldEN1cnNvclN0eWxlKCkpOwoJCWVudGVyU3RyaW5nKCJcMDMzWzQgcSIpOwoJCWFzc2VydEVxdWFscyhUZXJtaW5hbEVtdWxhdG9yLlRFUk1JTkFMX0NVUlNPUl9TVFlMRV9VTkRFUkxJTkUsIG1UZXJtaW5hbC5nZXRDdXJzb3JTdHlsZSgpKTsKCQllbnRlclN0cmluZygiXDAzM1sxIHEiKTsKCQlhc3NlcnRFcXVhbHMoVGVybWluYWxFbXVsYXRvci5URVJNSU5BTF9DVVJTT1JfU1RZTEVfQkxPQ0ssIG1UZXJtaW5hbC5nZXRDdXJzb3JTdHlsZSgpKTsKCQllbnRlclN0cmluZygiXDAzM1s0IHEiKTsKCQlhc3NlcnRFcXVhbHMoVGVybWluYWxFbXVsYXRvci5URVJNSU5BTF9DVVJTT1JfU1RZTEVfVU5ERVJMSU5FLCBtVGVybWluYWwuZ2V0Q3Vyc29yU3R5bGUoKSk7CgkJZW50ZXJTdHJpbmcoIlwwMzNbMiBxIik7CgkJYXNzZXJ0RXF1YWxzKFRlcm1pbmFsRW11bGF0b3IuVEVSTUlOQUxfQ1VSU09SX1NUWUxFX0JMT0NLLCBtVGVybWluYWwuZ2V0Q3Vyc29yU3R5bGUoKSk7Cgl9CgoJcHVibGljIHZvaWQgdGVzdFBhc3RlKCkgewoJCXdpdGhUZXJtaW5hbFNpemVkKDUsIDUpOwoJCW1UZXJtaW5hbC5wYXN0ZSgiaGkiKTsKCQlhc3NlcnRFcXVhbHMoImhpIiwgbU91dHB1dC5nZXRPdXRwdXRBbmRDbGVhcigpKTsKCgkJZW50ZXJTdHJpbmcoIlwwMzNbPzIwMDRoIik7CgkJbVRlcm1pbmFsLnBhc3RlKCJoaSIpOwoJCWFzc2VydEVxdWFscygiXDAzM1syMDB+IiArICJoaSIgKyAiXDAzM1syMDF+IiwgbU91dHB1dC5nZXRPdXRwdXRBbmRDbGVhcigpKTsKCgkJZW50ZXJTdHJpbmcoIlwwMzNbPzIwMDRsIik7CgkJbVRlcm1pbmFsLnBhc3RlKCJoaSIpOwoJCWFzc2VydEVxdWFscygiaGkiLCBtT3V0cHV0LmdldE91dHB1dEFuZENsZWFyKCkpOwoJfQoKCXB1YmxpYyB2b2lkIHRlc3RTZWxlY3RHcmFwaGljcygpIHsKCQlzZWxlY3RHcmFwaGljc1Rlc3RSdW4oJzsnKTsKCQlzZWxlY3RHcmFwaGljc1Rlc3RSdW4oJzonKTsKCX0KCglwdWJsaWMgdm9pZCBzZWxlY3RHcmFwaGljc1Rlc3RSdW4oY2hhciBzZXBhcmF0b3IpIHsKCQl3aXRoVGVybWluYWxTaXplZCg1LCA1KTsKCQllbnRlclN0cmluZygiXDAzM1szMW0iKTsKCQlhc3NlcnRFcXVhbHMobVRlcm1pbmFsLm1Gb3JlQ29sb3IsIDEpOwoJCWVudGVyU3RyaW5nKCJcMDMzWzMybSIpOwoJCWFzc2VydEVxdWFscyhtVGVybWluYWwubUZvcmVDb2xvciwgMik7CgkJZW50ZXJTdHJpbmcoIlwwMzNbNDNtIik7CgkJYXNzZXJ0RXF1YWxzKDIsIG1UZXJtaW5hbC5tRm9yZUNvbG9yKTsKCQlhc3NlcnRFcXVhbHMoMywgbVRlcm1pbmFsLm1CYWNrQ29sb3IpOwoKCQkvLyBTR1IgMCBzaG91bGQgcmVzZXQgYm90aCBmb3JlZ3JvdW5kIGFuZCBiYWNrZ3JvdW5kIGNvbG9yLgoJCWVudGVyU3RyaW5nKCJcMDMzWzBtIik7CgkJYXNzZXJ0RXF1YWxzKFRleHRTdHlsZS5DT0xPUl9JTkRFWF9GT1JFR1JPVU5ELCBtVGVybWluYWwubUZvcmVDb2xvcik7CgkJYXNzZXJ0RXF1YWxzKFRleHRTdHlsZS5DT0xPUl9JTkRFWF9CQUNLR1JPVU5ELCBtVGVybWluYWwubUJhY2tDb2xvcik7CgoJCS8vIFRlc3QgQ1NJIHJlc2V0dGluZyB0byBkZWZhdWx0IGlmIHNlcXVlbmNlIHN0YXJ0cyB3aXRoIDsgb3IgaGFzIHNlcXVlbnRpYWwgOzsKICAgICAgICAvLyBDaGVjayBUZXJtaW5hbEVtdWxhdG9yLnBhcnNlQXJnKCkKICAgICAgICBlbnRlclN0cmluZygiXDAzM1szMW1cMDMzW20iKTsKICAgICAgICBhc3NlcnRFcXVhbHMoVGV4dFN0eWxlLkNPTE9SX0lOREVYX0ZPUkVHUk9VTkQsIG1UZXJtaW5hbC5tRm9yZUNvbG9yKTsKICAgICAgICBlbnRlclN0cmluZygiXDAzM1szMW1cMDMzWzttIi5yZXBsYWNlKCc7Jywgc2VwYXJhdG9yKSk7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFRleHRTdHlsZS5DT0xPUl9JTkRFWF9GT1JFR1JPVU5ELCBtVGVybWluYWwubUZvcmVDb2xvcik7CiAgICAgICAgZW50ZXJTdHJpbmcoIlwwMzNbMzFtXDAzM1swbSIpOwogICAgICAgIGFzc2VydEVxdWFscyhUZXh0U3R5bGUuQ09MT1JfSU5ERVhfRk9SRUdST1VORCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwogICAgICAgIGVudGVyU3RyaW5nKCJcMDMzWzMxbVwwMzNbMDttIi5yZXBsYWNlKCc7Jywgc2VwYXJhdG9yKSk7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFRleHRTdHlsZS5DT0xPUl9JTkRFWF9GT1JFR1JPVU5ELCBtVGVybWluYWwubUZvcmVDb2xvcik7CiAgICAgICAgZW50ZXJTdHJpbmcoIlwwMzNbMzE7O20iKTsKICAgICAgICBhc3NlcnRFcXVhbHMoVGV4dFN0eWxlLkNPTE9SX0lOREVYX0ZPUkVHUk9VTkQsIG1UZXJtaW5hbC5tRm9yZUNvbG9yKTsKICAgICAgICBlbnRlclN0cmluZygiXDAzM1szMTo6bSIpOwogICAgICAgIGFzc2VydEVxdWFscygxLCBtVGVybWluYWwubUZvcmVDb2xvcik7CiAgICAgICAgZW50ZXJTdHJpbmcoIlwwMzNbMzE7bSIpOwogICAgICAgIGFzc2VydEVxdWFscyhUZXh0U3R5bGUuQ09MT1JfSU5ERVhfRk9SRUdST1VORCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwogICAgICAgIGVudGVyU3RyaW5nKCJcMDMzWzMxOm0iKTsKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwogICAgICAgIGVudGVyU3RyaW5nKCJcMDMzWzMxOzs0MW0iKTsKICAgICAgICBhc3NlcnRFcXVhbHMoVGV4dFN0eWxlLkNPTE9SX0lOREVYX0ZPUkVHUk9VTkQsIG1UZXJtaW5hbC5tRm9yZUNvbG9yKTsKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgbVRlcm1pbmFsLm1CYWNrQ29sb3IpOwogICAgICAgIGVudGVyU3RyaW5nKCJcMDMzWzBtIik7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFRleHRTdHlsZS5DT0xPUl9JTkRFWF9CQUNLR1JPVU5ELCBtVGVybWluYWwubUJhY2tDb2xvcik7CgoJCS8vIDI1NiBjb2xvcnM6CgkJZW50ZXJTdHJpbmcoIlwwMzNbMzg7NTsxMTltIi5yZXBsYWNlKCc7Jywgc2VwYXJhdG9yKSk7CgkJYXNzZXJ0RXF1YWxzKDExOSwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscyhUZXh0U3R5bGUuQ09MT1JfSU5ERVhfQkFDS0dST1VORCwgbVRlcm1pbmFsLm1CYWNrQ29sb3IpOwoJCWVudGVyU3RyaW5nKCJcMDMzWzQ4OzU7MTI5bSIucmVwbGFjZSgnOycsIHNlcGFyYXRvcikpOwoJCWFzc2VydEVxdWFscygxMTksIG1UZXJtaW5hbC5tRm9yZUNvbG9yKTsKCQlhc3NlcnRFcXVhbHMoMTI5LCBtVGVybWluYWwubUJhY2tDb2xvcik7CgoJCS8vIEludmFsaWQgcGFyYW1ldGVyOgoJCWVudGVyU3RyaW5nKCJcMDMzWzQ4Ozg7MTI5bSIucmVwbGFjZSgnOycsIHNlcGFyYXRvcikpOwoJCWFzc2VydEVxdWFscygxMTksIG1UZXJtaW5hbC5tRm9yZUNvbG9yKTsKCQlhc3NlcnRFcXVhbHMoMTI5LCBtVGVybWluYWwubUJhY2tDb2xvcik7CgoJCS8vIE11bHRpcGxlIHBhcmFtZXRlcnMgYXQgb25jZToKCQllbnRlclN0cmluZygiXDAzM1szODs1OzE3OCIucmVwbGFjZSgnOycsIHNlcGFyYXRvcikgKyAiOyIgKyAiNDg7NTsxNzltIi5yZXBsYWNlKCc7Jywgc2VwYXJhdG9yKSk7CgkJYXNzZXJ0RXF1YWxzKDE3OCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscygxNzksIG1UZXJtaW5hbC5tQmFja0NvbG9yKTsKCgkJLy8gT21pdHRlZCBwYXJhbWV0ZXIgbWVhbnMgemVybzoKCQllbnRlclN0cmluZygiXDAzM1szODs1O20iLnJlcGxhY2UoJzsnLCBzZXBhcmF0b3IpKTsKCQlhc3NlcnRFcXVhbHMoMCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscygxNzksIG1UZXJtaW5hbC5tQmFja0NvbG9yKTsKCQllbnRlclN0cmluZygiXDAzM1s0ODs1O20iLnJlcGxhY2UoJzsnLCBzZXBhcmF0b3IpKTsKCQlhc3NlcnRFcXVhbHMoMCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscygwLCBtVGVybWluYWwubUJhY2tDb2xvcik7CgoJCS8vIDI0IGJpdCBjb2xvcnM6CgkJZW50ZXJTdHJpbmcoKCJcMDMzWzBtIikpOyAvLyBSZXNldCBmZyBhbmQgYmcgY29sb3JzLgoJCWVudGVyU3RyaW5nKCJcMDMzWzM4OzI7MjU1OzEyNzsybSIucmVwbGFjZSgnOycsIHNlcGFyYXRvcikpOwoJCWludCBleHBlY3RlZEZvcmVncm91bmQgPSAweGZmMDAwMDAwIHwgKDI1NSA8PCAxNikgfCAoMTI3IDw8IDgpIHwgMjsKCQlhc3NlcnRFcXVhbHMoZXhwZWN0ZWRGb3JlZ3JvdW5kLCBtVGVybWluYWwubUZvcmVDb2xvcik7CgkJYXNzZXJ0RXF1YWxzKFRleHRTdHlsZS5DT0xPUl9JTkRFWF9CQUNLR1JPVU5ELCBtVGVybWluYWwubUJhY2tDb2xvcik7CgkJZW50ZXJTdHJpbmcoIlwwMzNbNDg7MjsxOzI7MjU0bSIucmVwbGFjZSgnOycsIHNlcGFyYXRvcikpOwoJCWludCBleHBlY3RlZEJhY2tncm91bmQgPSAweGZmMDAwMDAwIHwgKDEgPDwgMTYpIHwgKDIgPDwgOCkgfCAyNTQ7CgkJYXNzZXJ0RXF1YWxzKGV4cGVjdGVkRm9yZWdyb3VuZCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscyhleHBlY3RlZEJhY2tncm91bmQsIG1UZXJtaW5hbC5tQmFja0NvbG9yKTsKCgkJLy8gMjQgYml0IGNvbG9ycywgc2V0IGZnIGFuZCBiZyBhdCBvbmNlOgoJCWVudGVyU3RyaW5nKCgiXDAzM1swbSIpKTsgLy8gUmVzZXQgZmcgYW5kIGJnIGNvbG9ycy4KCQlhc3NlcnRFcXVhbHMoVGV4dFN0eWxlLkNPTE9SX0lOREVYX0ZPUkVHUk9VTkQsIG1UZXJtaW5hbC5tRm9yZUNvbG9yKTsKCQlhc3NlcnRFcXVhbHMoVGV4dFN0eWxlLkNPTE9SX0lOREVYX0JBQ0tHUk9VTkQsIG1UZXJtaW5hbC5tQmFja0NvbG9yKTsKCQllbnRlclN0cmluZygiXDAzM1szODsyOzI1NTsxMjc7MiIucmVwbGFjZSgnOycsIHNlcGFyYXRvcikgKyAiOyIgKyAiNDg7MjsxOzI7MjU0bSIucmVwbGFjZSgnOycsIHNlcGFyYXRvcikpOwoJCWFzc2VydEVxdWFscyhleHBlY3RlZEZvcmVncm91bmQsIG1UZXJtaW5hbC5tRm9yZUNvbG9yKTsKCQlhc3NlcnRFcXVhbHMoZXhwZWN0ZWRCYWNrZ3JvdW5kLCBtVGVybWluYWwubUJhY2tDb2xvcik7CgoJCS8vIDI0IGJpdCBjb2xvcnMsIGludmFsaWQgaW5wdXQ6CgkJZW50ZXJTdHJpbmcoIlwwMzNbMzg7MjszMDA7MTI3OzI7NDg7MjsxOzMwMDsyNTRtIi5yZXBsYWNlKCc7Jywgc2VwYXJhdG9yKSk7CgkJYXNzZXJ0RXF1YWxzKGV4cGVjdGVkRm9yZWdyb3VuZCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscyhleHBlY3RlZEJhY2tncm91bmQsIG1UZXJtaW5hbC5tQmFja0NvbG9yKTsKCgkJLy8gMjQgYml0IGNvbG9ycywgb21pdHRlZCBwYXJhbWV0ZXIgbWVhbnMgemVybzoKCQllbnRlclN0cmluZygiXDAzM1szODsyOzI1NTsxMjc7bSIucmVwbGFjZSgnOycsIHNlcGFyYXRvcikpOwoJCWV4cGVjdGVkRm9yZWdyb3VuZCA9IDB4ZmYwMDAwMDAgfCAoMjU1IDw8IDE2KSB8ICgxMjcgPDwgOCk7CgkJYXNzZXJ0RXF1YWxzKGV4cGVjdGVkRm9yZWdyb3VuZCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscyhleHBlY3RlZEJhY2tncm91bmQsIG1UZXJtaW5hbC5tQmFja0NvbG9yKTsKCQllbnRlclN0cmluZygiXDAzM1szODsyOzEyMzs7NzdtIi5yZXBsYWNlKCc7Jywgc2VwYXJhdG9yKSk7CgkJZXhwZWN0ZWRGb3JlZ3JvdW5kID0gMHhmZjAwMDAwMCB8ICgxMjMgPDwgMTYpIHwgNzc7CgkJYXNzZXJ0RXF1YWxzKGV4cGVjdGVkRm9yZWdyb3VuZCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscyhleHBlY3RlZEJhY2tncm91bmQsIG1UZXJtaW5hbC5tQmFja0NvbG9yKTsKCgkJLy8gMjQgYml0IGNvbG9ycywgZXh0cmEgc3ViLXBhcmFtZXRlcnMgYXJlIHNraXBwZWQ6CgkJZXhwZWN0ZWRGb3JlZ3JvdW5kID0gMHhmZjAwMDAwMCB8ICgyNTUgPDwgMTYpIHwgKDEyNyA8PCA4KSB8IDI7CgkJZW50ZXJTdHJpbmcoIlwwMzNbMDszODoyOjI1NToxMjc6Mjo0ODoyOjE6MjoyNTRtIik7CgkJYXNzZXJ0RXF1YWxzKGV4cGVjdGVkRm9yZWdyb3VuZCwgbVRlcm1pbmFsLm1Gb3JlQ29sb3IpOwoJCWFzc2VydEVxdWFscyhUZXh0U3R5bGUuQ09MT1JfSU5ERVhfQkFDS0dST1VORCwgbVRlcm1pbmFsLm1CYWNrQ29sb3IpOwoJfQoKCXB1YmxpYyB2b2lkIHRlc3RCYWNrZ3JvdW5kQ29sb3JFcmFzZSgpIHsKCQlmaW5hbCBpbnQgcm93cyA9IDM7CgkJZmluYWwgaW50IGNvbHMgPSAzOwoJCXdpdGhUZXJtaW5hbFNpemVkKGNvbHMsIHJvd3MpOwoJCWZvciAoaW50IHIgPSAwOyByIDwgcm93czsgcisrKSB7CgkJCWZvciAoaW50IGMgPSAwOyBjIDwgY29sczsgYysrKSB7CgkJCQlsb25nIHN0eWxlID0gZ2V0U3R5bGVBdChyLCBjKTsKCQkJCWFzc2VydEVxdWFscyhUZXh0U3R5bGUuQ09MT1JfSU5ERVhfRk9SRUdST1VORCwgVGV4dFN0eWxlLmRlY29kZUZvcmVDb2xvcihzdHlsZSkpOwoJCQkJYXNzZXJ0RXF1YWxzKFRleHRTdHlsZS5DT0xPUl9JTkRFWF9CQUNLR1JPVU5ELCBUZXh0U3R5bGUuZGVjb2RlQmFja0NvbG9yKHN0eWxlKSk7CgkJCX0KCQl9CgkJLy8gRm9yZWdyb3VuZCBjb2xvciB0byAxMTk6CgkJZW50ZXJTdHJpbmcoIlwwMzNbMzg7NTsxMTltIik7CgkJLy8gQmFja2dyb3VuZCBjb2xvciB0byAxMjk6CgkJZW50ZXJTdHJpbmcoIlwwMzNbNDg7NTsxMjltIik7CgkJLy8gQ2xlYXIgd2l0aCBFRCwgRXJhc2UgaW4gRGlzcGxheToKCQllbnRlclN0cmluZygiXDAzM1sySiIpOwoJCWZvciAoaW50IHIgPSAwOyByIDwgcm93czsgcisrKSB7CgkJCWZvciAoaW50IGMgPSAwOyBjIDwgY29sczsgYysrKSB7CgkJCQlsb25nIHN0eWxlID0gZ2V0U3R5bGVBdChyLCBjKTsKCQkJCWFzc2VydEVxdWFscygxMTksIFRleHRTdHlsZS5kZWNvZGVGb3JlQ29sb3Ioc3R5bGUpKTsKCQkJCWFzc2VydEVxdWFscygxMjksIFRleHRTdHlsZS5kZWNvZGVCYWNrQ29sb3Ioc3R5bGUpKTsKCQkJfQoJCX0KCQkvLyBCYWNrZ3JvdW5kIGNvbG9yIHRvIDEzOToKCQllbnRlclN0cmluZygiXDAzM1s0ODs1OzEzOW0iKTsKCQkvLyBJbnNlcnQgdHdvIGJsYW5rIGxpbmVzLgoJCWVudGVyU3RyaW5nKCJcMDMzWzJMIik7CgkJZm9yIChpbnQgciA9IDA7IHIgPCByb3dzOyByKyspIHsKCQkJZm9yIChpbnQgYyA9IDA7IGMgPCBjb2xzOyBjKyspIHsKCQkJCWxvbmcgc3R5bGUgPSBnZXRTdHlsZUF0KHIsIGMpOwoJCQkJYXNzZXJ0RXF1YWxzKChyID09IDAgfHwgciA9PSAxKSA/IDEzOSA6IDEyOSwgVGV4dFN0eWxlLmRlY29kZUJhY2tDb2xvcihzdHlsZSkpOwoJCQl9CgkJfQoKCQl3aXRoVGVybWluYWxTaXplZChjb2xzLCByb3dzKTsKCQkvLyBCYWNrZ3JvdW5kIGNvbG9yIHRvIDEyOToKCQllbnRlclN0cmluZygiXDAzM1s0ODs1OzEyOW0iKTsKCQkvLyBFcmFzZSB0d28gY2hhcmFjdGVycywgZmlsbGluZyB0aGVtIHdpdGggYmFja2dyb3VuZCBjb2xvcjoKCQllbnRlclN0cmluZygiXDAzM1syWCIpOwoJCWFzc2VydEVxdWFscygxMjksIFRleHRTdHlsZS5kZWNvZGVCYWNrQ29sb3IoZ2V0U3R5bGVBdCgwLCAwKSkpOwoJCWFzc2VydEVxdWFscygxMjksIFRleHRTdHlsZS5kZWNvZGVCYWNrQ29sb3IoZ2V0U3R5bGVBdCgwLCAxKSkpOwoJCWFzc2VydEVxdWFscyhUZXh0U3R5bGUuQ09MT1JfSU5ERVhfQkFDS0dST1VORCwgVGV4dFN0eWxlLmRlY29kZUJhY2tDb2xvcihnZXRTdHlsZUF0KDAsIDIpKSk7Cgl9CgoJcHVibGljIHZvaWQgdGVzdFBhcnNlQ29sb3IoKSB7CgkJYXNzZXJ0RXF1YWxzKDB4RkYwMDAwRkEsIFRlcm1pbmFsQ29sb3JzLnBhcnNlKCIjMDAwMEZBIikpOwoJCWFzc2VydEVxdWFscygweEZGMDAwMDAwLCBUZXJtaW5hbENvbG9ycy5wYXJzZSgiIzAwMDAwMCIpKTsKCQlhc3NlcnRFcXVhbHMoMHhGRjAwMDAwMCwgVGVybWluYWxDb2xvcnMucGFyc2UoIiMwMDAiKSk7CgkJYXNzZXJ0RXF1YWxzKDB4RkYwMDAwMDAsIFRlcm1pbmFsQ29sb3JzLnBhcnNlKCIjMDAwMDAwMDAwIikpOwoJCWFzc2VydEVxdWFscygweEZGNTMxODZmLCBUZXJtaW5hbENvbG9ycy5wYXJzZSgiIzUzMTg2ZiIpKTsKCgkJYXNzZXJ0RXF1YWxzKDB4RkZGRjAwRkYsIFRlcm1pbmFsQ29sb3JzLnBhcnNlKCJyZ2I6Ri8wL0YiKSk7CgkJYXNzZXJ0RXF1YWxzKDB4RkYwMDAwRkEsIFRlcm1pbmFsQ29sb3JzLnBhcnNlKCJyZ2I6MDAvMDAvRkEiKSk7CgkJYXNzZXJ0RXF1YWxzKDB4RkY1MzE4NmYsIFRlcm1pbmFsQ29sb3JzLnBhcnNlKCJyZ2I6NTMvMTgvNmYiKSk7CgoJCWFzc2VydEVxdWFscygwLCBUZXJtaW5hbENvbG9ycy5wYXJzZSgiaW52YWxpZF8wMDAwRkEiKSk7CgkJYXNzZXJ0RXF1YWxzKDAsIFRlcm1pbmFsQ29sb3JzLnBhcnNlKCIjMzQ1NiIpKTsKCX0KCgkvKiogVGhlIG5jdXJzZXMgbGlicmFyeSBzdGlsbCB1c2VzIHRoaXMuICovCglwdWJsaWMgdm9pZCB0ZXN0TGluZURyYXdpbmcoKSB7CgkJLy8gMDE2IC0gc2hpZnQgb3V0IC8gRzEuIDAxNyAtIHNoaWZ0IGluIC8gRzAuICJFU0MgKSAwIiAtIHVzZSBsaW5lIGRyYXdpbmcgZm9yIEcxCgkJd2l0aFRlcm1pbmFsU2l6ZWQoNCwgMikuZW50ZXJTdHJpbmcoInFcMDMzKTBxXDAxNnFcMDE3cSIpLmFzc2VydExpbmVzQXJlKCJxceKUgHEiLCAiICAgICIpOwoJCS8vICJcMDMzNyIsIHNhdmluZyBjdXJzb3Igc2hvdWxkIHNhdmUgRzAsIEcxIGFuZCBpbnZva2VkIGNoYXJzZXQgYW5kICJFU0MgOCIgc2hvdWxkIHJlc3RvcmUuCgkJd2l0aFRlcm1pbmFsU2l6ZWQoNCwgMikuZW50ZXJTdHJpbmcoIlwwMzMpMFwwMTZxcXFcMDMzN1wwMTdcMDMzOHEiKS5hc3NlcnRMaW5lc0FyZSgi4pSA4pSA4pSA4pSAIiwgIiAgICAiKTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0U29mdFRlcm1pbmFsUmVzZXQoKSB7CgkJLy8gU2VlIGh0dHA6Ly92dDEwMC5uZXQvZG9jcy92dDUxMC1ybS9ERUNTVFIgYW5kIGh0dHBzOi8vYnVncy5kZWJpYW4ub3JnL2NnaS1iaW4vYnVncmVwb3J0LmNnaT9idWc9NjUwMzA0CgkJLy8gIlwwMzNbPzdsIiBpcyBERUNSU1QgdG8gZGlzYWJsZSB3cmFwLWFyb3VuZCwgYW5kIERFQ1NUUiAoIlwwMzNbIXAiKSBzaG91bGQgcmVzZXQgaXQuCgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIlwwMzNbPzdsQUJDRCIpLmFzc2VydExpbmVzQXJlKCJBQkQiLCAiICAgIiwgIiAgICIpOwoJCWVudGVyU3RyaW5nKCJcMDMzWyFwRUYiKS5hc3NlcnRMaW5lc0FyZSgiQUJFIiwgIkYgICIsICIgICAiKTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0QmVsKCkgewoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpOwoJCWFzc2VydEVxdWFscygwLCBtT3V0cHV0LmJlbGxzUnVuZyk7CgkJZW50ZXJTdHJpbmcoIlwwNyIpOwoJCWFzc2VydEVxdWFscygxLCBtT3V0cHV0LmJlbGxzUnVuZyk7CgkJZW50ZXJTdHJpbmcoImhlbGxvXDA3Iik7CgkJYXNzZXJ0RXF1YWxzKDIsIG1PdXRwdXQuYmVsbHNSdW5nKTsKCQllbnRlclN0cmluZygiXDA3aGVsbG8iKTsKCQlhc3NlcnRFcXVhbHMoMywgbU91dHB1dC5iZWxsc1J1bmcpOwoJCWVudGVyU3RyaW5nKCJoZWxsb1wwN3dvcmxkIik7CgkJYXNzZXJ0RXF1YWxzKDQsIG1PdXRwdXQuYmVsbHNSdW5nKTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0QXV0b21hcmdpbnMoKSB0aHJvd3MgVW5zdXBwb3J0ZWRFbmNvZGluZ0V4Y2VwdGlvbiB7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoImFiYyIpLmFzc2VydExpbmVzQXJlKCJhYmMiLCAiICAgIiwgIiAgICIpLmFzc2VydEN1cnNvckF0KDAsIDIpOwoJCWVudGVyU3RyaW5nKCJkIikuYXNzZXJ0TGluZXNBcmUoImFiYyIsICJkICAiLCAiICAgIikuYXNzZXJ0Q3Vyc29yQXQoMSwgMSk7CgoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJhYmNcciAiKS5hc3NlcnRMaW5lc0FyZSgiIGJjIiwgIiAgICIsICIgICAiKS5hc3NlcnRDdXJzb3JBdCgwLCAxKTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0VGFiKCkgewoJCXdpdGhUZXJtaW5hbFNpemVkKDExLCAyKS5lbnRlclN0cmluZygiMDEyMzQ1Njc4OTBcclx0WFgiKS5hc3NlcnRMaW5lc0FyZSgiMDEyMzQ1NjdYWDAiLCAiICAgICAgICAgICAiKTsKCQl3aXRoVGVybWluYWxTaXplZCgxMSwgMikuZW50ZXJTdHJpbmcoIjAxMjM0NTY3ODkwXDAzM1s0NG1cclx0WFgiKS5hc3NlcnRMaW5lc0FyZSgiMDEyMzQ1NjdYWDAiLCAiICAgICAgICAgICAiKTsKCX0KCn0K
+package com.termux.terminal;
+
+import java.io.UnsupportedEncodingException;
+
+public class TerminalTest extends TerminalTestCase {
+
+	public void testCursorPositioning() throws Exception {
+		withTerminalSized(10, 10).placeCursorAndAssert(1, 2).placeCursorAndAssert(3, 5).placeCursorAndAssert(2, 2).enterString("A")
+				.assertCursorAt(2, 3);
+	}
+
+	public void testScreen() throws UnsupportedEncodingException {
+		withTerminalSized(3, 3);
+		assertLinesAre("   ", "   ", "   ");
+
+		assertEquals("", mTerminal.getScreen().getTranscriptText());
+		enterString("hi").assertLinesAre("hi ", "   ", "   ");
+		assertEquals("hi", mTerminal.getScreen().getTranscriptText());
+		enterString("\r\nu");
+		assertEquals("hi\nu", mTerminal.getScreen().getTranscriptText());
+		mTerminal.reset();
+		assertEquals("hi\nu", mTerminal.getScreen().getTranscriptText());
+
+		withTerminalSized(3, 3).enterString("hello");
+		assertEquals("hello", mTerminal.getScreen().getTranscriptText());
+		enterString("\r\nworld");
+		assertEquals("hello\nworld", mTerminal.getScreen().getTranscriptText());
+	}
+
+	public void testScrollDownInAltBuffer() {
+		withTerminalSized(3, 3).enterString("\033[?1049h");
+		enterString("\033[38;5;111m1\r\n");
+		enterString("\033[38;5;112m2\r\n");
+		enterString("\033[38;5;113m3\r\n");
+		enterString("\033[38;5;114m4\r\n");
+		enterString("\033[38;5;115m5");
+		assertLinesAre("3  ", "4  ", "5  ");
+		assertForegroundColorAt(0, 0, 113);
+		assertForegroundColorAt(1, 0, 114);
+		assertForegroundColorAt(2, 0, 115);
+	}
+
+	public void testMouseClick() throws Exception {
+		withTerminalSized(10, 10);
+		assertFalse(mTerminal.isMouseTrackingActive());
+		enterString("\033[?1000h");
+		assertTrue(mTerminal.isMouseTrackingActive());
+		enterString("\033[?1000l");
+		assertFalse(mTerminal.isMouseTrackingActive());
+		enterString("\033[?1000h");
+		assertTrue(mTerminal.isMouseTrackingActive());
+
+		enterString("\033[?1006h");
+		mTerminal.sendMouseEvent(TerminalEmulator.MOUSE_LEFT_BUTTON, 3, 4, true);
+		assertEquals("\033[<0;3;4M", mOutput.getOutputAndClear());
+		mTerminal.sendMouseEvent(TerminalEmulator.MOUSE_LEFT_BUTTON, 3, 4, false);
+		assertEquals("\033[<0;3;4m", mOutput.getOutputAndClear());
+
+		// When the client says that a click is outside (which could happen when pixels are outside
+		// the terminal area, see https://github.com/termux/termux-app/issues/501) the terminal
+		// sends a click at the edge.
+		mTerminal.sendMouseEvent(TerminalEmulator.MOUSE_LEFT_BUTTON, 0, 0, true);
+		assertEquals("\033[<0;1;1M", mOutput.getOutputAndClear());
+		mTerminal.sendMouseEvent(TerminalEmulator.MOUSE_LEFT_BUTTON, 11, 11, false);
+		assertEquals("\033[<0;10;10m", mOutput.getOutputAndClear());
+	}
+
+	public void testNormalization() throws UnsupportedEncodingException {
+		// int lowerCaseN = 0x006E;
+		// int combiningTilde = 0x0303;
+		// int combined = 0x00F1;
+		withTerminalSized(3, 3).assertLinesAre("   ", "   ", "   ");
+		enterString("\u006E\u0303");
+		assertEquals(1, WcWidth.width("\u006E\u0303".toCharArray(), 0));
+		// assertEquals("\u00F1  ", new String(mTerminal.getScreen().getLine(0)));
+		assertLinesAre("\u006E\u0303  ", "   ", "   ");
+	}
+
+	/** On "\e[18t" xterm replies with "\e[8;${HEIGHT};${WIDTH}t" */
+	public void testReportTerminalSize() throws Exception {
+		withTerminalSized(5, 5);
+		assertEnteringStringGivesResponse("\033[18t", "\033[8;5;5t");
+		for (int width = 3; width < 12; width++) {
+			for (int height = 3; height < 12; height++) {
+				resize(width, height);
+				assertEnteringStringGivesResponse("\033[18t", "\033[8;" + height + ";" + width + "t");
+			}
+		}
+	}
+
+	/** Device Status Report (DSR) and Report Cursor Position (CPR). */
+	public void testDeviceStatusReport() throws Exception {
+		withTerminalSized(5, 5);
+		assertEnteringStringGivesResponse("\033[5n", "\033[0n");
+
+		assertEnteringStringGivesResponse("\033[6n", "\033[1;1R");
+		enterString("AB");
+		assertEnteringStringGivesResponse("\033[6n", "\033[1;3R");
+		enterString("\r\n");
+		assertEnteringStringGivesResponse("\033[6n", "\033[2;1R");
+	}
+
+	/** Test the cursor shape changes using DECSCUSR. */
+	public void testSetCursorStyle() throws Exception {
+		withTerminalSized(5, 5);
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_BLOCK, mTerminal.getCursorStyle());
+		enterString("\033[3 q");
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_UNDERLINE, mTerminal.getCursorStyle());
+		enterString("\033[5 q");
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_BAR, mTerminal.getCursorStyle());
+		enterString("\033[0 q");
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_BLOCK, mTerminal.getCursorStyle());
+		enterString("\033[6 q");
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_BAR, mTerminal.getCursorStyle());
+		enterString("\033[4 q");
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_UNDERLINE, mTerminal.getCursorStyle());
+		enterString("\033[1 q");
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_BLOCK, mTerminal.getCursorStyle());
+		enterString("\033[4 q");
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_UNDERLINE, mTerminal.getCursorStyle());
+		enterString("\033[2 q");
+		assertEquals(TerminalEmulator.TERMINAL_CURSOR_STYLE_BLOCK, mTerminal.getCursorStyle());
+	}
+
+	public void testPaste() {
+		withTerminalSized(5, 5);
+		mTerminal.paste("hi");
+		assertEquals("hi", mOutput.getOutputAndClear());
+
+		enterString("\033[?2004h");
+		mTerminal.paste("hi");
+		assertEquals("\033[200~" + "hi" + "\033[201~", mOutput.getOutputAndClear());
+
+		enterString("\033[?2004l");
+		mTerminal.paste("hi");
+		assertEquals("hi", mOutput.getOutputAndClear());
+	}
+
+	public void testSelectGraphics() {
+		selectGraphicsTestRun(';');
+		selectGraphicsTestRun(':');
+	}
+
+	public void selectGraphicsTestRun(char separator) {
+		withTerminalSized(5, 5);
+		enterString("\033[31m");
+		assertEquals(mTerminal.mForeColor, 1);
+		enterString("\033[32m");
+		assertEquals(mTerminal.mForeColor, 2);
+		enterString("\033[43m");
+		assertEquals(2, mTerminal.mForeColor);
+		assertEquals(3, mTerminal.mBackColor);
+
+		// SGR 0 should reset both foreground and background color.
+		enterString("\033[0m");
+		assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+		assertEquals(TextStyle.COLOR_INDEX_BACKGROUND, mTerminal.mBackColor);
+
+		// Test CSI resetting to default if sequence starts with ; or has sequential ;;
+        // Check TerminalEmulator.parseArg()
+        enterString("\033[31m\033[m");
+        assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+        enterString("\033[31m\033[;m".replace(';', separator));
+        assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+        enterString("\033[31m\033[0m");
+        assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+        enterString("\033[31m\033[0;m".replace(';', separator));
+        assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+        enterString("\033[31;;m");
+        assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+        enterString("\033[31::m");
+        assertEquals(1, mTerminal.mForeColor);
+        enterString("\033[31;m");
+        assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+        enterString("\033[31:m");
+        assertEquals(1, mTerminal.mForeColor);
+        enterString("\033[31;;41m");
+        assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+        assertEquals(1, mTerminal.mBackColor);
+        enterString("\033[0m");
+        assertEquals(TextStyle.COLOR_INDEX_BACKGROUND, mTerminal.mBackColor);
+
+		// 256 colors:
+		enterString("\033[38;5;119m".replace(';', separator));
+		assertEquals(119, mTerminal.mForeColor);
+		assertEquals(TextStyle.COLOR_INDEX_BACKGROUND, mTerminal.mBackColor);
+		enterString("\033[48;5;129m".replace(';', separator));
+		assertEquals(119, mTerminal.mForeColor);
+		assertEquals(129, mTerminal.mBackColor);
+
+		// Invalid parameter:
+		enterString("\033[48;8;129m".replace(';', separator));
+		assertEquals(119, mTerminal.mForeColor);
+		assertEquals(129, mTerminal.mBackColor);
+
+		// Multiple parameters at once:
+		enterString("\033[38;5;178".replace(';', separator) + ";" + "48;5;179m".replace(';', separator));
+		assertEquals(178, mTerminal.mForeColor);
+		assertEquals(179, mTerminal.mBackColor);
+
+		// Omitted parameter means zero:
+		enterString("\033[38;5;m".replace(';', separator));
+		assertEquals(0, mTerminal.mForeColor);
+		assertEquals(179, mTerminal.mBackColor);
+		enterString("\033[48;5;m".replace(';', separator));
+		assertEquals(0, mTerminal.mForeColor);
+		assertEquals(0, mTerminal.mBackColor);
+
+		// 24 bit colors:
+		enterString(("\033[0m")); // Reset fg and bg colors.
+		enterString("\033[38;2;255;127;2m".replace(';', separator));
+		int expectedForeground = 0xff000000 | (255 << 16) | (127 << 8) | 2;
+		assertEquals(expectedForeground, mTerminal.mForeColor);
+		assertEquals(TextStyle.COLOR_INDEX_BACKGROUND, mTerminal.mBackColor);
+		enterString("\033[48;2;1;2;254m".replace(';', separator));
+		int expectedBackground = 0xff000000 | (1 << 16) | (2 << 8) | 254;
+		assertEquals(expectedForeground, mTerminal.mForeColor);
+		assertEquals(expectedBackground, mTerminal.mBackColor);
+
+		// 24 bit colors, set fg and bg at once:
+		enterString(("\033[0m")); // Reset fg and bg colors.
+		assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, mTerminal.mForeColor);
+		assertEquals(TextStyle.COLOR_INDEX_BACKGROUND, mTerminal.mBackColor);
+		enterString("\033[38;2;255;127;2".replace(';', separator) + ";" + "48;2;1;2;254m".replace(';', separator));
+		assertEquals(expectedForeground, mTerminal.mForeColor);
+		assertEquals(expectedBackground, mTerminal.mBackColor);
+
+		// 24 bit colors, invalid input:
+		enterString("\033[38;2;300;127;2;48;2;1;300;254m".replace(';', separator));
+		assertEquals(expectedForeground, mTerminal.mForeColor);
+		assertEquals(expectedBackground, mTerminal.mBackColor);
+
+		// 24 bit colors, omitted parameter means zero:
+		enterString("\033[38;2;255;127;m".replace(';', separator));
+		expectedForeground = 0xff000000 | (255 << 16) | (127 << 8);
+		assertEquals(expectedForeground, mTerminal.mForeColor);
+		assertEquals(expectedBackground, mTerminal.mBackColor);
+		enterString("\033[38;2;123;;77m".replace(';', separator));
+		expectedForeground = 0xff000000 | (123 << 16) | 77;
+		assertEquals(expectedForeground, mTerminal.mForeColor);
+		assertEquals(expectedBackground, mTerminal.mBackColor);
+
+		// 24 bit colors, extra sub-parameters are skipped:
+		expectedForeground = 0xff000000 | (255 << 16) | (127 << 8) | 2;
+		enterString("\033[0;38:2:255:127:2:48:2:1:2:254m");
+		assertEquals(expectedForeground, mTerminal.mForeColor);
+		assertEquals(TextStyle.COLOR_INDEX_BACKGROUND, mTerminal.mBackColor);
+	}
+
+	public void testBackgroundColorErase() {
+		final int rows = 3;
+		final int cols = 3;
+		withTerminalSized(cols, rows);
+		for (int r = 0; r < rows; r++) {
+			for (int c = 0; c < cols; c++) {
+				long style = getStyleAt(r, c);
+				assertEquals(TextStyle.COLOR_INDEX_FOREGROUND, TextStyle.decodeForeColor(style));
+				assertEquals(TextStyle.COLOR_INDEX_BACKGROUND, TextStyle.decodeBackColor(style));
+			}
+		}
+		// Foreground color to 119:
+		enterString("\033[38;5;119m");
+		// Background color to 129:
+		enterString("\033[48;5;129m");
+		// Clear with ED, Erase in Display:
+		enterString("\033[2J");
+		for (int r = 0; r < rows; r++) {
+			for (int c = 0; c < cols; c++) {
+				long style = getStyleAt(r, c);
+				assertEquals(119, TextStyle.decodeForeColor(style));
+				assertEquals(129, TextStyle.decodeBackColor(style));
+			}
+		}
+		// Background color to 139:
+		enterString("\033[48;5;139m");
+		// Insert two blank lines.
+		enterString("\033[2L");
+		for (int r = 0; r < rows; r++) {
+			for (int c = 0; c < cols; c++) {
+				long style = getStyleAt(r, c);
+				assertEquals((r == 0 || r == 1) ? 139 : 129, TextStyle.decodeBackColor(style));
+			}
+		}
+
+		withTerminalSized(cols, rows);
+		// Background color to 129:
+		enterString("\033[48;5;129m");
+		// Erase two characters, filling them with background color:
+		enterString("\033[2X");
+		assertEquals(129, TextStyle.decodeBackColor(getStyleAt(0, 0)));
+		assertEquals(129, TextStyle.decodeBackColor(getStyleAt(0, 1)));
+		assertEquals(TextStyle.COLOR_INDEX_BACKGROUND, TextStyle.decodeBackColor(getStyleAt(0, 2)));
+	}
+
+	public void testParseColor() {
+		assertEquals(0xFF0000FA, TerminalColors.parse("#0000FA"));
+		assertEquals(0xFF000000, TerminalColors.parse("#000000"));
+		assertEquals(0xFF000000, TerminalColors.parse("#000"));
+		assertEquals(0xFF000000, TerminalColors.parse("#000000000"));
+		assertEquals(0xFF53186f, TerminalColors.parse("#53186f"));
+
+		assertEquals(0xFFFF00FF, TerminalColors.parse("rgb:F/0/F"));
+		assertEquals(0xFF0000FA, TerminalColors.parse("rgb:00/00/FA"));
+		assertEquals(0xFF53186f, TerminalColors.parse("rgb:53/18/6f"));
+
+		assertEquals(0, TerminalColors.parse("invalid_0000FA"));
+		assertEquals(0, TerminalColors.parse("#3456"));
+	}
+
+	/** The ncurses library still uses this. */
+	public void testLineDrawing() {
+		// 016 - shift out / G1. 017 - shift in / G0. "ESC ) 0" - use line drawing for G1
+		withTerminalSized(4, 2).enterString("q\033)0q\016q\017q").assertLinesAre("qq─q", "    ");
+		// "\0337", saving cursor should save G0, G1 and invoked charset and "ESC 8" should restore.
+		withTerminalSized(4, 2).enterString("\033)0\016qqq\0337\017\0338q").assertLinesAre("────", "    ");
+	}
+
+	public void testSoftTerminalReset() {
+		// See http://vt100.net/docs/vt510-rm/DECSTR and https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=650304
+		// "\033[?7l" is DECRST to disable wrap-around, and DECSTR ("\033[!p") should reset it.
+		withTerminalSized(3, 3).enterString("\033[?7lABCD").assertLinesAre("ABD", "   ", "   ");
+		enterString("\033[!pEF").assertLinesAre("ABE", "F  ", "   ");
+	}
+
+	public void testBel() {
+		withTerminalSized(3, 3);
+		assertEquals(0, mOutput.bellsRung);
+		enterString("\07");
+		assertEquals(1, mOutput.bellsRung);
+		enterString("hello\07");
+		assertEquals(2, mOutput.bellsRung);
+		enterString("\07hello");
+		assertEquals(3, mOutput.bellsRung);
+		enterString("hello\07world");
+		assertEquals(4, mOutput.bellsRung);
+	}
+
+	public void testAutomargins() throws UnsupportedEncodingException {
+		withTerminalSized(3, 3).enterString("abc").assertLinesAre("abc", "   ", "   ").assertCursorAt(0, 2);
+		enterString("d").assertLinesAre("abc", "d  ", "   ").assertCursorAt(1, 1);
+
+		withTerminalSized(3, 3).enterString("abc\r ").assertLinesAre(" bc", "   ", "   ").assertCursorAt(0, 1);
+	}
+
+	public void testTab() {
+		withTerminalSized(11, 2).enterString("01234567890\r\tXX").assertLinesAre("01234567XX0", "           ");
+		withTerminalSized(11, 2).enterString("01234567890\033[44m\r\tXX").assertLinesAre("01234567XX0", "           ");
+	}
+
+}

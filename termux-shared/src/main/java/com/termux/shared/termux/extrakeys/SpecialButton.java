@@ -1,1 +1,52 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguZXh0cmFrZXlzOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBqYXZhLnV0aWwuSGFzaE1hcDsKCi8qKiBUaGUge0BsaW5rIENsYXNzfSB0aGF0IGltcGxlbWVudHMgc3BlY2lhbCBidXR0b25zIGZvciB7QGxpbmsgRXh0cmFLZXlzVmlld30uICovCnB1YmxpYyBjbGFzcyBTcGVjaWFsQnV0dG9uIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBIYXNoTWFwPFN0cmluZywgU3BlY2lhbEJ1dHRvbj4gbWFwID0gbmV3IEhhc2hNYXA8PigpOwoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3BlY2lhbEJ1dHRvbiBDVFJMID0gbmV3IFNwZWNpYWxCdXR0b24oIkNUUkwiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3BlY2lhbEJ1dHRvbiBBTFQgPSBuZXcgU3BlY2lhbEJ1dHRvbigiQUxUIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFNwZWNpYWxCdXR0b24gU0hJRlQgPSBuZXcgU3BlY2lhbEJ1dHRvbigiU0hJRlQiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3BlY2lhbEJ1dHRvbiBGTiA9IG5ldyBTcGVjaWFsQnV0dG9uKCJGTiIpOwoKICAgIC8qKiBUaGUgc3BlY2lhbCBidXR0b24ga2V5LiAqLwogICAgcHJpdmF0ZSBmaW5hbCBTdHJpbmcga2V5OwoKICAgIC8qKgogICAgICogSW5pdGlhbGl6ZSBhIHtAbGluayBTcGVjaWFsQnV0dG9ufS4KICAgICAqCiAgICAgKiBAcGFyYW0ga2V5IFRoZSB1bmlxdWUga2V5IG5hbWUgZm9yIHRoZSBzcGVjaWFsIGJ1dHRvbi4gVGhlIGtleSBpcyByZWdpc3RlcmVkIGluIHtAbGluayAjbWFwfQogICAgICogICAgICAgICAgICB3aXRoIHdoaWNoIHRoZSB7QGxpbmsgU3BlY2lhbEJ1dHRvbn0gY2FuIGJlIHJldHJpZXZlZCB2aWEgYSBjYWxsIHRvCiAgICAgKiAgICAgICAgICAgIHtAbGluayAjdmFsdWVPZihTdHJpbmcpfS4KICAgICAqLwogICAgcHVibGljIFNwZWNpYWxCdXR0b24oQE5vbk51bGwgZmluYWwgU3RyaW5nIGtleSkgewogICAgICAgIHRoaXMua2V5ID0ga2V5OwogICAgICAgIG1hcC5wdXQoa2V5LCB0aGlzKTsKICAgIH0KCiAgICAvKiogR2V0IHtAbGluayAja2V5fSBmb3IgdGhpcyB7QGxpbmsgU3BlY2lhbEJ1dHRvbn0uICovCiAgICBwdWJsaWMgU3RyaW5nIGdldEtleSgpIHsKICAgICAgICByZXR1cm4ga2V5OwogICAgfQoKICAgIC8qKgogICAgICogR2V0IHRoZSB7QGxpbmsgU3BlY2lhbEJ1dHRvbn0gZm9yIHtAY29kZSBrZXl9LgogICAgICoKICAgICAqIEBwYXJhbSBrZXkgVGhlIHVuaXF1ZSBrZXkgbmFtZSBmb3IgdGhlIHNwZWNpYWwgYnV0dG9uLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFNwZWNpYWxCdXR0b24gdmFsdWVPZihTdHJpbmcga2V5KSB7CiAgICAgICAgcmV0dXJuIG1hcC5nZXQoa2V5KTsKICAgIH0KCiAgICBATm9uTnVsbAogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgU3RyaW5nIHRvU3RyaW5nKCkgewogICAgICAgIHJldHVybiBrZXk7CiAgICB9Cgp9Cg==
+package com.termux.shared.termux.extrakeys;
+
+import androidx.annotation.NonNull;
+
+import java.util.HashMap;
+
+/** The {@link Class} that implements special buttons for {@link ExtraKeysView}. */
+public class SpecialButton {
+
+    private static final HashMap<String, SpecialButton> map = new HashMap<>();
+
+    public static final SpecialButton CTRL = new SpecialButton("CTRL");
+    public static final SpecialButton ALT = new SpecialButton("ALT");
+    public static final SpecialButton SHIFT = new SpecialButton("SHIFT");
+    public static final SpecialButton FN = new SpecialButton("FN");
+
+    /** The special button key. */
+    private final String key;
+
+    /**
+     * Initialize a {@link SpecialButton}.
+     *
+     * @param key The unique key name for the special button. The key is registered in {@link #map}
+     *            with which the {@link SpecialButton} can be retrieved via a call to
+     *            {@link #valueOf(String)}.
+     */
+    public SpecialButton(@NonNull final String key) {
+        this.key = key;
+        map.put(key, this);
+    }
+
+    /** Get {@link #key} for this {@link SpecialButton}. */
+    public String getKey() {
+        return key;
+    }
+
+    /**
+     * Get the {@link SpecialButton} for {@code key}.
+     *
+     * @param key The unique key name for the special button.
+     */
+    public static SpecialButton valueOf(String key) {
+        return map.get(key);
+    }
+
+    @NonNull
+    @Override
+    public String toString() {
+        return key;
+    }
+
+}

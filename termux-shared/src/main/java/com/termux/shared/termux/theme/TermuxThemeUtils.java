@@ -1,1 +1,25 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXgudGhlbWU7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJvcGVydGllcy5UZXJtdXhQcm9wZXJ0eUNvbnN0YW50czsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5zZXR0aW5ncy5wcm9wZXJ0aWVzLlRlcm11eFNoYXJlZFByb3BlcnRpZXM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC50aGVtZS5OaWdodE1vZGU7CgpwdWJsaWMgY2xhc3MgVGVybXV4VGhlbWVVdGlscyB7CgogICAgLyoqIEdldCB0aGUge0BsaW5rIFRlcm11eFByb3BlcnR5Q29uc3RhbnRzI0tFWV9OSUdIVF9NT0RFfSB2YWx1ZSBmcm9tIHRoZSBwcm9wZXJ0aWVzIGZpbGUgb24gZGlzawogICAgICogYW5kIHNldCBpdCB0byBhcHAgd2lkZSBuaWdodCBtb2RlIHZhbHVlLiAqLwogICAgcHVibGljIHN0YXRpYyB2b2lkIHNldEFwcE5pZ2h0TW9kZShATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBOaWdodE1vZGUuc2V0QXBwTmlnaHRNb2RlKFRlcm11eFNoYXJlZFByb3BlcnRpZXMuZ2V0TmlnaHRNb2RlKGNvbnRleHQpKTsKICAgIH0KCiAgICAvKiogU2V0IG5hbWUgYXMgYXBwIHdpZGUgbmlnaHQgbW9kZSB2YWx1ZS4gKi8KICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBzZXRBcHBOaWdodE1vZGUoQE51bGxhYmxlIFN0cmluZyBuYW1lKSB7CiAgICAgICAgTmlnaHRNb2RlLnNldEFwcE5pZ2h0TW9kZShuYW1lKTsKICAgIH0KCn0K
+package com.termux.shared.termux.theme;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.termux.settings.properties.TermuxPropertyConstants;
+import com.termux.shared.termux.settings.properties.TermuxSharedProperties;
+import com.termux.shared.theme.NightMode;
+
+public class TermuxThemeUtils {
+
+    /** Get the {@link TermuxPropertyConstants#KEY_NIGHT_MODE} value from the properties file on disk
+     * and set it to app wide night mode value. */
+    public static void setAppNightMode(@NonNull Context context) {
+        NightMode.setAppNightMode(TermuxSharedProperties.getNightMode(context));
+    }
+
+    /** Set name as app wide night mode value. */
+    public static void setAppNightMode(@Nullable String name) {
+        NightMode.setAppNightMode(name);
+    }
+
+}

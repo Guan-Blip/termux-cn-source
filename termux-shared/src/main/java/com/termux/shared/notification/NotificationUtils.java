@@ -1,1 +1,148 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5ub3RpZmljYXRpb247CgppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uOwppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uQ2hhbm5lbDsKaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbk1hbmFnZXI7CmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTnVsbGFibGU7CgppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQubG9nZ2VyLkxvZ2dlcjsKCnB1YmxpYyBjbGFzcyBOb3RpZmljYXRpb25VdGlscyB7CgogICAgLyoqIERvIG5vdCBzaG93IG5vdGlmaWNhdGlvbiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTk9USUZJQ0FUSU9OX01PREVfTk9ORSA9IDA7CiAgICAvKiogU2hvdyBub3RpZmljYXRpb24gd2l0aG91dCBzb3VuZCwgdmlicmF0aW9uIG9yIGxpZ2h0cyAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTk9USUZJQ0FUSU9OX01PREVfU0lMRU5UID0gMTsKICAgIC8qKiBTaG93IG5vdGlmaWNhdGlvbiB3aXRoIHNvdW5kICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBOT1RJRklDQVRJT05fTU9ERV9TT1VORCA9IDI7CiAgICAvKiogU2hvdyBub3RpZmljYXRpb24gd2l0aCB2aWJyYXRpb24gKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE5PVElGSUNBVElPTl9NT0RFX1ZJQlJBVEUgPSAzOwogICAgLyoqIFNob3cgbm90aWZpY2F0aW9uIHdpdGggbGlnaHRzICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBOT1RJRklDQVRJT05fTU9ERV9MSUdIVFMgPSA0OwogICAgLyoqIFNob3cgbm90aWZpY2F0aW9uIHdpdGggc291bmQgYW5kIHZpYnJhdGlvbiAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTk9USUZJQ0FUSU9OX01PREVfU09VTkRfQU5EX1ZJQlJBVEUgPSA1OwogICAgLyoqIFNob3cgbm90aWZpY2F0aW9uIHdpdGggc291bmQgYW5kIGxpZ2h0cyAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTk9USUZJQ0FUSU9OX01PREVfU09VTkRfQU5EX0xJR0hUUyA9IDY7CiAgICAvKiogU2hvdyBub3RpZmljYXRpb24gd2l0aCB2aWJyYXRpb24gYW5kIGxpZ2h0cyAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTk9USUZJQ0FUSU9OX01PREVfVklCUkFURV9BTkRfTElHSFRTID0gNzsKICAgIC8qKiBTaG93IG5vdGlmaWNhdGlvbiB3aXRoIHNvdW5kLCB2aWJyYXRpb24gYW5kIGxpZ2h0cyAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTk9USUZJQ0FUSU9OX01PREVfQUxMID0gODsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgTE9HX1RBRyA9ICJOb3RpZmljYXRpb25VdGlscyI7CgogICAgLyoqCiAgICAgKiBHZXQgdGhlIHtAbGluayBOb3RpZmljYXRpb25NYW5hZ2VyfS4KICAgICAqCiAgICAgKiBAcGFyYW0gY29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IGZvciBvcGVyYXRpb25zLgogICAgICogQHJldHVybiBSZXR1cm5zIHRoZSB7QGxpbmsgTm90aWZpY2F0aW9uTWFuYWdlcn0uCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBOb3RpZmljYXRpb25NYW5hZ2VyIGdldE5vdGlmaWNhdGlvbk1hbmFnZXIoZmluYWwgQ29udGV4dCBjb250ZXh0KSB7CiAgICAgICAgaWYgKGNvbnRleHQgPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgcmV0dXJuIChOb3RpZmljYXRpb25NYW5hZ2VyKSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5OT1RJRklDQVRJT05fU0VSVklDRSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQge0BsaW5rIE5vdGlmaWNhdGlvbi5CdWlsZGVyfS4KICAgICAqCiAgICAgKiBAcGFyYW0gY29udGV4dCBUaGUge0BsaW5rIENvbnRleHR9IGZvciBvcGVyYXRpb25zLgogICAgICogQHBhcmFtIHRpdGxlIFRoZSB0aXRsZSBmb3IgdGhlIG5vdGlmaWNhdGlvbi4KICAgICAqIEBwYXJhbSBjaGFubmVsSWQgVGhlIGNoYW5uZWwgaWQgZm9yIHRoZSBub3RpZmljYXRpb24uCiAgICAgKiBAcGFyYW0gcHJpb3JpdHkgVGhlIHByaW9yaXR5IGZvciB0aGUgbm90aWZpY2F0aW9uLgogICAgICogQHBhcmFtIG5vdGlmaWNhdGlvblRleHQgVGhlIHNlY29uZCBsaW5lIHRleHQgb2YgdGhlIG5vdGlmaWNhdGlvbi4KICAgICAqIEBwYXJhbSBub3RpZmljYXRpb25CaWdUZXh0IFRoZSBmdWxsIHRleHQgb2YgdGhlIG5vdGlmaWNhdGlvbiB0aGF0IG1heSBvcHRpb25hbGx5IGJlIHN0eWxlZC4KICAgICAqIEBwYXJhbSBjb250ZW50SW50ZW50IFRoZSB7QGxpbmsgUGVuZGluZ0ludGVudH0gd2hpY2ggc2hvdWxkIGJlIHNlbnQgd2hlbiBub3RpZmljYXRpb24gaXMgY2xpY2tlZC4KICAgICAqIEBwYXJhbSBkZWxldGVJbnRlbnQgVGhlIHtAbGluayBQZW5kaW5nSW50ZW50fSB3aGljaCBzaG91bGQgYmUgc2VudCB3aGVuIG5vdGlmaWNhdGlvbiBpcyBkZWxldGVkLgogICAgICogQHBhcmFtIG5vdGlmaWNhdGlvbk1vZGUgVGhlIG5vdGlmaWNhdGlvbiBtb2RlLiBJdCBtdXN0IGJlIG9uZSBvZiB7QGNvZGUgTm90aWZpY2F0aW9uVXRpbHMuTk9USUZJQ0FUSU9OX01PREVfKn0uCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICBUaGUgYnVpbGRlciByZXR1cm5lZCB3aWxsIGJlIHtAY29kZSBudWxsfSBpZiB7QGxpbmsgI05PVElGSUNBVElPTl9NT0RFX05PTkV9CiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICBpcyBwYXNzZWQuIFRoYXQgY2FzZSBzaG91bGQgaWRlYWxseSBiZSBoYW5kbGVkIGJlZm9yZSBjYWxsaW5nIHRoaXMgZnVuY3Rpb24uCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIHtAbGluayBOb3RpZmljYXRpb24uQnVpbGRlcn0uCiAgICAgKi8KICAgIEBOdWxsYWJsZQogICAgcHVibGljIHN0YXRpYyBOb3RpZmljYXRpb24uQnVpbGRlciBnZU5vdGlmaWNhdGlvbkJ1aWxkZXIoCiAgICAgICAgZmluYWwgQ29udGV4dCBjb250ZXh0LCBmaW5hbCBTdHJpbmcgY2hhbm5lbElkLCBmaW5hbCBpbnQgcHJpb3JpdHksIGZpbmFsIENoYXJTZXF1ZW5jZSB0aXRsZSwKICAgICAgICBmaW5hbCBDaGFyU2VxdWVuY2Ugbm90aWZpY2F0aW9uVGV4dCwgZmluYWwgQ2hhclNlcXVlbmNlIG5vdGlmaWNhdGlvbkJpZ1RleHQsCiAgICAgICAgZmluYWwgUGVuZGluZ0ludGVudCBjb250ZW50SW50ZW50LCBmaW5hbCBQZW5kaW5nSW50ZW50IGRlbGV0ZUludGVudCwgZmluYWwgaW50IG5vdGlmaWNhdGlvbk1vZGUpIHsKICAgICAgICBpZiAoY29udGV4dCA9PSBudWxsKSByZXR1cm4gbnVsbDsKICAgICAgICBOb3RpZmljYXRpb24uQnVpbGRlciBidWlsZGVyID0gbmV3IE5vdGlmaWNhdGlvbi5CdWlsZGVyKGNvbnRleHQpOwogICAgICAgIGJ1aWxkZXIuc2V0Q29udGVudFRpdGxlKHRpdGxlKTsKICAgICAgICBidWlsZGVyLnNldENvbnRlbnRUZXh0KG5vdGlmaWNhdGlvblRleHQpOwogICAgICAgIGlmIChub3RpZmljYXRpb25CaWdUZXh0ICE9IG51bGwpIHsKICAgICAgICAgICAgYnVpbGRlci5zZXRTdHlsZShuZXcgTm90aWZpY2F0aW9uLkJpZ1RleHRTdHlsZSgpLmJpZ1RleHQobm90aWZpY2F0aW9uQmlnVGV4dCkpOwogICAgICAgIH0KICAgICAgICBidWlsZGVyLnNldENvbnRlbnRJbnRlbnQoY29udGVudEludGVudCk7CiAgICAgICAgYnVpbGRlci5zZXREZWxldGVJbnRlbnQoZGVsZXRlSW50ZW50KTsKCiAgICAgICAgYnVpbGRlci5zZXRQcmlvcml0eShwcmlvcml0eSk7CgogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKQogICAgICAgICAgICBidWlsZGVyLnNldENoYW5uZWxJZChjaGFubmVsSWQpOwoKICAgICAgICBidWlsZGVyID0gc2V0Tm90aWZpY2F0aW9uRGVmYXVsdHMoYnVpbGRlciwgbm90aWZpY2F0aW9uTW9kZSk7CgogICAgICAgIHJldHVybiBidWlsZGVyOwogICAgfQoKICAgIC8qKgogICAgICogU2V0dXAgdGhlIG5vdGlmaWNhdGlvbiBjaGFubmVsIGlmIEFuZHJvaWQgdmVyc2lvbiBpcyBncmVhdGVyIHRoYW4gb3IgZXF1YWwgdG8KICAgICAqIHtAbGluayBCdWlsZC5WRVJTSU9OX0NPREVTI099LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gZm9yIG9wZXJhdGlvbnMuCiAgICAgKiBAcGFyYW0gY2hhbm5lbElkIFRoZSBpZCBvZiB0aGUgY2hhbm5lbC4gTXVzdCBiZSB1bmlxdWUgcGVyIHBhY2thZ2UuCiAgICAgKiBAcGFyYW0gY2hhbm5lbE5hbWUgVGhlIHVzZXIgdmlzaWJsZSBuYW1lIG9mIHRoZSBjaGFubmVsLgogICAgICogQHBhcmFtIGltcG9ydGFuY2UgVGhlIGltcG9ydGFuY2Ugb2YgdGhlIGNoYW5uZWwuIFRoaXMgY29udHJvbHMgaG93IGludGVycnVwdGl2ZSBub3RpZmljYXRpb25zCiAgICAgKiAgICAgICAgICAgICAgICAgICBwb3N0ZWQgdG8gdGhpcyBjaGFubmVsIGFyZS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyB2b2lkIHNldHVwTm90aWZpY2F0aW9uQ2hhbm5lbChmaW5hbCBDb250ZXh0IGNvbnRleHQsIGZpbmFsIFN0cmluZyBjaGFubmVsSWQsIGZpbmFsIENoYXJTZXF1ZW5jZSBjaGFubmVsTmFtZSwgZmluYWwgaW50IGltcG9ydGFuY2UpIHsKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UIDwgQnVpbGQuVkVSU0lPTl9DT0RFUy5PKSByZXR1cm47CgogICAgICAgIE5vdGlmaWNhdGlvbkNoYW5uZWwgY2hhbm5lbCA9IG5ldyBOb3RpZmljYXRpb25DaGFubmVsKGNoYW5uZWxJZCwgY2hhbm5lbE5hbWUsIGltcG9ydGFuY2UpOwoKICAgICAgICBOb3RpZmljYXRpb25NYW5hZ2VyIG5vdGlmaWNhdGlvbk1hbmFnZXIgPSBnZXROb3RpZmljYXRpb25NYW5hZ2VyKGNvbnRleHQpOwogICAgICAgIGlmIChub3RpZmljYXRpb25NYW5hZ2VyICE9IG51bGwpCiAgICAgICAgICAgIG5vdGlmaWNhdGlvbk1hbmFnZXIuY3JlYXRlTm90aWZpY2F0aW9uQ2hhbm5lbChjaGFubmVsKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIE5vdGlmaWNhdGlvbi5CdWlsZGVyIHNldE5vdGlmaWNhdGlvbkRlZmF1bHRzKE5vdGlmaWNhdGlvbi5CdWlsZGVyIGJ1aWxkZXIsIGZpbmFsIGludCBub3RpZmljYXRpb25Nb2RlKSB7CgogICAgICAgIC8vIFRPRE86IHNldERlZmF1bHRzKCkgaXMgZGVwcmVjYXRlZCBhbmQgc2hvdWxkIGFsc28gaW1wbGVtZW50IHNldHRpbmcgbm90aWZpY2F0aW9uIG1vZGUgdmlhIG5vdGlmaWNhdGlvbiBjaGFubmVsCiAgICAgICAgc3dpdGNoIChub3RpZmljYXRpb25Nb2RlKSB7CiAgICAgICAgICAgIGNhc2UgTk9USUZJQ0FUSU9OX01PREVfTk9ORToKICAgICAgICAgICAgICAgIExvZ2dlci5sb2dXYXJuKExPR19UQUcsICJUaGUgTk9USUZJQ0FUSU9OX01PREVfTk9ORSBwYXNzZWQgdG8gc2V0Tm90aWZpY2F0aW9uRGVmYXVsdHMoKSwgZm9yY2Ugc2V0dGluZyBidWlsZGVyIHRvIG51bGwuIik7CiAgICAgICAgICAgICAgICByZXR1cm4gbnVsbDsgLy8gcmV0dXJuIG51bGwgc2luY2Ugbm90aWZpY2F0aW9uIGlzIG5vdCBzdXBwb3NlZCB0byBiZSBzaG93bgogICAgICAgICAgICBjYXNlIE5PVElGSUNBVElPTl9NT0RFX1NJTEVOVDoKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIE5PVElGSUNBVElPTl9NT0RFX1NPVU5EOgogICAgICAgICAgICAgICAgYnVpbGRlci5zZXREZWZhdWx0cyhOb3RpZmljYXRpb24uREVGQVVMVF9TT1VORCk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSBOT1RJRklDQVRJT05fTU9ERV9WSUJSQVRFOgogICAgICAgICAgICAgICAgYnVpbGRlci5zZXREZWZhdWx0cyhOb3RpZmljYXRpb24uREVGQVVMVF9WSUJSQVRFKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIE5PVElGSUNBVElPTl9NT0RFX0xJR0hUUzoKICAgICAgICAgICAgICAgIGJ1aWxkZXIuc2V0RGVmYXVsdHMoTm90aWZpY2F0aW9uLkRFRkFVTFRfTElHSFRTKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIE5PVElGSUNBVElPTl9NT0RFX1NPVU5EX0FORF9WSUJSQVRFOgogICAgICAgICAgICAgICAgYnVpbGRlci5zZXREZWZhdWx0cyhOb3RpZmljYXRpb24uREVGQVVMVF9TT1VORCB8IE5vdGlmaWNhdGlvbi5ERUZBVUxUX1ZJQlJBVEUpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgTk9USUZJQ0FUSU9OX01PREVfU09VTkRfQU5EX0xJR0hUUzoKICAgICAgICAgICAgICAgIGJ1aWxkZXIuc2V0RGVmYXVsdHMoTm90aWZpY2F0aW9uLkRFRkFVTFRfU09VTkQgfCBOb3RpZmljYXRpb24uREVGQVVMVF9MSUdIVFMpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgTk9USUZJQ0FUSU9OX01PREVfVklCUkFURV9BTkRfTElHSFRTOgogICAgICAgICAgICAgICAgYnVpbGRlci5zZXREZWZhdWx0cyhOb3RpZmljYXRpb24uREVGQVVMVF9WSUJSQVRFIHwgTm90aWZpY2F0aW9uLkRFRkFVTFRfTElHSFRTKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIE5PVElGSUNBVElPTl9NT0RFX0FMTDoKICAgICAgICAgICAgICAgIGJ1aWxkZXIuc2V0RGVmYXVsdHMoTm90aWZpY2F0aW9uLkRFRkFVTFRfQUxMKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBkZWZhdWx0OgogICAgICAgICAgICAgICAgTG9nZ2VyLmxvZ0Vycm9yKExPR19UQUcsICJJbnZhbGlkIG5vdGlmaWNhdGlvbk1vZGU6IFwiIiArIG5vdGlmaWNhdGlvbk1vZGUgKyAiXCIgcGFzc2VkIHRvIHNldE5vdGlmaWNhdGlvbkRlZmF1bHRzKCkiKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIGJ1aWxkZXI7CiAgICB9Cgp9Cg==
+package com.termux.shared.notification;
+
+import android.app.Notification;
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.app.PendingIntent;
+import android.content.Context;
+import android.os.Build;
+
+import androidx.annotation.Nullable;
+
+import com.termux.shared.logger.Logger;
+
+public class NotificationUtils {
+
+    /** Do not show notification */
+    public static final int NOTIFICATION_MODE_NONE = 0;
+    /** Show notification without sound, vibration or lights */
+    public static final int NOTIFICATION_MODE_SILENT = 1;
+    /** Show notification with sound */
+    public static final int NOTIFICATION_MODE_SOUND = 2;
+    /** Show notification with vibration */
+    public static final int NOTIFICATION_MODE_VIBRATE = 3;
+    /** Show notification with lights */
+    public static final int NOTIFICATION_MODE_LIGHTS = 4;
+    /** Show notification with sound and vibration */
+    public static final int NOTIFICATION_MODE_SOUND_AND_VIBRATE = 5;
+    /** Show notification with sound and lights */
+    public static final int NOTIFICATION_MODE_SOUND_AND_LIGHTS = 6;
+    /** Show notification with vibration and lights */
+    public static final int NOTIFICATION_MODE_VIBRATE_AND_LIGHTS = 7;
+    /** Show notification with sound, vibration and lights */
+    public static final int NOTIFICATION_MODE_ALL = 8;
+
+    private static final String LOG_TAG = "NotificationUtils";
+
+    /**
+     * Get the {@link NotificationManager}.
+     *
+     * @param context The {@link Context} for operations.
+     * @return Returns the {@link NotificationManager}.
+     */
+    @Nullable
+    public static NotificationManager getNotificationManager(final Context context) {
+        if (context == null) return null;
+        return (NotificationManager) context.getSystemService(Context.NOTIFICATION_SERVICE);
+    }
+
+    /**
+     * Get {@link Notification.Builder}.
+     *
+     * @param context The {@link Context} for operations.
+     * @param title The title for the notification.
+     * @param channelId The channel id for the notification.
+     * @param priority The priority for the notification.
+     * @param notificationText The second line text of the notification.
+     * @param notificationBigText The full text of the notification that may optionally be styled.
+     * @param contentIntent The {@link PendingIntent} which should be sent when notification is clicked.
+     * @param deleteIntent The {@link PendingIntent} which should be sent when notification is deleted.
+     * @param notificationMode The notification mode. It must be one of {@code NotificationUtils.NOTIFICATION_MODE_*}.
+     *                         The builder returned will be {@code null} if {@link #NOTIFICATION_MODE_NONE}
+     *                         is passed. That case should ideally be handled before calling this function.
+     * @return Returns the {@link Notification.Builder}.
+     */
+    @Nullable
+    public static Notification.Builder geNotificationBuilder(
+        final Context context, final String channelId, final int priority, final CharSequence title,
+        final CharSequence notificationText, final CharSequence notificationBigText,
+        final PendingIntent contentIntent, final PendingIntent deleteIntent, final int notificationMode) {
+        if (context == null) return null;
+        Notification.Builder builder = new Notification.Builder(context);
+        builder.setContentTitle(title);
+        builder.setContentText(notificationText);
+        if (notificationBigText != null) {
+            builder.setStyle(new Notification.BigTextStyle().bigText(notificationBigText));
+        }
+        builder.setContentIntent(contentIntent);
+        builder.setDeleteIntent(deleteIntent);
+
+        builder.setPriority(priority);
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O)
+            builder.setChannelId(channelId);
+
+        builder = setNotificationDefaults(builder, notificationMode);
+
+        return builder;
+    }
+
+    /**
+     * Setup the notification channel if Android version is greater than or equal to
+     * {@link Build.VERSION_CODES#O}.
+     *
+     * @param context The {@link Context} for operations.
+     * @param channelId The id of the channel. Must be unique per package.
+     * @param channelName The user visible name of the channel.
+     * @param importance The importance of the channel. This controls how interruptive notifications
+     *                   posted to this channel are.
+     */
+    public static void setupNotificationChannel(final Context context, final String channelId, final CharSequence channelName, final int importance) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return;
+
+        NotificationChannel channel = new NotificationChannel(channelId, channelName, importance);
+
+        NotificationManager notificationManager = getNotificationManager(context);
+        if (notificationManager != null)
+            notificationManager.createNotificationChannel(channel);
+    }
+
+    public static Notification.Builder setNotificationDefaults(Notification.Builder builder, final int notificationMode) {
+
+        // TODO: setDefaults() is deprecated and should also implement setting notification mode via notification channel
+        switch (notificationMode) {
+            case NOTIFICATION_MODE_NONE:
+                Logger.logWarn(LOG_TAG, "The NOTIFICATION_MODE_NONE passed to setNotificationDefaults(), force setting builder to null.");
+                return null; // return null since notification is not supposed to be shown
+            case NOTIFICATION_MODE_SILENT:
+                break;
+            case NOTIFICATION_MODE_SOUND:
+                builder.setDefaults(Notification.DEFAULT_SOUND);
+                break;
+            case NOTIFICATION_MODE_VIBRATE:
+                builder.setDefaults(Notification.DEFAULT_VIBRATE);
+                break;
+            case NOTIFICATION_MODE_LIGHTS:
+                builder.setDefaults(Notification.DEFAULT_LIGHTS);
+                break;
+            case NOTIFICATION_MODE_SOUND_AND_VIBRATE:
+                builder.setDefaults(Notification.DEFAULT_SOUND | Notification.DEFAULT_VIBRATE);
+                break;
+            case NOTIFICATION_MODE_SOUND_AND_LIGHTS:
+                builder.setDefaults(Notification.DEFAULT_SOUND | Notification.DEFAULT_LIGHTS);
+                break;
+            case NOTIFICATION_MODE_VIBRATE_AND_LIGHTS:
+                builder.setDefaults(Notification.DEFAULT_VIBRATE | Notification.DEFAULT_LIGHTS);
+                break;
+            case NOTIFICATION_MODE_ALL:
+                builder.setDefaults(Notification.DEFAULT_ALL);
+                break;
+            default:
+                Logger.logError(LOG_TAG, "Invalid notificationMode: \"" + notificationMode + "\" passed to setNotificationDefaults()");
+                break;
+        }
+
+        return builder;
+    }
+
+}

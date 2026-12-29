@@ -1,1 +1,112 @@
-cGFja2FnZSBjb20udGVybXV4LnZpZXc7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLnZpZXcuR2VzdHVyZURldGVjdG9yOwppbXBvcnQgYW5kcm9pZC52aWV3Lk1vdGlvbkV2ZW50OwppbXBvcnQgYW5kcm9pZC52aWV3LlNjYWxlR2VzdHVyZURldGVjdG9yOwoKLyoqIEEgY29tYmluYXRpb24gb2Yge0BsaW5rIEdlc3R1cmVEZXRlY3Rvcn0gYW5kIHtAbGluayBTY2FsZUdlc3R1cmVEZXRlY3Rvcn0uICovCmZpbmFsIGNsYXNzIEdlc3R1cmVBbmRTY2FsZVJlY29nbml6ZXIgewoKICAgIHB1YmxpYyBpbnRlcmZhY2UgTGlzdGVuZXIgewogICAgICAgIGJvb2xlYW4gb25TaW5nbGVUYXBVcChNb3Rpb25FdmVudCBlKTsKCiAgICAgICAgYm9vbGVhbiBvbkRvdWJsZVRhcChNb3Rpb25FdmVudCBlKTsKCiAgICAgICAgYm9vbGVhbiBvblNjcm9sbChNb3Rpb25FdmVudCBlMiwgZmxvYXQgZHgsIGZsb2F0IGR5KTsKCiAgICAgICAgYm9vbGVhbiBvbkZsaW5nKE1vdGlvbkV2ZW50IGUsIGZsb2F0IHZlbG9jaXR5WCwgZmxvYXQgdmVsb2NpdHlZKTsKCiAgICAgICAgYm9vbGVhbiBvblNjYWxlKGZsb2F0IGZvY3VzWCwgZmxvYXQgZm9jdXNZLCBmbG9hdCBzY2FsZSk7CgogICAgICAgIGJvb2xlYW4gb25Eb3duKGZsb2F0IHgsIGZsb2F0IHkpOwoKICAgICAgICBib29sZWFuIG9uVXAoTW90aW9uRXZlbnQgZSk7CgogICAgICAgIHZvaWQgb25Mb25nUHJlc3MoTW90aW9uRXZlbnQgZSk7CiAgICB9CgogICAgcHJpdmF0ZSBmaW5hbCBHZXN0dXJlRGV0ZWN0b3IgbUdlc3R1cmVEZXRlY3RvcjsKICAgIHByaXZhdGUgZmluYWwgU2NhbGVHZXN0dXJlRGV0ZWN0b3IgbVNjYWxlRGV0ZWN0b3I7CiAgICBmaW5hbCBMaXN0ZW5lciBtTGlzdGVuZXI7CiAgICBib29sZWFuIGlzQWZ0ZXJMb25nUHJlc3M7CgogICAgcHVibGljIEdlc3R1cmVBbmRTY2FsZVJlY29nbml6ZXIoQ29udGV4dCBjb250ZXh0LCBMaXN0ZW5lciBsaXN0ZW5lcikgewogICAgICAgIG1MaXN0ZW5lciA9IGxpc3RlbmVyOwoKICAgICAgICBtR2VzdHVyZURldGVjdG9yID0gbmV3IEdlc3R1cmVEZXRlY3Rvcihjb250ZXh0LCBuZXcgR2VzdHVyZURldGVjdG9yLlNpbXBsZU9uR2VzdHVyZUxpc3RlbmVyKCkgewogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIGJvb2xlYW4gb25TY3JvbGwoTW90aW9uRXZlbnQgZTEsIE1vdGlvbkV2ZW50IGUyLCBmbG9hdCBkeCwgZmxvYXQgZHkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBtTGlzdGVuZXIub25TY3JvbGwoZTIsIGR4LCBkeSk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBwdWJsaWMgYm9vbGVhbiBvbkZsaW5nKE1vdGlvbkV2ZW50IGUxLCBNb3Rpb25FdmVudCBlMiwgZmxvYXQgdmVsb2NpdHlYLCBmbG9hdCB2ZWxvY2l0eVkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBtTGlzdGVuZXIub25GbGluZyhlMiwgdmVsb2NpdHlYLCB2ZWxvY2l0eVkpOwogICAgICAgICAgICB9CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIGJvb2xlYW4gb25Eb3duKE1vdGlvbkV2ZW50IGUpIHsKICAgICAgICAgICAgICAgIHJldHVybiBtTGlzdGVuZXIub25Eb3duKGUuZ2V0WCgpLCBlLmdldFkoKSk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBwdWJsaWMgdm9pZCBvbkxvbmdQcmVzcyhNb3Rpb25FdmVudCBlKSB7CiAgICAgICAgICAgICAgICBtTGlzdGVuZXIub25Mb25nUHJlc3MoZSk7CiAgICAgICAgICAgICAgICBpc0FmdGVyTG9uZ1ByZXNzID0gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgIH0sIG51bGwsIHRydWUgLyogaWdub3JlTXVsdGl0b3VjaCAqLyk7CgogICAgICAgIG1HZXN0dXJlRGV0ZWN0b3Iuc2V0T25Eb3VibGVUYXBMaXN0ZW5lcihuZXcgR2VzdHVyZURldGVjdG9yLk9uRG91YmxlVGFwTGlzdGVuZXIoKSB7CiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBwdWJsaWMgYm9vbGVhbiBvblNpbmdsZVRhcENvbmZpcm1lZChNb3Rpb25FdmVudCBlKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbUxpc3RlbmVyLm9uU2luZ2xlVGFwVXAoZSk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBwdWJsaWMgYm9vbGVhbiBvbkRvdWJsZVRhcChNb3Rpb25FdmVudCBlKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbUxpc3RlbmVyLm9uRG91YmxlVGFwKGUpOwogICAgICAgICAgICB9CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIGJvb2xlYW4gb25Eb3VibGVUYXBFdmVudChNb3Rpb25FdmVudCBlKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgIH0pOwoKICAgICAgICBtU2NhbGVEZXRlY3RvciA9IG5ldyBTY2FsZUdlc3R1cmVEZXRlY3Rvcihjb250ZXh0LCBuZXcgU2NhbGVHZXN0dXJlRGV0ZWN0b3IuU2ltcGxlT25TY2FsZUdlc3R1cmVMaXN0ZW5lcigpIHsKICAgICAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgICAgIHB1YmxpYyBib29sZWFuIG9uU2NhbGVCZWdpbihTY2FsZUdlc3R1cmVEZXRlY3RvciBkZXRlY3RvcikgewogICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBwdWJsaWMgYm9vbGVhbiBvblNjYWxlKFNjYWxlR2VzdHVyZURldGVjdG9yIGRldGVjdG9yKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbUxpc3RlbmVyLm9uU2NhbGUoZGV0ZWN0b3IuZ2V0Rm9jdXNYKCksIGRldGVjdG9yLmdldEZvY3VzWSgpLCBkZXRlY3Rvci5nZXRTY2FsZUZhY3RvcigpKTsKICAgICAgICAgICAgfQogICAgICAgIH0pOwogICAgICAgIG1TY2FsZURldGVjdG9yLnNldFF1aWNrU2NhbGVFbmFibGVkKGZhbHNlKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBvblRvdWNoRXZlbnQoTW90aW9uRXZlbnQgZXZlbnQpIHsKICAgICAgICBtR2VzdHVyZURldGVjdG9yLm9uVG91Y2hFdmVudChldmVudCk7CiAgICAgICAgbVNjYWxlRGV0ZWN0b3Iub25Ub3VjaEV2ZW50KGV2ZW50KTsKICAgICAgICBzd2l0Y2ggKGV2ZW50LmdldEFjdGlvbigpKSB7CiAgICAgICAgICAgIGNhc2UgTW90aW9uRXZlbnQuQUNUSU9OX0RPV046CiAgICAgICAgICAgICAgICBpc0FmdGVyTG9uZ1ByZXNzID0gZmFsc2U7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSBNb3Rpb25FdmVudC5BQ1RJT05fVVA6CiAgICAgICAgICAgICAgICBpZiAoIWlzQWZ0ZXJMb25nUHJlc3MpIHsKICAgICAgICAgICAgICAgICAgICAvLyBUaGlzIGJlaGF2aW91ciBpcyBkZXNpcmVkIHdoZW4gaW4gZS5nLiB2aW0gd2l0aCBtb3VzZSBldmVudHMsIHdoZXJlIHdlIGRvIG5vdAogICAgICAgICAgICAgICAgICAgIC8vIHdhbnQgdG8gbW92ZSB0aGUgY3Vyc29yIHdoZW4gbGlmdGluZyBmaW5nZXIgYWZ0ZXIgYSBsb25nIHByZXNzLgogICAgICAgICAgICAgICAgICAgIG1MaXN0ZW5lci5vblVwKGV2ZW50KTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgYm9vbGVhbiBpc0luUHJvZ3Jlc3MoKSB7CiAgICAgICAgcmV0dXJuIG1TY2FsZURldGVjdG9yLmlzSW5Qcm9ncmVzcygpOwogICAgfQoKfQo=
+package com.termux.view;
+
+import android.content.Context;
+import android.view.GestureDetector;
+import android.view.MotionEvent;
+import android.view.ScaleGestureDetector;
+
+/** A combination of {@link GestureDetector} and {@link ScaleGestureDetector}. */
+final class GestureAndScaleRecognizer {
+
+    public interface Listener {
+        boolean onSingleTapUp(MotionEvent e);
+
+        boolean onDoubleTap(MotionEvent e);
+
+        boolean onScroll(MotionEvent e2, float dx, float dy);
+
+        boolean onFling(MotionEvent e, float velocityX, float velocityY);
+
+        boolean onScale(float focusX, float focusY, float scale);
+
+        boolean onDown(float x, float y);
+
+        boolean onUp(MotionEvent e);
+
+        void onLongPress(MotionEvent e);
+    }
+
+    private final GestureDetector mGestureDetector;
+    private final ScaleGestureDetector mScaleDetector;
+    final Listener mListener;
+    boolean isAfterLongPress;
+
+    public GestureAndScaleRecognizer(Context context, Listener listener) {
+        mListener = listener;
+
+        mGestureDetector = new GestureDetector(context, new GestureDetector.SimpleOnGestureListener() {
+            @Override
+            public boolean onScroll(MotionEvent e1, MotionEvent e2, float dx, float dy) {
+                return mListener.onScroll(e2, dx, dy);
+            }
+
+            @Override
+            public boolean onFling(MotionEvent e1, MotionEvent e2, float velocityX, float velocityY) {
+                return mListener.onFling(e2, velocityX, velocityY);
+            }
+
+            @Override
+            public boolean onDown(MotionEvent e) {
+                return mListener.onDown(e.getX(), e.getY());
+            }
+
+            @Override
+            public void onLongPress(MotionEvent e) {
+                mListener.onLongPress(e);
+                isAfterLongPress = true;
+            }
+        }, null, true /* ignoreMultitouch */);
+
+        mGestureDetector.setOnDoubleTapListener(new GestureDetector.OnDoubleTapListener() {
+            @Override
+            public boolean onSingleTapConfirmed(MotionEvent e) {
+                return mListener.onSingleTapUp(e);
+            }
+
+            @Override
+            public boolean onDoubleTap(MotionEvent e) {
+                return mListener.onDoubleTap(e);
+            }
+
+            @Override
+            public boolean onDoubleTapEvent(MotionEvent e) {
+                return true;
+            }
+        });
+
+        mScaleDetector = new ScaleGestureDetector(context, new ScaleGestureDetector.SimpleOnScaleGestureListener() {
+            @Override
+            public boolean onScaleBegin(ScaleGestureDetector detector) {
+                return true;
+            }
+
+            @Override
+            public boolean onScale(ScaleGestureDetector detector) {
+                return mListener.onScale(detector.getFocusX(), detector.getFocusY(), detector.getScaleFactor());
+            }
+        });
+        mScaleDetector.setQuickScaleEnabled(false);
+    }
+
+    public void onTouchEvent(MotionEvent event) {
+        mGestureDetector.onTouchEvent(event);
+        mScaleDetector.onTouchEvent(event);
+        switch (event.getAction()) {
+            case MotionEvent.ACTION_DOWN:
+                isAfterLongPress = false;
+                break;
+            case MotionEvent.ACTION_UP:
+                if (!isAfterLongPress) {
+                    // This behaviour is desired when in e.g. vim with mouse events, where we do not
+                    // want to move the cursor when lifting finger after a long press.
+                    mListener.onUp(event);
+                }
+                break;
+        }
+    }
+
+    public boolean isInProgress() {
+        return mScaleDetector.isInProgress();
+    }
+
+}

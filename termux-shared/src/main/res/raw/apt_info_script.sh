@@ -1,1 +1,59 @@
-IyEvYmluL2Jhc2gKCnN1YnNjcmliZWRfcmVwb3NpdG9yaWVzKCkgewoJbG9jYWwgbWFpbl9zb3VyY2VzCgltYWluX3NvdXJjZXM9JChncmVwIC1QICdeXHMqZGViXHMnICJAVEVSTVVYX1BSRUZJWEAvZXRjL2FwdC9zb3VyY2VzLmxpc3QiKQoKCWlmIFsgLW4gIiRtYWluX3NvdXJjZXMiIF07IHRoZW4KCQllY2hvICIjIyMjIHNvdXJjZXMubGlzdCIKCQllY2hvICJcYCRtYWluX3NvdXJjZXNcYCIKCWZpCgoJbG9jYWwgZmlsZW5hbWUgcmVwb19wYWNrYWdlIHN1cGxfc291cmNlcwoJd2hpbGUgcmVhZCAtciBmaWxlbmFtZTsgZG8KCQlyZXBvX3BhY2thZ2U9JChkcGtnIC1TICIkZmlsZW5hbWUiIDI+L2Rldi9udWxsIHwgY3V0IC1kIDogLWYgMSkKCQlzdXBsX3NvdXJjZXM9JChncmVwIC1QICdeXHMqZGViXHMnICIkZmlsZW5hbWUiKQoKCQlpZiBbIC1uICIkc3VwbF9zb3VyY2VzIiBdOyB0aGVuCgkJCWlmIFsgLW4gIiRyZXBvX3BhY2thZ2UiIF07IHRoZW4KCQkJCWVjaG8gIiMjIyMgJHJlcG9fcGFja2FnZSAoc291cmNlcy5saXN0LmQvJChiYXNlbmFtZSAiJGZpbGVuYW1lIikpIgoJCQllbHNlCgkJCQllY2hvICIjIyMjIHNvdXJjZXMubGlzdC5kLyQoYmFzZW5hbWUgIiRmaWxlbmFtZSIpIgoJCQlmaQoJCQllY2hvICJcYCRzdXBsX3NvdXJjZXNcYCAgIgoJCWZpCglkb25lIDwgPChmaW5kICJAVEVSTVVYX1BSRUZJWEAvZXRjL2FwdC9zb3VyY2VzLmxpc3QuZCIgLW1heGRlcHRoIDEgISAtdHlwZSBkKQp9Cgp1cGRhdGFibGVfcGFja2FnZXMoKSB7Cglsb2NhbCB1cGRhdGFibGUKCglpZiBbICIkKGlkIC11KSIgPSAiMCIgXTsgdGhlbgoJCWVjaG8gIlJ1bm5pbmcgYXMgcm9vdC4gQ2Fubm90IGNoZWNrIHVwZGF0YWJsZSBwYWNrYWdlcy4iCgllbHNlCgkJYXB0IHVwZGF0ZSA+L2Rldi9udWxsIDI+JjEKCQl1cGRhdGFibGU9JChhcHQgbGlzdCAtLXVwZ3JhZGFibGUgMj4vZGV2L251bGwgfCB0YWlsIC1uICsyKQoKCQlpZiBbIC16ICIkdXBkYXRhYmxlIiBdO3RoZW4KCQkJZWNobyAiQWxsIHBhY2thZ2VzIHVwIHRvIGRhdGUiCgkJZWxzZQoJCQllY2hvICQnYGBgXG4nIiR1cGRhdGFibGUiJCdcbmBgYFxuJwoJCWZpCglmaQp9CgpvdXRwdXQ9IgojIyMgU3Vic2NyaWJlZCBSZXBvc2l0b3JpZXMKCiQoc3Vic2NyaWJlZF9yZXBvc2l0b3JpZXMpCiMjCgoKIyMjIFVwZGF0YWJsZSBQYWNrYWdlcwoKJCh1cGRhdGFibGVfcGFja2FnZXMpCiMjCgoiCgplY2hvICIkb3V0cHV0Igo=
+#!/bin/bash
+
+subscribed_repositories() {
+	local main_sources
+	main_sources=$(grep -P '^\s*deb\s' "@TERMUX_PREFIX@/etc/apt/sources.list")
+
+	if [ -n "$main_sources" ]; then
+		echo "#### sources.list"
+		echo "\`$main_sources\`"
+	fi
+
+	local filename repo_package supl_sources
+	while read -r filename; do
+		repo_package=$(dpkg -S "$filename" 2>/dev/null | cut -d : -f 1)
+		supl_sources=$(grep -P '^\s*deb\s' "$filename")
+
+		if [ -n "$supl_sources" ]; then
+			if [ -n "$repo_package" ]; then
+				echo "#### $repo_package (sources.list.d/$(basename "$filename"))"
+			else
+				echo "#### sources.list.d/$(basename "$filename")"
+			fi
+			echo "\`$supl_sources\`  "
+		fi
+	done < <(find "@TERMUX_PREFIX@/etc/apt/sources.list.d" -maxdepth 1 ! -type d)
+}
+
+updatable_packages() {
+	local updatable
+
+	if [ "$(id -u)" = "0" ]; then
+		echo "Running as root. Cannot check updatable packages."
+	else
+		apt update >/dev/null 2>&1
+		updatable=$(apt list --upgradable 2>/dev/null | tail -n +2)
+
+		if [ -z "$updatable" ];then
+			echo "All packages up to date"
+		else
+			echo $'```\n'"$updatable"$'\n```\n'
+		fi
+	fi
+}
+
+output="
+### Subscribed Repositories
+
+$(subscribed_repositories)
+##
+
+
+### Updatable Packages
+
+$(updatable_packages)
+##
+
+"
+
+echo "$output"

@@ -1,1 +1,84 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC50ZXJtdXguc2V0dGluZ3MucHJlZmVyZW5jZXM7CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5OdWxsYWJsZTsKCmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5sb2dnZXIuTG9nZ2VyOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQuYW5kcm9pZC5QYWNrYWdlVXRpbHM7CmltcG9ydCBjb20udGVybXV4LnNoYXJlZC5zZXR0aW5ncy5wcmVmZXJlbmNlcy5BcHBTaGFyZWRQcmVmZXJlbmNlczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNldHRpbmdzLnByZWZlcmVuY2VzLlNoYXJlZFByZWZlcmVuY2VVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5UZXJtdXhVdGlsczsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnRlcm11eC5zZXR0aW5ncy5wcmVmZXJlbmNlcy5UZXJtdXhQcmVmZXJlbmNlQ29uc3RhbnRzLlRFUk1VWF9BUElfQVBQOwppbXBvcnQgY29tLnRlcm11eC5zaGFyZWQudGVybXV4LlRlcm11eENvbnN0YW50czsKCnB1YmxpYyBjbGFzcyBUZXJtdXhBUElBcHBTaGFyZWRQcmVmZXJlbmNlcyBleHRlbmRzIEFwcFNoYXJlZFByZWZlcmVuY2VzIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgTE9HX1RBRyA9ICJUZXJtdXhBUElBcHBTaGFyZWRQcmVmZXJlbmNlcyI7CgogICAgcHJpdmF0ZSBUZXJtdXhBUElBcHBTaGFyZWRQcmVmZXJlbmNlcyhATm9uTnVsbCBDb250ZXh0IGNvbnRleHQpIHsKICAgICAgICBzdXBlcihjb250ZXh0LAogICAgICAgICAgICBTaGFyZWRQcmVmZXJlbmNlVXRpbHMuZ2V0UHJpdmF0ZVNoYXJlZFByZWZlcmVuY2VzKGNvbnRleHQsCiAgICAgICAgICAgICAgICBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0FQSV9ERUZBVUxUX1BSRUZFUkVOQ0VTX0ZJTEVfQkFTRU5BTUVfV0lUSE9VVF9FWFRFTlNJT04pLAogICAgICAgICAgICBTaGFyZWRQcmVmZXJlbmNlVXRpbHMuZ2V0UHJpdmF0ZUFuZE11bHRpUHJvY2Vzc1NoYXJlZFByZWZlcmVuY2VzKGNvbnRleHQsCiAgICAgICAgICAgICAgICBUZXJtdXhDb25zdGFudHMuVEVSTVVYX0FQSV9ERUZBVUxUX1BSRUZFUkVOQ0VTX0ZJTEVfQkFTRU5BTUVfV0lUSE9VVF9FWFRFTlNJT04pKTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgVGVybXV4QVBJQXBwU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gdG8gdXNlIHRvIGdldCB0aGUge0BsaW5rIENvbnRleHR9IG9mIHRoZQogICAgICogICAgICAgICAgICAgICAge0BsaW5rIFRlcm11eENvbnN0YW50cyNURVJNVVhfQVBJX1BBQ0tBR0VfTkFNRX0uCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIHtAbGluayBUZXJtdXhBUElBcHBTaGFyZWRQcmVmZXJlbmNlc30uIFRoaXMgd2lsbCB7QGNvZGUgbnVsbH0gaWYgYW4gZXhjZXB0aW9uIGlzIHJhaXNlZC4KICAgICAqLwogICAgQE51bGxhYmxlCiAgICBwdWJsaWMgc3RhdGljIFRlcm11eEFQSUFwcFNoYXJlZFByZWZlcmVuY2VzIGJ1aWxkKEBOb25OdWxsIGZpbmFsIENvbnRleHQgY29udGV4dCkgewogICAgICAgIENvbnRleHQgdGVybXV4QVBJUGFja2FnZUNvbnRleHQgPSBQYWNrYWdlVXRpbHMuZ2V0Q29udGV4dEZvclBhY2thZ2UoY29udGV4dCwgVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9BUElfUEFDS0FHRV9OQU1FKTsKICAgICAgICBpZiAodGVybXV4QVBJUGFja2FnZUNvbnRleHQgPT0gbnVsbCkKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgZWxzZQogICAgICAgICAgICByZXR1cm4gbmV3IFRlcm11eEFQSUFwcFNoYXJlZFByZWZlcmVuY2VzKHRlcm11eEFQSVBhY2thZ2VDb250ZXh0KTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB7QGxpbmsgVGVybXV4QVBJQXBwU2hhcmVkUHJlZmVyZW5jZXN9LgogICAgICoKICAgICAqIEBwYXJhbSBjb250ZXh0IFRoZSB7QGxpbmsgQ29udGV4dH0gdG8gdXNlIHRvIGdldCB0aGUge0BsaW5rIENvbnRleHR9IG9mIHRoZQogICAgICogICAgICAgICAgICAgICAge0BsaW5rIFRlcm11eENvbnN0YW50cyNURVJNVVhfQVBJX1BBQ0tBR0VfTkFNRX0uCiAgICAgKiBAcGFyYW0gZXhpdEFwcE9uRXJyb3IgSWYge0Bjb2RlIHRydWV9IGFuZCBmYWlsZWQgdG8gZ2V0IHBhY2thZ2UgY29udGV4dCwgdGhlbiBhIGRpYWxvZyB3aWxsCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgYmUgc2hvd24gd2hpY2ggd2hlbiBkaXNtaXNzZWQgd2lsbCBleGl0IHRoZSBhcHAuCiAgICAgKiBAcmV0dXJuIFJldHVybnMgdGhlIHtAbGluayBUZXJtdXhBUElBcHBTaGFyZWRQcmVmZXJlbmNlc30uIFRoaXMgd2lsbCB7QGNvZGUgbnVsbH0gaWYgYW4gZXhjZXB0aW9uIGlzIHJhaXNlZC4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBUZXJtdXhBUElBcHBTaGFyZWRQcmVmZXJlbmNlcyBidWlsZChATm9uTnVsbCBmaW5hbCBDb250ZXh0IGNvbnRleHQsIGZpbmFsIGJvb2xlYW4gZXhpdEFwcE9uRXJyb3IpIHsKICAgICAgICBDb250ZXh0IHRlcm11eEFQSVBhY2thZ2VDb250ZXh0ID0gVGVybXV4VXRpbHMuZ2V0Q29udGV4dEZvclBhY2thZ2VPckV4aXRBcHAoY29udGV4dCwgVGVybXV4Q29uc3RhbnRzLlRFUk1VWF9BUElfUEFDS0FHRV9OQU1FLCBleGl0QXBwT25FcnJvcik7CiAgICAgICAgaWYgKHRlcm11eEFQSVBhY2thZ2VDb250ZXh0ID09IG51bGwpCiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIGVsc2UKICAgICAgICAgICAgcmV0dXJuIG5ldyBUZXJtdXhBUElBcHBTaGFyZWRQcmVmZXJlbmNlcyh0ZXJtdXhBUElQYWNrYWdlQ29udGV4dCk7CiAgICB9CgoKCiAgICBwdWJsaWMgaW50IGdldExvZ0xldmVsKGJvb2xlYW4gcmVhZEZyb21GaWxlKSB7CiAgICAgICAgaWYgKHJlYWRGcm9tRmlsZSkKICAgICAgICAgICAgcmV0dXJuIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRJbnQobU11bHRpUHJvY2Vzc1NoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfQVBJX0FQUC5LRVlfTE9HX0xFVkVMLCBMb2dnZXIuREVGQVVMVF9MT0dfTEVWRUwpOwogICAgICAgIGVsc2UKICAgICAgICAgICAgcmV0dXJuIFNoYXJlZFByZWZlcmVuY2VVdGlscy5nZXRJbnQobVNoYXJlZFByZWZlcmVuY2VzLCBURVJNVVhfQVBJX0FQUC5LRVlfTE9HX0xFVkVMLCBMb2dnZXIuREVGQVVMVF9MT0dfTEVWRUwpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldExvZ0xldmVsKENvbnRleHQgY29udGV4dCwgaW50IGxvZ0xldmVsLCBib29sZWFuIGNvbW1pdFRvRmlsZSkgewogICAgICAgIGxvZ0xldmVsID0gTG9nZ2VyLnNldExvZ0xldmVsKGNvbnRleHQsIGxvZ0xldmVsKTsKICAgICAgICBTaGFyZWRQcmVmZXJlbmNlVXRpbHMuc2V0SW50KG1TaGFyZWRQcmVmZXJlbmNlcywgVEVSTVVYX0FQSV9BUFAuS0VZX0xPR19MRVZFTCwgbG9nTGV2ZWwsIGNvbW1pdFRvRmlsZSk7CiAgICB9CgoKICAgIHB1YmxpYyBpbnQgZ2V0TGFzdFBlbmRpbmdJbnRlbnRSZXF1ZXN0Q29kZSgpIHsKICAgICAgICByZXR1cm4gU2hhcmVkUHJlZmVyZW5jZVV0aWxzLmdldEludChtU2hhcmVkUHJlZmVyZW5jZXMsIFRFUk1VWF9BUElfQVBQLktFWV9MQVNUX1BFTkRJTkdfSU5URU5UX1JFUVVFU1RfQ09ERSwgVEVSTVVYX0FQSV9BUFAuREVGQVVMVF9WQUxVRV9LRVlfTEFTVF9QRU5ESU5HX0lOVEVOVF9SRVFVRVNUX0NPREUpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldExhc3RQZW5kaW5nSW50ZW50UmVxdWVzdENvZGUoaW50IGxhc3RQZW5kaW5nSW50ZW50UmVxdWVzdENvZGUpIHsKICAgICAgICBTaGFyZWRQcmVmZXJlbmNlVXRpbHMuc2V0SW50KG1TaGFyZWRQcmVmZXJlbmNlcywgVEVSTVVYX0FQSV9BUFAuS0VZX0xBU1RfUEVORElOR19JTlRFTlRfUkVRVUVTVF9DT0RFLCBsYXN0UGVuZGluZ0ludGVudFJlcXVlc3RDb2RlLCB0cnVlKTsKICAgIH0KCn0K
+package com.termux.shared.termux.settings.preferences;
+
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+import com.termux.shared.logger.Logger;
+import com.termux.shared.android.PackageUtils;
+import com.termux.shared.settings.preferences.AppSharedPreferences;
+import com.termux.shared.settings.preferences.SharedPreferenceUtils;
+import com.termux.shared.termux.TermuxUtils;
+import com.termux.shared.termux.settings.preferences.TermuxPreferenceConstants.TERMUX_API_APP;
+import com.termux.shared.termux.TermuxConstants;
+
+public class TermuxAPIAppSharedPreferences extends AppSharedPreferences {
+
+    private static final String LOG_TAG = "TermuxAPIAppSharedPreferences";
+
+    private TermuxAPIAppSharedPreferences(@NonNull Context context) {
+        super(context,
+            SharedPreferenceUtils.getPrivateSharedPreferences(context,
+                TermuxConstants.TERMUX_API_DEFAULT_PREFERENCES_FILE_BASENAME_WITHOUT_EXTENSION),
+            SharedPreferenceUtils.getPrivateAndMultiProcessSharedPreferences(context,
+                TermuxConstants.TERMUX_API_DEFAULT_PREFERENCES_FILE_BASENAME_WITHOUT_EXTENSION));
+    }
+
+    /**
+     * Get {@link TermuxAPIAppSharedPreferences}.
+     *
+     * @param context The {@link Context} to use to get the {@link Context} of the
+     *                {@link TermuxConstants#TERMUX_API_PACKAGE_NAME}.
+     * @return Returns the {@link TermuxAPIAppSharedPreferences}. This will {@code null} if an exception is raised.
+     */
+    @Nullable
+    public static TermuxAPIAppSharedPreferences build(@NonNull final Context context) {
+        Context termuxAPIPackageContext = PackageUtils.getContextForPackage(context, TermuxConstants.TERMUX_API_PACKAGE_NAME);
+        if (termuxAPIPackageContext == null)
+            return null;
+        else
+            return new TermuxAPIAppSharedPreferences(termuxAPIPackageContext);
+    }
+
+    /**
+     * Get {@link TermuxAPIAppSharedPreferences}.
+     *
+     * @param context The {@link Context} to use to get the {@link Context} of the
+     *                {@link TermuxConstants#TERMUX_API_PACKAGE_NAME}.
+     * @param exitAppOnError If {@code true} and failed to get package context, then a dialog will
+     *                       be shown which when dismissed will exit the app.
+     * @return Returns the {@link TermuxAPIAppSharedPreferences}. This will {@code null} if an exception is raised.
+     */
+    public static TermuxAPIAppSharedPreferences build(@NonNull final Context context, final boolean exitAppOnError) {
+        Context termuxAPIPackageContext = TermuxUtils.getContextForPackageOrExitApp(context, TermuxConstants.TERMUX_API_PACKAGE_NAME, exitAppOnError);
+        if (termuxAPIPackageContext == null)
+            return null;
+        else
+            return new TermuxAPIAppSharedPreferences(termuxAPIPackageContext);
+    }
+
+
+
+    public int getLogLevel(boolean readFromFile) {
+        if (readFromFile)
+            return SharedPreferenceUtils.getInt(mMultiProcessSharedPreferences, TERMUX_API_APP.KEY_LOG_LEVEL, Logger.DEFAULT_LOG_LEVEL);
+        else
+            return SharedPreferenceUtils.getInt(mSharedPreferences, TERMUX_API_APP.KEY_LOG_LEVEL, Logger.DEFAULT_LOG_LEVEL);
+    }
+
+    public void setLogLevel(Context context, int logLevel, boolean commitToFile) {
+        logLevel = Logger.setLogLevel(context, logLevel);
+        SharedPreferenceUtils.setInt(mSharedPreferences, TERMUX_API_APP.KEY_LOG_LEVEL, logLevel, commitToFile);
+    }
+
+
+    public int getLastPendingIntentRequestCode() {
+        return SharedPreferenceUtils.getInt(mSharedPreferences, TERMUX_API_APP.KEY_LAST_PENDING_INTENT_REQUEST_CODE, TERMUX_API_APP.DEFAULT_VALUE_KEY_LAST_PENDING_INTENT_REQUEST_CODE);
+    }
+
+    public void setLastPendingIntentRequestCode(int lastPendingIntentRequestCode) {
+        SharedPreferenceUtils.setInt(mSharedPreferences, TERMUX_API_APP.KEY_LAST_PENDING_INTENT_REQUEST_CODE, lastPendingIntentRequestCode, true);
+    }
+
+}

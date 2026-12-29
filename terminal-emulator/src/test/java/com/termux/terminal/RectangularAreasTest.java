@@ -1,1 +1,117 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKcHVibGljIGNsYXNzIFJlY3Rhbmd1bGFyQXJlYXNUZXN0IGV4dGVuZHMgVGVybWluYWxUZXN0Q2FzZSB7CgoJLyoqIGh0dHA6Ly93d3cudnQxMDAubmV0L2RvY3MvdnQ1MTAtcm0vREVDRlJBICovCglwdWJsaWMgdm9pZCB0ZXN0RmlsbFJlY3Rhbmd1bGFyQXJlYSgpIHsKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiXDAzM1s4OCR4IikuYXNzZXJ0TGluZXNBcmUoIlhYWCIsICJYWFgiLCAiWFhYIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIlwwMzNbODg7MTsxOzI7MTAkeCIpLmFzc2VydExpbmVzQXJlKCJYWFgiLCAiWFhYIiwgIiAgICIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJcMDMzWzg4OzI7MTszOzEwJHgiKS5hc3NlcnRMaW5lc0FyZSgiICAgIiwgIlhYWCIsICJYWFgiKTsKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiXDAzM1s4ODsxOzE7MTAwOzEkeCIpLmFzc2VydExpbmVzQXJlKCJYICAiLCAiWCAgIiwgIlggICIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJcMDMzWzg4OzE7MTsxMDA7MiR4IikuYXNzZXJ0TGluZXNBcmUoIlhYICIsICJYWCAiLCAiWFggIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIlwwMzNbODg7MTAwOzE7MTAwOzIkeCIpLmFzc2VydExpbmVzQXJlKCIgICAiLCAiICAgIiwgIiAgICIpOwoJfQoKCS8qKiBodHRwOi8vd3d3LnZ0MTAwLm5ldC9kb2NzL3Z0NTEwLXJtL0RFQ0VSQSAqLwoJcHVibGljIHZvaWQgdGVzdEVyYXNlUmVjdGFuZ3VsYXJBcmVhKCkgewoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERUZHSElcMDMzWyR6IikuYXNzZXJ0TGluZXNBcmUoIiAgICIsICIgICAiLCAiICAgIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIkFCQ0RFRkdISVwwMzNbMTsxOzI7MTAkeiIpLmFzc2VydExpbmVzQXJlKCIgICAiLCAiICAgIiwgIkdISSIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERUZHSElcMDMzWzI7MTszOzEwJHoiKS5hc3NlcnRMaW5lc0FyZSgiQUJDIiwgIiAgICIsICIgICAiKTsKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiQUJDREVGR0hJXDAzM1sxOzE7MTAwOzEkeiIpLmFzc2VydExpbmVzQXJlKCIgQkMiLCAiIEVGIiwgIiBISSIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERUZHSElcMDMzWzE7MTsxMDA7MiR6IikuYXNzZXJ0TGluZXNBcmUoIiAgQyIsICIgIEYiLCAiICBJIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIkFCQ0RFRkdISVwwMzNbMTAwOzE7MTAwOzIkeiIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiREVGIiwgIkdISSIpOwoKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiQVwwMzNbJHpCQyIpLmFzc2VydExpbmVzQXJlKCIgQkMiLCAiICAgIiwgIiAgICIpOwoJfQoKCS8qKiBodHRwOi8vd3d3LnZ0MTAwLm5ldC9kb2NzL3Z0NTEwLXJtL0RFQ1NFRCAqLwoJcHVibGljIHZvaWQgdGVzdFNlbGVjdGl2ZUVyYXNlSW5EaXNwbGF5KCkgewoJCS8vICR7Q1NJfTEicSBlbmFibGVzIHByb3RlY3Rpb24sICR7Q1NJfTAicSBkaXNhYmxlcyBpdC4KCQkvLyAke0NTSX0/JHswLDEsMn1KIiBlcmFzZXMgKDA9Y3Vyc29yIHRvIGVuZCwgMT1zdGFydCB0byBjdXJzb3IsIDI9Y29tcGxldGUgZGlzcGxheSkuCgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIkFCQ0RFRkdISVwwMzNbPzJKIikuYXNzZXJ0TGluZXNBcmUoIiAgICIsICIgICAiLCAiICAgIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIkFCQ1wwMzNbMVwicURFXDAzM1swXCJxRkdISVwwMzNbPzJKIikuYXNzZXJ0TGluZXNBcmUoIiAgICIsICJERSAiLCAiICAgIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIlwwMzNbMVwicUFCQ0RFXDAzM1swXCJxRkdISVwwMzNbPzJKIikuYXNzZXJ0TGluZXNBcmUoIkFCQyIsICJERSAiLCAiICAgIik7Cgl9CgoJLyoqIGh0dHA6Ly92dDEwMC5uZXQvZG9jcy92dDUxMC1ybS9ERUNTRUwgKi8KCXB1YmxpYyB2b2lkIHRlc3RTZWxlY3RpdmVFcmFzZUluTGluZSgpIHsKCQkvLyAke0NTSX0xInEgZW5hYmxlcyBwcm90ZWN0aW9uLCAke0NTSX0wInEgZGlzYWJsZXMgaXQuCgkJLy8gJHtDU0l9PyR7MCwxLDJ9SyIgZXJhc2VzICgwPWN1cnNvciB0byBlbmQsIDE9c3RhcnQgdG8gY3Vyc29yLCAyPWNvbXBsZXRlIGxpbmUpLgoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERUZHSElcMDMzWz8ySyIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiREVGIiwgIiAgICIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERVwwMzNbPzBLRkdISSIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiREVGIiwgIkdISSIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERVwwMzNbPzFLRkdISSIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiICBGIiwgIkdISSIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERVwwMzNbPzJLRkdISSIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiICBGIiwgIkdISSIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERUZHSElcMDMzWzI7MkhcMDMzWz8wSyIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiRCAgIiwgIkdISSIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNcMDMzWzFcInFEXDAzM1swXCJxRVwwMzNbPzJLRkdISSIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiRCBGIiwgIkdISSIpOwoJfQoKCS8qKiBodHRwOi8vd3d3LnZ0MTAwLm5ldC9kb2NzL3Z0NTEwLXJtL0RFQ1NFUkEgKi8KCXB1YmxpYyB2b2lkIHRlc3RTZWxlY3RpdmVFcmFzZUluUmVjdGFuZ2xlKCkgewoJCS8vICR7Q1NJfTEicSBlbmFibGVzIHByb3RlY3Rpb24sICR7Q1NJfTAicSBkaXNhYmxlcyBpdC4KCQkvLyAke0NTSX0/JHtUT1B9OyR7TEVGVH07JHtCT1RUT019OyR7UklHSFR9JHsiIGVyYXNlcy4KCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiQUJDREVGR0hJXDAzM1skeyIpLmFzc2VydExpbmVzQXJlKCIgICAiLCAiICAgIiwgIiAgICIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERUZHSElcMDMzWzE7MTsyOzEwJHsiKS5hc3NlcnRMaW5lc0FyZSgiICAgIiwgIiAgICIsICJHSEkiKTsKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiQUJDREVGR0hJXDAzM1syOzE7MzsxMCR7IikuYXNzZXJ0TGluZXNBcmUoIkFCQyIsICIgICAiLCAiICAgIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIkFCQ0RFRkdISVwwMzNbMTsxOzEwMDsxJHsiKS5hc3NlcnRMaW5lc0FyZSgiIEJDIiwgIiBFRiIsICIgSEkiKTsKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiQUJDREVGR0hJXDAzM1sxOzE7MTAwOzIkeyIpLmFzc2VydExpbmVzQXJlKCIgIEMiLCAiICBGIiwgIiAgSSIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERUZHSElcMDMzWzEwMDsxOzEwMDsyJHsiKS5hc3NlcnRMaW5lc0FyZSgiQUJDIiwgIkRFRiIsICJHSEkiKTsKCgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIkFCQ0RcMDMzWzFcInFFXDAzM1swXCJxRkdISVwwMzNbJHsiKS5hc3NlcnRMaW5lc0FyZSgiICAgIiwgIiBFICIsICIgICAiKTsKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiQUJDRFwwMzNbMVwicUVcMDMzWzBcInFGR0hJXDAzM1sxOzE7MjsxMCR7IikuYXNzZXJ0TGluZXNBcmUoIiAgICIsICIgRSAiLCAiR0hJIik7Cgl9CgoJLyoqIGh0dHA6Ly92dDEwMC5uZXQvZG9jcy92dDUxMC1ybS9ERUNDUkEgKi8KCXB1YmxpYyB2b2lkIHRlc3RSZWN0YW5ndWxhckNvcHkoKSB7CgkJLy8gIiR7Q1NJfSR7U1JDX1RPUH07JHtTUkNfTEVGVH07JHtTUkNfQk9UVE9NfTske1NSQ19SSUdIVH07JHtTUkNfUEFHRX07JHtEU1RfVE9QfTske0RTVF9MRUZUfTske0RTVF9QQUdFfVwkdiIKCQl3aXRoVGVybWluYWxTaXplZCg3LCAzKS5lbnRlclN0cmluZygiQUJDXHJcbkRFRlxyXG5HSElcMDMzWzE7MTsyOzI7MTsyOzU7MSR2IikuYXNzZXJ0TGluZXNBcmUoIkFCQyAgICAiLCAiREVGIEFCICIsICJHSEkgREUgIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoNywgMykuZW50ZXJTdHJpbmcoIkFCQ1xyXG5ERUZcclxuR0hJXDAzM1sxOzE7MzszOzE7MTs0OzEkdiIpLmFzc2VydExpbmVzQXJlKCJBQkNBQkMgIiwgIkRFRkRFRiAiLCAiR0hJR0hJICIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDcsIDMpLmVudGVyU3RyaW5nKCJBQkNcclxuREVGXHJcbkdISVwwMzNbMTsxOzM7MzsxOzE7MzsxJHYiKS5hc3NlcnRMaW5lc0FyZSgiQUJBQkMgICIsICJERURFRiAgIiwgIkdIR0hJICAiKTsKCQl3aXRoVGVybWluYWxTaXplZCg3LCAzKS5lbnRlclN0cmluZygiICAgQUJDXHJcbiAgIERFRlxyXG4gICBHSElcMDMzWzE7NDszOzY7MTsxOzE7MSR2IikuYXNzZXJ0TGluZXNBcmUoIkFCQ0FCQyAiLCAiREVGREVGICIsCgkJCQkiR0hJR0hJICIpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDcsIDMpLmVudGVyU3RyaW5nKCIgICBBQkNcclxuICAgREVGXHJcbiAgIEdISVwwMzNbMTs0OzM7NjsxOzE7MjsxJHYiKS5hc3NlcnRMaW5lc0FyZSgiIEFCQ0JDICIsICIgREVGRUYgIiwKCQkJCSIgR0hJSEkgIik7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIkFCQ1xyXG5ERUZcclxuR0hJXDAzM1sxOzE7MjsyOzE7MjsyOzEkdiIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiREFCIiwgIkdERSIpOwoKCQkvLyBFbmFibGUgJHtDU0l9PzZoIG9yaWdpbiBtb2RlIChERUNPTSkgYW5kICR7Q1NJfT82OWggZm9yIGxlZnQvcmlnaHQgbWFyZ2luIChERUNMUk1NKSBlbmFibGluZywgJHtDU0l9JHtMRUZUTUFSR0lOfTske1JJR0hUTUFSR0lOfXMKCQkvLyBmb3IgREVDU0xSTSBtYXJnaW4gc2V0dGluZy4KCQl3aXRoVGVybWluYWxTaXplZCg1LCA1KS5lbnRlclN0cmluZygiXDAzM1s/NmhcMDMzWz82OWhcMDMzWzI7NHMiKTsKCQllbnRlclN0cmluZygiQUJDREVGR0hJSksiKS5hc3NlcnRMaW5lc0FyZSgiIEFCQyAiLCAiIERFRiAiLCAiIEdISSAiLCAiIEpLICAiLCAiICAgICAiKTsKCQllbnRlclN0cmluZygiXDAzM1sxOzE7MjsyOzE7MjsyOzEkdiIpLmFzc2VydExpbmVzQXJlKCIgQUJDICIsICIgREFCICIsICIgR0RFICIsICIgSksgICIsICIgICAgICIpOwoJfQoKCS8qKiBodHRwOi8vdnQxMDAubmV0L2RvY3MvdnQ1MTAtcm0vREVDQ0FSQSAqLwoJcHVibGljIHZvaWQgdGVzdENoYW5nZUF0dHJpYnV0ZXNJblJlY3Rhbmd1bGFyQXJlYSgpIHsKCQlmaW5hbCBpbnQgYiA9IFRleHRTdHlsZS5DSEFSQUNURVJfQVRUUklCVVRFX0JPTEQ7CgkJLy8gIiR7Q1NJfSR7VE9QfTske0xFRlR9OyR7Qk9UVE9NfTske1JJR0hUfTske0FUVFJJQlVURVN9XCRyIgoJCXdpdGhUZXJtaW5hbFNpemVkKDMsIDMpLmVudGVyU3RyaW5nKCJBQkNERUZHSElcMDMzWzE7MTsyOzI7MSRyIikuYXNzZXJ0TGluZXNBcmUoIkFCQyIsICJERUYiLCAiR0hJIik7CgkJYXNzZXJ0RWZmZWN0QXR0cmlidXRlc1NldChlZmZlY3RMaW5lKGIsIGIsIGIpLCBlZmZlY3RMaW5lKGIsIGIsIDApLCBlZmZlY3RMaW5lKDAsIDAsIDApKTsKCgkJLy8gTm93IHdpdGggaHR0cDovL3d3dy52dDEwMC5uZXQvZG9jcy92dDUxMC1ybS9ERUNTQUNFICgiJHtDU0l9Mip4Iikgc3BlY2lmeWluZyByZWN0YW5nbGU6CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIlwwMzNbMip4QUJDREVGR0hJXDAzM1sxOzE7MjsyOzEkciIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiREVGIiwgIkdISSIpOwoJCWFzc2VydEVmZmVjdEF0dHJpYnV0ZXNTZXQoZWZmZWN0TGluZShiLCBiLCAwKSwgZWZmZWN0TGluZShiLCBiLCAwKSwgZWZmZWN0TGluZSgwLCAwLCAwKSk7Cgl9CgoJLyoqIGh0dHA6Ly92dDEwMC5uZXQvZG9jcy92dDUxMC1ybS9ERUNDQVJBICovCglwdWJsaWMgdm9pZCB0ZXN0UmV2ZXJzZUF0dHJpYnV0ZXNJblJlY3Rhbmd1bGFyQXJlYSgpIHsKCQlmaW5hbCBpbnQgYiA9IFRleHRTdHlsZS5DSEFSQUNURVJfQVRUUklCVVRFX0JPTEQ7CgkJZmluYWwgaW50IHUgPSBUZXh0U3R5bGUuQ0hBUkFDVEVSX0FUVFJJQlVURV9VTkRFUkxJTkU7CgkJZmluYWwgaW50IGJ1ID0gVGV4dFN0eWxlLkNIQVJBQ1RFUl9BVFRSSUJVVEVfQk9MRCB8IFRleHRTdHlsZS5DSEFSQUNURVJfQVRUUklCVVRFX1VOREVSTElORTsKCQkvLyAiJHtDU0l9JHtUT1B9OyR7TEVGVH07JHtCT1RUT019OyR7UklHSFR9OyR7QVRUUklCVVRFU31cJHQiCgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIkFCQ0RFRkdISVwwMzNbMTsxOzI7MjsxJHQiKS5hc3NlcnRMaW5lc0FyZSgiQUJDIiwgIkRFRiIsICJHSEkiKTsKCQlhc3NlcnRFZmZlY3RBdHRyaWJ1dGVzU2V0KGVmZmVjdExpbmUoYiwgYiwgYiksIGVmZmVjdExpbmUoYiwgYiwgMCksIGVmZmVjdExpbmUoMCwgMCwgMCkpOwoKCQkvLyBOb3cgd2l0aCBodHRwOi8vd3d3LnZ0MTAwLm5ldC9kb2NzL3Z0NTEwLXJtL0RFQ1NBQ0UgKCIke0NTSX0yKngiKSBzcGVjaWZ5aW5nIHJlY3RhbmdsZToKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiXDAzM1syKnhBQkNERUZHSElcMDMzWzE7MTsyOzI7MSR0IikuYXNzZXJ0TGluZXNBcmUoIkFCQyIsICJERUYiLCAiR0hJIik7CgkJYXNzZXJ0RWZmZWN0QXR0cmlidXRlc1NldChlZmZlY3RMaW5lKGIsIGIsIDApLCBlZmZlY3RMaW5lKGIsIGIsIDApLCBlZmZlY3RMaW5lKDAsIDAsIDApKTsKCgkJLy8gQ2hlY2sgcmV2ZXJzYWwgYnkgaW5pdGlhbGx5IGJvbGRpbmcgdGhlIEI6CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIlwwMzNbMip4QVwwMzNbMW1CXDAzM1swbUNERUZHSElcMDMzWzE7MTsyOzI7MSR0IikuYXNzZXJ0TGluZXNBcmUoIkFCQyIsICJERUYiLCAiR0hJIik7CgkJYXNzZXJ0RWZmZWN0QXR0cmlidXRlc1NldChlZmZlY3RMaW5lKGIsIDAsIDApLCBlZmZlY3RMaW5lKGIsIGIsIDApLCBlZmZlY3RMaW5lKDAsIDAsIDApKTsKCgkJLy8gQ2hlY2sgcmV2ZXJzYWwgYnkgaW5pdGlhbGx5IHVuZGVybGluaW5nIEEsIGJvbGRpbmcgQiwgdGhlbiByZXZlcnNpbmcgYm90aCBib2xkIGFuZCB1bmRlcmxpbmU6CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMykuZW50ZXJTdHJpbmcoIlwwMzNbMip4XDAzM1s0bUFcMDMzWzBtXDAzM1sxbUJcMDMzWzBtQ0RFRkdISVwwMzNbMTsxOzI7MjsxOzQkdCIpLmFzc2VydExpbmVzQXJlKCJBQkMiLCAiREVGIiwKCQkJCSJHSEkiKTsKCQlhc3NlcnRFZmZlY3RBdHRyaWJ1dGVzU2V0KGVmZmVjdExpbmUoYiwgdSwgMCksIGVmZmVjdExpbmUoYnUsIGJ1LCAwKSwgZWZmZWN0TGluZSgwLCAwLCAwKSk7Cgl9Cgp9Cg==
+package com.termux.terminal;
+
+public class RectangularAreasTest extends TerminalTestCase {
+
+	/** http://www.vt100.net/docs/vt510-rm/DECFRA */
+	public void testFillRectangularArea() {
+		withTerminalSized(3, 3).enterString("\033[88$x").assertLinesAre("XXX", "XXX", "XXX");
+		withTerminalSized(3, 3).enterString("\033[88;1;1;2;10$x").assertLinesAre("XXX", "XXX", "   ");
+		withTerminalSized(3, 3).enterString("\033[88;2;1;3;10$x").assertLinesAre("   ", "XXX", "XXX");
+		withTerminalSized(3, 3).enterString("\033[88;1;1;100;1$x").assertLinesAre("X  ", "X  ", "X  ");
+		withTerminalSized(3, 3).enterString("\033[88;1;1;100;2$x").assertLinesAre("XX ", "XX ", "XX ");
+		withTerminalSized(3, 3).enterString("\033[88;100;1;100;2$x").assertLinesAre("   ", "   ", "   ");
+	}
+
+	/** http://www.vt100.net/docs/vt510-rm/DECERA */
+	public void testEraseRectangularArea() {
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[$z").assertLinesAre("   ", "   ", "   ");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[1;1;2;10$z").assertLinesAre("   ", "   ", "GHI");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[2;1;3;10$z").assertLinesAre("ABC", "   ", "   ");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[1;1;100;1$z").assertLinesAre(" BC", " EF", " HI");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[1;1;100;2$z").assertLinesAre("  C", "  F", "  I");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[100;1;100;2$z").assertLinesAre("ABC", "DEF", "GHI");
+
+		withTerminalSized(3, 3).enterString("A\033[$zBC").assertLinesAre(" BC", "   ", "   ");
+	}
+
+	/** http://www.vt100.net/docs/vt510-rm/DECSED */
+	public void testSelectiveEraseInDisplay() {
+		// ${CSI}1"q enables protection, ${CSI}0"q disables it.
+		// ${CSI}?${0,1,2}J" erases (0=cursor to end, 1=start to cursor, 2=complete display).
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[?2J").assertLinesAre("   ", "   ", "   ");
+		withTerminalSized(3, 3).enterString("ABC\033[1\"qDE\033[0\"qFGHI\033[?2J").assertLinesAre("   ", "DE ", "   ");
+		withTerminalSized(3, 3).enterString("\033[1\"qABCDE\033[0\"qFGHI\033[?2J").assertLinesAre("ABC", "DE ", "   ");
+	}
+
+	/** http://vt100.net/docs/vt510-rm/DECSEL */
+	public void testSelectiveEraseInLine() {
+		// ${CSI}1"q enables protection, ${CSI}0"q disables it.
+		// ${CSI}?${0,1,2}K" erases (0=cursor to end, 1=start to cursor, 2=complete line).
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[?2K").assertLinesAre("ABC", "DEF", "   ");
+		withTerminalSized(3, 3).enterString("ABCDE\033[?0KFGHI").assertLinesAre("ABC", "DEF", "GHI");
+		withTerminalSized(3, 3).enterString("ABCDE\033[?1KFGHI").assertLinesAre("ABC", "  F", "GHI");
+		withTerminalSized(3, 3).enterString("ABCDE\033[?2KFGHI").assertLinesAre("ABC", "  F", "GHI");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[2;2H\033[?0K").assertLinesAre("ABC", "D  ", "GHI");
+		withTerminalSized(3, 3).enterString("ABC\033[1\"qD\033[0\"qE\033[?2KFGHI").assertLinesAre("ABC", "D F", "GHI");
+	}
+
+	/** http://www.vt100.net/docs/vt510-rm/DECSERA */
+	public void testSelectiveEraseInRectangle() {
+		// ${CSI}1"q enables protection, ${CSI}0"q disables it.
+		// ${CSI}?${TOP};${LEFT};${BOTTOM};${RIGHT}${" erases.
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[${").assertLinesAre("   ", "   ", "   ");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[1;1;2;10${").assertLinesAre("   ", "   ", "GHI");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[2;1;3;10${").assertLinesAre("ABC", "   ", "   ");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[1;1;100;1${").assertLinesAre(" BC", " EF", " HI");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[1;1;100;2${").assertLinesAre("  C", "  F", "  I");
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[100;1;100;2${").assertLinesAre("ABC", "DEF", "GHI");
+
+		withTerminalSized(3, 3).enterString("ABCD\033[1\"qE\033[0\"qFGHI\033[${").assertLinesAre("   ", " E ", "   ");
+		withTerminalSized(3, 3).enterString("ABCD\033[1\"qE\033[0\"qFGHI\033[1;1;2;10${").assertLinesAre("   ", " E ", "GHI");
+	}
+
+	/** http://vt100.net/docs/vt510-rm/DECCRA */
+	public void testRectangularCopy() {
+		// "${CSI}${SRC_TOP};${SRC_LEFT};${SRC_BOTTOM};${SRC_RIGHT};${SRC_PAGE};${DST_TOP};${DST_LEFT};${DST_PAGE}\$v"
+		withTerminalSized(7, 3).enterString("ABC\r\nDEF\r\nGHI\033[1;1;2;2;1;2;5;1$v").assertLinesAre("ABC    ", "DEF AB ", "GHI DE ");
+		withTerminalSized(7, 3).enterString("ABC\r\nDEF\r\nGHI\033[1;1;3;3;1;1;4;1$v").assertLinesAre("ABCABC ", "DEFDEF ", "GHIGHI ");
+		withTerminalSized(7, 3).enterString("ABC\r\nDEF\r\nGHI\033[1;1;3;3;1;1;3;1$v").assertLinesAre("ABABC  ", "DEDEF  ", "GHGHI  ");
+		withTerminalSized(7, 3).enterString("   ABC\r\n   DEF\r\n   GHI\033[1;4;3;6;1;1;1;1$v").assertLinesAre("ABCABC ", "DEFDEF ",
+				"GHIGHI ");
+		withTerminalSized(7, 3).enterString("   ABC\r\n   DEF\r\n   GHI\033[1;4;3;6;1;1;2;1$v").assertLinesAre(" ABCBC ", " DEFEF ",
+				" GHIHI ");
+		withTerminalSized(3, 3).enterString("ABC\r\nDEF\r\nGHI\033[1;1;2;2;1;2;2;1$v").assertLinesAre("ABC", "DAB", "GDE");
+
+		// Enable ${CSI}?6h origin mode (DECOM) and ${CSI}?69h for left/right margin (DECLRMM) enabling, ${CSI}${LEFTMARGIN};${RIGHTMARGIN}s
+		// for DECSLRM margin setting.
+		withTerminalSized(5, 5).enterString("\033[?6h\033[?69h\033[2;4s");
+		enterString("ABCDEFGHIJK").assertLinesAre(" ABC ", " DEF ", " GHI ", " JK  ", "     ");
+		enterString("\033[1;1;2;2;1;2;2;1$v").assertLinesAre(" ABC ", " DAB ", " GDE ", " JK  ", "     ");
+	}
+
+	/** http://vt100.net/docs/vt510-rm/DECCARA */
+	public void testChangeAttributesInRectangularArea() {
+		final int b = TextStyle.CHARACTER_ATTRIBUTE_BOLD;
+		// "${CSI}${TOP};${LEFT};${BOTTOM};${RIGHT};${ATTRIBUTES}\$r"
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[1;1;2;2;1$r").assertLinesAre("ABC", "DEF", "GHI");
+		assertEffectAttributesSet(effectLine(b, b, b), effectLine(b, b, 0), effectLine(0, 0, 0));
+
+		// Now with http://www.vt100.net/docs/vt510-rm/DECSACE ("${CSI}2*x") specifying rectangle:
+		withTerminalSized(3, 3).enterString("\033[2*xABCDEFGHI\033[1;1;2;2;1$r").assertLinesAre("ABC", "DEF", "GHI");
+		assertEffectAttributesSet(effectLine(b, b, 0), effectLine(b, b, 0), effectLine(0, 0, 0));
+	}
+
+	/** http://vt100.net/docs/vt510-rm/DECCARA */
+	public void testReverseAttributesInRectangularArea() {
+		final int b = TextStyle.CHARACTER_ATTRIBUTE_BOLD;
+		final int u = TextStyle.CHARACTER_ATTRIBUTE_UNDERLINE;
+		final int bu = TextStyle.CHARACTER_ATTRIBUTE_BOLD | TextStyle.CHARACTER_ATTRIBUTE_UNDERLINE;
+		// "${CSI}${TOP};${LEFT};${BOTTOM};${RIGHT};${ATTRIBUTES}\$t"
+		withTerminalSized(3, 3).enterString("ABCDEFGHI\033[1;1;2;2;1$t").assertLinesAre("ABC", "DEF", "GHI");
+		assertEffectAttributesSet(effectLine(b, b, b), effectLine(b, b, 0), effectLine(0, 0, 0));
+
+		// Now with http://www.vt100.net/docs/vt510-rm/DECSACE ("${CSI}2*x") specifying rectangle:
+		withTerminalSized(3, 3).enterString("\033[2*xABCDEFGHI\033[1;1;2;2;1$t").assertLinesAre("ABC", "DEF", "GHI");
+		assertEffectAttributesSet(effectLine(b, b, 0), effectLine(b, b, 0), effectLine(0, 0, 0));
+
+		// Check reversal by initially bolding the B:
+		withTerminalSized(3, 3).enterString("\033[2*xA\033[1mB\033[0mCDEFGHI\033[1;1;2;2;1$t").assertLinesAre("ABC", "DEF", "GHI");
+		assertEffectAttributesSet(effectLine(b, 0, 0), effectLine(b, b, 0), effectLine(0, 0, 0));
+
+		// Check reversal by initially underlining A, bolding B, then reversing both bold and underline:
+		withTerminalSized(3, 3).enterString("\033[2*x\033[4mA\033[0m\033[1mB\033[0mCDEFGHI\033[1;1;2;2;1;4$t").assertLinesAre("ABC", "DEF",
+				"GHI");
+		assertEffectAttributesSet(effectLine(b, u, 0), effectLine(bu, bu, 0), effectLine(0, 0, 0));
+	}
+
+}

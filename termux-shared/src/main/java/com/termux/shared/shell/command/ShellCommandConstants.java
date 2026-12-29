@@ -1,1 +1,75 @@
-cGFja2FnZSBjb20udGVybXV4LnNoYXJlZC5zaGVsbC5jb21tYW5kOwoKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLmVycm9ycy5FcnJubzsKaW1wb3J0IGNvbS50ZXJtdXguc2hhcmVkLnNoZWxsLmNvbW1hbmQucmVzdWx0LlJlc3VsdENvbmZpZzsKCmltcG9ydCBqYXZhLnV0aWwuRm9ybWF0dGVyOwppbXBvcnQgamF2YS51dGlsLklsbGVnYWxGb3JtYXRFeGNlcHRpb247CgpwdWJsaWMgY2xhc3MgU2hlbGxDb21tYW5kQ29uc3RhbnRzIHsKCiAgICAvKioKICAgICAqIENsYXNzIHRvIHNlbmQgYmFjayByZXN1bHRzIG9mIGNvbW1hbmRzIHRvIHRoZWlyIGNhbGxlcnMgbGlrZSBwbHVnaW4gb3IgM3JkIHBhcnR5IGFwcHMuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgUkVTVUxUX1NFTkRFUiB7CgogICAgICAgIC8qCiAgICAgICAgICogVGhlIGRlZmF1bHQgYEZvcm1hdHRlcmAgZm9ybWF0IHN0cmluZ3MgdG8gdXNlIGZvciBgUmVzdWx0Q29uZmlnI3Jlc3VsdEZpbGVCYXNlbmFtZWAKICAgICAgICAgKiBpZiBgUmVzdWx0Q29uZmlnI3Jlc3VsdFNpbmdsZUZpbGVgIGlzIGB0cnVlYC4KICAgICAgICAgKi8KCiAgICAgICAgLyoqIFRoZSB7QGxpbmsgRm9ybWF0dGVyfSBmb3JtYXQgc3RyaW5nIGZvciBzdWNjZXNzIGlmIG9ubHkgYHN0ZG91dGAgbmVlZHMgdG8gYmUgd3JpdHRlbiB0bwogICAgICAgICAqIHtAbGluayBSZXN1bHRDb25maWcjcmVzdWx0RmlsZUJhc2VuYW1lfSB3aGVyZSBgc3Rkb3V0YCBtYXBzIHRvIGAlMSRzYC4KICAgICAgICAgKiBUaGlzIGlzIHVzZWQgd2hlbiBgZXJyYCBlcXVhbHMge0BsaW5rIEVycm5vI0VSUk5PX1NVQ0NFU1N9ICgtMSkgYW5kIGBzdGRlcnJgIGlzIGVtcHR5CiAgICAgICAgICogYW5kIGBleGl0X2NvZGVgIGVxdWFscyBgMGAgYW5kIHtAbGluayBSZXN1bHRDb25maWcjcmVzdWx0RmlsZU91dHB1dEZvcm1hdH0gaXMgbm90IHBhc3NlZC4gKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBGT1JNQVRfU1VDQ0VTU19TVERPVVQgPSAiJTEkcyVuIjsKICAgICAgICAvKiogVGhlIHtAbGluayBGb3JtYXR0ZXJ9IGZvcm1hdCBzdHJpbmcgZm9yIHN1Y2Nlc3MgaWYgYHN0ZG91dGAgYW5kIGBleGl0X2NvZGVgIG5lZWQgdG8gYmUgd3JpdHRlbiB0bwogICAgICAgICAqIHtAbGluayBSZXN1bHRDb25maWcjcmVzdWx0RmlsZUJhc2VuYW1lfSB3aGVyZSBgc3Rkb3V0YCBtYXBzIHRvIGAlMSRzYCBhbmQgYGV4aXRfY29kZWAgdG8gYCUyJHNgLgogICAgICAgICAqIFRoaXMgaXMgdXNlZCB3aGVuIGBlcnJgIGVxdWFscyB7QGxpbmsgRXJybm8jRVJSTk9fU1VDQ0VTU30gKC0xKSBhbmQgYHN0ZGVycmAgaXMgZW1wdHkKICAgICAgICAgKiBhbmQgYGV4aXRfY29kZWAgZG9lcyBub3QgZXF1YWwgYDBgIGFuZCB7QGxpbmsgUmVzdWx0Q29uZmlnI3Jlc3VsdEZpbGVPdXRwdXRGb3JtYXR9IGlzIG5vdCBwYXNzZWQuCiAgICAgICAgICogVGhlIGV4aXQgY29kZSB3aWxsIGJlIHBsYWNlZCBpbiBhIG1hcmtkb3duIGlubGluZSBjb2RlLiAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEZPUk1BVF9TVUNDRVNTX1NURE9VVF9fRVhJVF9DT0RFID0gIiUxJHMlbiVuJW4lbmV4aXRfY29kZT0lMiRzJW4iOwogICAgICAgIC8qKiBUaGUge0BsaW5rIEZvcm1hdHRlcn0gZm9ybWF0IHN0cmluZyBmb3Igc3VjY2VzcyBpZiBgc3Rkb3V0YCwgYHN0ZGVycmAgYW5kIGBleGl0X2NvZGVgIG5lZWQgdG8gYmUKICAgICAgICAgKiB3cml0dGVuIHRvIHtAbGluayBSZXN1bHRDb25maWcjcmVzdWx0RmlsZUJhc2VuYW1lfSB3aGVyZSBgc3Rkb3V0YCBtYXBzIHRvIGAlMSRzYCwgYHN0ZGVycmAKICAgICAgICAgKiBtYXBzIHRvIGAlMiRzYCBhbmQgYGV4aXRfY29kZWAgdG8gYCUzJHNgLgogICAgICAgICAqIFRoaXMgaXMgdXNlZCB3aGVuIGBlcnJgIGVxdWFscyB7QGxpbmsgRXJybm8jRVJSTk9fU1VDQ0VTU30gKC0xKSBhbmQgYHN0ZGVycmAgaXMgbm90IGVtcHR5CiAgICAgICAgICogYW5kIHtAbGluayBSZXN1bHRDb25maWcjcmVzdWx0RmlsZU91dHB1dEZvcm1hdH0gaXMgbm90IHBhc3NlZC4KICAgICAgICAgKiBUaGUgc3Rkb3V0IGFuZCBzdGRlcnIgd2lsbCBiZSBwbGFjZWQgaW4gYSBtYXJrZG93biBjb2RlIGJsb2NrLiBUaGUgZXhpdCBjb2RlIHdpbGwgYmUgcGxhY2VkCiAgICAgICAgICogaW4gYSBtYXJrZG93biBpbmxpbmUgY29kZS4gVGhlIHN1cnJvdW5kaW5nIGJhY2t0aWNrcyB3aWxsIGJlIDMgbW9yZSB0aGFuIHRoZSBjb25zZWN1dGl2ZQogICAgICAgICAqIGJhY2t0aWNrcyBpbiBhbnkgcGFyYW1ldGVyIGl0c2VsZiBmb3IgY29kZSBibG9ja3MuICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgRk9STUFUX1NVQ0NFU1NfU1RET1VUX19TVERFUlJfX0VYSVRfQ09ERSA9ICJzdGRvdXQ9JW4lMSRzJW4lbiVuJW5zdGRlcnI9JW4lMiRzJW4lbiVuJW5leGl0X2NvZGU9JTMkcyVuIjsKICAgICAgICAvKiogVGhlIHtAbGluayBGb3JtYXR0ZXJ9IGZvcm1hdCBzdHJpbmcgZm9yIGZhaWx1cmUgaWYgYGVycmAsIGBlcnJtc2dgKGBlcnJvcmApLCBgc3Rkb3V0YCwKICAgICAgICAgKiBgc3RkZXJyYCBhbmQgYGV4aXRfY29kZWAgbmVlZCB0byBiZSB3cml0dGVuIHRvIHtAbGluayBSZXN1bHRDb25maWcjcmVzdWx0RmlsZUJhc2VuYW1lfSB3aGVyZQogICAgICAgICAqIGBlcnJgIG1hcHMgdG8gYCUxJHNgLCBgZXJybXNnYCBtYXBzIHRvIGAlMiRzYCwgYHN0ZG91dGAgbWFwcwogICAgICAgICAqIHRvIGAlMyRzYCwgYHN0ZGVycmAgdG8gYCU0JHNgIGFuZCBgZXhpdF9jb2RlYCBtYXBzIHRvIGAlNSRzYC4KICAgICAgICAgKiBEbyBub3QgZGVmaW5lIGFuIGFyZ3VtZW50IGdyZWF0ZXIgdGhhbiBgNWAsIGxpa2UgYCU2JHNgIGlmIHlvdSBjaGFuZ2UgdGhpcyB2YWx1ZSBzaW5jZSBpdCB3aWxsCiAgICAgICAgICogcmFpc2Uge0BsaW5rIElsbGVnYWxGb3JtYXRFeGNlcHRpb259LgogICAgICAgICAqIFRoaXMgaXMgdXNlZCB3aGVuIGBlcnJgIGRvZXMgbm90IGVxdWFsIHtAbGluayBFcnJubyNFUlJOT19TVUNDRVNTfSAoLTEpIGFuZAogICAgICAgICAqIHtAbGluayBSZXN1bHRDb25maWcjcmVzdWx0RmlsZUVycm9yRm9ybWF0fSBpcyBub3QgcGFzc2VkLgogICAgICAgICAqIFRoZSBlcnJtc2csIHN0ZG91dCBhbmQgc3RkZXJyIHdpbGwgYmUgcGxhY2VkIGluIGEgbWFya2Rvd24gY29kZSBibG9jay4gVGhlIGVyciBhbmQgZXhpdCBjb2RlCiAgICAgICAgICogd2lsbCBiZSBwbGFjZWQgaW4gYSBtYXJrZG93biBpbmxpbmUgY29kZS4gVGhlIHN1cnJvdW5kaW5nIGJhY2t0aWNrcyB3aWxsIGJlIDMgbW9yZSB0aGFuCiAgICAgICAgICogdGhlIGNvbnNlY3V0aXZlIGJhY2t0aWNrcyBpbiBhbnkgcGFyYW1ldGVyIGl0c2VsZiBmb3IgY29kZSBibG9ja3MuIFRoZSBzdGRvdXQsIHN0ZGVycgogICAgICAgICAqIGFuZCBleGl0IGNvZGUgbWF5IGJlIGVtcHR5IHdpdGhvdXQgYW55IHN1cnJvdW5kaW5nIGJhY2t0aWNrcyBpZiBub3Qgc2V0LiAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIEZPUk1BVF9GQUlMRURfRVJSX19FUlJNU0dfX1NURE9VVF9fU1RERVJSX19FWElUX0NPREUgPSAiZXJyPSUxJHMlbiVuJW4lbmVycm1zZz0lbiUyJHMlbiVuJW4lbnN0ZG91dD0lbiUzJHMlbiVuJW4lbnN0ZGVycj0lbiU0JHMlbiVuJW4lbmV4aXRfY29kZT0lNSRzJW4iOwoKCgogICAgICAgIC8qCiAgICAgICAgICogVGhlIGRlZmF1bHQgcHJlZml4ZXMgdG8gdXNlIGZvciByZXN1bHQgZmlsZXMgdW5kZXIgYFJlc3VsdENvbmZpZyNyZXN1bHREaXJlY3RvcnlQYXRoYAogICAgICAgICAqIGlmIGBSZXN1bHRDb25maWcjcmVzdWx0U2luZ2xlRmlsZWAgaXMgYGZhbHNlYC4KICAgICAgICAgKi8KCiAgICAgICAgLyoqIFRoZSBwcmVmaXggZm9yIHRoZSBlcnIgcmVzdWx0IGZpbGUuICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUkVTVUxUX0ZJTEVfRVJSX1BSRUZJWCA9ICJlcnIiOwogICAgICAgIC8qKiBUaGUgcHJlZml4IGZvciB0aGUgZXJybXNnIHJlc3VsdCBmaWxlLiAqLwogICAgICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIFJFU1VMVF9GSUxFX0VSUk1TR19QUkVGSVggPSAiZXJybXNnIjsKICAgICAgICAvKiogVGhlIHByZWZpeCBmb3IgdGhlIHN0ZG91dCByZXN1bHQgZmlsZS4gKi8KICAgICAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBSRVNVTFRfRklMRV9TVERPVVRfUFJFRklYID0gInN0ZG91dCI7CiAgICAgICAgLyoqIFRoZSBwcmVmaXggZm9yIHRoZSBzdGRlcnIgcmVzdWx0IGZpbGUuICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUkVTVUxUX0ZJTEVfU1RERVJSX1BSRUZJWCA9ICJzdGRlcnIiOwogICAgICAgIC8qKiBUaGUgcHJlZml4IGZvciB0aGUgZXhpdENvZGUgcmVzdWx0IGZpbGUuICovCiAgICAgICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUkVTVUxUX0ZJTEVfRVhJVF9DT0RFX1BSRUZJWCA9ICJleGl0X2NvZGUiOwoKICAgIH0KCn0K
+package com.termux.shared.shell.command;
+
+import com.termux.shared.errors.Errno;
+import com.termux.shared.shell.command.result.ResultConfig;
+
+import java.util.Formatter;
+import java.util.IllegalFormatException;
+
+public class ShellCommandConstants {
+
+    /**
+     * Class to send back results of commands to their callers like plugin or 3rd party apps.
+     */
+    public static final class RESULT_SENDER {
+
+        /*
+         * The default `Formatter` format strings to use for `ResultConfig#resultFileBasename`
+         * if `ResultConfig#resultSingleFile` is `true`.
+         */
+
+        /** The {@link Formatter} format string for success if only `stdout` needs to be written to
+         * {@link ResultConfig#resultFileBasename} where `stdout` maps to `%1$s`.
+         * This is used when `err` equals {@link Errno#ERRNO_SUCCESS} (-1) and `stderr` is empty
+         * and `exit_code` equals `0` and {@link ResultConfig#resultFileOutputFormat} is not passed. */
+        public static final String FORMAT_SUCCESS_STDOUT = "%1$s%n";
+        /** The {@link Formatter} format string for success if `stdout` and `exit_code` need to be written to
+         * {@link ResultConfig#resultFileBasename} where `stdout` maps to `%1$s` and `exit_code` to `%2$s`.
+         * This is used when `err` equals {@link Errno#ERRNO_SUCCESS} (-1) and `stderr` is empty
+         * and `exit_code` does not equal `0` and {@link ResultConfig#resultFileOutputFormat} is not passed.
+         * The exit code will be placed in a markdown inline code. */
+        public static final String FORMAT_SUCCESS_STDOUT__EXIT_CODE = "%1$s%n%n%n%nexit_code=%2$s%n";
+        /** The {@link Formatter} format string for success if `stdout`, `stderr` and `exit_code` need to be
+         * written to {@link ResultConfig#resultFileBasename} where `stdout` maps to `%1$s`, `stderr`
+         * maps to `%2$s` and `exit_code` to `%3$s`.
+         * This is used when `err` equals {@link Errno#ERRNO_SUCCESS} (-1) and `stderr` is not empty
+         * and {@link ResultConfig#resultFileOutputFormat} is not passed.
+         * The stdout and stderr will be placed in a markdown code block. The exit code will be placed
+         * in a markdown inline code. The surrounding backticks will be 3 more than the consecutive
+         * backticks in any parameter itself for code blocks. */
+        public static final String FORMAT_SUCCESS_STDOUT__STDERR__EXIT_CODE = "stdout=%n%1$s%n%n%n%nstderr=%n%2$s%n%n%n%nexit_code=%3$s%n";
+        /** The {@link Formatter} format string for failure if `err`, `errmsg`(`error`), `stdout`,
+         * `stderr` and `exit_code` need to be written to {@link ResultConfig#resultFileBasename} where
+         * `err` maps to `%1$s`, `errmsg` maps to `%2$s`, `stdout` maps
+         * to `%3$s`, `stderr` to `%4$s` and `exit_code` maps to `%5$s`.
+         * Do not define an argument greater than `5`, like `%6$s` if you change this value since it will
+         * raise {@link IllegalFormatException}.
+         * This is used when `err` does not equal {@link Errno#ERRNO_SUCCESS} (-1) and
+         * {@link ResultConfig#resultFileErrorFormat} is not passed.
+         * The errmsg, stdout and stderr will be placed in a markdown code block. The err and exit code
+         * will be placed in a markdown inline code. The surrounding backticks will be 3 more than
+         * the consecutive backticks in any parameter itself for code blocks. The stdout, stderr
+         * and exit code may be empty without any surrounding backticks if not set. */
+        public static final String FORMAT_FAILED_ERR__ERRMSG__STDOUT__STDERR__EXIT_CODE = "err=%1$s%n%n%n%nerrmsg=%n%2$s%n%n%n%nstdout=%n%3$s%n%n%n%nstderr=%n%4$s%n%n%n%nexit_code=%5$s%n";
+
+
+
+        /*
+         * The default prefixes to use for result files under `ResultConfig#resultDirectoryPath`
+         * if `ResultConfig#resultSingleFile` is `false`.
+         */
+
+        /** The prefix for the err result file. */
+        public static final String RESULT_FILE_ERR_PREFIX = "err";
+        /** The prefix for the errmsg result file. */
+        public static final String RESULT_FILE_ERRMSG_PREFIX = "errmsg";
+        /** The prefix for the stdout result file. */
+        public static final String RESULT_FILE_STDOUT_PREFIX = "stdout";
+        /** The prefix for the stderr result file. */
+        public static final String RESULT_FILE_STDERR_PREFIX = "stderr";
+        /** The prefix for the exitCode result file. */
+        public static final String RESULT_FILE_EXIT_CODE_PREFIX = "exit_code";
+
+    }
+
+}

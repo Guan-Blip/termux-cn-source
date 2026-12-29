@@ -1,1 +1,65 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKcHVibGljIGNsYXNzIFNjcmVlbkJ1ZmZlclRlc3QgZXh0ZW5kcyBUZXJtaW5hbFRlc3RDYXNlIHsKCglwdWJsaWMgdm9pZCB0ZXN0QmFzaWNzKCkgewoJCVRlcm1pbmFsQnVmZmVyIHNjcmVlbiA9IG5ldyBUZXJtaW5hbEJ1ZmZlcig1LCAzLCAzKTsKCQlhc3NlcnRFcXVhbHMoIiIsIHNjcmVlbi5nZXRUcmFuc2NyaXB0VGV4dCgpKTsKCQlzY3JlZW4uc2V0Q2hhcigwLCAwLCAnYScsIDApOwoJCWFzc2VydEVxdWFscygiYSIsIHNjcmVlbi5nZXRUcmFuc2NyaXB0VGV4dCgpKTsKCQlzY3JlZW4uc2V0Q2hhcigwLCAwLCAnYicsIDApOwoJCWFzc2VydEVxdWFscygiYiIsIHNjcmVlbi5nZXRUcmFuc2NyaXB0VGV4dCgpKTsKCQlzY3JlZW4uc2V0Q2hhcigyLCAwLCAnYycsIDApOwoJCWFzc2VydEVxdWFscygiYiBjIiwgc2NyZWVuLmdldFRyYW5zY3JpcHRUZXh0KCkpOwoJCXNjcmVlbi5zZXRDaGFyKDIsIDIsICdmJywgMCk7CgkJYXNzZXJ0RXF1YWxzKCJiIGNcblxuICBmIiwgc2NyZWVuLmdldFRyYW5zY3JpcHRUZXh0KCkpOwoJCXNjcmVlbi5ibG9ja1NldCgwLCAwLCAyLCAyLCAnWCcsIDApOwoJfQoKCXB1YmxpYyB2b2lkIHRlc3RCbG9ja1NldCgpIHsKCQlUZXJtaW5hbEJ1ZmZlciBzY3JlZW4gPSBuZXcgVGVybWluYWxCdWZmZXIoNSwgMywgMyk7CgkJc2NyZWVuLmJsb2NrU2V0KDAsIDAsIDIsIDIsICdYJywgMCk7CgkJYXNzZXJ0RXF1YWxzKCJYWFxuWFgiLCBzY3JlZW4uZ2V0VHJhbnNjcmlwdFRleHQoKSk7CgkJc2NyZWVuLmJsb2NrU2V0KDEsIDEsIDIsIDIsICdZJywgMCk7CgkJYXNzZXJ0RXF1YWxzKCJYWFxuWFlZXG4gWVkiLCBzY3JlZW4uZ2V0VHJhbnNjcmlwdFRleHQoKSk7Cgl9CgoJcHVibGljIHZvaWQgdGVzdEdldFNlbGVjdGVkVGV4dCgpIHsKCQl3aXRoVGVybWluYWxTaXplZCg1LCAzKS5lbnRlclN0cmluZygiQUJDREVGR0hJSiIpLmFzc2VydExpbmVzQXJlKCJBQkNERSIsICJGR0hJSiIsICIgICAgICIpOwoJCWFzc2VydEVxdWFscygiQUIiLCBtVGVybWluYWwuZ2V0U2VsZWN0ZWRUZXh0KDAsIDAsIDEsIDApKTsKCQlhc3NlcnRFcXVhbHMoIkJDIiwgbVRlcm1pbmFsLmdldFNlbGVjdGVkVGV4dCgxLCAwLCAyLCAwKSk7CgkJYXNzZXJ0RXF1YWxzKCJDREUiLCBtVGVybWluYWwuZ2V0U2VsZWN0ZWRUZXh0KDIsIDAsIDQsIDApKTsKCQlhc3NlcnRFcXVhbHMoIkZHIiwgbVRlcm1pbmFsLmdldFNlbGVjdGVkVGV4dCgwLCAxLCAxLCAxKSk7CgkJYXNzZXJ0RXF1YWxzKCJHSCIsIG1UZXJtaW5hbC5nZXRTZWxlY3RlZFRleHQoMSwgMSwgMiwgMSkpOwoJCWFzc2VydEVxdWFscygiSElKIiwgbVRlcm1pbmFsLmdldFNlbGVjdGVkVGV4dCgyLCAxLCA0LCAxKSk7CgoJCWFzc2VydEVxdWFscygiQUJDREVGRyIsIG1UZXJtaW5hbC5nZXRTZWxlY3RlZFRleHQoMCwgMCwgMSwgMSkpOwoJCXdpdGhUZXJtaW5hbFNpemVkKDUsIDMpLmVudGVyU3RyaW5nKCJBQkNERVxyXG5GR0hJSiIpLmFzc2VydExpbmVzQXJlKCJBQkNERSIsICJGR0hJSiIsICIgICAgICIpOwoJCWFzc2VydEVxdWFscygiQUJDREVcbkZHIiwgbVRlcm1pbmFsLmdldFNlbGVjdGVkVGV4dCgwLCAwLCAxLCAxKSk7Cgl9CgoJcHVibGljIHZvaWQgdGVzdEdldFNlbGVjdGVkVGV4dEpvaW5GdWxsTGluZXMoKSB7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoNSwgMykuZW50ZXJTdHJpbmcoIkFCQ0RFXHJcbkZHIik7CgkJYXNzZXJ0RXF1YWxzKCJBQkNERUZHIiwgbVRlcm1pbmFsLmdldFNjcmVlbigpLmdldFNlbGVjdGVkVGV4dCgwLCAwLCAxLCAxLCB0cnVlLCB0cnVlKSk7CgoJCXdpdGhUZXJtaW5hbFNpemVkKDUsIDMpLmVudGVyU3RyaW5nKCJBQkNcclxuRkciKTsKCQlhc3NlcnRFcXVhbHMoIkFCQ1xuRkciLCBtVGVybWluYWwuZ2V0U2NyZWVuKCkuZ2V0U2VsZWN0ZWRUZXh0KDAsIDAsIDEsIDEsIHRydWUsIHRydWUpKTsKCX0KCglwdWJsaWMgdm9pZCB0ZXN0R2V0V29yZEF0TG9jYXRpb24oKSB7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoNSwgMykuZW50ZXJTdHJpbmcoIkFCQ0RFRkdISUpcclxuS0xNTk8iKTsKCQlhc3NlcnRFcXVhbHMoIkFCQ0RFRkdISUpLTE1OTyIsIG1UZXJtaW5hbC5nZXRTY3JlZW4oKS5nZXRXb3JkQXRMb2NhdGlvbigwLCAwKSk7CgkJYXNzZXJ0RXF1YWxzKCJBQkNERUZHSElKS0xNTk8iLCBtVGVybWluYWwuZ2V0U2NyZWVuKCkuZ2V0V29yZEF0TG9jYXRpb24oNCwgMSkpOwoJCWFzc2VydEVxdWFscygiQUJDREVGR0hJSktMTU5PIiwgbVRlcm1pbmFsLmdldFNjcmVlbigpLmdldFdvcmRBdExvY2F0aW9uKDQsIDIpKTsKCgkJd2l0aFRlcm1pbmFsU2l6ZWQoNSwgMykuZW50ZXJTdHJpbmcoIkFCQyBERUYgR0hJICIpOwoJCWFzc2VydEVxdWFscygiQUJDIiwgbVRlcm1pbmFsLmdldFNjcmVlbigpLmdldFdvcmRBdExvY2F0aW9uKDAsIDApKTsKCQlhc3NlcnRFcXVhbHMoIiIsIG1UZXJtaW5hbC5nZXRTY3JlZW4oKS5nZXRXb3JkQXRMb2NhdGlvbigzLCAwKSk7CgkJYXNzZXJ0RXF1YWxzKCJERUYiLCBtVGVybWluYWwuZ2V0U2NyZWVuKCkuZ2V0V29yZEF0TG9jYXRpb24oNCwgMCkpOwoJCWFzc2VydEVxdWFscygiREVGIiwgbVRlcm1pbmFsLmdldFNjcmVlbigpLmdldFdvcmRBdExvY2F0aW9uKDAsIDEpKTsKCQlhc3NlcnRFcXVhbHMoIkRFRiIsIG1UZXJtaW5hbC5nZXRTY3JlZW4oKS5nZXRXb3JkQXRMb2NhdGlvbigxLCAxKSk7CgkJYXNzZXJ0RXF1YWxzKCJHSEkiLCBtVGVybWluYWwuZ2V0U2NyZWVuKCkuZ2V0V29yZEF0TG9jYXRpb24oMCwgMikpOwoJCWFzc2VydEVxdWFscygiIiwgbVRlcm1pbmFsLmdldFNjcmVlbigpLmdldFdvcmRBdExvY2F0aW9uKDEsIDIpKTsKCQlhc3NlcnRFcXVhbHMoIiIsIG1UZXJtaW5hbC5nZXRTY3JlZW4oKS5nZXRXb3JkQXRMb2NhdGlvbigyLCAyKSk7Cgl9Cn0K
+package com.termux.terminal;
+
+public class ScreenBufferTest extends TerminalTestCase {
+
+	public void testBasics() {
+		TerminalBuffer screen = new TerminalBuffer(5, 3, 3);
+		assertEquals("", screen.getTranscriptText());
+		screen.setChar(0, 0, 'a', 0);
+		assertEquals("a", screen.getTranscriptText());
+		screen.setChar(0, 0, 'b', 0);
+		assertEquals("b", screen.getTranscriptText());
+		screen.setChar(2, 0, 'c', 0);
+		assertEquals("b c", screen.getTranscriptText());
+		screen.setChar(2, 2, 'f', 0);
+		assertEquals("b c\n\n  f", screen.getTranscriptText());
+		screen.blockSet(0, 0, 2, 2, 'X', 0);
+	}
+
+	public void testBlockSet() {
+		TerminalBuffer screen = new TerminalBuffer(5, 3, 3);
+		screen.blockSet(0, 0, 2, 2, 'X', 0);
+		assertEquals("XX\nXX", screen.getTranscriptText());
+		screen.blockSet(1, 1, 2, 2, 'Y', 0);
+		assertEquals("XX\nXYY\n YY", screen.getTranscriptText());
+	}
+
+	public void testGetSelectedText() {
+		withTerminalSized(5, 3).enterString("ABCDEFGHIJ").assertLinesAre("ABCDE", "FGHIJ", "     ");
+		assertEquals("AB", mTerminal.getSelectedText(0, 0, 1, 0));
+		assertEquals("BC", mTerminal.getSelectedText(1, 0, 2, 0));
+		assertEquals("CDE", mTerminal.getSelectedText(2, 0, 4, 0));
+		assertEquals("FG", mTerminal.getSelectedText(0, 1, 1, 1));
+		assertEquals("GH", mTerminal.getSelectedText(1, 1, 2, 1));
+		assertEquals("HIJ", mTerminal.getSelectedText(2, 1, 4, 1));
+
+		assertEquals("ABCDEFG", mTerminal.getSelectedText(0, 0, 1, 1));
+		withTerminalSized(5, 3).enterString("ABCDE\r\nFGHIJ").assertLinesAre("ABCDE", "FGHIJ", "     ");
+		assertEquals("ABCDE\nFG", mTerminal.getSelectedText(0, 0, 1, 1));
+	}
+
+	public void testGetSelectedTextJoinFullLines() {
+		withTerminalSized(5, 3).enterString("ABCDE\r\nFG");
+		assertEquals("ABCDEFG", mTerminal.getScreen().getSelectedText(0, 0, 1, 1, true, true));
+
+		withTerminalSized(5, 3).enterString("ABC\r\nFG");
+		assertEquals("ABC\nFG", mTerminal.getScreen().getSelectedText(0, 0, 1, 1, true, true));
+	}
+
+	public void testGetWordAtLocation() {
+		withTerminalSized(5, 3).enterString("ABCDEFGHIJ\r\nKLMNO");
+		assertEquals("ABCDEFGHIJKLMNO", mTerminal.getScreen().getWordAtLocation(0, 0));
+		assertEquals("ABCDEFGHIJKLMNO", mTerminal.getScreen().getWordAtLocation(4, 1));
+		assertEquals("ABCDEFGHIJKLMNO", mTerminal.getScreen().getWordAtLocation(4, 2));
+
+		withTerminalSized(5, 3).enterString("ABC DEF GHI ");
+		assertEquals("ABC", mTerminal.getScreen().getWordAtLocation(0, 0));
+		assertEquals("", mTerminal.getScreen().getWordAtLocation(3, 0));
+		assertEquals("DEF", mTerminal.getScreen().getWordAtLocation(4, 0));
+		assertEquals("DEF", mTerminal.getScreen().getWordAtLocation(0, 1));
+		assertEquals("DEF", mTerminal.getScreen().getWordAtLocation(1, 1));
+		assertEquals("GHI", mTerminal.getScreen().getWordAtLocation(0, 2));
+		assertEquals("", mTerminal.getScreen().getWordAtLocation(1, 2));
+		assertEquals("", mTerminal.getScreen().getWordAtLocation(2, 2));
+	}
+}

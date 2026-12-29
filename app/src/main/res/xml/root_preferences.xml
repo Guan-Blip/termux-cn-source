@@ -1,1 +1,49 @@
-PFByZWZlcmVuY2VTY3JlZW4geG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iPgoKICAgIDxQcmVmZXJlbmNlCiAgICAgICAgYXBwOmtleT0idGVybXV4IgogICAgICAgIGFwcDp0aXRsZT0iQHN0cmluZy90ZXJtdXhfcHJlZmVyZW5jZXNfdGl0bGUiCiAgICAgICAgYXBwOnN1bW1hcnk9IkBzdHJpbmcvdGVybXV4X3ByZWZlcmVuY2VzX3N1bW1hcnkiCiAgICAgICAgYXBwOmZyYWdtZW50PSJjb20udGVybXV4LmFwcC5mcmFnbWVudHMuc2V0dGluZ3MuVGVybXV4UHJlZmVyZW5jZXNGcmFnbWVudCIvPgoKICAgIDxQcmVmZXJlbmNlCiAgICAgICAgYXBwOmtleT0idGVybXV4X2FwaSIKICAgICAgICBhcHA6dGl0bGU9IkBzdHJpbmcvdGVybXV4X2FwaV9wcmVmZXJlbmNlc190aXRsZSIKICAgICAgICBhcHA6c3VtbWFyeT0iQHN0cmluZy90ZXJtdXhfYXBpX3ByZWZlcmVuY2VzX3N1bW1hcnkiCiAgICAgICAgYXBwOmlzUHJlZmVyZW5jZVZpc2libGU9ImZhbHNlIgogICAgICAgIGFwcDpmcmFnbWVudD0iY29tLnRlcm11eC5hcHAuZnJhZ21lbnRzLnNldHRpbmdzLlRlcm11eEFQSVByZWZlcmVuY2VzRnJhZ21lbnQiLz4KCiAgICA8UHJlZmVyZW5jZQogICAgICAgIGFwcDprZXk9InRlcm11eF9mbG9hdCIKICAgICAgICBhcHA6dGl0bGU9IkBzdHJpbmcvdGVybXV4X2Zsb2F0X3ByZWZlcmVuY2VzX3RpdGxlIgogICAgICAgIGFwcDpzdW1tYXJ5PSJAc3RyaW5nL3Rlcm11eF9mbG9hdF9wcmVmZXJlbmNlc19zdW1tYXJ5IgogICAgICAgIGFwcDppc1ByZWZlcmVuY2VWaXNpYmxlPSJmYWxzZSIKICAgICAgICBhcHA6ZnJhZ21lbnQ9ImNvbS50ZXJtdXguYXBwLmZyYWdtZW50cy5zZXR0aW5ncy5UZXJtdXhGbG9hdFByZWZlcmVuY2VzRnJhZ21lbnQiLz4KCiAgICA8UHJlZmVyZW5jZQogICAgICAgIGFwcDprZXk9InRlcm11eF90YXNrZXIiCiAgICAgICAgYXBwOnRpdGxlPSJAc3RyaW5nL3Rlcm11eF90YXNrZXJfcHJlZmVyZW5jZXNfdGl0bGUiCiAgICAgICAgYXBwOnN1bW1hcnk9IkBzdHJpbmcvdGVybXV4X3Rhc2tlcl9wcmVmZXJlbmNlc19zdW1tYXJ5IgogICAgICAgIGFwcDppc1ByZWZlcmVuY2VWaXNpYmxlPSJmYWxzZSIKICAgICAgICBhcHA6ZnJhZ21lbnQ9ImNvbS50ZXJtdXguYXBwLmZyYWdtZW50cy5zZXR0aW5ncy5UZXJtdXhUYXNrZXJQcmVmZXJlbmNlc0ZyYWdtZW50Ii8+CgogICAgPFByZWZlcmVuY2UKICAgICAgICBhcHA6a2V5PSJ0ZXJtdXhfd2lkZ2V0IgogICAgICAgIGFwcDp0aXRsZT0iQHN0cmluZy90ZXJtdXhfd2lkZ2V0X3ByZWZlcmVuY2VzX3RpdGxlIgogICAgICAgIGFwcDpzdW1tYXJ5PSJAc3RyaW5nL3Rlcm11eF93aWRnZXRfcHJlZmVyZW5jZXNfc3VtbWFyeSIKICAgICAgICBhcHA6aXNQcmVmZXJlbmNlVmlzaWJsZT0iZmFsc2UiCiAgICAgICAgYXBwOmZyYWdtZW50PSJjb20udGVybXV4LmFwcC5mcmFnbWVudHMuc2V0dGluZ3MuVGVybXV4V2lkZ2V0UHJlZmVyZW5jZXNGcmFnbWVudCIvPgoKICAgIDxQcmVmZXJlbmNlCiAgICAgICAgYXBwOmtleT0iYWJvdXQiCiAgICAgICAgYXBwOnRpdGxlPSJAc3RyaW5nL2Fib3V0X3ByZWZlcmVuY2VfdGl0bGUiCiAgICAgICAgYXBwOnBlcnNpc3RlbnQ9ImZhbHNlIi8+CiAgICA8IS0tIGFwcDpsYXlvdXQ9IkBsYXlvdXQvcHJlZmVyZW5jZV9tYXJrZG93bl90ZXh0IiAtLT4KCiAgICA8UHJlZmVyZW5jZQogICAgICAgIGFwcDprZXk9ImRvbmF0ZSIKICAgICAgICBhcHA6dGl0bGU9IkBzdHJpbmcvZG9uYXRlX3ByZWZlcmVuY2VfdGl0bGUiCiAgICAgICAgYXBwOnBlcnNpc3RlbnQ9ImZhbHNlIgogICAgICAgIGFwcDppc1ByZWZlcmVuY2VWaXNpYmxlPSJmYWxzZSIvPgoKPC9QcmVmZXJlbmNlU2NyZWVuPgo=
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <Preference
+        app:key="termux"
+        app:title="@string/termux_preferences_title"
+        app:summary="@string/termux_preferences_summary"
+        app:fragment="com.termux.app.fragments.settings.TermuxPreferencesFragment"/>
+
+    <Preference
+        app:key="termux_api"
+        app:title="@string/termux_api_preferences_title"
+        app:summary="@string/termux_api_preferences_summary"
+        app:isPreferenceVisible="false"
+        app:fragment="com.termux.app.fragments.settings.TermuxAPIPreferencesFragment"/>
+
+    <Preference
+        app:key="termux_float"
+        app:title="@string/termux_float_preferences_title"
+        app:summary="@string/termux_float_preferences_summary"
+        app:isPreferenceVisible="false"
+        app:fragment="com.termux.app.fragments.settings.TermuxFloatPreferencesFragment"/>
+
+    <Preference
+        app:key="termux_tasker"
+        app:title="@string/termux_tasker_preferences_title"
+        app:summary="@string/termux_tasker_preferences_summary"
+        app:isPreferenceVisible="false"
+        app:fragment="com.termux.app.fragments.settings.TermuxTaskerPreferencesFragment"/>
+
+    <Preference
+        app:key="termux_widget"
+        app:title="@string/termux_widget_preferences_title"
+        app:summary="@string/termux_widget_preferences_summary"
+        app:isPreferenceVisible="false"
+        app:fragment="com.termux.app.fragments.settings.TermuxWidgetPreferencesFragment"/>
+
+    <Preference
+        app:key="about"
+        app:title="@string/about_preference_title"
+        app:persistent="false"/>
+    <!-- app:layout="@layout/preference_markdown_text" -->
+
+    <Preference
+        app:key="donate"
+        app:title="@string/donate_preference_title"
+        app:persistent="false"
+        app:isPreferenceVisible="false"/>
+
+</PreferenceScreen>

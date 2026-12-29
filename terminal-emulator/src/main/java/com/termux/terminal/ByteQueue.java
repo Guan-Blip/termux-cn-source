@@ -1,1 +1,108 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKLyoqIEEgY2lyY3VsYXIgYnl0ZSBidWZmZXIgYWxsb3dpbmcgb25lIHByb2R1Y2VyIGFuZCBvbmUgY29uc3VtZXIgdGhyZWFkLiAqLwpmaW5hbCBjbGFzcyBCeXRlUXVldWUgewoKICAgIHByaXZhdGUgZmluYWwgYnl0ZVtdIG1CdWZmZXI7CiAgICBwcml2YXRlIGludCBtSGVhZDsKICAgIHByaXZhdGUgaW50IG1TdG9yZWRCeXRlczsKICAgIHByaXZhdGUgYm9vbGVhbiBtT3BlbiA9IHRydWU7CgogICAgcHVibGljIEJ5dGVRdWV1ZShpbnQgc2l6ZSkgewogICAgICAgIG1CdWZmZXIgPSBuZXcgYnl0ZVtzaXplXTsKICAgIH0KCiAgICBwdWJsaWMgc3luY2hyb25pemVkIHZvaWQgY2xvc2UoKSB7CiAgICAgICAgbU9wZW4gPSBmYWxzZTsKICAgICAgICBub3RpZnkoKTsKICAgIH0KCiAgICBwdWJsaWMgc3luY2hyb25pemVkIGludCByZWFkKGJ5dGVbXSBidWZmZXIsIGJvb2xlYW4gYmxvY2spIHsKICAgICAgICB3aGlsZSAobVN0b3JlZEJ5dGVzID09IDAgJiYgbU9wZW4pIHsKICAgICAgICAgICAgaWYgKGJsb2NrKSB7CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIHdhaXQoKTsKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKEludGVycnVwdGVkRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgICAgICAgICAvLyBJZ25vcmUuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoIW1PcGVuKSByZXR1cm4gLTE7CgogICAgICAgIGludCB0b3RhbFJlYWQgPSAwOwogICAgICAgIGludCBidWZmZXJMZW5ndGggPSBtQnVmZmVyLmxlbmd0aDsKICAgICAgICBib29sZWFuIHdhc0Z1bGwgPSBidWZmZXJMZW5ndGggPT0gbVN0b3JlZEJ5dGVzOwogICAgICAgIGludCBsZW5ndGggPSBidWZmZXIubGVuZ3RoOwogICAgICAgIGludCBvZmZzZXQgPSAwOwogICAgICAgIHdoaWxlIChsZW5ndGggPiAwICYmIG1TdG9yZWRCeXRlcyA+IDApIHsKICAgICAgICAgICAgaW50IG9uZVJ1biA9IE1hdGgubWluKGJ1ZmZlckxlbmd0aCAtIG1IZWFkLCBtU3RvcmVkQnl0ZXMpOwogICAgICAgICAgICBpbnQgYnl0ZXNUb0NvcHkgPSBNYXRoLm1pbihsZW5ndGgsIG9uZVJ1bik7CiAgICAgICAgICAgIFN5c3RlbS5hcnJheWNvcHkobUJ1ZmZlciwgbUhlYWQsIGJ1ZmZlciwgb2Zmc2V0LCBieXRlc1RvQ29weSk7CiAgICAgICAgICAgIG1IZWFkICs9IGJ5dGVzVG9Db3B5OwogICAgICAgICAgICBpZiAobUhlYWQgPj0gYnVmZmVyTGVuZ3RoKSBtSGVhZCA9IDA7CiAgICAgICAgICAgIG1TdG9yZWRCeXRlcyAtPSBieXRlc1RvQ29weTsKICAgICAgICAgICAgbGVuZ3RoIC09IGJ5dGVzVG9Db3B5OwogICAgICAgICAgICBvZmZzZXQgKz0gYnl0ZXNUb0NvcHk7CiAgICAgICAgICAgIHRvdGFsUmVhZCArPSBieXRlc1RvQ29weTsKICAgICAgICB9CiAgICAgICAgaWYgKHdhc0Z1bGwpIG5vdGlmeSgpOwogICAgICAgIHJldHVybiB0b3RhbFJlYWQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBBdHRlbXB0IHRvIHdyaXRlIHRoZSBzcGVjaWZpZWQgcG9ydGlvbiBvZiB0aGUgcHJvdmlkZWQgYnVmZmVyIHRvIHRoZSBxdWV1ZS4KICAgICAqIDxwLz4KICAgICAqIFJldHVybnMgd2hldGhlciB0aGUgb3V0cHV0IHdhcyB0b3RhbGx5IHdyaXR0ZW4sIGZhbHNlIGlmIGl0IHdhcyBjbG9zZWQgYmVmb3JlLgogICAgICovCiAgICBwdWJsaWMgYm9vbGVhbiB3cml0ZShieXRlW10gYnVmZmVyLCBpbnQgb2Zmc2V0LCBpbnQgbGVuZ3RoVG9Xcml0ZSkgewogICAgICAgIGlmIChsZW5ndGhUb1dyaXRlICsgb2Zmc2V0ID4gYnVmZmVyLmxlbmd0aCkgewogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJsZW5ndGggKyBvZmZzZXQgPiBidWZmZXIubGVuZ3RoIik7CiAgICAgICAgfSBlbHNlIGlmIChsZW5ndGhUb1dyaXRlIDw9IDApIHsKICAgICAgICAgICAgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigibGVuZ3RoIDw9IDAiKTsKICAgICAgICB9CgogICAgICAgIGZpbmFsIGludCBidWZmZXJMZW5ndGggPSBtQnVmZmVyLmxlbmd0aDsKCiAgICAgICAgc3luY2hyb25pemVkICh0aGlzKSB7CiAgICAgICAgICAgIHdoaWxlIChsZW5ndGhUb1dyaXRlID4gMCkgewogICAgICAgICAgICAgICAgd2hpbGUgKGJ1ZmZlckxlbmd0aCA9PSBtU3RvcmVkQnl0ZXMgJiYgbU9wZW4pIHsKICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICB3YWl0KCk7CiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoSW50ZXJydXB0ZWRFeGNlcHRpb24gZSkgewogICAgICAgICAgICAgICAgICAgICAgICAvLyBJZ25vcmUuCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKCFtT3BlbikgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICAgICAgZmluYWwgYm9vbGVhbiB3YXNFbXB0eSA9IG1TdG9yZWRCeXRlcyA9PSAwOwogICAgICAgICAgICAgICAgaW50IGJ5dGVzVG9Xcml0ZUJlZm9yZVdhaXRpbmcgPSBNYXRoLm1pbihsZW5ndGhUb1dyaXRlLCBidWZmZXJMZW5ndGggLSBtU3RvcmVkQnl0ZXMpOwogICAgICAgICAgICAgICAgbGVuZ3RoVG9Xcml0ZSAtPSBieXRlc1RvV3JpdGVCZWZvcmVXYWl0aW5nOwoKICAgICAgICAgICAgICAgIHdoaWxlIChieXRlc1RvV3JpdGVCZWZvcmVXYWl0aW5nID4gMCkgewogICAgICAgICAgICAgICAgICAgIGludCB0YWlsID0gbUhlYWQgKyBtU3RvcmVkQnl0ZXM7CiAgICAgICAgICAgICAgICAgICAgaW50IG9uZVJ1bjsKICAgICAgICAgICAgICAgICAgICBpZiAodGFpbCA+PSBidWZmZXJMZW5ndGgpIHsKICAgICAgICAgICAgICAgICAgICAgICAgLy8gQnVmZmVyOiBbLi4uLi4uLi4uLi4uLl0KICAgICAgICAgICAgICAgICAgICAgICAgLy8gX19fX19fX19fX19fX19fX0hfX19fX19fVAogICAgICAgICAgICAgICAgICAgICAgICAvLyA9PgogICAgICAgICAgICAgICAgICAgICAgICAvLyBCdWZmZXI6IFsuLi4uLi4uLi4uLi4uXQogICAgICAgICAgICAgICAgICAgICAgICAvLyBfX19fX19fX19fX1RfX19fSAogICAgICAgICAgICAgICAgICAgICAgICAvLyBvblJ1bj0gX19fX18tLS0tXwogICAgICAgICAgICAgICAgICAgICAgICB0YWlsID0gdGFpbCAtIGJ1ZmZlckxlbmd0aDsKICAgICAgICAgICAgICAgICAgICAgICAgb25lUnVuID0gbUhlYWQgLSB0YWlsOwogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG9uZVJ1biA9IGJ1ZmZlckxlbmd0aCAtIHRhaWw7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGludCBieXRlc1RvQ29weSA9IE1hdGgubWluKG9uZVJ1biwgYnl0ZXNUb1dyaXRlQmVmb3JlV2FpdGluZyk7CiAgICAgICAgICAgICAgICAgICAgU3lzdGVtLmFycmF5Y29weShidWZmZXIsIG9mZnNldCwgbUJ1ZmZlciwgdGFpbCwgYnl0ZXNUb0NvcHkpOwogICAgICAgICAgICAgICAgICAgIG9mZnNldCArPSBieXRlc1RvQ29weTsKICAgICAgICAgICAgICAgICAgICBieXRlc1RvV3JpdGVCZWZvcmVXYWl0aW5nIC09IGJ5dGVzVG9Db3B5OwogICAgICAgICAgICAgICAgICAgIG1TdG9yZWRCeXRlcyArPSBieXRlc1RvQ29weTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmICh3YXNFbXB0eSkgbm90aWZ5KCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9Cn0K
+package com.termux.terminal;
+
+/** A circular byte buffer allowing one producer and one consumer thread. */
+final class ByteQueue {
+
+    private final byte[] mBuffer;
+    private int mHead;
+    private int mStoredBytes;
+    private boolean mOpen = true;
+
+    public ByteQueue(int size) {
+        mBuffer = new byte[size];
+    }
+
+    public synchronized void close() {
+        mOpen = false;
+        notify();
+    }
+
+    public synchronized int read(byte[] buffer, boolean block) {
+        while (mStoredBytes == 0 && mOpen) {
+            if (block) {
+                try {
+                    wait();
+                } catch (InterruptedException e) {
+                    // Ignore.
+                }
+            } else {
+                return 0;
+            }
+        }
+        if (!mOpen) return -1;
+
+        int totalRead = 0;
+        int bufferLength = mBuffer.length;
+        boolean wasFull = bufferLength == mStoredBytes;
+        int length = buffer.length;
+        int offset = 0;
+        while (length > 0 && mStoredBytes > 0) {
+            int oneRun = Math.min(bufferLength - mHead, mStoredBytes);
+            int bytesToCopy = Math.min(length, oneRun);
+            System.arraycopy(mBuffer, mHead, buffer, offset, bytesToCopy);
+            mHead += bytesToCopy;
+            if (mHead >= bufferLength) mHead = 0;
+            mStoredBytes -= bytesToCopy;
+            length -= bytesToCopy;
+            offset += bytesToCopy;
+            totalRead += bytesToCopy;
+        }
+        if (wasFull) notify();
+        return totalRead;
+    }
+
+    /**
+     * Attempt to write the specified portion of the provided buffer to the queue.
+     * <p/>
+     * Returns whether the output was totally written, false if it was closed before.
+     */
+    public boolean write(byte[] buffer, int offset, int lengthToWrite) {
+        if (lengthToWrite + offset > buffer.length) {
+            throw new IllegalArgumentException("length + offset > buffer.length");
+        } else if (lengthToWrite <= 0) {
+            throw new IllegalArgumentException("length <= 0");
+        }
+
+        final int bufferLength = mBuffer.length;
+
+        synchronized (this) {
+            while (lengthToWrite > 0) {
+                while (bufferLength == mStoredBytes && mOpen) {
+                    try {
+                        wait();
+                    } catch (InterruptedException e) {
+                        // Ignore.
+                    }
+                }
+                if (!mOpen) return false;
+                final boolean wasEmpty = mStoredBytes == 0;
+                int bytesToWriteBeforeWaiting = Math.min(lengthToWrite, bufferLength - mStoredBytes);
+                lengthToWrite -= bytesToWriteBeforeWaiting;
+
+                while (bytesToWriteBeforeWaiting > 0) {
+                    int tail = mHead + mStoredBytes;
+                    int oneRun;
+                    if (tail >= bufferLength) {
+                        // Buffer: [.............]
+                        // ________________H_______T
+                        // =>
+                        // Buffer: [.............]
+                        // ___________T____H
+                        // onRun= _____----_
+                        tail = tail - bufferLength;
+                        oneRun = mHead - tail;
+                    } else {
+                        oneRun = bufferLength - tail;
+                    }
+                    int bytesToCopy = Math.min(oneRun, bytesToWriteBeforeWaiting);
+                    System.arraycopy(buffer, offset, mBuffer, tail, bytesToCopy);
+                    offset += bytesToCopy;
+                    bytesToWriteBeforeWaiting -= bytesToCopy;
+                    mStoredBytes += bytesToCopy;
+                }
+                if (wasEmpty) notify();
+            }
+        }
+        return true;
+    }
+}

@@ -1,1 +1,26 @@
-bmFtZTogVW5pdCB0ZXN0cwoKb246CiAgcHVzaDoKICAgIGJyYW5jaGVzOgogICAgICAtIG1hc3RlcgogICAgICAtIGFuZHJvaWQtMTAKICBwdWxsX3JlcXVlc3Q6CiAgICBicmFuY2hlczoKICAgICAgLSBtYXN0ZXIKICAgICAgLSBhbmRyb2lkLTEwCgpqb2JzOgogIHRlc3Rpbmc6CiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICBzdGVwczoKICAgIC0gbmFtZTogQ2xvbmUgcmVwb3NpdG9yeQogICAgICB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY2CiAgICAtIG5hbWU6IFNldHVwIGphdmEgMTcKICAgICAgdXNlczogYWN0aW9ucy9zZXR1cC1qYXZhQHY1CiAgICAgIHdpdGg6CiAgICAgICAgZGlzdHJpYnV0aW9uOiAndGVtdXJpbicKICAgICAgICBqYXZhLXZlcnNpb246ICcxNycKICAgIC0gbmFtZTogRXhlY3V0ZSB0ZXN0cwogICAgICBydW46IHwKICAgICAgICAuL2dyYWRsZXcgdGVzdAo=
+name: Unit tests
+
+on:
+  push:
+    branches:
+      - master
+      - android-10
+  pull_request:
+    branches:
+      - master
+      - android-10
+
+jobs:
+  testing:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Clone repository
+      uses: actions/checkout@v6
+    - name: Setup java 17
+      uses: actions/setup-java@v5
+      with:
+        distribution: 'temurin'
+        java-version: '17'
+    - name: Execute tests
+      run: |
+        ./gradlew test

@@ -1,1 +1,78 @@
-cGFja2FnZSBjb20udGVybXV4LnRlcm1pbmFsOwoKLyoqCiAqIDxwcmU+CiAqICJDU0kgPyBQbSBoIiwgREVDIFByaXZhdGUgTW9kZSBTZXQgKERFQ1NFVCkKICogPC9wcmU+CiAqIDxwLz4KICogYW5kCiAqIDxwLz4KICogPHByZT4KICogIkNTSSA/IFBtIGwiLCBERUMgUHJpdmF0ZSBNb2RlIFJlc2V0IChERUNSU1QpCiAqIDwvcHJlPgogKiA8cC8+CiAqIGNvbnRyb2xzIHZhcmlvdXMgYXNwZWN0cyBvZiB0aGUgdGVybWluYWwKICovCnB1YmxpYyBjbGFzcyBEZWNTZXRUZXN0IGV4dGVuZHMgVGVybWluYWxUZXN0Q2FzZSB7CgoJLyoqIERFQ1NFVCAyNSwgREVDVENFTSwgY29udHJvbHMgdmlzaWJpbGl0eSBvZiB0aGUgY3Vyc29yLiAqLwoJcHVibGljIHZvaWQgdGVzdEVuYWJsZURpc2FibGVDdXJzb3IoKSB7CgkJd2l0aFRlcm1pbmFsU2l6ZWQoMywgMyk7CgkJYXNzZXJ0VHJ1ZSgiSW5pdGlhbGx5IHRoZSBjdXJzb3Igc2hvdWxkIGJlIGVuYWJsZWQiLCBtVGVybWluYWwuaXNDdXJzb3JFbmFibGVkKCkpOwoJCWVudGVyU3RyaW5nKCJcMDMzWz8yNWwiKTsgLy8gRGlzYWJsZSBDdXJzb3IgKERFQ1RDRU0pLgoJCWFzc2VydEZhbHNlKG1UZXJtaW5hbC5pc0N1cnNvckVuYWJsZWQoKSk7CgkJZW50ZXJTdHJpbmcoIlwwMzNbPzI1aCIpOyAvLyBFbmFibGUgQ3Vyc29yIChERUNUQ0VNKS4KCQlhc3NlcnRUcnVlKG1UZXJtaW5hbC5pc0N1cnNvckVuYWJsZWQoKSk7CgoJCWVudGVyU3RyaW5nKCJcMDMzWz8yNWwiKTsgLy8gRGlzYWJsZSBDdXJzb3IgKERFQ1RDRU0pLCBhZ2Fpbi4KCQlhc3NlcnRGYWxzZShtVGVybWluYWwuaXNDdXJzb3JFbmFibGVkKCkpOwoJCW1UZXJtaW5hbC5yZXNldCgpOwoJCWFzc2VydFRydWUoIlJlc2V0dGluZyB0aGUgdGVybWluYWwgc2hvdWxkIGVuYWJsZSB0aGUgY3Vyc29yIiwgbVRlcm1pbmFsLmlzQ3Vyc29yRW5hYmxlZCgpKTsKCgkJZW50ZXJTdHJpbmcoIlwwMzNbPzI1bCIpOwoJCWFzc2VydEZhbHNlKG1UZXJtaW5hbC5pc0N1cnNvckVuYWJsZWQoKSk7CgkJZW50ZXJTdHJpbmcoIlwwMzNjIik7IC8vIFJJUyByZXNldHRpbmcgc2hvdWxkIGVuYWJsZWQgY3Vyc29yLgoJCWFzc2VydFRydWUobVRlcm1pbmFsLmlzQ3Vyc29yRW5hYmxlZCgpKTsKCX0KCgkvKiogREVDU0VUIDIwMDQsIGNvbnRyb2xzIGJyYWNrZXRlZCBwYXN0ZSBtb2RlLiAqLwoJcHVibGljIHZvaWQgdGVzdEJyYWNrZXRlZFBhc3RlTW9kZSgpIHsKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKTsKCgkJbVRlcm1pbmFsLnBhc3RlKCJhIik7CgkJYXNzZXJ0RXF1YWxzKCJQYXN0aW5nICdhJyBzaG91bGQgb3V0cHV0ICdhJyB3aGVuIGJyYWNrZXRlZCBwYXN0ZSBtb2RlIGlzIGRpc2FibGVkIiwgImEiLCBtT3V0cHV0LmdldE91dHB1dEFuZENsZWFyKCkpOwoKCQllbnRlclN0cmluZygiXDAzM1s/MjAwNGgiKTsgLy8gRW5hYmxlIGJyYWNrZXRlZCBwYXN0ZSBtb2RlLgoJCW1UZXJtaW5hbC5wYXN0ZSgiYSIpOwoJCWFzc2VydEVxdWFscygiUGFzdGluZyB3aGVuIGluIGJyYWNrZXRlZCBwYXN0ZSBtb2RlIHNob3VsZCBiZSBicmFja2V0ZWQiLCAiXDAzM1syMDB+YVwwMzNbMjAxfiIsIG1PdXRwdXQuZ2V0T3V0cHV0QW5kQ2xlYXIoKSk7CgoJCWVudGVyU3RyaW5nKCJcMDMzWz8yMDA0bCIpOyAvLyBEaXNhYmxlIGJyYWNrZXRlZCBwYXN0ZSBtb2RlLgoJCW1UZXJtaW5hbC5wYXN0ZSgiYSIpOwoJCWFzc2VydEVxdWFscygiUGFzdGluZyAnYScgc2hvdWxkIG91dHB1dCAnYScgd2hlbiBicmFja2V0ZWQgcGFzdGUgbW9kZSBpcyBkaXNhYmxlZCIsICJhIiwgbU91dHB1dC5nZXRPdXRwdXRBbmRDbGVhcigpKTsKCgkJZW50ZXJTdHJpbmcoIlwwMzNbPzIwMDRoIik7IC8vIEVuYWJsZSBicmFja2V0ZWQgcGFzdGUgbW9kZSwgYWdhaW4uCgkJbVRlcm1pbmFsLnBhc3RlKCJhIik7CgkJYXNzZXJ0RXF1YWxzKCJQYXN0aW5nIHdoZW4gaW4gYnJhY2tldGVkIHBhc3RlIG1vZGUgYWdhaW4gc2hvdWxkIGJlIGJyYWNrZXRlZCIsICJcMDMzWzIwMH5hXDAzM1syMDF+IiwgbU91dHB1dC5nZXRPdXRwdXRBbmRDbGVhcigpKTsKCgkJbVRlcm1pbmFsLnBhc3RlKCJcMDMzYWJcMDMzY2RcMDMzIik7CgkJYXNzZXJ0RXF1YWxzKCJQYXN0aW5nIGFuIGVzY2FwZSBjaGFyYWN0ZXIgc2hvdWxkIG5vdCBpbnB1dCBpdCIsICJcMDMzWzIwMH5hYmNkXDAzM1syMDF+IiwgbU91dHB1dC5nZXRPdXRwdXRBbmRDbGVhcigpKTsKCQltVGVybWluYWwucGFzdGUoIlx1MDA4MWFiXHUwMDgxY2RcdTAwOUYiKTsKCQlhc3NlcnRFcXVhbHMoIlBhc3RpbmcgQzEgY29udHJvbCBjb2RlcyBzaG91bGQgbm90IGlucHV0IGl0IiwgIlwwMzNbMjAwfmFiY2RcMDMzWzIwMX4iLCBtT3V0cHV0LmdldE91dHB1dEFuZENsZWFyKCkpOwoKCQltVGVybWluYWwucmVzZXQoKTsKCQltVGVybWluYWwucGFzdGUoImEiKTsKCQlhc3NlcnRFcXVhbHMoIlRlcm1pbmFsIHJlc2V0KCkgc2hvdWxkIGRpc2FibGUgYnJhY2tldGVkIHBhc3RlIG1vZGUiLCAiYSIsIG1PdXRwdXQuZ2V0T3V0cHV0QW5kQ2xlYXIoKSk7Cgl9CgoJLyoqIERFQ1NFVCA3LCBERUNBV00sIGNvbnRyb2xzIHdyYXBhcm91bmQgbW9kZS4gKi8KCXB1YmxpYyB2b2lkIHRlc3RXcmFwQXJvdW5kTW9kZSgpIHsKCQkvLyBEZWZhdWx0IHdpdGggd3JhcGFyb3VuZDoKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiYWJjZCIpLmFzc2VydExpbmVzQXJlKCJhYmMiLCAiZCAgIiwgIiAgICIpOwoJCS8vIFdpdGggd3JhcGFyb3VuZCBkaXNhYmxlZDoKCQl3aXRoVGVybWluYWxTaXplZCgzLCAzKS5lbnRlclN0cmluZygiXDAzM1s/N2xhYmNkIikuYXNzZXJ0TGluZXNBcmUoImFiZCIsICIgICAiLCAiICAgIik7CgkJZW50ZXJTdHJpbmcoImVmZyIpLmFzc2VydExpbmVzQXJlKCJhYmciLCAiICAgIiwgIiAgICIpOwoJCS8vIFJlLWVuYWJsaW5nIHdyYXBhcm91bmQ6CgkJZW50ZXJTdHJpbmcoIlwwMzNbPzdoaGlqIikuYXNzZXJ0TGluZXNBcmUoImFiaCIsICJpaiAiLCAiICAgIik7Cgl9Cgp9Cg==
+package com.termux.terminal;
+
+/**
+ * <pre>
+ * "CSI ? Pm h", DEC Private Mode Set (DECSET)
+ * </pre>
+ * <p/>
+ * and
+ * <p/>
+ * <pre>
+ * "CSI ? Pm l", DEC Private Mode Reset (DECRST)
+ * </pre>
+ * <p/>
+ * controls various aspects of the terminal
+ */
+public class DecSetTest extends TerminalTestCase {
+
+	/** DECSET 25, DECTCEM, controls visibility of the cursor. */
+	public void testEnableDisableCursor() {
+		withTerminalSized(3, 3);
+		assertTrue("Initially the cursor should be enabled", mTerminal.isCursorEnabled());
+		enterString("\033[?25l"); // Disable Cursor (DECTCEM).
+		assertFalse(mTerminal.isCursorEnabled());
+		enterString("\033[?25h"); // Enable Cursor (DECTCEM).
+		assertTrue(mTerminal.isCursorEnabled());
+
+		enterString("\033[?25l"); // Disable Cursor (DECTCEM), again.
+		assertFalse(mTerminal.isCursorEnabled());
+		mTerminal.reset();
+		assertTrue("Resetting the terminal should enable the cursor", mTerminal.isCursorEnabled());
+
+		enterString("\033[?25l");
+		assertFalse(mTerminal.isCursorEnabled());
+		enterString("\033c"); // RIS resetting should enabled cursor.
+		assertTrue(mTerminal.isCursorEnabled());
+	}
+
+	/** DECSET 2004, controls bracketed paste mode. */
+	public void testBracketedPasteMode() {
+		withTerminalSized(3, 3);
+
+		mTerminal.paste("a");
+		assertEquals("Pasting 'a' should output 'a' when bracketed paste mode is disabled", "a", mOutput.getOutputAndClear());
+
+		enterString("\033[?2004h"); // Enable bracketed paste mode.
+		mTerminal.paste("a");
+		assertEquals("Pasting when in bracketed paste mode should be bracketed", "\033[200~a\033[201~", mOutput.getOutputAndClear());
+
+		enterString("\033[?2004l"); // Disable bracketed paste mode.
+		mTerminal.paste("a");
+		assertEquals("Pasting 'a' should output 'a' when bracketed paste mode is disabled", "a", mOutput.getOutputAndClear());
+
+		enterString("\033[?2004h"); // Enable bracketed paste mode, again.
+		mTerminal.paste("a");
+		assertEquals("Pasting when in bracketed paste mode again should be bracketed", "\033[200~a\033[201~", mOutput.getOutputAndClear());
+
+		mTerminal.paste("\033ab\033cd\033");
+		assertEquals("Pasting an escape character should not input it", "\033[200~abcd\033[201~", mOutput.getOutputAndClear());
+		mTerminal.paste("\u0081ab\u0081cd\u009F");
+		assertEquals("Pasting C1 control codes should not input it", "\033[200~abcd\033[201~", mOutput.getOutputAndClear());
+
+		mTerminal.reset();
+		mTerminal.paste("a");
+		assertEquals("Terminal reset() should disable bracketed paste mode", "a", mOutput.getOutputAndClear());
+	}
+
+	/** DECSET 7, DECAWM, controls wraparound mode. */
+	public void testWrapAroundMode() {
+		// Default with wraparound:
+		withTerminalSized(3, 3).enterString("abcd").assertLinesAre("abc", "d  ", "   ");
+		// With wraparound disabled:
+		withTerminalSized(3, 3).enterString("\033[?7labcd").assertLinesAre("abd", "   ", "   ");
+		enterString("efg").assertLinesAre("abg", "   ", "   ");
+		// Re-enabling wraparound:
+		enterString("\033[?7hhij").assertLinesAre("abh", "ij ", "   ");
+	}
+
+}
